@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 6891,
+    "totalFilms": 6892,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-11-28T22:45:46.266073+00:00",
+    "lastUpdated": "2026-11-28T23:00:55.736776+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -202,7 +202,7 @@ window.FILMS_DATA = {
       "id": "trumphimsinhton",
       "name": "Trùm Phim Sinh Tồn New",
       "url": "https://www.youtube.com/@Tr%C3%B9mPhimSinhT%E1%BB%93n1",
-      "filmCount": 324,
+      "filmCount": 325,
       "groupId": "group_trumphimsinhton",
       "groupName": "Hệ Thống Trùm Phim Sinh Tồn New"
     },
@@ -244,6 +244,44 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_6894",
+      "title": "Game Xâm Lấn: Trọng Sinh Thức Tỉnh Thiên Phú Sát Thủ Thần Cấp Cấp SSS | Trùm Phim Sinh Tồn New",
+      "channelId": "trumphimsinhton",
+      "channelName": "Trùm Phim Sinh Tồn New",
+      "channelUrl": "https://www.youtube.com/@Tr%C3%B9mPhimSinhT%E1%BB%93n1",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 38757,
+      "totalDurationStr": "10 giờ 45 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Game Xâm Lấn: Trọng Sinh Thức Tỉnh Thiên Phú Sát Thủ Thần Cấp Cấp SSS | Trùm Phim Sinh Tồn New Phim: Game Xâm Lấn: Thức Tỉnh Thiên Phú Sát Thủ Thần Cấp, Đứng Đầu Vạn Tộc. Tóm tắt nội dung: Cố Nam là kỵ sĩ khiên của nhân tộc, khổ chiến suốt mười năm nhưng lại bị Tần Mộng Dao phản bội sát hại. Trọng sinh về ngày game mở cửa thử nghiệm công khai, anh quyết...",
+      "genres": [
+        "Hệ thống / Thức tỉnh",
+        "Trò chơi / Phó bản"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/oJ9I9813DnM/hqdefault.jpg",
+      "publishedAt": "2026-11-28T23:00:16+00:00",
+      "updatedAt": "2026-11-28T23:00:16+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Game Xâm Lấn: Trọng Sinh Thức Tỉnh Thiên Phú Sát Thủ Thần Cấp Cấp SSS | Trùm Phim Sinh Tồn New",
+          "url": "https://www.youtube.com/watch?v=oJ9I9813DnM",
+          "id": "oJ9I9813DnM",
+          "duration": 38757,
+          "durationStr": "10:45:57",
+          "publishedAt": "2026-11-28T23:00:16+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_283",
       "title": "Trò Chơi Xâm Lấn: Đòn Đánh Thường Tăng Máu, Một Tên Tỷ Sát Thương Đồ Sát Thần Minh",
@@ -4152,7 +4190,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i3.ytimg.com/vi/fnwiMWMfVyU/hqdefault.jpg",
       "publishedAt": "2026-11-27T23:00:15+00:00",
       "updatedAt": "2026-11-27T23:00:15+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
