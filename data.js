@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 6890,
+    "totalFilms": 6891,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-11-28T19:45:40.152566+00:00",
+    "lastUpdated": "2026-11-28T20:01:44.293353+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -160,7 +160,7 @@ window.FILMS_DATA = {
       "id": "godsub",
       "name": "GodSub",
       "url": "https://www.youtube.com/@Godsub01",
-      "filmCount": 23
+      "filmCount": 24
     },
     {
       "id": "phimzooai",
@@ -5814,6 +5814,43 @@ window.FILMS_DATA = {
           "duration": 18785,
           "durationStr": "5:13:05",
           "publishedAt": "2026-11-27T11:00:02+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_6893",
+      "title": "Version 4 | Tập 1 - 7 | Đường Hầm Đen",
+      "channelId": "godsub",
+      "channelName": "GodSub",
+      "channelUrl": "https://www.youtube.com/@Godsub01",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 0,
+      "totalDurationStr": "Đang cập nhật",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Đường Hầm Đen — Tuyển tập hoạt hình 3D đặc sắc từ kênh GodSub.",
+      "genres": [
+        "Hoạt hình 3D Chọn Lọc"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/sv0Vt5-8s4w/hqdefault.jpg",
+      "publishedAt": "2026-11-27T10:58:12+00:00",
+      "updatedAt": "2026-11-27T10:58:12+00:00",
+      "isRecent24h": false,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 4",
+          "title": "Version 4 | Tập 1 - 7 | Đường Hầm Đen",
+          "url": "https://www.youtube.com/watch?v=sv0Vt5-8s4w",
+          "id": "sv0Vt5-8s4w",
+          "duration": 0,
+          "durationStr": "",
+          "publishedAt": "2026-11-27T10:58:12+00:00",
           "views": 0,
           "likes": 0,
           "isRedundant": false
