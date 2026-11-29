@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 6939,
+    "totalFilms": 6942,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-11-29T12:00:45.318324+00:00",
+    "lastUpdated": "2026-11-29T12:15:34.857211+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -106,7 +106,7 @@
       "id": "tieumuoingontinh",
       "name": "Tiểu Muội Ngôn Tình",
       "url": "https://www.youtube.com/@TieuMuoiNgonTinh",
-      "filmCount": 86
+      "filmCount": 87
     },
     {
       "id": "cibiisub",
@@ -124,7 +124,7 @@
       "id": "huyensutieumuoi",
       "name": "Huyền Sư Tiểu Muội",
       "url": "https://www.youtube.com/@Huy%E1%BB%81nS%C6%B0Ti%E1%BB%83uMu%E1%BB%99i",
-      "filmCount": 57
+      "filmCount": 58
     },
     {
       "id": "2ksub",
@@ -202,7 +202,7 @@
       "id": "trumphimsinhton",
       "name": "Trùm Phim Sinh Tồn New",
       "url": "https://www.youtube.com/@Tr%C3%B9mPhimSinhT%E1%BB%93n1",
-      "filmCount": 334,
+      "filmCount": 335,
       "groupId": "group_trumphimsinhton",
       "groupName": "Hệ Thống Trùm Phim Sinh Tồn New"
     },
@@ -244,6 +244,120 @@
     }
   ],
   "films": [
+    {
+      "id": "film_6942",
+      "title": "Full Tập 01~118 | Con Trai Hoàng Đế Xuyên Ko Tìm Mẹ, Nào Ngờ Chồng Thái Phó Đã Hóa Tổng Tài",
+      "channelId": "tieumuoingontinh",
+      "channelName": "Tiểu Muội Ngôn Tình",
+      "channelUrl": "https://www.youtube.com/@TieuMuoiNgonTinh",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 7970,
+      "totalDurationStr": "2 giờ 12 phút",
+      "totalViews": 19,
+      "totalLikes": 4,
+      "review": "Sau ba năm hôn mê, Ôn Chi Niệm tỉnh dậy và ngỡ chuyện thành thân với Thái phó Đại Chu chỉ là giấc mơ. Nào ngờ con trai Thẩm Tứ xuyên không tìm mẹ, gây bão truyền hình bằng khí chất hoàng thất, còn phu quân Thẩm Chấp Dã cũng hóa tổng tài nghìn tỷ chờ sẵn. ❖ Thể loại: Phim Hoạt Hình 3D, Donghua Thuyết Minh, Tiên Tôn Trùng Sinh Đô Thị, Cơ Giáp Mạt Nhật,...",
+      "genres": [
+        "Đô thị / Ngôn tình",
+        "Võ hiệp / Cổ trang"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/rl0LNM1jA5E/hqdefault.jpg",
+      "publishedAt": "2026-11-29T12:10:13+00:00",
+      "updatedAt": "2026-11-29T12:10:13+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Tập 1",
+          "title": "Full Tập 01~118 | Con Trai Hoàng Đế Xuyên Ko Tìm Mẹ, Nào Ngờ Chồng Thái Phó Đã Hóa Tổng Tài",
+          "url": "https://www.youtube.com/watch?v=rl0LNM1jA5E",
+          "id": "rl0LNM1jA5E",
+          "duration": 7970,
+          "durationStr": "2:12:50",
+          "publishedAt": "2026-11-29T12:10:13+00:00",
+          "views": 19,
+          "likes": 4,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_6943",
+      "title": "Full Bộ 01~127 | Giấu Nghề Cấp Thần 009 Thiện Ác Phật Diện, Đỡ Tên Lửa Giải Cứu Đồng Đội",
+      "channelId": "huyensutieumuoi",
+      "channelName": "Huyền Sư Tiểu Muội",
+      "channelUrl": "https://www.youtube.com/@Huy%E1%BB%81nS%C6%B0Ti%E1%BB%83uMu%E1%BB%99i",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 6989,
+      "totalDurationStr": "1 giờ 56 phút",
+      "totalViews": 28,
+      "totalLikes": 3,
+      "review": "Bị bạn gái phản bội và bị đánh giá là dị năng giả hạng bét 1998, thiếu niên mồ côi Trọng Lê âm thầm làm chủ Cung Điện Pha Lê cùng chuỗi thần cấp 009 Thiện Ác Phật Diện. Cậu giấu nghề gia nhập đội săn, liên tiếp vả mặt kẻ thù, đỡ tên lửa và giải cứu đồng đội trước âm mưu thao túng bóng tối. 🔔 Nhấn chuông thông báo để không bỏ lỡ các tập phim kỳ ảo, tu...",
+      "genres": [
+        "Đô thị / Ngôn tình",
+        "Cao võ / Dị năng"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/soFLSQX8oGg/hqdefault.jpg",
+      "publishedAt": "2026-11-29T12:00:31+00:00",
+      "updatedAt": "2026-11-29T12:00:31+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full Bộ 01~127 | Giấu Nghề Cấp Thần 009 Thiện Ác Phật Diện, Đỡ Tên Lửa Giải Cứu Đồng Đội",
+          "url": "https://www.youtube.com/watch?v=soFLSQX8oGg",
+          "id": "soFLSQX8oGg",
+          "duration": 6989,
+          "durationStr": "1:56:29",
+          "publishedAt": "2026-11-29T12:00:31+00:00",
+          "views": 28,
+          "likes": 3,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_6944",
+      "title": "Bãi Rác Vị Diện: Sinh Tồn Giữa Thế Giới Rác Thải, Thu Phục Quỷ Đằng Và Bồi Dưỡng Người Tiến Hóa",
+      "channelId": "trumphimsinhton",
+      "channelName": "Trùm Phim Sinh Tồn New",
+      "channelUrl": "https://www.youtube.com/@Tr%C3%B9mPhimSinhT%E1%BB%93n1",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 21858,
+      "totalDurationStr": "6 giờ 04 phút",
+      "totalViews": 55,
+      "totalLikes": 5,
+      "review": "Bãi Rác Vị Diện: Sinh Tồn Giữa Thế Giới Rác Thải, Thu Phục Quỷ Đằng Và Bồi Dưỡng Người Tiến Hóa | Trùm Phim Sinh Tồn New Phim: Bãi Rác Vị Diện – Phiên Bản 3D. Tiêu Dương xuyên không đến thế giới rác thải, dựa vào phù lục, nhẫn thuật và các kỳ vật để thu phục Quỷ Đằng, tập hợp những người nhặt phế liệu xây dựng trấn Khắc Nhĩ. Anh chống lại chuột khổng lồ...",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Ngự thú / Tiến hóa"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/Q-QpHk_94so/hqdefault.jpg",
+      "publishedAt": "2026-11-29T12:00:08+00:00",
+      "updatedAt": "2026-11-29T12:00:08+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Bãi Rác Vị Diện: Sinh Tồn Giữa Thế Giới Rác Thải, Thu Phục Quỷ Đằng Và Bồi Dưỡng Người Tiến Hóa",
+          "url": "https://www.youtube.com/watch?v=Q-QpHk_94so",
+          "id": "Q-QpHk_94so",
+          "duration": 21858,
+          "durationStr": "6:04:18",
+          "publishedAt": "2026-11-29T12:00:08+00:00",
+          "views": 55,
+          "likes": 5,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_6940",
       "title": "14 GIỜ THỎA MÃN | Tu Tiên: Gia Nhập Tróc Yêu Điện, Ta Chém Yêu Ma Trấn Áp Cường Giả!",
@@ -318,6 +432,64 @@
           "likes": 0,
           "isRedundant": false
         }
+      ]
+    },
+    {
+      "id": "film_2667",
+      "title": "Trọng Sinh Sinh Tồn: Thức Tỉnh Hệ Thống Hợp Thành, Ta Nâng Cấp Xe Cùng Chó Sói",
+      "channelId": "thienphatreview",
+      "channelName": "Thiên Phạt Review",
+      "channelUrl": "https://www.youtube.com/@thienphatreview",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLBT0LZZP3K4c",
+      "totalParts": 2,
+      "partsStr": "2 phần",
+      "totalDurationSec": 13661,
+      "totalDurationStr": "3 giờ 47 phút",
+      "review": "Thức Tỉnh Hệ Thống Hợp Thành, Ta Nâng Cấp Xe Cùng Chó Sói. (1 video (Phần 2))",
+      "genres": [
+        "Hệ thống / Thức tỉnh",
+        "Sinh tồn / Mạt thế"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/ooOz2mantxs/hqdefault.jpg",
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 2",
+          "title": "Phần 2 | Trọng Sinh Sinh Tồn: Thức Tỉnh Hệ Thống Hợp Thành, Ta Nâng Cấp Xe Cùng Chó Sói",
+          "url": "https://www.youtube.com/watch?v=ooOz2mantxs",
+          "id": "ooOz2mantxs",
+          "duration": 6931,
+          "durationStr": "1:55:31",
+          "isRedundant": false,
+          "views": 8749,
+          "likes": 128,
+          "publishedAt": "2026-10-01T00:00:00+00:00",
+          "channelId": "thienphatreview",
+          "channelName": "Thiên Phạt Review"
+        },
+        {
+          "index": 2,
+          "label": "Phần 3",
+          "title": "Phần 3 | Trọng Sinh Sinh Tồn: Thức Tỉnh Hệ Thống Hợp Thành, Ta Nâng Cấp Xe Cùng Chó Sói",
+          "url": "https://www.youtube.com/watch?v=vMhNGRO3arQ",
+          "id": "vMhNGRO3arQ",
+          "duration": 6730,
+          "durationStr": "1:52:10",
+          "publishedAt": "2026-11-29T12:00:06+00:00",
+          "views": 28,
+          "likes": 1,
+          "isRedundant": false,
+          "channelId": "thienphatreview",
+          "channelName": "Thiên Phạt Review"
+        }
+      ],
+      "totalViews": 8777,
+      "totalLikes": 129,
+      "publishedAt": "2026-10-01T00:00:00+00:00",
+      "updatedAt": "2026-11-29T12:00:06+00:00",
+      "isRecent24h": true,
+      "channelIds": [
+        "thienphatreview"
       ]
     },
     {
@@ -150273,49 +150445,6 @@
       ],
       "totalViews": 36883,
       "totalLikes": 377,
-      "publishedAt": "2026-10-01T00:00:00+00:00",
-      "updatedAt": "2026-10-01T00:00:00+00:00",
-      "isRecent24h": false,
-      "channelIds": [
-        "thienphatreview"
-      ]
-    },
-    {
-      "id": "film_2667",
-      "title": "Trọng Sinh Sinh Tồn: Thức Tỉnh Hệ Thống Hợp Thành, Ta Nâng Cấp Xe Cùng Chó Sói",
-      "channelId": "thienphatreview",
-      "channelName": "Thiên Phạt Review",
-      "channelUrl": "https://www.youtube.com/@thienphatreview",
-      "playlistUrl": "https://www.youtube.com/playlist?list=PLBT0LZZP3K4c",
-      "totalParts": 1,
-      "partsStr": "1 phần (Phần 1)",
-      "totalDurationSec": 6931,
-      "totalDurationStr": "1 giờ 55 phút",
-      "review": "Thức Tỉnh Hệ Thống Hợp Thành, Ta Nâng Cấp Xe Cùng Chó Sói. (1 video (Phần 2))",
-      "genres": [
-        "Hệ thống / Thức tỉnh",
-        "Sinh tồn / Mạt thế"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/ooOz2mantxs/hqdefault.jpg",
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 2",
-          "title": "Phần 2 | Trọng Sinh Sinh Tồn: Thức Tỉnh Hệ Thống Hợp Thành, Ta Nâng Cấp Xe Cùng Chó Sói",
-          "url": "https://www.youtube.com/watch?v=ooOz2mantxs",
-          "id": "ooOz2mantxs",
-          "duration": 6931,
-          "durationStr": "1:55:31",
-          "isRedundant": false,
-          "views": 8749,
-          "likes": 128,
-          "publishedAt": "2026-10-01T00:00:00+00:00",
-          "channelId": "thienphatreview",
-          "channelName": "Thiên Phạt Review"
-        }
-      ],
-      "totalViews": 8749,
-      "totalLikes": 128,
       "publishedAt": "2026-10-01T00:00:00+00:00",
       "updatedAt": "2026-10-01T00:00:00+00:00",
       "isRecent24h": false,
