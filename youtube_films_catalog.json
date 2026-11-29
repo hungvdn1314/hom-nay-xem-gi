@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 6953,
+    "totalFilms": 6955,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-11-29T15:45:34.759052+00:00",
+    "lastUpdated": "2026-11-29T16:00:50.832289+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -136,7 +136,7 @@
       "id": "naophangtutien",
       "name": "Não Phẳng Tu Tiên",
       "url": "https://www.youtube.com/@nao-phang",
-      "filmCount": 95
+      "filmCount": 96
     },
     {
       "id": "hoatrenmay3d",
@@ -180,7 +180,7 @@
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 68,
+      "filmCount": 69,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -244,6 +244,81 @@
     }
   ],
   "films": [
+    {
+      "id": "film_6957",
+      "title": "P1 | Trọng Sinh Thành Thiên Tài Âm Nhạc: Kiếp Trước Mất Giọng Vì Bệnh Tật, Kiếp Này Chỉ Muốn Lặng Lẽ",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 8972,
+      "totalDurationStr": "2 giờ 29 phút",
+      "totalViews": 16,
+      "totalLikes": 5,
+      "review": "🎬 【Trọng Sinh Thành Thiên Tài Âm Nhạc: Kiếp Trước Mất Giọng Vì Bệnh Tật, Kiếp Này Chỉ Muốn Lặng Lẽ Chỉnh Đàn, Nào Ngờ Một Bản Nhạc Khiến Cả Cõi Mạng Chấn Động!】 🎹🎶 Kiếp trước, căn bệnh nghiệt ngã đã cướp đi giọng hát và giấc mơ âm nhạc của nhân vật chính. Sau khi trọng sinh, anh chỉ mong sống một cuộc đời bình dị, lặng lẽ làm công việc chỉnh đàn và tận...",
+      "genres": [
+        "Xuyên không / Trọng sinh"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/w4gJ721urnY/hqdefault.jpg",
+      "publishedAt": "2026-11-29T15:50:55+00:00",
+      "updatedAt": "2026-11-29T15:50:55+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "P1 | Trọng Sinh Thành Thiên Tài Âm Nhạc: Kiếp Trước Mất Giọng Vì Bệnh Tật, Kiếp Này Chỉ Muốn Lặng Lẽ",
+          "url": "https://www.youtube.com/watch?v=w4gJ721urnY",
+          "id": "w4gJ721urnY",
+          "duration": 8972,
+          "durationStr": "2:29:32",
+          "publishedAt": "2026-11-29T15:50:55+00:00",
+          "views": 16,
+          "likes": 5,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_6956",
+      "title": "Phần 4: Trấn Áp Chư Thiên, Khởi Đầu Với Hệ Thống Phản Diện",
+      "channelId": "naophangtutien",
+      "channelName": "Não Phẳng Tu Tiên",
+      "channelUrl": "https://www.youtube.com/@nao-phang",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 10474,
+      "totalDurationStr": "2 giờ 54 phút",
+      "totalViews": 20,
+      "totalLikes": 1,
+      "review": "Tên Phim: Trấn Áp Chư Thiên, Khởi Đầu Với Hệ Thống Phản Diện 👉 “Video này chạy bằng cơm với niềm đam mê 🥲 Ai thương thì donate cho ad có động lực tiếp tục nha! Không có gì ngoài lòng biết ơn 🚀” Từ khoá: ✔ Phàm Nhân Bách Thế Thư ✔ Phim Hoạt Hình Trung Quốc ✔ Hoạt Hình 3D ✔ Hoạt Hình Xuyên Không ✔ Hoạt Hình Cổ Trang ✔ Hoạt Hình TQ ✔ HHTQ ✔ HH3D ✔ Hoạt Hình...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Đô thị / Ngôn tình"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/gct9gvLfHyM/hqdefault.jpg",
+      "publishedAt": "2026-11-29T15:48:17+00:00",
+      "updatedAt": "2026-11-29T15:48:17+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 4",
+          "title": "Phần 4: Trấn Áp Chư Thiên, Khởi Đầu Với Hệ Thống Phản Diện",
+          "url": "https://www.youtube.com/watch?v=gct9gvLfHyM",
+          "id": "gct9gvLfHyM",
+          "duration": 10474,
+          "durationStr": "2:54:34",
+          "publishedAt": "2026-11-29T15:48:17+00:00",
+          "views": 20,
+          "likes": 1,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_6955",
       "title": "[Full] Công Lược Sai Cách Bị Tạch Trùng Sinh Tôi Phải Ngăn Nữ Chính Bệnh Kiều Hắc Hoá! | MyCherrySub",
@@ -4593,7 +4668,7 @@
       "totalLikes": 1199,
       "publishedAt": "2026-10-16T00:00:00+00:00",
       "updatedAt": "2026-11-28T15:53:15+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "channelIds": [
         "melacreview"
       ]
