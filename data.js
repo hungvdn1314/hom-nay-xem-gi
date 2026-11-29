@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 6905,
+    "totalFilms": 6906,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-11-29T04:30:52.564937+00:00",
+    "lastUpdated": "2026-11-29T04:45:30.467295+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -74,7 +74,7 @@ window.FILMS_DATA = {
       "id": "zzzphim",
       "name": "Zzzphim",
       "url": "https://www.youtube.com/@Zzzphim",
-      "filmCount": 339
+      "filmCount": 340
     },
     {
       "id": "gianhireview",
@@ -245,6 +245,44 @@ window.FILMS_DATA = {
   ],
   "films": [
     {
+      "id": "film_6908",
+      "title": "Lục Hoàng Tử Bị Hào Tộc Phục Kích, Nào Ngờ Triệu Hồi Vạn Quân!",
+      "channelId": "zzzphim",
+      "channelName": "Zzzphim",
+      "channelUrl": "https://www.youtube.com/@Zzzphim",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 11247,
+      "totalDurationStr": "3 giờ 07 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Lục Hoàng Tử Bị Hào Tộc Phục Kích, Nào Ngờ Triệu Hồi Vạn Quân!",
+      "genres": [
+        "Trò chơi / Phó bản",
+        "Võ hiệp / Cổ trang"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/a_qVEaquXL8/hqdefault.jpg",
+      "publishedAt": "2026-11-29T04:40:12+00:00",
+      "updatedAt": "2026-11-29T04:40:12+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Lục Hoàng Tử Bị Hào Tộc Phục Kích, Nào Ngờ Triệu Hồi Vạn Quân!",
+          "url": "https://www.youtube.com/watch?v=a_qVEaquXL8",
+          "id": "a_qVEaquXL8",
+          "duration": 11247,
+          "durationStr": "3:07:27",
+          "publishedAt": "2026-11-29T04:40:12+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
       "id": "film_74",
       "title": "Không Có Chút Tu Vi, Ta Tưởng Mình Là Phế Vật Cho Đến Khi Lão Tổ Gọi Ta Tiền Bối",
       "channelId": "naophangtutien",
@@ -256,8 +294,8 @@ window.FILMS_DATA = {
       "playlistUrl": null,
       "totalParts": 14,
       "partsStr": "14 phần",
-      "totalDurationSec": 119009,
-      "totalDurationStr": "33 giờ 03 phút",
+      "totalDurationSec": 128715,
+      "totalDurationStr": "35 giờ 45 phút",
       "totalViews": 57406,
       "totalLikes": 0,
       "review": "",
@@ -470,8 +508,8 @@ window.FILMS_DATA = {
           "title": "Phần 34: Không Có Chút Tu Vi, Ta Tưởng Mình Là Phế Vật Cho Đến Khi Lão Tổ Gọi Ta Tiền Bối",
           "url": "https://www.youtube.com/watch?v=-xPQW0ONf3s",
           "id": "-xPQW0ONf3s",
-          "duration": 0,
-          "durationStr": "",
+          "duration": 9706,
+          "durationStr": "2:41:46",
           "publishedAt": "2026-11-29T04:30:35+00:00",
           "views": 0,
           "likes": 0,
