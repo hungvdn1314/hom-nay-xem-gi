@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 6901,
+    "totalFilms": 6902,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-11-29T03:45:31.464899+00:00",
+    "lastUpdated": "2026-11-29T04:00:47.112607+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -230,7 +230,7 @@
       "id": "mycherrysub2",
       "name": "Bản Tin Cherry",
       "url": "https://www.youtube.com/@MyCherrySub2",
-      "filmCount": 179,
+      "filmCount": 180,
       "groupId": "group_mycherrysub",
       "groupName": "Hệ Thống MyCherrySub"
     },
@@ -244,6 +244,44 @@
     }
   ],
   "films": [
+    {
+      "id": "film_6904",
+      "title": "[Full] Cứu Nhầm Nữ Sát Thủ Lạnh Lùng Tưởng Ngỏm Củ Tỏi Luôn Ai Ngờ Đó Mà Bật Được Hách | MyCherrySub",
+      "channelId": "mycherrysub2",
+      "channelName": "Bản Tin Cherry",
+      "channelUrl": "https://www.youtube.com/@MyCherrySub2",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 44296,
+      "totalDurationStr": "12 giờ 18 phút",
+      "totalViews": 1,
+      "totalLikes": 1,
+      "review": "📽Phim: [Full] Cứu Nhầm Nữ Sát Thủ Lạnh Lùng Tưởng Ngỏm Củ Tỏi Luôn Ai Ngờ Đó Mà Bật Được Hách! | MyCherrySub Tóm tắt: Nam chính Phương Minh – một sinh viên năm ba Đại học Y Vân Hải bình thường – bất ngờ bị nữ sát thủ lạnh lùng Tiêu Dật Vân của U Ám Môn ép giúp giải độc rồi ra tay diệt khẩu. Tưởng chừng đã mất mạng, anh lại trong họa được phúc, sống sót...",
+      "genres": [
+        "Cao võ / Dị năng",
+        "Đô thị / Ngôn tình"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/dnq3vnidTqU/hqdefault.jpg",
+      "publishedAt": "2026-11-29T03:59:48+00:00",
+      "updatedAt": "2026-11-29T03:59:48+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "[Full] Cứu Nhầm Nữ Sát Thủ Lạnh Lùng Tưởng Ngỏm Củ Tỏi Luôn Ai Ngờ Đó Mà Bật Được Hách | MyCherrySub",
+          "url": "https://www.youtube.com/watch?v=dnq3vnidTqU",
+          "id": "dnq3vnidTqU",
+          "duration": 44296,
+          "durationStr": "12:18:16",
+          "publishedAt": "2026-11-29T03:59:48+00:00",
+          "views": 1,
+          "likes": 1,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_6901",
       "title": "Bị Chê Mặt Hung Dữ, Hoa Khôi Bật Khóc; Nào Ngờ Cô Là Bạn Gái Online Anh Thầm Thương!",
@@ -4017,7 +4055,7 @@
       "thumbnail": "https://i2.ytimg.com/vi/QWAYq1p6rqI/hqdefault.jpg",
       "publishedAt": "2026-11-28T04:00:35+00:00",
       "updatedAt": "2026-11-28T04:00:35+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -4055,7 +4093,7 @@
       "thumbnail": "https://i3.ytimg.com/vi/BuI4Bcy4oxk/hqdefault.jpg",
       "publishedAt": "2026-11-28T04:00:29+00:00",
       "updatedAt": "2026-11-28T04:00:29+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -4093,7 +4131,7 @@
       "thumbnail": "https://i4.ytimg.com/vi/kKbMdqDKhb0/hqdefault.jpg",
       "publishedAt": "2026-11-28T03:47:09+00:00",
       "updatedAt": "2026-11-28T03:47:09+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
