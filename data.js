@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 6950,
+    "totalFilms": 6951,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-11-29T14:01:07.274083+00:00",
+    "lastUpdated": "2026-11-29T14:15:35.687373+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -130,7 +130,7 @@ window.FILMS_DATA = {
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 669
+      "filmCount": 670
     },
     {
       "id": "naophangtutien",
@@ -253,8 +253,8 @@ window.FILMS_DATA = {
       "playlistUrl": null,
       "totalParts": 1,
       "partsStr": "1 phần (Phần 1)",
-      "totalDurationSec": 0,
-      "totalDurationStr": "Đang cập nhật",
+      "totalDurationSec": 53751,
+      "totalDurationStr": "14 giờ 55 phút",
       "totalViews": 0,
       "totalLikes": 0,
       "review": "14 Giờ Thỏa Mãn | Phu Nhân Thám Hoa Trọng Sinh, Hóa Giải Hiểu Lầm Và Viết Lại Cuộc Đời Đầy Tiếc Nuối | Trùm Phim Sinh Tồn New Phim: Sau Khi Phu Nhân Thám Hoa Lang Trọng Sinh (Trọn Bộ). Tóm tắt nội dung: Kiếp trước, Thẩm Nguyệt Minh là Nhất Phẩm Lão Phong Quân, con cháu đầy nhà nhưng sống cô độc cả đời sau khi phu quân qua đời sớm. Nàng bất ngờ trọng sinh...",
@@ -273,12 +273,182 @@ window.FILMS_DATA = {
           "title": "14 Giờ Thỏa Mãn | Phu Nhân Thám Hoa Trọng Sinh, Hóa Giải Hiểu Lầm Và Viết Lại Cuộc Đời Đầy Tiếc Nuối",
           "url": "https://www.youtube.com/watch?v=QxCuRBvjitM",
           "id": "QxCuRBvjitM",
-          "duration": 0,
-          "durationStr": "",
+          "duration": 53751,
+          "durationStr": "14:55:51",
           "publishedAt": "2026-11-29T14:00:34+00:00",
           "views": 0,
           "likes": 0,
           "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_6953",
+      "title": "12 GIỜ THỎA MÃN | Xuyên Không Mở Cô Nhi Viện, Ta Ban Thiên Phú Nuôi Trẻ Thành Cao Thủ!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 44030,
+      "totalDurationStr": "12 giờ 13 phút",
+      "totalViews": 262,
+      "totalLikes": 20,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: **XUYÊN KHÔNG MỞ CÔ NHI VIỆN – TA NUÔI TRẺ THÀNH CAO THỦ VÔ ĐỊCH! | 12H14** ⚔️ **Trần Diệp**, chàng trai 20 tuổi, bất ngờ xuyên không đến Đại Võ Triều và thức tỉnh **Hệ Thống Nuôi Dạy Cô Nhi**. Không giống những người xuyên không khác lập tông môn, tranh đoạt thiên hạ, hắn lại trở...",
+      "genres": [
+        "Cao võ / Dị năng",
+        "Tu tiên / Huyền huyễn"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/Jv0ZUwLCUgg/hqdefault.jpg",
+      "publishedAt": "2026-11-29T14:00:31+00:00",
+      "updatedAt": "2026-11-29T14:00:31+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "12 GIỜ THỎA MÃN | Xuyên Không Mở Cô Nhi Viện, Ta Ban Thiên Phú Nuôi Trẻ Thành Cao Thủ!",
+          "url": "https://www.youtube.com/watch?v=Jv0ZUwLCUgg",
+          "id": "Jv0ZUwLCUgg",
+          "duration": 44030,
+          "durationStr": "12:13:50",
+          "publishedAt": "2026-11-29T14:00:31+00:00",
+          "views": 262,
+          "likes": 20,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_1495",
+      "title": "Trọng Sinh Vào Thập Kỷ 80 Xoay Chuyển Số Phận Trở Thành Tác Giả Tri Kỷ!",
+      "channelId": "zzzphim",
+      "channelIds": [
+        "zzzphim"
+      ],
+      "channelName": "Zzzphim",
+      "channelUrl": "https://www.youtube.com/@Zzzphim",
+      "playlistUrl": null,
+      "totalParts": 7,
+      "partsStr": "7 phần",
+      "totalDurationSec": 54948,
+      "totalDurationStr": "15 giờ 15 phút",
+      "totalViews": 131039,
+      "totalLikes": 11,
+      "review": "",
+      "genres": [
+        "Xuyên không / Trọng sinh"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/USM4zJtNuao/hqdefault.jpg",
+      "publishedAt": "2026-09-21T00:00:00+00:00",
+      "updatedAt": "2026-11-29T14:00:27+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Trọng Sinh Vào Thập Kỷ 80 Xoay Chuyển Số Phận Trở Thành Tác Giả Tri Kỷ!",
+          "url": "https://www.youtube.com/watch?v=USM4zJtNuao",
+          "id": "USM4zJtNuao",
+          "duration": 7705,
+          "durationStr": "2:08:25",
+          "publishedAt": "2026-09-21T00:00:00+00:00",
+          "views": 56000,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "zzzphim",
+          "channelName": "Zzzphim"
+        },
+        {
+          "index": 2,
+          "label": "Phần 2",
+          "title": "Phần 2 Trọng Sinh Vào Thập Kỷ 80 Xoay Chuyển Số Phận Trở Thành Tác Giả Tri Kỷ!",
+          "url": "https://www.youtube.com/watch?v=3SQm0hbKmKs",
+          "id": "3SQm0hbKmKs",
+          "duration": 8384,
+          "durationStr": "2:19:44",
+          "publishedAt": "2026-09-29T00:00:00+00:00",
+          "views": 33000,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "zzzphim",
+          "channelName": "Zzzphim"
+        },
+        {
+          "index": 3,
+          "label": "Phần 3",
+          "title": "Trọng Sinh Vào Thập Kỷ 80 Xoay Chuyển Số Phận Trở Thành Tác Giả Tri Kỷ! Phần 3",
+          "url": "https://www.youtube.com/watch?v=Ygg91QhGR0M",
+          "id": "Ygg91QhGR0M",
+          "duration": 7854,
+          "durationStr": "2:10:54",
+          "publishedAt": "2026-10-10T00:00:00+00:00",
+          "views": 18000,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "zzzphim",
+          "channelName": "Zzzphim"
+        },
+        {
+          "index": 4,
+          "label": "Phần 4",
+          "title": "Phần 4 | Trọng Sinh Vào Thập Kỷ 80 Xoay Chuyển Số Phận Trở Thành Tác Giả Tri Kỷ!",
+          "url": "https://www.youtube.com/watch?v=ZmqrW4f4FGA",
+          "id": "ZmqrW4f4FGA",
+          "duration": 7869,
+          "durationStr": "2:11:09",
+          "publishedAt": "2026-10-18T00:00:00+00:00",
+          "views": 13000,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "zzzphim",
+          "channelName": "Zzzphim"
+        },
+        {
+          "index": 5,
+          "label": "Phần 5",
+          "title": "Phần 5 | Trọng Sinh Vào Thập Kỷ 80 Xoay Chuyển Số Phận Trở Thành Tác Giả Tri Kỷ!",
+          "url": "https://www.youtube.com/watch?v=xha3aJg6Kgg",
+          "id": "xha3aJg6Kgg",
+          "duration": 7750,
+          "durationStr": "2:09:10",
+          "publishedAt": "2026-10-28T00:00:00+00:00",
+          "views": 11000,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "zzzphim",
+          "channelName": "Zzzphim"
+        },
+        {
+          "index": 6,
+          "label": "Phần 7",
+          "title": "Phần 7 | Trọng Sinh Vào Thập Kỷ 80 Xoay Chuyển Số Phận Trở Thành Tác Giả Tri Kỷ!",
+          "url": "https://www.youtube.com/watch?v=UAjCYQZK1rA",
+          "id": "UAjCYQZK1rA",
+          "duration": 7683,
+          "durationStr": "2:08:03",
+          "publishedAt": "2026-11-27T03:10:58+00:00",
+          "views": 8,
+          "likes": 1,
+          "isRedundant": false,
+          "channelId": "zzzphim",
+          "channelName": "Zzzphim"
+        },
+        {
+          "index": 7,
+          "label": "Phần 8",
+          "title": "Phần 8 | Trọng Sinh Vào Thập Kỷ 80 Xoay Chuyển Số Phận Trở Thành Tác Giả Tri Kỷ!",
+          "url": "https://www.youtube.com/watch?v=s86Q3sRGL5Q",
+          "id": "s86Q3sRGL5Q",
+          "duration": 7703,
+          "durationStr": "2:08:23",
+          "publishedAt": "2026-11-29T14:00:27+00:00",
+          "views": 31,
+          "likes": 10,
+          "isRedundant": false,
+          "channelId": "zzzphim",
+          "channelName": "Zzzphim"
         }
       ]
     },
@@ -4256,7 +4426,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i2.ytimg.com/vi/i3JaT0KN4ew/hqdefault.jpg",
       "publishedAt": "2026-11-28T14:15:17+00:00",
       "updatedAt": "2026-11-28T14:15:17+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -9962,123 +10132,6 @@ window.FILMS_DATA = {
           "views": 5,
           "likes": 0,
           "isRedundant": false
-        }
-      ]
-    },
-    {
-      "id": "film_1495",
-      "title": "Trọng Sinh Vào Thập Kỷ 80 Xoay Chuyển Số Phận Trở Thành Tác Giả Tri Kỷ!",
-      "channelId": "zzzphim",
-      "channelIds": [
-        "zzzphim"
-      ],
-      "channelName": "Zzzphim",
-      "channelUrl": "https://www.youtube.com/@Zzzphim",
-      "playlistUrl": null,
-      "totalParts": 6,
-      "partsStr": "6 phần",
-      "totalDurationSec": 47245,
-      "totalDurationStr": "13 giờ 07 phút",
-      "totalViews": 131008,
-      "totalLikes": 1,
-      "review": "",
-      "genres": [
-        "Xuyên không / Trọng sinh"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/USM4zJtNuao/hqdefault.jpg",
-      "publishedAt": "2026-09-21T00:00:00+00:00",
-      "updatedAt": "2026-11-27T03:10:58+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 1",
-          "title": "Trọng Sinh Vào Thập Kỷ 80 Xoay Chuyển Số Phận Trở Thành Tác Giả Tri Kỷ!",
-          "url": "https://www.youtube.com/watch?v=USM4zJtNuao",
-          "id": "USM4zJtNuao",
-          "duration": 7705,
-          "durationStr": "2:08:25",
-          "publishedAt": "2026-09-21T00:00:00+00:00",
-          "views": 56000,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "zzzphim",
-          "channelName": "Zzzphim"
-        },
-        {
-          "index": 2,
-          "label": "Phần 2",
-          "title": "Phần 2 Trọng Sinh Vào Thập Kỷ 80 Xoay Chuyển Số Phận Trở Thành Tác Giả Tri Kỷ!",
-          "url": "https://www.youtube.com/watch?v=3SQm0hbKmKs",
-          "id": "3SQm0hbKmKs",
-          "duration": 8384,
-          "durationStr": "2:19:44",
-          "publishedAt": "2026-09-29T00:00:00+00:00",
-          "views": 33000,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "zzzphim",
-          "channelName": "Zzzphim"
-        },
-        {
-          "index": 3,
-          "label": "Phần 3",
-          "title": "Trọng Sinh Vào Thập Kỷ 80 Xoay Chuyển Số Phận Trở Thành Tác Giả Tri Kỷ! Phần 3",
-          "url": "https://www.youtube.com/watch?v=Ygg91QhGR0M",
-          "id": "Ygg91QhGR0M",
-          "duration": 7854,
-          "durationStr": "2:10:54",
-          "publishedAt": "2026-10-10T00:00:00+00:00",
-          "views": 18000,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "zzzphim",
-          "channelName": "Zzzphim"
-        },
-        {
-          "index": 4,
-          "label": "Phần 4",
-          "title": "Phần 4 | Trọng Sinh Vào Thập Kỷ 80 Xoay Chuyển Số Phận Trở Thành Tác Giả Tri Kỷ!",
-          "url": "https://www.youtube.com/watch?v=ZmqrW4f4FGA",
-          "id": "ZmqrW4f4FGA",
-          "duration": 7869,
-          "durationStr": "2:11:09",
-          "publishedAt": "2026-10-18T00:00:00+00:00",
-          "views": 13000,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "zzzphim",
-          "channelName": "Zzzphim"
-        },
-        {
-          "index": 5,
-          "label": "Phần 5",
-          "title": "Phần 5 | Trọng Sinh Vào Thập Kỷ 80 Xoay Chuyển Số Phận Trở Thành Tác Giả Tri Kỷ!",
-          "url": "https://www.youtube.com/watch?v=xha3aJg6Kgg",
-          "id": "xha3aJg6Kgg",
-          "duration": 7750,
-          "durationStr": "2:09:10",
-          "publishedAt": "2026-10-28T00:00:00+00:00",
-          "views": 11000,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "zzzphim",
-          "channelName": "Zzzphim"
-        },
-        {
-          "index": 6,
-          "label": "Phần 7",
-          "title": "Phần 7 | Trọng Sinh Vào Thập Kỷ 80 Xoay Chuyển Số Phận Trở Thành Tác Giả Tri Kỷ!",
-          "url": "https://www.youtube.com/watch?v=UAjCYQZK1rA",
-          "id": "UAjCYQZK1rA",
-          "duration": 7683,
-          "durationStr": "2:08:03",
-          "publishedAt": "2026-11-27T03:10:58+00:00",
-          "views": 8,
-          "likes": 1,
-          "isRedundant": false,
-          "channelId": "zzzphim",
-          "channelName": "Zzzphim"
         }
       ]
     },
