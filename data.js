@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 6932,
+    "totalFilms": 6934,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-11-29T10:45:37.066647+00:00",
+    "lastUpdated": "2026-11-29T11:01:16.947309+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -124,7 +124,7 @@ window.FILMS_DATA = {
       "id": "huyensutieumuoi",
       "name": "Huyền Sư Tiểu Muội",
       "url": "https://www.youtube.com/@Huy%E1%BB%81nS%C6%B0Ti%E1%BB%83uMu%E1%BB%99i",
-      "filmCount": 56
+      "filmCount": 57
     },
     {
       "id": "2ksub",
@@ -202,7 +202,7 @@ window.FILMS_DATA = {
       "id": "trumphimsinhton",
       "name": "Trùm Phim Sinh Tồn New",
       "url": "https://www.youtube.com/@Tr%C3%B9mPhimSinhT%E1%BB%93n1",
-      "filmCount": 333,
+      "filmCount": 334,
       "groupId": "group_trumphimsinhton",
       "groupName": "Hệ Thống Trùm Phim Sinh Tồn New"
     },
@@ -244,6 +244,82 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_6936",
+      "title": "14 Giờ | Trọng Sinh Thành Cóc, Nuốt Linh Quả Thức Tỉnh Thần Thông Tu Tiên | Trùm Phim Sinh Tồn New",
+      "channelId": "trumphimsinhton",
+      "channelName": "Trùm Phim Sinh Tồn New",
+      "channelUrl": "https://www.youtube.com/@Tr%C3%B9mPhimSinhT%E1%BB%93n1",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 50839,
+      "totalDurationStr": "14 giờ 07 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "14 Giờ | Trọng Sinh Thành Cóc, Nuốt Linh Quả Thức Tỉnh Thần Thông Tu Tiên | Trùm Phim Sinh Tồn New Phim: Tiểu Yêu Quái Tu Tiên! Tóm tắt nội dung: Mạc Phàm là người hiện đại trọng sinh thành một con cóc bình thường, tình cờ nuốt linh quả, thức tỉnh thiên phú thần thông và thành công hóa yêu. Để sinh tồn và tìm kiếm cơ duyên tu luyện, hắn tiến vào Hắc...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Sinh tồn / Mạt thế"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/hdqKN9pqr1I/hqdefault.jpg",
+      "publishedAt": "2026-11-29T11:00:22+00:00",
+      "updatedAt": "2026-11-29T11:00:22+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "14 Giờ | Trọng Sinh Thành Cóc, Nuốt Linh Quả Thức Tỉnh Thần Thông Tu Tiên | Trùm Phim Sinh Tồn New",
+          "url": "https://www.youtube.com/watch?v=hdqKN9pqr1I",
+          "id": "hdqKN9pqr1I",
+          "duration": 50839,
+          "durationStr": "14:07:19",
+          "publishedAt": "2026-11-29T11:00:22+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_6935",
+      "title": "Full Bộ 01~86 | Shipper Thức Tỉnh Hệ Thống Cực Hạn, Vượt Đèo Lội Suối Để Cứu Người",
+      "channelId": "huyensutieumuoi",
+      "channelName": "Huyền Sư Tiểu Muội",
+      "channelUrl": "https://www.youtube.com/@Huy%E1%BB%81nS%C6%B0Ti%E1%BB%83uMu%E1%BB%99i",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 7630,
+      "totalDurationStr": "2 giờ 07 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Giữa đại hồng thủy tại Giang Thành, shipper mồ côi Lục Minh thức tỉnh Hệ Thống Cực Hạn khi nhận giao trái tim cứu con trai liệt sĩ. Vượt cầu sập, bão lũ cùng kẻ cản đường, anh được toàn thành phố bật đèn xanh mở lối, cứu sống bệnh nhi và đổi đời ngoạn mục. 🔔 Nhấn chuông thông báo để không bỏ lỡ các tập phim kỳ ảo, tu chân và đô thị dị năng mới nhất mỗi...",
+      "genres": [
+        "Đô thị / Ngôn tình",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/Q_liLddcjwo/hqdefault.jpg",
+      "publishedAt": "2026-11-29T11:00:21+00:00",
+      "updatedAt": "2026-11-29T11:00:21+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full Bộ 01~86 | Shipper Thức Tỉnh Hệ Thống Cực Hạn, Vượt Đèo Lội Suối Để Cứu Người",
+          "url": "https://www.youtube.com/watch?v=Q_liLddcjwo",
+          "id": "Q_liLddcjwo",
+          "duration": 7630,
+          "durationStr": "2:07:10",
+          "publishedAt": "2026-11-29T11:00:21+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_751",
       "title": "Quầy Hàng Của Tôi Mỗi Ngày Đều Làm Mới, Toàn Bán Cực Phẩm!",
@@ -4208,7 +4284,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i1.ytimg.com/vi/X1nmmNhhQ0U/hqdefault.jpg",
       "publishedAt": "2026-11-28T11:00:36+00:00",
       "updatedAt": "2026-11-28T11:00:36+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -4246,7 +4322,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i1.ytimg.com/vi/48XSRWUZSOw/hqdefault.jpg",
       "publishedAt": "2026-11-28T11:00:30+00:00",
       "updatedAt": "2026-11-28T11:00:30+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -4284,7 +4360,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i1.ytimg.com/vi/42UGcvOhucw/hqdefault.jpg",
       "publishedAt": "2026-11-28T10:52:41+00:00",
       "updatedAt": "2026-11-28T10:52:41+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
