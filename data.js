@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 6944,
+    "totalFilms": 6948,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-11-29T12:45:33.490645+00:00",
+    "lastUpdated": "2026-11-29T13:00:47.976451+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -130,7 +130,7 @@ window.FILMS_DATA = {
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 668
+      "filmCount": 669
     },
     {
       "id": "naophangtutien",
@@ -154,7 +154,7 @@ window.FILMS_DATA = {
       "id": "daudauvietsub",
       "name": "Đậu Đậu Vietsub",
       "url": "https://www.youtube.com/@daudau.vietsub",
-      "filmCount": 350
+      "filmCount": 351
     },
     {
       "id": "godsub",
@@ -188,7 +188,7 @@ window.FILMS_DATA = {
       "id": "akatsukireview",
       "name": "Akatsuki Review",
       "url": "https://www.youtube.com/@Akatsuki-KT",
-      "filmCount": 128
+      "filmCount": 129
     },
     {
       "id": "mianhstudio",
@@ -202,7 +202,7 @@ window.FILMS_DATA = {
       "id": "trumphimsinhton",
       "name": "Trùm Phim Sinh Tồn New",
       "url": "https://www.youtube.com/@Tr%C3%B9mPhimSinhT%E1%BB%93n1",
-      "filmCount": 335,
+      "filmCount": 336,
       "groupId": "group_trumphimsinhton",
       "groupName": "Hệ Thống Trùm Phim Sinh Tồn New"
     },
@@ -244,6 +244,157 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_6950",
+      "title": "Thức Tỉnh Dị Năng Chú Hề, Mang Danh Phản Diện Nhưng Bảo Vệ Chính Nghĩa | Trùm Phim Sinh Tồn New",
+      "channelId": "trumphimsinhton",
+      "channelName": "Trùm Phim Sinh Tồn New",
+      "channelUrl": "https://www.youtube.com/@Tr%C3%B9mPhimSinhT%E1%BB%93n1",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 0,
+      "totalDurationStr": "Đang cập nhật",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Thức Tỉnh Dị Năng Chú Hề, Mang Danh Phản Diện Nhưng Bảo Vệ Chính Nghĩa | Trùm Phim Sinh Tồn New Phim: Thức Tỉnh Chú Hề: Phản Diện Toàn Cầu Tôn Tôi Làm Chủ! Tóm tắt nội dung: Lâm Tẫn thức tỉnh dị năng Chú Hề cực kỳ nguy hiểm, bị hiểu lầm là tai họa diệt thành và được thế lực Vực Sâu tôn làm Thánh Tử. Bất chấp định kiến của thế giới, cậu vẫn giữ thiện...",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Cao võ / Dị năng"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/maL9egJAiGs/hqdefault.jpg",
+      "publishedAt": "2026-11-29T13:00:33+00:00",
+      "updatedAt": "2026-11-29T13:00:33+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Thức Tỉnh Dị Năng Chú Hề, Mang Danh Phản Diện Nhưng Bảo Vệ Chính Nghĩa | Trùm Phim Sinh Tồn New",
+          "url": "https://www.youtube.com/watch?v=maL9egJAiGs",
+          "id": "maL9egJAiGs",
+          "duration": 0,
+          "durationStr": "",
+          "publishedAt": "2026-11-29T13:00:33+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_6948",
+      "title": "Trôi Dạt Đảo Hoang: Tôi Thức Tỉnh Sức Mạnh Bá Chủ | Đậu Đậu Vietsub",
+      "channelId": "daudauvietsub",
+      "channelName": "Đậu Đậu Vietsub",
+      "channelUrl": "https://www.youtube.com/@daudau.vietsub",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 0,
+      "totalDurationStr": "Đang cập nhật",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Trôi Dạt Đảo Hoang: Tôi Thức Tỉnh Sức Mạnh Bá Chủ | Đậu Đậu Vietsub 📋 TÓM TẮT : Sau sự cố chìm tàu, Tần Xuyên ăn quả lạ thức tỉnh sức mạnh đặc biệt, làm chủ cuộc sống trên đảo hoang và khiến những đồng nghiệp từng coi thường phải khuất phục 📋 THÔNG ĐIỆP TÍCH CỰC * Dù bị người đời gắn mác hay rơi vào nghịch cảnh khắc nghiệt, giá trị của bạn vẫn do chính...",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/dz0nwtLyJ38/hqdefault.jpg",
+      "publishedAt": "2026-11-29T13:00:20+00:00",
+      "updatedAt": "2026-11-29T13:00:20+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Trôi Dạt Đảo Hoang: Tôi Thức Tỉnh Sức Mạnh Bá Chủ | Đậu Đậu Vietsub",
+          "url": "https://www.youtube.com/watch?v=dz0nwtLyJ38",
+          "id": "dz0nwtLyJ38",
+          "duration": 0,
+          "durationStr": "",
+          "publishedAt": "2026-11-29T13:00:20+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_6947",
+      "title": "15 GIỜ THỎA MÃN | Đô Thị Huyền Học: Mang Mệnh Yểu, Ta Bắt Quỷ Tích Công Đức Để Sống Tiếp!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 54116,
+      "totalDurationStr": "15 giờ 01 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: **ĐÔ THỊ HUYỀN HỌC – SINH RA MANG MỆNH YỂU, TA BẮT QUỶ TÍCH ĐỨC ĐỂ KÉO DÀI TUỔI THỌ! | 15H02** 👻 **Hạ Uyển Ca** là cô gái xinh đẹp, tốt nghiệp ngành luật tại Đại học Chính trị Pháp luật Lan Hưng. Thế nhưng cô lại mang mệnh cách đặc biệt, đáng lẽ đã chết từ 22 năm trước. Nhờ được...",
+      "genres": [
+        "Quỷ dị / Linh dị",
+        "Đô thị / Ngôn tình"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/FGFay3mVF3k/hqdefault.jpg",
+      "publishedAt": "2026-11-29T13:00:07+00:00",
+      "updatedAt": "2026-11-29T13:00:07+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "15 GIỜ THỎA MÃN | Đô Thị Huyền Học: Mang Mệnh Yểu, Ta Bắt Quỷ Tích Công Đức Để Sống Tiếp!",
+          "url": "https://www.youtube.com/watch?v=FGFay3mVF3k",
+          "id": "FGFay3mVF3k",
+          "duration": 54116,
+          "durationStr": "15:01:56",
+          "publishedAt": "2026-11-29T13:00:07+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_6949",
+      "title": "FullSS1 |Cô Thanh Mai Kiêu Kỳ Chỉ Có Tôi Trong Mắt, Vậy Mà Muốn Chuyển Đến Nhà Tôi Ở|Akatsuki Review",
+      "channelId": "akatsukireview",
+      "channelName": "Akatsuki Review",
+      "channelUrl": "https://www.youtube.com/@Akatsuki-KT",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 8884,
+      "totalDurationStr": "2 giờ 28 phút",
+      "totalViews": 65,
+      "totalLikes": 8,
+      "review": "Chúc mọi người có những phút giây xem phim vui vẻ, nhớ để lại bình luận và cho mình một like + subcribe nhé Mọi Người Ủng Hộ Mình 1 Ly Cafe☕ Để Mình Có Động Lực Làm Video Với Nha🥰🥰🥰 VCB:1026377599",
+      "genres": [
+        "Đô thị / Ngôn tình"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/E5ZX4RFvWjA/hqdefault.jpg",
+      "publishedAt": "2026-11-29T12:48:13+00:00",
+      "updatedAt": "2026-11-29T12:48:13+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 1",
+          "title": "FullSS1 |Cô Thanh Mai Kiêu Kỳ Chỉ Có Tôi Trong Mắt, Vậy Mà Muốn Chuyển Đến Nhà Tôi Ở|Akatsuki Review",
+          "url": "https://www.youtube.com/watch?v=E5ZX4RFvWjA",
+          "id": "E5ZX4RFvWjA",
+          "duration": 8884,
+          "durationStr": "2:28:04",
+          "publishedAt": "2026-11-29T12:48:13+00:00",
+          "views": 65,
+          "likes": 8,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_6946",
       "title": "P1 |【Tiếng Lòng Bị Nghe Lén: Tôi Chỉ Muốn Ly Hôn, Nào Ngờ Chồng Và Ba Đứa Con Đều Ra Sức Giữ Lại!】",
@@ -4180,7 +4331,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i3.ytimg.com/vi/BomdVaGmzfk/hqdefault.jpg",
       "publishedAt": "2026-11-28T13:00:13+00:00",
       "updatedAt": "2026-11-28T13:00:13+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -4218,7 +4369,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i2.ytimg.com/vi/EI3T6QxI9TQ/hqdefault.jpg",
       "publishedAt": "2026-11-28T12:48:58+00:00",
       "updatedAt": "2026-11-28T12:48:58+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
