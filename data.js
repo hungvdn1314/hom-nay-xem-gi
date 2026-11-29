@@ -6,7 +6,7 @@ window.FILMS_DATA = {
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-11-29T14:30:45.527436+00:00",
+    "lastUpdated": "2026-11-29T14:45:42.337720+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -244,6 +244,64 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_97",
+      "title": "Cao Võ Thức Tỉnh Dị Năng Cấp EX, Trần Mộc Săn Ma Thú Hấp Thụ Sức Mạnh!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 2,
+      "partsStr": "2 phần",
+      "totalDurationSec": 66203,
+      "totalDurationStr": "18 giờ 23 phút",
+      "totalViews": 27169,
+      "totalLikes": 7,
+      "review": "",
+      "genres": [
+        "Cao võ / Dị năng",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/q88b55xitfU/hqdefault.jpg",
+      "publishedAt": "2026-11-22T00:00:00+00:00",
+      "updatedAt": "2026-11-29T14:30:23+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "15 GIỜ THỎA MÃN | Cao Võ Thức Tỉnh Dị Năng Cấp EX, Trần Mộc Săn Ma Thú Hấp Thụ Sức Mạnh!",
+          "url": "https://www.youtube.com/watch?v=q88b55xitfU",
+          "id": "q88b55xitfU",
+          "duration": 53959,
+          "durationStr": "14:59:19",
+          "publishedAt": "2026-11-22T00:00:00+00:00",
+          "views": 27000,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "2ksub",
+          "channelName": "2K Sub"
+        },
+        {
+          "index": 2,
+          "label": "Mùa 2",
+          "title": "SS2 | Cao Võ Thức Tỉnh Dị Năng Cấp EX, Trần Mộc Săn Ma Thú Hấp Thụ Sức Mạnh!",
+          "url": "https://www.youtube.com/watch?v=lJ9l8kfsLDY",
+          "id": "lJ9l8kfsLDY",
+          "duration": 12244,
+          "durationStr": "3:24:04",
+          "publishedAt": "2026-11-29T14:30:23+00:00",
+          "views": 169,
+          "likes": 7,
+          "isRedundant": false,
+          "channelId": "2ksub",
+          "channelName": "2K Sub"
+        }
+      ],
+      "channelIds": [
+        "2ksub"
+      ]
+    },
     {
       "id": "film_6954",
       "title": "P1 | Trọng Sinh Thành Gấu Mèo Nhỏ: Tôi Thức Tỉnh Hệ Thống Cảm Xúc, Dùng Điểm Cảm Xúc Đổi Lấy Kỹ Năng",
@@ -24433,49 +24491,6 @@ window.FILMS_DATA = {
       ],
       "channelIds": [
         "daudauvietsub"
-      ]
-    },
-    {
-      "id": "film_97",
-      "title": "Cao Võ Thức Tỉnh Dị Năng Cấp EX, Trần Mộc Săn Ma Thú Hấp Thụ Sức Mạnh!",
-      "channelId": "2ksub",
-      "channelName": "2K Sub",
-      "channelUrl": "https://www.youtube.com/@2KSUB2000",
-      "playlistUrl": null,
-      "totalParts": 1,
-      "partsStr": "1 phần (Phần 1)",
-      "totalDurationSec": 53959,
-      "totalDurationStr": "14 giờ 59 phút",
-      "totalViews": 27000,
-      "totalLikes": 0,
-      "review": "",
-      "genres": [
-        "Cao võ / Dị năng",
-        "Hệ thống / Thức tỉnh"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/q88b55xitfU/hqdefault.jpg",
-      "publishedAt": "2026-11-22T00:00:00+00:00",
-      "updatedAt": "2026-11-22T00:00:00+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 1",
-          "title": "15 GIỜ THỎA MÃN | Cao Võ Thức Tỉnh Dị Năng Cấp EX, Trần Mộc Săn Ma Thú Hấp Thụ Sức Mạnh!",
-          "url": "https://www.youtube.com/watch?v=q88b55xitfU",
-          "id": "q88b55xitfU",
-          "duration": 53959,
-          "durationStr": "14:59:19",
-          "publishedAt": "2026-11-22T00:00:00+00:00",
-          "views": 27000,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "2ksub",
-          "channelName": "2K Sub"
-        }
-      ],
-      "channelIds": [
-        "2ksub"
       ]
     },
     {
