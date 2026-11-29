@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 6912,
+    "totalFilms": 6914,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-11-29T06:16:32.956633+00:00",
+    "lastUpdated": "2026-11-29T06:30:52.076221+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -180,7 +180,7 @@ window.FILMS_DATA = {
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 60,
+      "filmCount": 62,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -244,6 +244,81 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_6916",
+      "title": "Hệ Thống Tâm Nguyện: Mỗi Lần Giúp Người Khác Thực Hiện Ước Mơ, Tôi Lại Được Rút Thưởng Một Lần",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 8422,
+      "totalDurationStr": "2 giờ 20 phút",
+      "totalViews": 0,
+      "totalLikes": 1,
+      "review": "🎬 【Hệ Thống Hoàn Thành Tâm Nguyện: Mỗi Lần Giúp Người Khác Thực Hiện Ước Mơ, Tôi Lại Được Rút Thưởng Một Lần!】 🌟🎁 Cuộc sống của nhân vật chính bất ngờ thay đổi khi thức tỉnh Hệ Thống Hoàn Thành Tâm Nguyện vô cùng đặc biệt! Chỉ cần giúp người khác thực hiện ước mơ hoặc hoàn thành những tâm nguyện còn dang dở, nhân vật chính sẽ nhận được một lượt rút...",
+      "genres": [
+        "Hệ thống / Thức tỉnh"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/AKE7LKJri3o/hqdefault.jpg",
+      "publishedAt": "2026-11-29T06:27:03+00:00",
+      "updatedAt": "2026-11-29T06:27:03+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Hệ Thống Tâm Nguyện: Mỗi Lần Giúp Người Khác Thực Hiện Ước Mơ, Tôi Lại Được Rút Thưởng Một Lần",
+          "url": "https://www.youtube.com/watch?v=AKE7LKJri3o",
+          "id": "AKE7LKJri3o",
+          "duration": 8422,
+          "durationStr": "2:20:22",
+          "publishedAt": "2026-11-29T06:27:03+00:00",
+          "views": 0,
+          "likes": 1,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_6915",
+      "title": "Full Phần 1 | Văn Võ Bá Quan Đều Nghe Được Tiếng Lòng Của Ta, Còn Ta Chỉ Muốn Ngồi Hóng Drama!",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 8466,
+      "totalDurationStr": "2 giờ 21 phút",
+      "totalViews": 19,
+      "totalLikes": 4,
+      "review": "🎬 【Văn Võ Bá Quan Đều Nghe Được Tiếng Lòng Của Ta, Còn Ta Chỉ Muốn Ngồi Hóng Drama!】 🏯😂 Giữa chốn triều đình đầy rẫy âm mưu và những bí mật động trời, nữ chính chỉ muốn an nhàn ngồi hóng chuyện thiên hạ, nào ngờ toàn bộ văn võ bá quan đều có thể nghe được tiếng lòng của cô! Những lời bình phẩm tưởng chừng chỉ xuất hiện trong suy nghĩ lại vô tình trở...",
+      "genres": [
+        "Đô thị / Ngôn tình",
+        "Võ hiệp / Cổ trang"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/fAmuWUqUDfc/hqdefault.jpg",
+      "publishedAt": "2026-11-29T06:02:51+00:00",
+      "updatedAt": "2026-11-29T06:02:51+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full Phần 1 | Văn Võ Bá Quan Đều Nghe Được Tiếng Lòng Của Ta, Còn Ta Chỉ Muốn Ngồi Hóng Drama!",
+          "url": "https://www.youtube.com/watch?v=fAmuWUqUDfc",
+          "id": "fAmuWUqUDfc",
+          "duration": 8466,
+          "durationStr": "2:21:06",
+          "publishedAt": "2026-11-29T06:02:51+00:00",
+          "views": 19,
+          "likes": 4,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_6913",
       "title": "12 GIỜ THỎA MÃN | Tu Tiên: Luyện Khí 100 Năm Không Đột Phá, Ta Cộng 100 Triệu Máu Thành Vô Địch!",
@@ -4158,7 +4233,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i.ytimg.com/vi/rXE66_BmuIk/hqdefault.jpg",
       "publishedAt": "2026-07-28T00:00:00+00:00",
       "updatedAt": "2026-11-28T06:24:02+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -4215,7 +4290,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i.ytimg.com/vi/5k_HGjp1n3c/hqdefault.jpg",
       "publishedAt": "2026-10-24T00:00:00+00:00",
       "updatedAt": "2026-11-28T06:18:08+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
