@@ -6,7 +6,7 @@ window.FILMS_DATA = {
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-11-29T10:30:40.214960+00:00",
+    "lastUpdated": "2026-11-29T10:45:37.066647+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -180,7 +180,7 @@ window.FILMS_DATA = {
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 65,
+      "filmCount": 66,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -244,6 +244,64 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_751",
+      "title": "Quầy Hàng Của Tôi Mỗi Ngày Đều Làm Mới, Toàn Bán Cực Phẩm!",
+      "channelId": "vanmonggiao",
+      "channelName": "Vân Mộng Studio",
+      "channelUrl": "https://www.youtube.com/@vanmonggiao",
+      "playlistUrl": null,
+      "totalParts": 2,
+      "partsStr": "2 phần",
+      "totalDurationSec": 18207,
+      "totalDurationStr": "5 giờ 03 phút",
+      "review": "🎬 【Quầy Hàng Của Tôi Mỗi Ngày Đều Làm Mới, Toàn Bán Cực Phẩm!】 💰 Nam chính bất ngờ sở hữu một quầy hàng đặc biệt có khả năng làm mới hàng hóa mỗi ngày, mang đến những món cực phẩm khiến ai nhìn thấy cũng phải kinh ngạc! 📦 Từ những mặt hàng tưởng chừng bình thường đến các món đồ quý hiếm, mỗi lần quầy hàng làm mới đều mang đến những bất ngờ khó đoán. 🔥.",
+      "genres": [
+        "Đô thị / Ngôn tình"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/2VU2YTdO5h8/hqdefault.jpg",
+      "publishedAt": "2026-11-13T00:34:57+00:00",
+      "updatedAt": "2026-11-29T10:42:49+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full Phần 1 |【Quầy Hàng Của Tôi Mỗi Ngày Đều Làm Mới, Toàn Bán Cực Phẩm!】",
+          "url": "https://www.youtube.com/watch?v=2VU2YTdO5h8",
+          "id": "2VU2YTdO5h8",
+          "duration": 10732,
+          "durationStr": "2:58:52",
+          "publishedAt": "2026-11-13T00:34:57+00:00",
+          "isRedundant": false,
+          "views": 4581,
+          "likes": 167,
+          "channelId": "vanmonggiao",
+          "channelName": "Vân Mộng Studio"
+        },
+        {
+          "index": 2,
+          "label": "Phần 2",
+          "title": "Full Phần 2 |【Quầy Hàng Của Tôi Mỗi Ngày Đều Làm Mới, Toàn Bán Cực Phẩm!】",
+          "url": "https://www.youtube.com/watch?v=_OeKjytQ2cs",
+          "id": "_OeKjytQ2cs",
+          "duration": 7475,
+          "durationStr": "2:04:35",
+          "publishedAt": "2026-11-29T10:42:49+00:00",
+          "views": 4,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "vananhstudio",
+          "channelName": "Vạn Ảnh Studio"
+        }
+      ],
+      "totalViews": 4585,
+      "totalLikes": 167,
+      "channelIds": [
+        "vanmonggiao",
+        "vananhstudio"
+      ]
+    },
     {
       "id": "film_6933",
       "title": "Thiếu Niên Vô Linh Căn Bị Khinh Thường, Nghịch Thiên Tu Luyện Bí Thuật, Một Mình Trấn Áp Ma Chủ",
@@ -53912,48 +53970,6 @@ window.FILMS_DATA = {
       "publishedAt": "2026-11-13T02:52:40+00:00",
       "totalViews": 8563,
       "totalLikes": 175,
-      "channelIds": [
-        "vanmonggiao"
-      ]
-    },
-    {
-      "id": "film_751",
-      "title": "Quầy Hàng Của Tôi Mỗi Ngày Đều Làm Mới, Toàn Bán Cực Phẩm!",
-      "channelId": "vanmonggiao",
-      "channelName": "Vân Mộng Studio",
-      "channelUrl": "https://www.youtube.com/@vanmonggiao",
-      "playlistUrl": null,
-      "totalParts": 1,
-      "partsStr": "1 phần (Phần 1)",
-      "totalDurationSec": 10732,
-      "totalDurationStr": "2 giờ 58 phút",
-      "review": "🎬 【Quầy Hàng Của Tôi Mỗi Ngày Đều Làm Mới, Toàn Bán Cực Phẩm!】 💰 Nam chính bất ngờ sở hữu một quầy hàng đặc biệt có khả năng làm mới hàng hóa mỗi ngày, mang đến những món cực phẩm khiến ai nhìn thấy cũng phải kinh ngạc! 📦 Từ những mặt hàng tưởng chừng bình thường đến các món đồ quý hiếm, mỗi lần quầy hàng làm mới đều mang đến những bất ngờ khó đoán. 🔥.",
-      "genres": [
-        "Đô thị / Ngôn tình"
-      ],
-      "thumbnail": "https://i3.ytimg.com/vi/2VU2YTdO5h8/hqdefault.jpg",
-      "publishedAt": "2026-11-13T00:34:57+00:00",
-      "updatedAt": "2026-11-13T00:34:57+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 1",
-          "title": "Full Phần 1 |【Quầy Hàng Của Tôi Mỗi Ngày Đều Làm Mới, Toàn Bán Cực Phẩm!】",
-          "url": "https://www.youtube.com/watch?v=2VU2YTdO5h8",
-          "id": "2VU2YTdO5h8",
-          "duration": 10732,
-          "durationStr": "2:58:52",
-          "publishedAt": "2026-11-13T00:34:57+00:00",
-          "isRedundant": false,
-          "views": 4581,
-          "likes": 167,
-          "channelId": "vanmonggiao",
-          "channelName": "Vân Mộng Studio"
-        }
-      ],
-      "totalViews": 4581,
-      "totalLikes": 167,
       "channelIds": [
         "vanmonggiao"
       ]
