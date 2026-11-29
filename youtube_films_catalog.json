@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 6927,
+    "totalFilms": 6929,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-11-29T09:45:46.404461+00:00",
+    "lastUpdated": "2026-11-29T10:00:45.599228+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -130,7 +130,7 @@
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 665
+      "filmCount": 666
     },
     {
       "id": "naophangtutien",
@@ -154,7 +154,7 @@
       "id": "daudauvietsub",
       "name": "Đậu Đậu Vietsub",
       "url": "https://www.youtube.com/@daudau.vietsub",
-      "filmCount": 347
+      "filmCount": 348
     },
     {
       "id": "godsub",
@@ -244,6 +244,82 @@
     }
   ],
   "films": [
+    {
+      "id": "film_6931",
+      "title": "Tưởng Có Hệ Thống Bá Đạo Ai Ngờ Bị Quỷ Dị Dắt Mũi Vào Căn Cứ Bệnh Viện Tâm Thần | Đậu Đậu Vietsub",
+      "channelId": "daudauvietsub",
+      "channelName": "Đậu Đậu Vietsub",
+      "channelUrl": "https://www.youtube.com/@daudau.vietsub",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 10626,
+      "totalDurationStr": "2 giờ 57 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Tưởng Có Hệ Thống Bá Đạo Ai Ngờ Bị Quỷ Dị Dắt Mũi Vào Căn Cứ Bệnh Viện Tâm Thần | Đậu Đậu Vietsub 📋 TÓM TẮT : Tống Bình thức tỉnh Mệnh Phù biến ảo thành thật, gia nhập Dạ Tuận Ty trừ yêu, phanh phui âm mưu dị giới, thế gia tà ác và dự đại hội. 📋 THÔNG ĐIỆP TÍCH CỰC * Dù bị người đời gắn mác hay rơi vào nghịch cảnh khắc nghiệt, giá trị của bạn vẫn do...",
+      "genres": [
+        "Đô thị / Ngôn tình",
+        "Quỷ dị / Linh dị"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/P29vHtNiU98/hqdefault.jpg",
+      "publishedAt": "2026-11-29T10:00:25+00:00",
+      "updatedAt": "2026-11-29T10:00:25+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Tưởng Có Hệ Thống Bá Đạo Ai Ngờ Bị Quỷ Dị Dắt Mũi Vào Căn Cứ Bệnh Viện Tâm Thần | Đậu Đậu Vietsub",
+          "url": "https://www.youtube.com/watch?v=P29vHtNiU98",
+          "id": "P29vHtNiU98",
+          "duration": 10626,
+          "durationStr": "2:57:06",
+          "publishedAt": "2026-11-29T10:00:25+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_6930",
+      "title": "20 GIỜ 40 THỎA MÃN | Tu Tiên: Hệ Thống Tặng 3 Thiên Phú, Ta Luyện Đan Kiếm Tiền Tu Trường Sinh!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 74644,
+      "totalDurationStr": "20 giờ 44 phút",
+      "totalViews": 0,
+      "totalLikes": 1,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: **TU TIÊN TRƯỜNG SINH – HỆ THỐNG TẶNG 3 THIÊN PHÚ, TA LUYỆN ĐAN KIẾM TIỀN NGHỊCH THIÊN ĐỔI MỆNH! | 20H44** ⚔️ **Tô Mộc Tiên** xuyên không thành một tán tu 70 tuổi, sở hữu Ngũ Hành Tạp Linh Căn và vừa đột phá Trúc Cơ. Không ngờ huyết mạch thiên tài vốn thuộc về hắn lại bị tiên tộc...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/qU1UMMFaGFc/hqdefault.jpg",
+      "publishedAt": "2026-11-29T10:00:01+00:00",
+      "updatedAt": "2026-11-29T10:00:01+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "20 GIỜ 40 THỎA MÃN | Tu Tiên: Hệ Thống Tặng 3 Thiên Phú, Ta Luyện Đan Kiếm Tiền Tu Trường Sinh!",
+          "url": "https://www.youtube.com/watch?v=qU1UMMFaGFc",
+          "id": "qU1UMMFaGFc",
+          "duration": 74644,
+          "durationStr": "20:44:04",
+          "publishedAt": "2026-11-29T10:00:01+00:00",
+          "views": 0,
+          "likes": 1,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_6929",
       "title": "【Mùa 1 | Tự Ý Sửa Đổi Công Pháp: Không Có Linh Căn, Ta Vẫn Có Thể Tu Tiên!】",
@@ -4171,7 +4247,7 @@
       "thumbnail": "https://i4.ytimg.com/vi/wASAbcI5foY/hqdefault.jpg",
       "publishedAt": "2026-11-28T10:00:09+00:00",
       "updatedAt": "2026-11-28T10:00:09+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
