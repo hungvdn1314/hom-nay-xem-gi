@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 6916,
+    "totalFilms": 6918,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-11-29T07:15:35.320647+00:00",
+    "lastUpdated": "2026-11-29T07:30:53.910473+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -32,7 +32,7 @@ window.FILMS_DATA = {
       "id": "melacreview",
       "name": "Mễ Lạc Review",
       "url": "https://www.youtube.com/@M%E1%BB%85L%E1%BA%A1cReview",
-      "filmCount": 159
+      "filmCount": 160
     },
     {
       "id": "thienanhstudio9",
@@ -230,7 +230,7 @@ window.FILMS_DATA = {
       "id": "mycherrysub2",
       "name": "Bản Tin Cherry",
       "url": "https://www.youtube.com/@MyCherrySub2",
-      "filmCount": 180,
+      "filmCount": 181,
       "groupId": "group_mycherrysub",
       "groupName": "Hệ Thống MyCherrySub"
     },
@@ -244,6 +244,82 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_6920",
+      "title": "[Full] Bị Bạn Gái Đá Tôi Tôi Kích Hoạt Hệ Thống Biến Cả Nhà Thành Hào Môn Đỉnh Cấp! | MyCherrySub",
+      "channelId": "mycherrysub2",
+      "channelName": "Bản Tin Cherry",
+      "channelUrl": "https://www.youtube.com/@MyCherrySub2",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 10365,
+      "totalDurationStr": "2 giờ 52 phút",
+      "totalViews": 0,
+      "totalLikes": 2,
+      "review": "📽Phim: [Full] Bị Bạn Gái Đá Tôi Tôi Kích Hoạt Hệ Thống Biến Cả Nhà Thành Hào Môn Đỉnh Cấp! | MyCherrySub Tóm tắt: Suốt hơn nửa năm trời, Lâm Vũ dốc lòng chăm sóc và lo toàn bộ ăn uống cho bạn gái Đỗ Chi Lệ ôn thi. Thế nhưng, ngay ngày cô ta đỗ biên chế, thứ anh nhận lại chỉ là lời chia tay phũ phàng vì \"nhà nghèo, không có tương lai\", thậm chí cô ta đã...",
+      "genres": [
+        "Đô thị / Ngôn tình",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/yAc8pj5ipLQ/hqdefault.jpg",
+      "publishedAt": "2026-11-29T07:29:44+00:00",
+      "updatedAt": "2026-11-29T07:29:44+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "[Full] Bị Bạn Gái Đá Tôi Tôi Kích Hoạt Hệ Thống Biến Cả Nhà Thành Hào Môn Đỉnh Cấp! | MyCherrySub",
+          "url": "https://www.youtube.com/watch?v=yAc8pj5ipLQ",
+          "id": "yAc8pj5ipLQ",
+          "duration": 10365,
+          "durationStr": "2:52:45",
+          "publishedAt": "2026-11-29T07:29:44+00:00",
+          "views": 0,
+          "likes": 2,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_6919",
+      "title": "Mùa 4 | Biến Phế Thành Bảo: Các Anh Trai Đại Lão Tranh Nhau Nhặt Rác",
+      "channelId": "melacreview",
+      "channelName": "Mễ Lạc Review",
+      "channelUrl": "https://www.youtube.com/@M%E1%BB%85L%E1%BA%A1cReview",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 11534,
+      "totalDurationStr": "3 giờ 12 phút",
+      "totalViews": 24,
+      "totalLikes": 5,
+      "review": "Ủng hộ AD qua Tpbank 0396 0012 601 (NTL) or ghé shopee dưới cmt Mùa 4 | Biến Phế Thành Bảo: Các Anh Trai Đại Lão Tranh Nhau Nhặt RácMười năm tận thế, Thẩm Vụ Kiều là thuần tịnh thể duy nhất không bị ô nhiễm, lại còn trói định với một hệ thống biến phế thành bảo. Dựa vào phần thưởng gấp bội từ việc nhặt rác, cô mở rộng một tiệm tạp hóa nhỏ thành trung tâm...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Sinh tồn / Mạt thế"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/b0GAZlePrGA/hqdefault.jpg",
+      "publishedAt": "2026-11-29T07:17:33+00:00",
+      "updatedAt": "2026-11-29T07:17:33+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 4",
+          "title": "Mùa 4 | Biến Phế Thành Bảo: Các Anh Trai Đại Lão Tranh Nhau Nhặt Rác",
+          "url": "https://www.youtube.com/watch?v=b0GAZlePrGA",
+          "id": "b0GAZlePrGA",
+          "duration": 11534,
+          "durationStr": "3:12:14",
+          "publishedAt": "2026-11-29T07:17:33+00:00",
+          "views": 24,
+          "likes": 5,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_6918",
       "title": "13 GIỜ 30 THỎA MÃN | Mạt Thế: Thức Tỉnh Cơ Giới Sư, Biến Xe Buýt Cũ Thành Pháo Đài Di Động!",
@@ -4159,7 +4235,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i2.ytimg.com/vi/iJYAkozObhs/hqdefault.jpg",
       "publishedAt": "2026-11-25T11:46:11+00:00",
       "updatedAt": "2026-11-28T07:21:45+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
