@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 6952,
+    "totalFilms": 6953,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-11-29T15:00:49.630980+00:00",
+    "lastUpdated": "2026-11-29T15:15:49.775612+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -230,7 +230,7 @@
       "id": "mycherrysub2",
       "name": "Bản Tin Cherry",
       "url": "https://www.youtube.com/@MyCherrySub2",
-      "filmCount": 182,
+      "filmCount": 183,
       "groupId": "group_mycherrysub",
       "groupName": "Hệ Thống MyCherrySub"
     },
@@ -244,6 +244,44 @@
     }
   ],
   "films": [
+    {
+      "id": "film_6955",
+      "title": "[Full] Công Lược Sai Cách Bị Tạch Trùng Sinh Tôi Phải Ngăn Nữ Chính Bệnh Kiều Hắc Hoá! | MyCherrySub",
+      "channelId": "mycherrysub2",
+      "channelName": "Bản Tin Cherry",
+      "channelUrl": "https://www.youtube.com/@MyCherrySub2",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 10156,
+      "totalDurationStr": "2 giờ 49 phút",
+      "totalViews": 166,
+      "totalLikes": 27,
+      "review": "📽Phim: [Full] Công Lược Sai Cách Bị Tạch Trùng Sinh Tôi Phải Ngăn Nữ Chính Bệnh Kiều Hắc Hoá! | MyCherrySub Tóm tắt: Kiếp trước, nam chính dựa vào hệ thống để cày độ hảo cảm của Liễu Như Yên lên tới 99%, nhưng vẫn bị cô đẩy xuống biển chết chung. Không hề oán hận, anh hiểu rằng cô làm vậy chỉ vì tuổi thơ bất hạnh, bị bạo lực học đường đến mức tuyệt vọng...",
+      "genres": [
+        "Đô thị / Ngôn tình",
+        "Xuyên không / Trọng sinh"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/KjscaDejTO8/hqdefault.jpg",
+      "publishedAt": "2026-11-29T15:01:24+00:00",
+      "updatedAt": "2026-11-29T15:01:24+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "[Full] Công Lược Sai Cách Bị Tạch Trùng Sinh Tôi Phải Ngăn Nữ Chính Bệnh Kiều Hắc Hoá! | MyCherrySub",
+          "url": "https://www.youtube.com/watch?v=KjscaDejTO8",
+          "id": "KjscaDejTO8",
+          "duration": 10156,
+          "durationStr": "2:49:16",
+          "publishedAt": "2026-11-29T15:01:24+00:00",
+          "views": 166,
+          "likes": 27,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_97",
       "title": "Cao Võ Thức Tỉnh Dị Năng Cấp EX, Trần Mộc Săn Ma Thú Hấp Thụ Sức Mạnh!",
