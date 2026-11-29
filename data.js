@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 6919,
+    "totalFilms": 6923,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-11-29T08:00:56.293915+00:00",
+    "lastUpdated": "2026-11-29T08:15:39.071546+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -124,7 +124,7 @@ window.FILMS_DATA = {
       "id": "huyensutieumuoi",
       "name": "Huyền Sư Tiểu Muội",
       "url": "https://www.youtube.com/@Huy%E1%BB%81nS%C6%B0Ti%E1%BB%83uMu%E1%BB%99i",
-      "filmCount": 55
+      "filmCount": 56
     },
     {
       "id": "2ksub",
@@ -180,7 +180,7 @@ window.FILMS_DATA = {
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 62,
+      "filmCount": 63,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -188,7 +188,7 @@ window.FILMS_DATA = {
       "id": "akatsukireview",
       "name": "Akatsuki Review",
       "url": "https://www.youtube.com/@Akatsuki-KT",
-      "filmCount": 127
+      "filmCount": 128
     },
     {
       "id": "mianhstudio",
@@ -202,7 +202,7 @@ window.FILMS_DATA = {
       "id": "trumphimsinhton",
       "name": "Trùm Phim Sinh Tồn New",
       "url": "https://www.youtube.com/@Tr%C3%B9mPhimSinhT%E1%BB%93n1",
-      "filmCount": 330,
+      "filmCount": 331,
       "groupId": "group_trumphimsinhton",
       "groupName": "Hệ Thống Trùm Phim Sinh Tồn New"
     },
@@ -244,6 +244,213 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_6922",
+      "title": "Full Bộ 01~143 | Kí Khế Ước Với Ác Ma Để Xuyên Ko Về 10 Năm Trước, Thức Tỉnh Sức Mạnh Cấm Kỵ",
+      "channelId": "huyensutieumuoi",
+      "channelName": "Huyền Sư Tiểu Muội",
+      "channelUrl": "https://www.youtube.com/@Huy%E1%BB%81nS%C6%B0Ti%E1%BB%83uMu%E1%BB%99i",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 8270,
+      "totalDurationStr": "2 giờ 17 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Bị đẩy vào đường cùng sau cái chết bí ẩn của cha mẹ, Tần Thượng Viễn ký khế ước với ác ma Lisbon để xuyên không về năm năm trước. Gia nhập Cục Ràng Buộc, anh thức tỉnh sức mạnh cấm kỵ, tiêu diệt tà ma, vạch trần kẻ phản bội và minh oan cho gia tộc. 🔔 Nhấn chuông thông báo để không bỏ lỡ các tập phim kỳ ảo, tu chân và đô thị dị năng mới nhất mỗi ngày. ❖...",
+      "genres": [
+        "Hệ thống / Thức tỉnh",
+        "Tu tiên / Huyền huyễn"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/5TnHw3en0x4/hqdefault.jpg",
+      "publishedAt": "2026-11-29T08:15:14+00:00",
+      "updatedAt": "2026-11-29T08:15:14+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full Bộ 01~143 | Kí Khế Ước Với Ác Ma Để Xuyên Ko Về 10 Năm Trước, Thức Tỉnh Sức Mạnh Cấm Kỵ",
+          "url": "https://www.youtube.com/watch?v=5TnHw3en0x4",
+          "id": "5TnHw3en0x4",
+          "duration": 8270,
+          "durationStr": "2:17:50",
+          "publishedAt": "2026-11-29T08:15:14+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_6923",
+      "title": "【Giảm 0,5kg Nhận Ngay 100 Triệu Tệ: Từ Gã Béo Xấu Xí, Tôi Nghịch Tập Thành Nam Thần Học Đường!】",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 17042,
+      "totalDurationStr": "4 giờ 44 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "🎬 【Giảm 0,5kg Nhận Ngay 100 Triệu Tệ: Từ Gã Béo Xấu Xí, Tôi Nghịch Tập Thành Nam Thần Học Đường!】 💰🔥 Từng bị bạn bè chế giễu vì ngoại hình, nhân vật chính bất ngờ nhận được một cơ hội thay đổi vận mệnh: cứ giảm 0,5kg là nhận ngay 100 triệu tệ! Phần thưởng khó tin ấy mở ra hành trình thay đổi bản thân đầy thú vị. Từ một chàng trai thiếu tự tin, thường...",
+      "genres": [
+        "Đô thị / Ngôn tình"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/NGaNPEQ0TTQ/hqdefault.jpg",
+      "publishedAt": "2026-11-29T08:09:08+00:00",
+      "updatedAt": "2026-11-29T08:09:08+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "【Giảm 0,5kg Nhận Ngay 100 Triệu Tệ: Từ Gã Béo Xấu Xí, Tôi Nghịch Tập Thành Nam Thần Học Đường!】",
+          "url": "https://www.youtube.com/watch?v=NGaNPEQ0TTQ",
+          "id": "NGaNPEQ0TTQ",
+          "duration": 17042,
+          "durationStr": "4:44:02",
+          "publishedAt": "2026-11-29T08:09:08+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_6924",
+      "title": "Full SS1 | Hóa Ra Tôi Là Thiếu Gia Hào Môn Thật Sự | Akatsuki Review",
+      "channelId": "akatsukireview",
+      "channelName": "Akatsuki Review",
+      "channelUrl": "https://www.youtube.com/@Akatsuki-KT",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 8700,
+      "totalDurationStr": "2 giờ 25 phút",
+      "totalViews": 14,
+      "totalLikes": 3,
+      "review": "Chúc mọi người có những phút giây xem phim vui vẻ, nhớ để lại bình luận và cho mình một like + subcribe nhé Mọi Người Ủng Hộ Mình 1 Ly Cafe☕ Để Mình Có Động Lực Làm Video Với Nha🥰🥰🥰 VCB:1026377599",
+      "genres": [
+        "Đô thị / Ngôn tình"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/eSN1N92LjMw/hqdefault.jpg",
+      "publishedAt": "2026-11-29T08:05:42+00:00",
+      "updatedAt": "2026-11-29T08:05:42+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 1",
+          "title": "Full SS1 | Hóa Ra Tôi Là Thiếu Gia Hào Môn Thật Sự | Akatsuki Review",
+          "url": "https://www.youtube.com/watch?v=eSN1N92LjMw",
+          "id": "eSN1N92LjMw",
+          "duration": 8700,
+          "durationStr": "2:25:00",
+          "publishedAt": "2026-11-29T08:05:42+00:00",
+          "views": 14,
+          "likes": 3,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_1549",
+      "title": "Không Gian Trong Tay – Quận Chúa Quét Sạch Kinh Thành",
+      "channelId": "zzzphim",
+      "channelName": "Zzzphim",
+      "channelUrl": "https://www.youtube.com/@Zzzphim",
+      "playlistUrl": null,
+      "totalParts": 2,
+      "partsStr": "2 phần",
+      "totalDurationSec": 20889,
+      "totalDurationStr": "5 giờ 48 phút",
+      "totalViews": 63946,
+      "totalLikes": 1276,
+      "review": "Không Gian Trong Tay – Quận Chúa Quét Sạch Kinh Thành",
+      "genres": [
+        "Võ hiệp / Cổ trang"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/jsJjeLGVP5Q/hqdefault.jpg",
+      "publishedAt": "2026-10-31T00:00:00+00:00",
+      "updatedAt": "2026-11-29T08:05:21+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Không Gian Trong Tay – Quận Chúa Quét Sạch Kinh Thành",
+          "url": "https://www.youtube.com/watch?v=jsJjeLGVP5Q",
+          "id": "jsJjeLGVP5Q",
+          "duration": 8528,
+          "durationStr": "2:22:08",
+          "publishedAt": "2026-10-31T00:00:00+00:00",
+          "views": 63938,
+          "likes": 1275,
+          "isRedundant": false,
+          "channelId": "zzzphim",
+          "channelName": "Zzzphim"
+        },
+        {
+          "index": 2,
+          "label": "Phần 2",
+          "title": "Phần 2 | Không Gian Trong Tay – Quận Chúa Quét Sạch Kinh Thành",
+          "url": "https://www.youtube.com/watch?v=IFvHaqhcOmU",
+          "id": "IFvHaqhcOmU",
+          "duration": 12361,
+          "durationStr": "3:26:01",
+          "publishedAt": "2026-11-29T08:05:21+00:00",
+          "views": 8,
+          "likes": 1,
+          "isRedundant": false,
+          "channelId": "zzzphim",
+          "channelName": "Zzzphim"
+        }
+      ],
+      "channelIds": [
+        "zzzphim"
+      ]
+    },
+    {
+      "id": "film_6925",
+      "title": "10 Giờ | Võ Phu Không Linh Lực Xuống Núi Ở Rể, Thức Tỉnh Hỗn Độn Thể Nghịch Tập | Trùm Phim Sinh Tồn",
+      "channelId": "trumphimsinhton",
+      "channelName": "Trùm Phim Sinh Tồn New",
+      "channelUrl": "https://www.youtube.com/@Tr%C3%B9mPhimSinhT%E1%BB%93n1",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 37796,
+      "totalDurationStr": "10 giờ 29 phút",
+      "totalViews": 13,
+      "totalLikes": 3,
+      "review": "10 Giờ | Võ Phu Không Linh Lực Xuống Núi Ở Rể, Thức Tỉnh Hỗn Độn Thể Nghịch Tập | Trùm Phim Sinh Tồn Phim: Võ Phu Chỉ Biết Chạy Dưới Đất, Ai Dạy Hắn Luyện Kiếm Bay Lên Vậy! – Mùa 1. Tóm tắt nội dung: Võ phu Tần Quan phụng mệnh sư phụ xuống núi ở rể Nam gia, tình cờ cứu Nam Nhu trúng hàn độc và cả hai dần nảy sinh tình cảm. Tuy không có linh lực nhưng...",
+      "genres": [
+        "Đô thị / Ngôn tình",
+        "Sinh tồn / Mạt thế"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/OipvRtS-LG8/hqdefault.jpg",
+      "publishedAt": "2026-11-29T08:00:37+00:00",
+      "updatedAt": "2026-11-29T08:00:37+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "10 Giờ | Võ Phu Không Linh Lực Xuống Núi Ở Rể, Thức Tỉnh Hỗn Độn Thể Nghịch Tập | Trùm Phim Sinh Tồn",
+          "url": "https://www.youtube.com/watch?v=OipvRtS-LG8",
+          "id": "OipvRtS-LG8",
+          "duration": 37796,
+          "durationStr": "10:29:56",
+          "publishedAt": "2026-11-29T08:00:37+00:00",
+          "views": 13,
+          "likes": 3,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_6921",
       "title": "10 GIỜ THỎA MÃN | Mạt Thế Cao Tốc: Thức Tỉnh Bình Xăng Vô Hạn, Xây Xe Nhà Thành Pháo Đài!",
@@ -94635,48 +94842,6 @@ window.FILMS_DATA = {
           "publishedAt": "2026-10-31T00:00:00+00:00",
           "views": 2320,
           "likes": 27,
-          "isRedundant": false,
-          "channelId": "zzzphim",
-          "channelName": "Zzzphim"
-        }
-      ],
-      "channelIds": [
-        "zzzphim"
-      ]
-    },
-    {
-      "id": "film_1549",
-      "title": "Không Gian Trong Tay – Quận Chúa Quét Sạch Kinh Thành",
-      "channelId": "zzzphim",
-      "channelName": "Zzzphim",
-      "channelUrl": "https://www.youtube.com/@Zzzphim",
-      "playlistUrl": null,
-      "totalParts": 1,
-      "partsStr": "1 phần (Phần 1)",
-      "totalDurationSec": 8528,
-      "totalDurationStr": "2 giờ 22 phút",
-      "totalViews": 63938,
-      "totalLikes": 1275,
-      "review": "Không Gian Trong Tay – Quận Chúa Quét Sạch Kinh Thành",
-      "genres": [
-        "Võ hiệp / Cổ trang"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/jsJjeLGVP5Q/hqdefault.jpg",
-      "publishedAt": "2026-10-31T00:00:00+00:00",
-      "updatedAt": "2026-10-31T00:00:00+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 1",
-          "title": "Không Gian Trong Tay – Quận Chúa Quét Sạch Kinh Thành",
-          "url": "https://www.youtube.com/watch?v=jsJjeLGVP5Q",
-          "id": "jsJjeLGVP5Q",
-          "duration": 8528,
-          "durationStr": "2:22:08",
-          "publishedAt": "2026-10-31T00:00:00+00:00",
-          "views": 63938,
-          "likes": 1275,
           "isRedundant": false,
           "channelId": "zzzphim",
           "channelName": "Zzzphim"
