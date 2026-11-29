@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 6897,
+    "totalFilms": 6898,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-11-29T02:45:51.014439+00:00",
+    "lastUpdated": "2026-11-29T03:00:44.271101+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -180,7 +180,7 @@ window.FILMS_DATA = {
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 58,
+      "filmCount": 59,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -244,6 +244,43 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_6900",
+      "title": "Full Phần 1 |【Mặt Trăng Đã Ngủ, Thỏ Con Yêu Qua Mạng Lại Bị Lộ Thân Phận!】",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 9496,
+      "totalDurationStr": "2 giờ 38 phút",
+      "totalViews": 8,
+      "totalLikes": 0,
+      "review": "🎬 【Mặt Trăng Đã Ngủ, Thỏ Con Yêu Qua Mạng Lại Bị Lộ Thân Phận!】 🐰🌙 Tưởng chừng chỉ là một mối tình qua mạng ngọt ngào, nơi cả hai có thể thoải mái trò chuyện và chia sẻ những tâm sự thầm kín, nào ngờ Thỏ Con lại bất ngờ bị lộ thân phận thật sự! Những bí mật được che giấu sau màn hình dần hé lộ, khiến chuyện tình tưởng chừng bình yên trở nên đầy bất ngờ....",
+      "genres": [
+        "Hoạt hình 3D Chọn Lọc"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/e-_NvS-cgDI/hqdefault.jpg",
+      "publishedAt": "2026-11-29T02:47:39+00:00",
+      "updatedAt": "2026-11-29T02:47:39+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full Phần 1 |【Mặt Trăng Đã Ngủ, Thỏ Con Yêu Qua Mạng Lại Bị Lộ Thân Phận!】",
+          "url": "https://www.youtube.com/watch?v=e-_NvS-cgDI",
+          "id": "e-_NvS-cgDI",
+          "duration": 9496,
+          "durationStr": "2:38:16",
+          "publishedAt": "2026-11-29T02:47:39+00:00",
+          "views": 8,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_1771",
       "title": "Hệ Thống Nạp Tiền: Người Ta Tu Luyện Trăm Năm, Ta Nạp Linh Thạch Từ Phế Vật Lên Đại Đế",
@@ -4018,7 +4055,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i1.ytimg.com/vi/4Df7FxigVZg/hqdefault.jpg",
       "publishedAt": "2026-11-28T03:00:30+00:00",
       "updatedAt": "2026-11-28T03:00:30+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -4056,7 +4093,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i2.ytimg.com/vi/mrkha3pfQhM/hqdefault.jpg",
       "publishedAt": "2026-11-28T03:00:26+00:00",
       "updatedAt": "2026-11-28T03:00:26+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
