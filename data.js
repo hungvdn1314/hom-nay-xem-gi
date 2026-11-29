@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 6923,
+    "totalFilms": 6925,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-11-29T08:45:31.529054+00:00",
+    "lastUpdated": "2026-11-29T09:00:44.479020+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -180,7 +180,7 @@ window.FILMS_DATA = {
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 63,
+      "filmCount": 64,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -202,7 +202,7 @@ window.FILMS_DATA = {
       "id": "trumphimsinhton",
       "name": "Trùm Phim Sinh Tồn New",
       "url": "https://www.youtube.com/@Tr%C3%B9mPhimSinhT%E1%BB%93n1",
-      "filmCount": 331,
+      "filmCount": 332,
       "groupId": "group_trumphimsinhton",
       "groupName": "Hệ Thống Trùm Phim Sinh Tồn New"
     },
@@ -244,6 +244,82 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_6927",
+      "title": "Trò Chơi Gọi Ma Trong Thang Máy Và Phó Bản Sinh Tồn Đầy Quỷ Dị | Trùm Phim Sinh Tồn New",
+      "channelId": "trumphimsinhton",
+      "channelName": "Trùm Phim Sinh Tồn New",
+      "channelUrl": "https://www.youtube.com/@Tr%C3%B9mPhimSinhT%E1%BB%93n1",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 0,
+      "totalDurationStr": "Đang cập nhật",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Trò Chơi Gọi Ma Trong Thang Máy Và Phó Bản Sinh Tồn Đầy Quỷ Dị | Trùm Phim Sinh Tồn New Phim: Phó Bản Kinh Dị Không Có Gợi Ý. Tóm tắt nội dung: Streamer Trần Phong vì muốn câu view nên livestream trò chơi gọi ma trong thang máy, nhưng lại gặp nữ quỷ áo đỏ thật sự. Người được thuê đóng giả ma gặp tai nạn giao thông, còn kẻ nhảy lầu được đồn đại lại chính...",
+      "genres": [
+        "Trò chơi / Phó bản",
+        "Quỷ dị / Linh dị"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/STYsass4Gz8/hqdefault.jpg",
+      "publishedAt": "2026-11-29T09:00:27+00:00",
+      "updatedAt": "2026-11-29T09:00:27+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Trò Chơi Gọi Ma Trong Thang Máy Và Phó Bản Sinh Tồn Đầy Quỷ Dị | Trùm Phim Sinh Tồn New",
+          "url": "https://www.youtube.com/watch?v=STYsass4Gz8",
+          "id": "STYsass4Gz8",
+          "duration": 0,
+          "durationStr": "",
+          "publishedAt": "2026-11-29T09:00:27+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_6926",
+      "title": "Mùa 1–3 | Người Chơi Nhặt Phế Liệu: Thức Tỉnh Thiên Phú Biến Phế Thành Bảo, Nghịch Tập Giữa Tận Thế",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 21179,
+      "totalDurationStr": "5 giờ 52 phút",
+      "totalViews": 8,
+      "totalLikes": 1,
+      "review": "🎬 【Mùa 1–3 | Người Chơi Nhặt Phế Liệu: Thức Tỉnh Thiên Phú Biến Phế Thành Bảo, Tôi Nghịch Tập Giữa Tận Thế!】 🌍♻️ Khi tận thế giáng xuống, tài nguyên trở nên khan hiếm, mọi người phải liều mình tìm kiếm vật tư để sinh tồn. Thế nhưng, nhân vật chính lại thức tỉnh một thiên phú vô cùng đặc biệt: Biến Phế Thành Bảo! Những món đồ hư hỏng, phế liệu bị người...",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Trò chơi / Phó bản"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/_bth41aHf54/hqdefault.jpg",
+      "publishedAt": "2026-11-29T08:52:30+00:00",
+      "updatedAt": "2026-11-29T08:52:30+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 1-3",
+          "title": "Mùa 1–3 | Người Chơi Nhặt Phế Liệu: Thức Tỉnh Thiên Phú Biến Phế Thành Bảo, Nghịch Tập Giữa Tận Thế",
+          "url": "https://www.youtube.com/watch?v=_bth41aHf54",
+          "id": "_bth41aHf54",
+          "duration": 21179,
+          "durationStr": "5:52:59",
+          "publishedAt": "2026-11-29T08:52:30+00:00",
+          "views": 8,
+          "likes": 1,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_6922",
       "title": "Full Bộ 01~143 | Kí Khế Ước Với Ác Ma Để Xuyên Ko Về 10 Năm Trước, Thức Tỉnh Sức Mạnh Cấm Kỵ",
@@ -4095,7 +4171,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i1.ytimg.com/vi/pX_Ma-gJrBc/hqdefault.jpg",
       "publishedAt": "2026-11-28T08:54:46+00:00",
       "updatedAt": "2026-11-28T08:54:46+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
