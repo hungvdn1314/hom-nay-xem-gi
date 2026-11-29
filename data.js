@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 6955,
+    "totalFilms": 6956,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-11-29T22:45:34.428227+00:00",
+    "lastUpdated": "2026-11-29T23:00:44.769653+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -202,7 +202,7 @@ window.FILMS_DATA = {
       "id": "trumphimsinhton",
       "name": "Trùm Phim Sinh Tồn New",
       "url": "https://www.youtube.com/@Tr%C3%B9mPhimSinhT%E1%BB%93n1",
-      "filmCount": 337,
+      "filmCount": 338,
       "groupId": "group_trumphimsinhton",
       "groupName": "Hệ Thống Trùm Phim Sinh Tồn New"
     },
@@ -244,6 +244,44 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_6958",
+      "title": "10 Giờ | Toàn Dân Đua Xe Tận Thế: Nhà Xe Của Tôi Là Bá Chủ Đường Cao Tốc! | Trùm Phim Sinh Tồn New",
+      "channelId": "trumphimsinhton",
+      "channelName": "Trùm Phim Sinh Tồn New",
+      "channelUrl": "https://www.youtube.com/@Tr%C3%B9mPhimSinhT%E1%BB%93n1",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 36853,
+      "totalDurationStr": "10 giờ 14 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "10 Giờ | Toàn Dân Đua Xe Tận Thế: Nhà Xe Của Tôi Là Bá Chủ Đường Cao Tốc! | Trùm Phim Sinh Tồn New Một cuộc di chuyển bí ẩn đưa vô số người đến con đường vô tận, phía sau là màn sương xám không ngừng nuốt chửng mọi thứ. Lâm Huy bất ngờ sở hữu năng lực thuộc tính vàng đặc biệt, lái nhà xe bắt đầu hành trình sinh tồn. Anh thu thập vật tư, cải tạo và cường...",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Trò chơi / Phó bản"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/Nqrsqc1nQH8/hqdefault.jpg",
+      "publishedAt": "2026-11-29T23:00:11+00:00",
+      "updatedAt": "2026-11-29T23:00:11+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "10 Giờ | Toàn Dân Đua Xe Tận Thế: Nhà Xe Của Tôi Là Bá Chủ Đường Cao Tốc! | Trùm Phim Sinh Tồn New",
+          "url": "https://www.youtube.com/watch?v=Nqrsqc1nQH8",
+          "id": "Nqrsqc1nQH8",
+          "duration": 36853,
+          "durationStr": "10:14:13",
+          "publishedAt": "2026-11-29T23:00:11+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_883",
       "title": "Kiếm Thần Trở Lại: Ta Và Con Lừa Suốt Mười Vạn Năm",
@@ -4735,7 +4773,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i4.ytimg.com/vi/oJ9I9813DnM/hqdefault.jpg",
       "publishedAt": "2026-11-28T23:00:16+00:00",
       "updatedAt": "2026-11-28T23:00:16+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
