@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 6934,
+    "totalFilms": 6937,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-11-29T11:01:16.947309+00:00",
+    "lastUpdated": "2026-11-29T11:15:37.527935+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -106,7 +106,7 @@
       "id": "tieumuoingontinh",
       "name": "Tiểu Muội Ngôn Tình",
       "url": "https://www.youtube.com/@TieuMuoiNgonTinh",
-      "filmCount": 85
+      "filmCount": 86
     },
     {
       "id": "cibiisub",
@@ -130,7 +130,7 @@
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 666
+      "filmCount": 667
     },
     {
       "id": "naophangtutien",
@@ -154,7 +154,7 @@
       "id": "daudauvietsub",
       "name": "Đậu Đậu Vietsub",
       "url": "https://www.youtube.com/@daudau.vietsub",
-      "filmCount": 348
+      "filmCount": 349
     },
     {
       "id": "godsub",
@@ -245,6 +245,44 @@
   ],
   "films": [
     {
+      "id": "film_6937",
+      "title": "Full Tập 01~120 | Thức Tỉnh Dị Năng Chuỗi Số 0 Độc Nhất, Một Tay Thi Triển Địa Sát Thuật Trừ Yêu Ma",
+      "channelId": "tieumuoingontinh",
+      "channelName": "Tiểu Muội Ngôn Tình",
+      "channelUrl": "https://www.youtube.com/@TieuMuoiNgonTinh",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 8601,
+      "totalDurationStr": "2 giờ 23 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Bị nhà họ Đào khinh miệt là đứa con hoang mất trí nhớ và ép gả bán vào hào môn, Lâm Trích An bất ngờ thức tỉnh dị năng Chuỗi Số 0 độc nhất vô nhị, một tay thi triển Địa Sát Thuật trảm yêu trừ ma, hủy hôn vả mặt gia tộc và dẫn dắt dàn thiên tài Đại Hạ bình định linh họa. ❖ Thể loại: Phim Hoạt Hình 3D, Donghua Thuyết Minh, Tiên Tôn Trùng Sinh Đô Thị, Cơ...",
+      "genres": [
+        "Quỷ dị / Linh dị",
+        "Cao võ / Dị năng"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/IiUoJC-0wAo/hqdefault.jpg",
+      "publishedAt": "2026-11-29T11:15:10+00:00",
+      "updatedAt": "2026-11-29T11:15:10+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Tập 1",
+          "title": "Full Tập 01~120 | Thức Tỉnh Dị Năng Chuỗi Số 0 Độc Nhất, Một Tay Thi Triển Địa Sát Thuật Trừ Yêu Ma",
+          "url": "https://www.youtube.com/watch?v=IiUoJC-0wAo",
+          "id": "IiUoJC-0wAo",
+          "duration": 8601,
+          "durationStr": "2:23:21",
+          "publishedAt": "2026-11-29T11:15:10+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
       "id": "film_6936",
       "title": "14 Giờ | Trọng Sinh Thành Cóc, Nuốt Linh Quả Thức Tỉnh Thần Thông Tu Tiên | Trùm Phim Sinh Tồn New",
       "channelId": "trumphimsinhton",
@@ -316,6 +354,82 @@
           "publishedAt": "2026-11-29T11:00:21+00:00",
           "views": 0,
           "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_6939",
+      "title": "Sinh Tồn Đường Cao Tốc Từ Chiếc Xe Phế Liệu Biến Thành Cơ Giáp Nữ Nâng Cấp Vô Hạn | Đậu Đậu Vietsub",
+      "channelId": "daudauvietsub",
+      "channelName": "Đậu Đậu Vietsub",
+      "channelUrl": "https://www.youtube.com/@daudau.vietsub",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 6296,
+      "totalDurationStr": "1 giờ 44 phút",
+      "totalViews": 60,
+      "totalLikes": 2,
+      "review": "Sinh Tồn Đường Cao Tốc Từ Chiếc Xe Phế Liệu Biến Thành Cơ Giáp Nữ Nâng Cấp Vô Hạn | Đậu Đậu Vietsub 📋 TÓM TẮT : Bị đưa vào trò chơi sinh tồn trên đường cao tốc cùng xe nát, nhân vật chính ký khế ước cơ nương Lê Âm, nâng cấp vô hạn, gom đồ 📋 THÔNG ĐIỆP TÍCH CỰC * Dù bị người đời gắn mác hay rơi vào nghịch cảnh khắc nghiệt, giá trị của bạn vẫn do chính bạn...",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Cao võ / Dị năng"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/QpL-Tt_xg5E/hqdefault.jpg",
+      "publishedAt": "2026-11-29T11:00:14+00:00",
+      "updatedAt": "2026-11-29T11:00:14+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Sinh Tồn Đường Cao Tốc Từ Chiếc Xe Phế Liệu Biến Thành Cơ Giáp Nữ Nâng Cấp Vô Hạn | Đậu Đậu Vietsub",
+          "url": "https://www.youtube.com/watch?v=QpL-Tt_xg5E",
+          "id": "QpL-Tt_xg5E",
+          "duration": 6296,
+          "durationStr": "1:44:56",
+          "publishedAt": "2026-11-29T11:00:14+00:00",
+          "views": 60,
+          "likes": 2,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_6938",
+      "title": "17 GIỜ THỎA MÃN | Xuyên Thư Gả Cho Chàng Ngốc Nhà Nghèo, Ta Kinh Doanh Làm Giàu Đổi Đời!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 62037,
+      "totalDurationStr": "17 giờ 13 phút",
+      "totalViews": 96,
+      "totalLikes": 7,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: **XUYÊN THƯ CỔ ĐẠI – GẢ CHO CHÀNG NGỐC NHÀ NGHÈO, TA KINH DOANH LÀM GIÀU ĐỔI MỆNH! | 17H14** 🌸 **Giang Tuệ** bất ngờ xuyên vào một cuốn truyện ngôn tình cổ đại, trở thành cô gái nhà họ Giang. Khi **Giang Xảo Xảo** chê bai **Tiêu Hách Xuyên** là kẻ ngốc nghèo khó, nhất quyết từ...",
+      "genres": [
+        "Võ hiệp / Cổ trang",
+        "Đô thị / Ngôn tình"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/mK0cAY6hgDg/hqdefault.jpg",
+      "publishedAt": "2026-11-29T11:00:08+00:00",
+      "updatedAt": "2026-11-29T11:00:08+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "17 GIỜ THỎA MÃN | Xuyên Thư Gả Cho Chàng Ngốc Nhà Nghèo, Ta Kinh Doanh Làm Giàu Đổi Đời!",
+          "url": "https://www.youtube.com/watch?v=mK0cAY6hgDg",
+          "id": "mK0cAY6hgDg",
+          "duration": 62037,
+          "durationStr": "17:13:57",
+          "publishedAt": "2026-11-29T11:00:08+00:00",
+          "views": 96,
+          "likes": 7,
           "isRedundant": false
         }
       ]
@@ -3971,7 +4085,7 @@
       "thumbnail": "https://i.ytimg.com/vi/c5iiDKLQcZg/hqdefault.jpg",
       "publishedAt": "2026-11-04T00:00:00+00:00",
       "updatedAt": "2026-11-28T11:05:22+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
