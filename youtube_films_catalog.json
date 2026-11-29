@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 6910,
+    "totalFilms": 6912,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-11-29T05:45:34.023503+00:00",
+    "lastUpdated": "2026-11-29T06:00:49.758414+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -130,7 +130,7 @@
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 661
+      "filmCount": 662
     },
     {
       "id": "naophangtutien",
@@ -202,7 +202,7 @@
       "id": "trumphimsinhton",
       "name": "Trùm Phim Sinh Tồn New",
       "url": "https://www.youtube.com/@Tr%C3%B9mPhimSinhT%E1%BB%93n1",
-      "filmCount": 328,
+      "filmCount": 329,
       "groupId": "group_trumphimsinhton",
       "groupName": "Hệ Thống Trùm Phim Sinh Tồn New"
     },
@@ -244,6 +244,82 @@
     }
   ],
   "films": [
+    {
+      "id": "film_6913",
+      "title": "12 GIỜ THỎA MÃN | Tu Tiên: Luyện Khí 100 Năm Không Đột Phá, Ta Cộng 100 Triệu Máu Thành Vô Địch!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 42853,
+      "totalDurationStr": "11 giờ 54 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: **TU TIÊN HỆ THỐNG – LUYỆN KHÍ TRĂM NĂM KHÔNG ĐỘT PHÁ, TA CỘNG 100 TRIỆU MÁU TRẤN ÁP CHƯ THIÊN! | 11H54** ⚔️ **Cố Trường Dạ** sinh ra đã sở hữu tu vi Luyện Khí tầng chín, được xem là thiên tài hiếm có. Thế nhưng trải qua hơn 100 năm, hắn vẫn không thể đột phá! Không ai biết vị...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/tkw0mFDByi0/hqdefault.jpg",
+      "publishedAt": "2026-11-29T06:00:17+00:00",
+      "updatedAt": "2026-11-29T06:00:17+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "12 GIỜ THỎA MÃN | Tu Tiên: Luyện Khí 100 Năm Không Đột Phá, Ta Cộng 100 Triệu Máu Thành Vô Địch!",
+          "url": "https://www.youtube.com/watch?v=tkw0mFDByi0",
+          "id": "tkw0mFDByi0",
+          "duration": 42853,
+          "durationStr": "11:54:13",
+          "publishedAt": "2026-11-29T06:00:17+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_6914",
+      "title": "Quỷ Dị Toàn Cầu, Tôi Dựa Vào Hồi Sinh Vô Hạn Để Trở Nên Mạnh Hơn | Trùm Phim Sinh Tồn New",
+      "channelId": "trumphimsinhton",
+      "channelName": "Trùm Phim Sinh Tồn New",
+      "channelUrl": "https://www.youtube.com/@Tr%C3%B9mPhimSinhT%E1%BB%93n1",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 21527,
+      "totalDurationStr": "5 giờ 58 phút",
+      "totalViews": 0,
+      "totalLikes": 2,
+      "review": "Quỷ Dị Toàn Cầu, Tôi Dựa Vào Hồi Sinh Vô Hạn Để Trở Nên Mạnh Hơn | Trùm Phim Sinh Tồn New Quỷ dị giáng lâm, mọi người chạm trán quỷ đi nhờ xe đáng sợ. Chỉ cần nói ra từ ngữ cấm kỵ sẽ bị kéo xuống đường Hoàng Tuyền. Đồng đội liều mạng chạy trốn, lớp trưởng sở hữu thiên phú cấp A rơi vào tuyệt cảnh. Trong thời khắc nguy cấp, Tô Thần chủ động lên xe, trò...",
+      "genres": [
+        "Quỷ dị / Linh dị",
+        "Sinh tồn / Mạt thế"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/ot59kaC4Qvk/hqdefault.jpg",
+      "publishedAt": "2026-11-29T06:00:01+00:00",
+      "updatedAt": "2026-11-29T06:00:01+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Quỷ Dị Toàn Cầu, Tôi Dựa Vào Hồi Sinh Vô Hạn Để Trở Nên Mạnh Hơn | Trùm Phim Sinh Tồn New",
+          "url": "https://www.youtube.com/watch?v=ot59kaC4Qvk",
+          "id": "ot59kaC4Qvk",
+          "duration": 21527,
+          "durationStr": "5:58:47",
+          "publishedAt": "2026-11-29T06:00:01+00:00",
+          "views": 0,
+          "likes": 2,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_6582",
       "title": "Phần 3 | Tưởng Là Nghiệt Duyên , Hóa Ra Là Định Mệnh | Lara Sub",
@@ -4281,7 +4357,7 @@
       "thumbnail": "https://i3.ytimg.com/vi/rF5LMZpCgIQ/hqdefault.jpg",
       "publishedAt": "2026-11-26T10:00:28+00:00",
       "updatedAt": "2026-11-28T06:00:37+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
