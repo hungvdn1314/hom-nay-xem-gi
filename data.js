@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 6896,
+    "totalFilms": 6897,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-11-29T01:00:42.796532+00:00",
+    "lastUpdated": "2026-11-29T01:15:32.247359+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -188,7 +188,7 @@ window.FILMS_DATA = {
       "id": "akatsukireview",
       "name": "Akatsuki Review",
       "url": "https://www.youtube.com/@Akatsuki-KT",
-      "filmCount": 126
+      "filmCount": 127
     },
     {
       "id": "mianhstudio",
@@ -245,6 +245,43 @@ window.FILMS_DATA = {
   ],
   "films": [
     {
+      "id": "film_6899",
+      "title": "Full SS1 | Ngoại Hình Quá Hung Dữ, Dọa Hoa Khôi Khóc Rồi Thành Vợ Tội | Akatsuki Review",
+      "channelId": "akatsukireview",
+      "channelName": "Akatsuki Review",
+      "channelUrl": "https://www.youtube.com/@Akatsuki-KT",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 8916,
+      "totalDurationStr": "2 giờ 28 phút",
+      "totalViews": 13,
+      "totalLikes": 2,
+      "review": "Chúc mọi người có những phút giây xem phim vui vẻ, nhớ để lại bình luận và cho mình một like + subcribe nhé Mọi Người Ủng Hộ Mình 1 Ly Cafe☕ Để Mình Có Động Lực Làm Video Với Nha🥰🥰🥰 VCB:1026377599",
+      "genres": [
+        "Đô thị / Ngôn tình"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/ZGsN3iVfFdM/hqdefault.jpg",
+      "publishedAt": "2026-11-29T01:09:19+00:00",
+      "updatedAt": "2026-11-29T01:09:19+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 1",
+          "title": "Full SS1 | Ngoại Hình Quá Hung Dữ, Dọa Hoa Khôi Khóc Rồi Thành Vợ Tội | Akatsuki Review",
+          "url": "https://www.youtube.com/watch?v=ZGsN3iVfFdM",
+          "id": "ZGsN3iVfFdM",
+          "duration": 8916,
+          "durationStr": "2:28:36",
+          "publishedAt": "2026-11-29T01:09:19+00:00",
+          "views": 13,
+          "likes": 2,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
       "id": "film_26",
       "title": "Bị Nguyền Chết Tuổi 40, Ta Kết 3 Đan Vượt Tam Sắc Lôi Kiếp",
       "channelId": "2ksub",
@@ -256,8 +293,8 @@ window.FILMS_DATA = {
       "playlistUrl": null,
       "totalParts": 20,
       "partsStr": "20 phần",
-      "totalDurationSec": 414325,
-      "totalDurationStr": "115 giờ 05 phút",
+      "totalDurationSec": 421678,
+      "totalDurationStr": "117 giờ 07 phút",
       "totalViews": 423200,
       "totalLikes": 0,
       "review": "",
@@ -560,8 +597,8 @@ window.FILMS_DATA = {
           "title": "SS6 PART 2  | Bị Nguyền Chết Tuổi 40, Ta Kết 3 Đan Vượt Tam Sắc Lôi Kiếp | Hà Vô Tà Tu Tiên Ký",
           "url": "https://www.youtube.com/watch?v=Dw5qfTMhPfo",
           "id": "Dw5qfTMhPfo",
-          "duration": 0,
-          "durationStr": "",
+          "duration": 7353,
+          "durationStr": "2:02:33",
           "publishedAt": "2026-11-29T01:00:24+00:00",
           "views": 0,
           "likes": 0,
