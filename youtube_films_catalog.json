@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 6948,
+    "totalFilms": 6949,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-11-29T13:15:32.522157+00:00",
+    "lastUpdated": "2026-11-29T13:30:40.680277+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -106,7 +106,7 @@
       "id": "tieumuoingontinh",
       "name": "Tiểu Muội Ngôn Tình",
       "url": "https://www.youtube.com/@TieuMuoiNgonTinh",
-      "filmCount": 87
+      "filmCount": 88
     },
     {
       "id": "cibiisub",
@@ -244,6 +244,44 @@
     }
   ],
   "films": [
+    {
+      "id": "film_6951",
+      "title": "Full Tập 01~178 | Đại Sư Huyền Môn Cùng Thần Mèo Xuống Núi, Mở Hành Trình Trừ Tà Giải Mã Bí Mật",
+      "channelId": "tieumuoingontinh",
+      "channelName": "Tiểu Muội Ngôn Tình",
+      "channelUrl": "https://www.youtube.com/@TieuMuoiNgonTinh",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 12181,
+      "totalDurationStr": "3 giờ 23 phút",
+      "totalViews": 123,
+      "totalLikes": 14,
+      "review": "Thất lạc mười chín năm, truyền nhân Huyền Môn Ôn Kiến Hỉ cùng mèo thần xuống núi nhận thân. Tưởng hưởng vinh hoa, cô lại phát hiện hào môn nhà họ Ôn bị biến thành bãi nuôi quỷ, mở ra hành trình trừ tà vả mặt và giải mã bí mật ngọn đèn thứ bảy. ❖ Thể loại: Phim Hoạt Hình 3D, Donghua Thuyết Minh, Tiên Tôn Trùng Sinh Đô Thị, Cơ Giáp Mạt Nhật, Phim Ngôn Tình...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Quỷ dị / Linh dị"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/--l5uq8ji0E/hqdefault.jpg",
+      "publishedAt": "2026-11-29T13:15:31+00:00",
+      "updatedAt": "2026-11-29T13:15:31+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Tập 1",
+          "title": "Full Tập 01~178 | Đại Sư Huyền Môn Cùng Thần Mèo Xuống Núi, Mở Hành Trình Trừ Tà Giải Mã Bí Mật",
+          "url": "https://www.youtube.com/watch?v=--l5uq8ji0E",
+          "id": "--l5uq8ji0E",
+          "duration": 12181,
+          "durationStr": "3:23:01",
+          "publishedAt": "2026-11-29T13:15:31+00:00",
+          "views": 123,
+          "likes": 14,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_6950",
       "title": "Thức Tỉnh Dị Năng Chú Hề, Mang Danh Phản Diện Nhưng Bảo Vệ Chính Nghĩa | Trùm Phim Sinh Tồn New",
