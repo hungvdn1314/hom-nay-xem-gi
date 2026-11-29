@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 6902,
+    "totalFilms": 6904,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-11-29T04:00:47.112607+00:00",
+    "lastUpdated": "2026-11-29T04:15:34.878060+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -130,7 +130,7 @@ window.FILMS_DATA = {
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 659
+      "filmCount": 660
     },
     {
       "id": "naophangtutien",
@@ -154,7 +154,7 @@ window.FILMS_DATA = {
       "id": "daudauvietsub",
       "name": "Đậu Đậu Vietsub",
       "url": "https://www.youtube.com/@daudau.vietsub",
-      "filmCount": 344
+      "filmCount": 345
     },
     {
       "id": "godsub",
@@ -244,6 +244,81 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_6906",
+      "title": "Tận Thế Zombie Streamer Không Kỹ Năng Kết Hợp Với Nữ Zombie Có Trí Tuệ | Đậu Đậu Vietsub",
+      "channelId": "daudauvietsub",
+      "channelName": "Đậu Đậu Vietsub",
+      "channelUrl": "https://www.youtube.com/@daudau.vietsub",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 7823,
+      "totalDurationStr": "2 giờ 10 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Tận Thế Zombie Streamer Không Kỹ Năng Kết Hợp Với Nữ Zombie Có Trí Tuệ | Đậu Đậu Vietsub 📋 TÓM TẮT : 📋 THÔNG ĐIỆP TÍCH CỰC * Dù bị người đời gắn mác hay rơi vào nghịch cảnh khắc nghiệt, giá trị của bạn vẫn do chính bạn định nghĩa. Giữ vững bản lĩnh, tinh thần đồng đội và chút lạc quan hài hước sẽ giúp bạn biến thử thách thành bàn đạp để vươn lên và bảo...",
+      "genres": [
+        "Sinh tồn / Mạt thế"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/-dVrfkpUUzg/hqdefault.jpg",
+      "publishedAt": "2026-11-29T04:14:01+00:00",
+      "updatedAt": "2026-11-29T04:14:01+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Tận Thế Zombie Streamer Không Kỹ Năng Kết Hợp Với Nữ Zombie Có Trí Tuệ | Đậu Đậu Vietsub",
+          "url": "https://www.youtube.com/watch?v=-dVrfkpUUzg",
+          "id": "-dVrfkpUUzg",
+          "duration": 7823,
+          "durationStr": "2:10:23",
+          "publishedAt": "2026-11-29T04:14:01+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_6905",
+      "title": "10 GIỜ 30 THỎA MÃN | Tu Tiên: Bị Ép Ở Rể, Ta Dùng Hỗn Độn Thể Một Quyền Trấn Áp Thiên Tài!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 37796,
+      "totalDurationStr": "10 giờ 29 phút",
+      "totalViews": 0,
+      "totalLikes": 18,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: **TU TIÊN NGHỊCH TẬP – BỊ GIA TỘC CHÊ KHÔNG CÓ TU VI, TA DÙNG MỘT QUYỀN TRẤN ÁP CƯỜNG GIẢ! | 10H29** ⚔️ **Tần Quan** từ nhỏ được sư phụ nuôi dưỡng trên núi, bất ngờ bị ép xuống Thanh Châu thực hiện hôn ước 22 năm trước với Nam gia. Vì không có linh lực tu tiên, hắn bị cả gia tộc...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Đô thị / Ngôn tình"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/4QXH7FdsjnQ/hqdefault.jpg",
+      "publishedAt": "2026-11-29T04:00:38+00:00",
+      "updatedAt": "2026-11-29T04:00:38+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "10 GIỜ 30 THỎA MÃN | Tu Tiên: Bị Ép Ở Rể, Ta Dùng Hỗn Độn Thể Một Quyền Trấn Áp Thiên Tài!",
+          "url": "https://www.youtube.com/watch?v=4QXH7FdsjnQ",
+          "id": "4QXH7FdsjnQ",
+          "duration": 37796,
+          "durationStr": "10:29:56",
+          "publishedAt": "2026-11-29T04:00:38+00:00",
+          "views": 0,
+          "likes": 18,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_6904",
       "title": "[Full] Cứu Nhầm Nữ Sát Thủ Lạnh Lùng Tưởng Ngỏm Củ Tỏi Luôn Ai Ngờ Đó Mà Bật Được Hách | MyCherrySub",
@@ -4017,7 +4092,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i2.ytimg.com/vi/MPU1vVdg6iw/hqdefault.jpg",
       "publishedAt": "2026-11-28T04:11:03+00:00",
       "updatedAt": "2026-11-28T04:11:03+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
