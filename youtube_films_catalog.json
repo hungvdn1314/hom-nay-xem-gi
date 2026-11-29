@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 6918,
+    "totalFilms": 6919,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-11-29T07:45:30.255850+00:00",
+    "lastUpdated": "2026-11-29T08:00:56.293915+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -130,7 +130,7 @@
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 663
+      "filmCount": 664
     },
     {
       "id": "naophangtutien",
@@ -244,6 +244,44 @@
     }
   ],
   "films": [
+    {
+      "id": "film_6921",
+      "title": "10 GIỜ THỎA MÃN | Mạt Thế Cao Tốc: Thức Tỉnh Bình Xăng Vô Hạn, Xây Xe Nhà Thành Pháo Đài!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 36678,
+      "totalDurationStr": "10 giờ 11 phút",
+      "totalViews": 0,
+      "totalLikes": 1,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: 🚗 MẠT THẾ CAO TỐC: THỨC TỈNH BÌNH XĂNG VÔ HẠN | 10H11 Khi tận thế buông xuống, sương mù chết chóc bao phủ khắp nơi, đường cao tốc trở thành chiến trường sinh tồn khốc liệt nhất. Giữa lúc mọi người vật lộn vì nhiên liệu, vật tư và sự truy sát của tang thi cùng quái vật khổng lồ,...",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/MgVjWjFGCiE/hqdefault.jpg",
+      "publishedAt": "2026-11-29T08:00:13+00:00",
+      "updatedAt": "2026-11-29T08:00:13+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "10 GIỜ THỎA MÃN | Mạt Thế Cao Tốc: Thức Tỉnh Bình Xăng Vô Hạn, Xây Xe Nhà Thành Pháo Đài!",
+          "url": "https://www.youtube.com/watch?v=MgVjWjFGCiE",
+          "id": "MgVjWjFGCiE",
+          "duration": 36678,
+          "durationStr": "10:11:18",
+          "publishedAt": "2026-11-29T08:00:13+00:00",
+          "views": 0,
+          "likes": 1,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_6920",
       "title": "[Full] Bị Bạn Gái Đá Tôi Tôi Kích Hoạt Hệ Thống Biến Cả Nhà Thành Hào Môn Đỉnh Cấp! | MyCherrySub",
@@ -3926,7 +3964,7 @@
       "thumbnail": "https://i4.ytimg.com/vi/_vIRGTmfncQ/hqdefault.jpg",
       "publishedAt": "2026-11-28T08:00:24+00:00",
       "updatedAt": "2026-11-28T08:00:24+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3964,7 +4002,7 @@
       "thumbnail": "https://i.ytimg.com/vi/VwgK9LdDGZM/hqdefault.jpg",
       "publishedAt": "2026-11-11T04:53:59.404293+00:00",
       "updatedAt": "2026-11-28T07:57:04+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -4025,7 +4063,7 @@
       "thumbnail": "https://i.ytimg.com/vi/O8D909QPiu8/hqdefault.jpg",
       "publishedAt": "2026-08-11T00:00:00+00:00",
       "updatedAt": "2026-11-28T07:55:21+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -4110,7 +4148,7 @@
       "thumbnail": "https://i2.ytimg.com/vi/-4zCQ3XSD6o/hqdefault.jpg",
       "publishedAt": "2026-11-28T07:52:24+00:00",
       "updatedAt": "2026-11-28T07:52:24+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
