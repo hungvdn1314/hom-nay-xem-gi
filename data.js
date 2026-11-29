@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 6949,
+    "totalFilms": 6950,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-11-29T13:45:43.163648+00:00",
+    "lastUpdated": "2026-11-29T14:01:07.274083+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -202,7 +202,7 @@ window.FILMS_DATA = {
       "id": "trumphimsinhton",
       "name": "Trùm Phim Sinh Tồn New",
       "url": "https://www.youtube.com/@Tr%C3%B9mPhimSinhT%E1%BB%93n1",
-      "filmCount": 336,
+      "filmCount": 337,
       "groupId": "group_trumphimsinhton",
       "groupName": "Hệ Thống Trùm Phim Sinh Tồn New"
     },
@@ -244,6 +244,44 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_6952",
+      "title": "14 Giờ Thỏa Mãn | Phu Nhân Thám Hoa Trọng Sinh, Hóa Giải Hiểu Lầm Và Viết Lại Cuộc Đời Đầy Tiếc Nuối",
+      "channelId": "trumphimsinhton",
+      "channelName": "Trùm Phim Sinh Tồn New",
+      "channelUrl": "https://www.youtube.com/@Tr%C3%B9mPhimSinhT%E1%BB%93n1",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 0,
+      "totalDurationStr": "Đang cập nhật",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "14 Giờ Thỏa Mãn | Phu Nhân Thám Hoa Trọng Sinh, Hóa Giải Hiểu Lầm Và Viết Lại Cuộc Đời Đầy Tiếc Nuối | Trùm Phim Sinh Tồn New Phim: Sau Khi Phu Nhân Thám Hoa Lang Trọng Sinh (Trọn Bộ). Tóm tắt nội dung: Kiếp trước, Thẩm Nguyệt Minh là Nhất Phẩm Lão Phong Quân, con cháu đầy nhà nhưng sống cô độc cả đời sau khi phu quân qua đời sớm. Nàng bất ngờ trọng sinh...",
+      "genres": [
+        "Đô thị / Ngôn tình",
+        "Xuyên không / Trọng sinh"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/QxCuRBvjitM/hqdefault.jpg",
+      "publishedAt": "2026-11-29T14:00:34+00:00",
+      "updatedAt": "2026-11-29T14:00:34+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "14 Giờ Thỏa Mãn | Phu Nhân Thám Hoa Trọng Sinh, Hóa Giải Hiểu Lầm Và Viết Lại Cuộc Đời Đầy Tiếc Nuối",
+          "url": "https://www.youtube.com/watch?v=QxCuRBvjitM",
+          "id": "QxCuRBvjitM",
+          "duration": 0,
+          "durationStr": "",
+          "publishedAt": "2026-11-29T14:00:34+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_6951",
       "title": "Full Tập 01~178 | Đại Sư Huyền Môn Cùng Thần Mèo Xuống Núi, Mở Hành Trình Trừ Tà Giải Mã Bí Mật",
@@ -4256,7 +4294,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i3.ytimg.com/vi/JniE4yKTOIs/hqdefault.jpg",
       "publishedAt": "2026-11-28T14:00:46+00:00",
       "updatedAt": "2026-11-28T14:00:46+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -4293,7 +4331,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i2.ytimg.com/vi/udpvRlqIEK0/hqdefault.jpg",
       "publishedAt": "2026-11-28T13:48:49+00:00",
       "updatedAt": "2026-11-28T13:48:49+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
