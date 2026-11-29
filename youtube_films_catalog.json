@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 6925,
+    "totalFilms": 6926,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-11-29T09:00:44.479020+00:00",
+    "lastUpdated": "2026-11-29T09:15:36.661316+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -130,7 +130,7 @@
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 664
+      "filmCount": 665
     },
     {
       "id": "naophangtutien",
@@ -245,6 +245,44 @@
   ],
   "films": [
     {
+      "id": "film_6928",
+      "title": "13 GIỜ 20 THỎA MÃN | Ngự Thú: Nhặt Được Mèo Bạch Ảnh, Ta Dùng Đồ Giám Nuôi Thành Thần Thú!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 47876,
+      "totalDurationStr": "13 giờ 17 phút",
+      "totalViews": 309,
+      "totalLikes": 20,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: **ĐÔ THỊ NGỰ THÚ – THỨC TỈNH ĐỒ GIÁM THẦN BÍ, TA NUÔI MÈO CƯNG TIẾN HÓA THÀNH THẦN THÚ! | 13H18** 🐱 **Tô Minh** là một học sinh bình thường, gia cảnh không mấy khá giả. Trong một lần tình cờ, hắn nhặt được chú mèo nhỏ **Đại Bảo** từ rãnh nước. Ai cũng tưởng đây chỉ là thú cưng yếu...",
+      "genres": [
+        "Ngự thú / Tiến hóa",
+        "Đô thị / Ngôn tình"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/ULxOXYQCLnc/hqdefault.jpg",
+      "publishedAt": "2026-11-29T09:00:36+00:00",
+      "updatedAt": "2026-11-29T09:00:36+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "13 GIỜ 20 THỎA MÃN | Ngự Thú: Nhặt Được Mèo Bạch Ảnh, Ta Dùng Đồ Giám Nuôi Thành Thần Thú!",
+          "url": "https://www.youtube.com/watch?v=ULxOXYQCLnc",
+          "id": "ULxOXYQCLnc",
+          "duration": 47876,
+          "durationStr": "13:17:56",
+          "publishedAt": "2026-11-29T09:00:36+00:00",
+          "views": 309,
+          "likes": 20,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
       "id": "film_6927",
       "title": "Trò Chơi Gọi Ma Trong Thang Máy Và Phó Bản Sinh Tồn Đầy Quỷ Dị | Trùm Phim Sinh Tồn New",
       "channelId": "trumphimsinhton",
@@ -253,8 +291,8 @@
       "playlistUrl": null,
       "totalParts": 1,
       "partsStr": "1 phần (Phần 1)",
-      "totalDurationSec": 0,
-      "totalDurationStr": "Đang cập nhật",
+      "totalDurationSec": 21659,
+      "totalDurationStr": "6 giờ 00 phút",
       "totalViews": 0,
       "totalLikes": 0,
       "review": "Trò Chơi Gọi Ma Trong Thang Máy Và Phó Bản Sinh Tồn Đầy Quỷ Dị | Trùm Phim Sinh Tồn New Phim: Phó Bản Kinh Dị Không Có Gợi Ý. Tóm tắt nội dung: Streamer Trần Phong vì muốn câu view nên livestream trò chơi gọi ma trong thang máy, nhưng lại gặp nữ quỷ áo đỏ thật sự. Người được thuê đóng giả ma gặp tai nạn giao thông, còn kẻ nhảy lầu được đồn đại lại chính...",
@@ -273,8 +311,8 @@
           "title": "Trò Chơi Gọi Ma Trong Thang Máy Và Phó Bản Sinh Tồn Đầy Quỷ Dị | Trùm Phim Sinh Tồn New",
           "url": "https://www.youtube.com/watch?v=STYsass4Gz8",
           "id": "STYsass4Gz8",
-          "duration": 0,
-          "durationStr": "",
+          "duration": 21659,
+          "durationStr": "6:00:59",
           "publishedAt": "2026-11-29T09:00:27+00:00",
           "views": 0,
           "likes": 0,
