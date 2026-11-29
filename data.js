@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 6914,
+    "totalFilms": 6915,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-11-29T06:45:41.850839+00:00",
+    "lastUpdated": "2026-11-29T07:00:53.442992+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -202,7 +202,7 @@ window.FILMS_DATA = {
       "id": "trumphimsinhton",
       "name": "Trùm Phim Sinh Tồn New",
       "url": "https://www.youtube.com/@Tr%C3%B9mPhimSinhT%E1%BB%93n1",
-      "filmCount": 329,
+      "filmCount": 330,
       "groupId": "group_trumphimsinhton",
       "groupName": "Hệ Thống Trùm Phim Sinh Tồn New"
     },
@@ -244,6 +244,102 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_6917",
+      "title": "15 Giờ | Nữ Đại Sư Huyền Học Mượn Tử Khí Tổng Tài Tàn Tật Để Nối Mệnh, Trừ Tà | Trùm Phim Sinh Tồn",
+      "channelId": "trumphimsinhton",
+      "channelName": "Trùm Phim Sinh Tồn New",
+      "channelUrl": "https://www.youtube.com/@Tr%C3%B9mPhimSinhT%E1%BB%93n1",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 54116,
+      "totalDurationStr": "15 giờ 01 phút",
+      "totalViews": 0,
+      "totalLikes": 1,
+      "review": "15 Giờ Thỏa Mãn | Nữ Đại Sư Huyền Học Mượn Tử Khí Tổng Tài Tàn Tật Để Nối Mệnh, Trừ Tà | Trùm Phim Sinh Tồn New Phim: Đại Sư Huyền Học Học Luật Thường Gặp Lắm Sao? Tóm tắt nội dung: Hạ Vãn Ca là sinh viên ưu tú ngành luật, đồng thời là truyền nhân huyền môn ẩn thế. Do trời sinh không thể tụ khí, cô phải dựa vào ngọc thạch để thi triển pháp thuật, trừ tà,...",
+      "genres": [
+        "Quỷ dị / Linh dị",
+        "Sinh tồn / Mạt thế"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/84526fzrcuk/hqdefault.jpg",
+      "publishedAt": "2026-11-29T07:00:03+00:00",
+      "updatedAt": "2026-11-29T07:00:03+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "15 Giờ | Nữ Đại Sư Huyền Học Mượn Tử Khí Tổng Tài Tàn Tật Để Nối Mệnh, Trừ Tà | Trùm Phim Sinh Tồn",
+          "url": "https://www.youtube.com/watch?v=84526fzrcuk",
+          "id": "84526fzrcuk",
+          "duration": 54116,
+          "durationStr": "15:01:56",
+          "publishedAt": "2026-11-29T07:00:03+00:00",
+          "views": 0,
+          "likes": 1,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_1164",
+      "title": "P2, Bị Tước Đoạt Quỷ Sủng Hoàng Kim Trước Thức Tỉnh, Ta Kích Hoạt Quỷ Thế Tây Du Khiến Thần Phật Cúi",
+      "channelId": "hh3dtrungquoc",
+      "channelName": "Anime 3D Trung Quốc",
+      "channelUrl": "https://www.youtube.com/@HH3dTrungQuocAI",
+      "playlistUrl": null,
+      "totalParts": 2,
+      "partsStr": "2 phần",
+      "totalDurationSec": 17096,
+      "totalDurationStr": "4 giờ 44 phút",
+      "totalViews": 13991,
+      "totalLikes": 219,
+      "review": "[Full] Part 2, Stripped of My Golden Demon Pet Before Awakening, I Activate the Demon World in Journey to the West, Making Gods and Buddhas Bow Down Note: The content is AI-generated and the script is a personal review, therefore it is not real. Thank you for watching the video! Daily Updates on Great and Exciting Chinese Anime and Animation! Video.",
+      "genres": [
+        "Đô thị / Ngôn tình",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/hCV9TaIMpQg/hqdefault.jpg",
+      "publishedAt": "2026-11-08T00:00:00+00:00",
+      "updatedAt": "2026-11-29T06:43:01+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 2",
+          "title": "P2, Bị Tước Đoạt Quỷ Sủng Hoàng Kim Trước Thức Tỉnh, Ta Kích Hoạt Quỷ Thế Tây Du Khiến Thần Phật Cúi",
+          "url": "https://www.youtube.com/watch?v=hCV9TaIMpQg",
+          "id": "hCV9TaIMpQg",
+          "duration": 7196,
+          "durationStr": "1:59:56",
+          "publishedAt": "2026-11-08T00:00:00+00:00",
+          "views": 13906,
+          "likes": 210,
+          "isRedundant": false,
+          "channelId": "hh3dtrungquoc",
+          "channelName": "Anime 3D Trung Quốc"
+        },
+        {
+          "index": 2,
+          "label": "Phần 3",
+          "title": "P3, Bị Tước Đoạt Quỷ Sủng Hoàng Kim Trước Thức Tỉnh, Ta Kích Hoạt Quỷ Thế Tây Du Khiến Thần Phật Cúi",
+          "url": "https://www.youtube.com/watch?v=jMlL3qPtnLc",
+          "id": "jMlL3qPtnLc",
+          "duration": 9900,
+          "durationStr": "2:45:00",
+          "publishedAt": "2026-11-29T06:43:01+00:00",
+          "views": 85,
+          "likes": 9,
+          "isRedundant": false,
+          "channelId": "hh3dtrungquoc",
+          "channelName": "Anime 3D Trung Quốc"
+        }
+      ],
+      "channelIds": [
+        "hh3dtrungquoc"
+      ]
+    },
     {
       "id": "film_6916",
       "title": "Hệ Thống Tâm Nguyện: Mỗi Lần Giúp Người Khác Thực Hiện Ước Mơ, Tôi Lại Được Rút Thưởng Một Lần",
@@ -4119,7 +4215,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i.ytimg.com/vi/K0i0JopTwQo/hqdefault.jpg",
       "publishedAt": "2026-11-28T07:00:10+00:00",
       "updatedAt": "2026-11-28T07:00:10+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -4200,7 +4296,7 @@ window.FILMS_DATA = {
         }
       ],
       "updatedAt": "2026-11-28T06:52:40+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "publishedAt": "2026-10-26T00:00:00+00:00",
       "totalViews": 18736,
       "totalLikes": 617,
@@ -70671,49 +70767,6 @@ window.FILMS_DATA = {
           "publishedAt": "2026-11-08T00:00:00+00:00",
           "views": 45174,
           "likes": 638,
-          "isRedundant": false,
-          "channelId": "hh3dtrungquoc",
-          "channelName": "Anime 3D Trung Quốc"
-        }
-      ],
-      "channelIds": [
-        "hh3dtrungquoc"
-      ]
-    },
-    {
-      "id": "film_1164",
-      "title": "P2, Bị Tước Đoạt Quỷ Sủng Hoàng Kim Trước Thức Tỉnh, Ta Kích Hoạt Quỷ Thế Tây Du Khiến Thần Phật Cúi",
-      "channelId": "hh3dtrungquoc",
-      "channelName": "Anime 3D Trung Quốc",
-      "channelUrl": "https://www.youtube.com/@HH3dTrungQuocAI",
-      "playlistUrl": null,
-      "totalParts": 1,
-      "partsStr": "1 phần (Phần 1)",
-      "totalDurationSec": 7196,
-      "totalDurationStr": "1 giờ 59 phút",
-      "totalViews": 13906,
-      "totalLikes": 210,
-      "review": "[Full] Part 2, Stripped of My Golden Demon Pet Before Awakening, I Activate the Demon World in Journey to the West, Making Gods and Buddhas Bow Down Note: The content is AI-generated and the script is a personal review, therefore it is not real. Thank you for watching the video! Daily Updates on Great and Exciting Chinese Anime and Animation! Video.",
-      "genres": [
-        "Đô thị / Ngôn tình",
-        "Hệ thống / Thức tỉnh"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/hCV9TaIMpQg/hqdefault.jpg",
-      "publishedAt": "2026-11-08T00:00:00+00:00",
-      "updatedAt": "2026-11-08T00:00:00+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 2",
-          "title": "P2, Bị Tước Đoạt Quỷ Sủng Hoàng Kim Trước Thức Tỉnh, Ta Kích Hoạt Quỷ Thế Tây Du Khiến Thần Phật Cúi",
-          "url": "https://www.youtube.com/watch?v=hCV9TaIMpQg",
-          "id": "hCV9TaIMpQg",
-          "duration": 7196,
-          "durationStr": "1:59:56",
-          "publishedAt": "2026-11-08T00:00:00+00:00",
-          "views": 13906,
-          "likes": 210,
           "isRedundant": false,
           "channelId": "hh3dtrungquoc",
           "channelName": "Anime 3D Trung Quốc"
