@@ -6,7 +6,7 @@ window.FILMS_DATA = {
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-11-29T02:00:46.823667+00:00",
+    "lastUpdated": "2026-11-29T02:15:38.765660+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -244,6 +244,64 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_1771",
+      "title": "Hệ Thống Nạp Tiền: Người Ta Tu Luyện Trăm Năm, Ta Nạp Linh Thạch Từ Phế Vật Lên Đại Đế",
+      "channelId": "2ksub",
+      "channelIds": [
+        "2ksub"
+      ],
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 2,
+      "partsStr": "2 phần",
+      "totalDurationSec": 61765,
+      "totalDurationStr": "17 giờ 09 phút",
+      "totalViews": 88354,
+      "totalLikes": 19,
+      "review": "",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/XOP0bUoPgy8/hqdefault.jpg",
+      "publishedAt": "2026-10-25T00:00:00+00:00",
+      "updatedAt": "2026-11-29T02:00:13+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Hệ Thống Nạp Tiền: Người Ta Tu Luyện Trăm Năm, Ta Nạp Linh Thạch Từ Phế Vật Lên Đại Đế",
+          "url": "https://www.youtube.com/watch?v=XOP0bUoPgy8",
+          "id": "XOP0bUoPgy8",
+          "duration": 23279,
+          "durationStr": "6:27:59",
+          "publishedAt": "2026-10-25T00:00:00+00:00",
+          "views": 88000,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "2ksub",
+          "channelName": "2K Sub"
+        },
+        {
+          "index": 2,
+          "label": "Phần 2",
+          "title": "10 GIỜ 30 | HỆ THỐNG NẠP TIỀN: NGƯỜI TA TU LUYỆN TRĂM NĂM, TA NẠP LINH THẠCH TỪ PHẾ VẬT LÊN ĐẠI ĐẾ",
+          "url": "https://www.youtube.com/watch?v=mDT9Q8o2IyM",
+          "id": "mDT9Q8o2IyM",
+          "duration": 38486,
+          "durationStr": "10:41:26",
+          "publishedAt": "2026-11-29T02:00:13+00:00",
+          "views": 354,
+          "likes": 19,
+          "isRedundant": false,
+          "channelId": "2ksub",
+          "channelName": "2K Sub"
+        }
+      ]
+    },
     {
       "id": "film_6899",
       "title": "Full SS1 | Ngoại Hình Quá Hung Dữ, Dọa Hoa Khôi Khóc Rồi Thành Vợ Tội | Akatsuki Review",
@@ -4111,7 +4169,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i4.ytimg.com/vi/G5S6evBv88s/hqdefault.jpg",
       "publishedAt": "2026-11-28T02:15:24+00:00",
       "updatedAt": "2026-11-28T02:15:24+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -108021,49 +108079,6 @@ window.FILMS_DATA = {
           "isRedundant": false,
           "channelId": "naophangtutien",
           "channelName": "Não Phẳng Tu Tiên"
-        }
-      ]
-    },
-    {
-      "id": "film_1771",
-      "title": "Hệ Thống Nạp Tiền: Người Ta Tu Luyện Trăm Năm, Ta Nạp Linh Thạch Từ Phế Vật Lên Đại Đế",
-      "channelId": "2ksub",
-      "channelIds": [
-        "2ksub"
-      ],
-      "channelName": "2K Sub",
-      "channelUrl": "https://www.youtube.com/@2KSUB2000",
-      "playlistUrl": null,
-      "totalParts": 1,
-      "partsStr": "1 phần (Phần 1)",
-      "totalDurationSec": 23279,
-      "totalDurationStr": "6 giờ 27 phút",
-      "totalViews": 88000,
-      "totalLikes": 0,
-      "review": "",
-      "genres": [
-        "Tu tiên / Huyền huyễn",
-        "Hệ thống / Thức tỉnh"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/XOP0bUoPgy8/hqdefault.jpg",
-      "publishedAt": "2026-10-25T00:00:00+00:00",
-      "updatedAt": "2026-10-25T00:00:00+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 1",
-          "title": "Hệ Thống Nạp Tiền: Người Ta Tu Luyện Trăm Năm, Ta Nạp Linh Thạch Từ Phế Vật Lên Đại Đế",
-          "url": "https://www.youtube.com/watch?v=XOP0bUoPgy8",
-          "id": "XOP0bUoPgy8",
-          "duration": 23279,
-          "durationStr": "6:27:59",
-          "publishedAt": "2026-10-25T00:00:00+00:00",
-          "views": 88000,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "2ksub",
-          "channelName": "2K Sub"
         }
       ]
     },
