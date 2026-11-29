@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 6926,
+    "totalFilms": 6927,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-11-29T09:41:08.548746+00:00",
+    "lastUpdated": "2026-11-29T09:45:46.404461+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -180,7 +180,7 @@
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 64,
+      "filmCount": 65,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -244,6 +244,43 @@
     }
   ],
   "films": [
+    {
+      "id": "film_6929",
+      "title": "【Mùa 1 | Tự Ý Sửa Đổi Công Pháp: Không Có Linh Căn, Ta Vẫn Có Thể Tu Tiên!】",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 27028,
+      "totalDurationStr": "7 giờ 30 phút",
+      "totalViews": 1,
+      "totalLikes": 0,
+      "review": "🎬 【Mùa 1 | Tự Ý Sửa Đổi Công Pháp: Không Có Linh Căn, Ta Vẫn Có Thể Tu Tiên!】 📜⚡ Trong thế giới tu tiên, linh căn được xem là nền tảng quyết định một người có thể bước lên tiên đạo hay không. Thế nhưng, nhân vật chính lại không hề sở hữu linh căn, tưởng chừng cả đời chỉ có thể làm một phàm nhân! Không cam chịu vận mệnh, hắn quyết định đi ngược lại những...",
+      "genres": [
+        "Tu tiên / Huyền huyễn"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/i9FqHWxjgTA/hqdefault.jpg",
+      "publishedAt": "2026-11-29T09:43:58+00:00",
+      "updatedAt": "2026-11-29T09:43:58+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 1",
+          "title": "【Mùa 1 | Tự Ý Sửa Đổi Công Pháp: Không Có Linh Căn, Ta Vẫn Có Thể Tu Tiên!】",
+          "url": "https://www.youtube.com/watch?v=i9FqHWxjgTA",
+          "id": "i9FqHWxjgTA",
+          "duration": 27028,
+          "durationStr": "7:30:28",
+          "publishedAt": "2026-11-29T09:43:58+00:00",
+          "views": 1,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_6928",
       "title": "13 GIỜ 20 THỎA MÃN | Ngự Thú: Nhặt Được Mèo Bạch Ảnh, Ta Dùng Đồ Giám Nuôi Thành Thần Thú!",
