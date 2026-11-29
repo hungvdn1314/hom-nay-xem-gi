@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 6892,
+    "totalFilms": 6893,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-11-28T23:45:35.442041+00:00",
+    "lastUpdated": "2026-11-29T00:00:47.276541+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -130,7 +130,7 @@
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 657
+      "filmCount": 658
     },
     {
       "id": "naophangtutien",
@@ -244,6 +244,44 @@
     }
   ],
   "films": [
+    {
+      "id": "film_6895",
+      "title": "SS3 | Xuyên Không Thành Cửu Hoàng Tử Bị Ghẻ Lạnh, Ta Dùng Khoa Học Xây Phong Địa Giàu Nhất!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 0,
+      "totalDurationStr": "Đang cập nhật",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: **XUYÊN KHÔNG CỬU HOÀNG TỬ – BỊ GHẺ LẠNH, TA XÂY GIAO CHÂU THÀNH VÙNG ĐẤT GIÀU NHẤT! | SS3 | 7H01** ⚔️ **Lý Chiêu**, Cửu hoàng tử bị hoàng thất ghẻ lạnh, tiếp tục hành trình xây dựng đất phong Giao Châu. Từ vùng đất nghèo khó, thiếu lương thực và nhân lực, hắn vận dụng kiến thức...",
+      "genres": [
+        "Đô thị / Ngôn tình",
+        "Võ hiệp / Cổ trang"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/gFG3ZRPumTA/hqdefault.jpg",
+      "publishedAt": "2026-11-29T00:00:32+00:00",
+      "updatedAt": "2026-11-29T00:00:32+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 3",
+          "title": "SS3 | Xuyên Không Thành Cửu Hoàng Tử Bị Ghẻ Lạnh, Ta Dùng Khoa Học Xây Phong Địa Giàu Nhất!",
+          "url": "https://www.youtube.com/watch?v=gFG3ZRPumTA",
+          "id": "gFG3ZRPumTA",
+          "duration": 0,
+          "durationStr": "",
+          "publishedAt": "2026-11-29T00:00:32+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_6894",
       "title": "Game Xâm Lấn: Trọng Sinh Thức Tỉnh Thiên Phú Sát Thủ Thần Cấp Cấp SSS | Trùm Phim Sinh Tồn New",
