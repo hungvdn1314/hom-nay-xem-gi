@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 6942,
+    "totalFilms": 6944,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-11-29T12:15:34.857211+00:00",
+    "lastUpdated": "2026-11-29T12:30:55.725456+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -32,7 +32,7 @@ window.FILMS_DATA = {
       "id": "melacreview",
       "name": "Mễ Lạc Review",
       "url": "https://www.youtube.com/@M%E1%BB%85L%E1%BA%A1cReview",
-      "filmCount": 160
+      "filmCount": 161
     },
     {
       "id": "thienanhstudio9",
@@ -180,7 +180,7 @@ window.FILMS_DATA = {
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 66,
+      "filmCount": 67,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -244,6 +244,139 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_6946",
+      "title": "P1 |【Tiếng Lòng Bị Nghe Lén: Tôi Chỉ Muốn Ly Hôn, Nào Ngờ Chồng Và Ba Đứa Con Đều Ra Sức Giữ Lại!】",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 8031,
+      "totalDurationStr": "2 giờ 13 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "🎬 【Tiếng Lòng Bị Nghe Lén, Thân Phận Bí Mật Bại Lộ: Tôi Chỉ Muốn Ly Hôn, Nào Ngờ Chồng Và Ba Đứa Con Đều Ra Sức Giữ Lại!】 💎😂 Nữ chính chỉ muốn nhanh chóng ly hôn để tận hưởng cuộc sống tự do, nào ngờ chồng và ba đứa con lại có thể nghe được tiếng lòng của cô! Những suy nghĩ thầm kín cùng thân phận bí mật tưởng chừng được che giấu hoàn hảo dần bị bại lộ....",
+      "genres": [
+        "Đô thị / Ngôn tình"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/HjC9PT4BUXE/hqdefault.jpg",
+      "publishedAt": "2026-11-29T12:29:51+00:00",
+      "updatedAt": "2026-11-29T12:29:51+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "P1 |【Tiếng Lòng Bị Nghe Lén: Tôi Chỉ Muốn Ly Hôn, Nào Ngờ Chồng Và Ba Đứa Con Đều Ra Sức Giữ Lại!】",
+          "url": "https://www.youtube.com/watch?v=HjC9PT4BUXE",
+          "id": "HjC9PT4BUXE",
+          "duration": 8031,
+          "durationStr": "2:13:51",
+          "publishedAt": "2026-11-29T12:29:51+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_2162",
+      "title": "Xuyên Không Thành Pháo Hôi, Cô Ra Tay Cướp Ngọc Bội Không Gian Trước Nam Chính!",
+      "channelId": "zzzphim",
+      "channelIds": [
+        "zzzphim"
+      ],
+      "channelName": "Zzzphim",
+      "channelUrl": "https://www.youtube.com/@Zzzphim",
+      "playlistUrl": null,
+      "totalParts": 2,
+      "partsStr": "2 phần",
+      "totalDurationSec": 17280,
+      "totalDurationStr": "4 giờ 48 phút",
+      "totalViews": 164012,
+      "totalLikes": 4,
+      "review": "",
+      "genres": [
+        "Đô thị / Ngôn tình",
+        "Xuyên không / Trọng sinh"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/WYipL3553Go/hqdefault.jpg",
+      "publishedAt": "2026-10-10T00:00:00+00:00",
+      "updatedAt": "2026-11-29T12:28:17+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Xuyên Không Thành Pháo Hôi, Cô Ra Tay Cướp Ngọc Bội Không Gian Trước Nam Chính!",
+          "url": "https://www.youtube.com/watch?v=WYipL3553Go",
+          "id": "WYipL3553Go",
+          "duration": 9014,
+          "durationStr": "2:30:14",
+          "publishedAt": "2026-10-10T00:00:00+00:00",
+          "views": 164000,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "zzzphim",
+          "channelName": "Zzzphim"
+        },
+        {
+          "index": 2,
+          "label": "Phần 2",
+          "title": "Phần 2 | Xuyên Không Thành Pháo Hôi, Cô Ra Tay Cướp Ngọc Bội Không Gian Trước Nam Chính!",
+          "url": "https://www.youtube.com/watch?v=lnWOOuiDmmo",
+          "id": "lnWOOuiDmmo",
+          "duration": 8266,
+          "durationStr": "2:17:46",
+          "publishedAt": "2026-11-29T12:28:17+00:00",
+          "views": 12,
+          "likes": 4,
+          "isRedundant": false,
+          "channelId": "zzzphim",
+          "channelName": "Zzzphim"
+        }
+      ]
+    },
+    {
+      "id": "film_6945",
+      "title": "Ngoại Truyện | Thiên Kim Giả Dắt Theo Nhóc Con Làm Giàu!",
+      "channelId": "melacreview",
+      "channelName": "Mễ Lạc Review",
+      "channelUrl": "https://www.youtube.com/@M%E1%BB%85L%E1%BA%A1cReview",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 19725,
+      "totalDurationStr": "5 giờ 28 phút",
+      "totalViews": 56,
+      "totalLikes": 4,
+      "review": "Ủng hộ AD qua Tpbank 0396 0012 601 (NTL) or ghé shopee dưới cmt Ngoại Truyện | Thiên Kim Giả Dắt Theo Nhóc Con Làm Giàu! Kỳ Diệu vô tình xuyên vào một cuốn tiểu thuyết, trở thành thiên kim giả năm xưa bị nhà họ Tống bế nhầm. Khi thiên kim thật được tìm về, việc đầu tiên cô ta làm chính là đuổi cổ kẻ \"chim tu hú chiếm tổ chim khách\" như Kỳ Diệu đi. Nhớ...",
+      "genres": [
+        "Đô thị / Ngôn tình",
+        "Xuyên không / Trọng sinh"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/Utq-_g-zKZE/hqdefault.jpg",
+      "publishedAt": "2026-11-29T12:17:48+00:00",
+      "updatedAt": "2026-11-29T12:17:48+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Ngoại Truyện | Thiên Kim Giả Dắt Theo Nhóc Con Làm Giàu!",
+          "url": "https://www.youtube.com/watch?v=Utq-_g-zKZE",
+          "id": "Utq-_g-zKZE",
+          "duration": 19725,
+          "durationStr": "5:28:45",
+          "publishedAt": "2026-11-29T12:17:48+00:00",
+          "views": 56,
+          "likes": 4,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_6942",
       "title": "Full Tập 01~118 | Con Trai Hoàng Đế Xuyên Ko Tìm Mẹ, Nào Ngờ Chồng Thái Phó Đã Hóa Tổng Tài",
@@ -4123,7 +4256,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i4.ytimg.com/vi/wnTsWnm3cKs/hqdefault.jpg",
       "publishedAt": "2026-11-28T12:30:36+00:00",
       "updatedAt": "2026-11-28T12:30:36+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -4161,7 +4294,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i4.ytimg.com/vi/kDRKsVeKWSg/hqdefault.jpg",
       "publishedAt": "2026-11-28T12:30:18+00:00",
       "updatedAt": "2026-11-28T12:30:18+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -4198,7 +4331,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i2.ytimg.com/vi/q6m9owePyp0/hqdefault.jpg",
       "publishedAt": "2026-11-28T12:19:22+00:00",
       "updatedAt": "2026-11-28T12:19:22+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -137254,49 +137387,6 @@ window.FILMS_DATA = {
           "durationStr": "5:14:17",
           "publishedAt": "2026-10-10T00:00:00+00:00",
           "views": 9000,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "zzzphim",
-          "channelName": "Zzzphim"
-        }
-      ]
-    },
-    {
-      "id": "film_2162",
-      "title": "Xuyên Không Thành Pháo Hôi, Cô Ra Tay Cướp Ngọc Bội Không Gian Trước Nam Chính!",
-      "channelId": "zzzphim",
-      "channelIds": [
-        "zzzphim"
-      ],
-      "channelName": "Zzzphim",
-      "channelUrl": "https://www.youtube.com/@Zzzphim",
-      "playlistUrl": null,
-      "totalParts": 1,
-      "partsStr": "1 phần (Phần 1)",
-      "totalDurationSec": 9014,
-      "totalDurationStr": "2 giờ 30 phút",
-      "totalViews": 164000,
-      "totalLikes": 0,
-      "review": "",
-      "genres": [
-        "Đô thị / Ngôn tình",
-        "Xuyên không / Trọng sinh"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/WYipL3553Go/hqdefault.jpg",
-      "publishedAt": "2026-10-10T00:00:00+00:00",
-      "updatedAt": "2026-10-10T00:00:00+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 1",
-          "title": "Xuyên Không Thành Pháo Hôi, Cô Ra Tay Cướp Ngọc Bội Không Gian Trước Nam Chính!",
-          "url": "https://www.youtube.com/watch?v=WYipL3553Go",
-          "id": "WYipL3553Go",
-          "duration": 9014,
-          "durationStr": "2:30:14",
-          "publishedAt": "2026-10-10T00:00:00+00:00",
-          "views": 164000,
           "likes": 0,
           "isRedundant": false,
           "channelId": "zzzphim",
