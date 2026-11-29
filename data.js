@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 6906,
+    "totalFilms": 6910,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-11-29T04:45:30.467295+00:00",
+    "lastUpdated": "2026-11-29T05:00:41.490495+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -130,7 +130,7 @@ window.FILMS_DATA = {
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 660
+      "filmCount": 661
     },
     {
       "id": "naophangtutien",
@@ -154,7 +154,7 @@ window.FILMS_DATA = {
       "id": "daudauvietsub",
       "name": "Đậu Đậu Vietsub",
       "url": "https://www.youtube.com/@daudau.vietsub",
-      "filmCount": 346
+      "filmCount": 347
     },
     {
       "id": "godsub",
@@ -180,7 +180,7 @@ window.FILMS_DATA = {
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 59,
+      "filmCount": 60,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -202,7 +202,7 @@ window.FILMS_DATA = {
       "id": "trumphimsinhton",
       "name": "Trùm Phim Sinh Tồn New",
       "url": "https://www.youtube.com/@Tr%C3%B9mPhimSinhT%E1%BB%93n1",
-      "filmCount": 327,
+      "filmCount": 328,
       "groupId": "group_trumphimsinhton",
       "groupName": "Hệ Thống Trùm Phim Sinh Tồn New"
     },
@@ -244,6 +244,157 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_6909",
+      "title": "12 GIỜ THỎA MÃN | Quỷ Dị: Cưỡi Nữ Quỷ Đi Phá Đảo, Đánh Quái Cướp Năng Lực!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 44131,
+      "totalDurationStr": "12 giờ 15 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: **QUỶ DỊ QUÁI ĐÀM – NGƯỜI TA GẶP QUỶ LÀ BỎ CHẠY, TA LẠI CƯỠI NỮ QUỶ ĐI PHÁ ĐẢO! | SS1–SS3 | 12H15** 👻 Nam chính bất ngờ xuyên vào thế giới **Quái Đàm Quy Tắc**, nơi những chuyến tàu ma đưa người chơi đến các phó bản kinh dị. Trong khi mọi người sợ hãi bỏ chạy, hắn lại hào hứng tìm...",
+      "genres": [
+        "Quỷ dị / Linh dị",
+        "Cao võ / Dị năng"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/bLuAGXub2AY/hqdefault.jpg",
+      "publishedAt": "2026-11-29T05:00:22+00:00",
+      "updatedAt": "2026-11-29T05:00:22+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "12 GIỜ THỎA MÃN | Quỷ Dị: Cưỡi Nữ Quỷ Đi Phá Đảo, Đánh Quái Cướp Năng Lực!",
+          "url": "https://www.youtube.com/watch?v=bLuAGXub2AY",
+          "id": "bLuAGXub2AY",
+          "duration": 44131,
+          "durationStr": "12:15:31",
+          "publishedAt": "2026-11-29T05:00:22+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_6910",
+      "title": "Kẻ Mang Dòng Máu Dị Chủng | Đậu Đậu Vietsub",
+      "channelId": "daudauvietsub",
+      "channelName": "Đậu Đậu Vietsub",
+      "channelUrl": "https://www.youtube.com/@daudau.vietsub",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 9214,
+      "totalDurationStr": "2 giờ 33 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Kẻ Mang Dòng Máu Dị Chủng | Đậu Đậu Vietsub 📋 TÓM TẮT : Dương Đồng nhờ ăn nấm độc và thí nghiệm gen thành võ giả, vượt qua âm mưu sinh tồn, vào học ở Lâm Giang để che giấu bí mật dị chủng và cứu chị gái. 📋 THÔNG ĐIỆP TÍCH CỰC * Dù bị người đời gắn mác hay rơi vào nghịch cảnh khắc nghiệt, giá trị của bạn vẫn do chính bạn định nghĩa. Giữ vững bản lĩnh,...",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Cao võ / Dị năng"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/FI2QfG3ecec/hqdefault.jpg",
+      "publishedAt": "2026-11-29T05:00:17+00:00",
+      "updatedAt": "2026-11-29T05:00:17+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Kẻ Mang Dòng Máu Dị Chủng | Đậu Đậu Vietsub",
+          "url": "https://www.youtube.com/watch?v=FI2QfG3ecec",
+          "id": "FI2QfG3ecec",
+          "duration": 9214,
+          "durationStr": "2:33:34",
+          "publishedAt": "2026-11-29T05:00:17+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_6912",
+      "title": "14 Giờ | Khởi Đầu Nhận Một Triệu Điểm Kỹ Năng, Ta Tu Luyện Công Pháp Lên Max Cấp Không Giới Hạn",
+      "channelId": "trumphimsinhton",
+      "channelName": "Trùm Phim Sinh Tồn New",
+      "channelUrl": "https://www.youtube.com/@Tr%C3%B9mPhimSinhT%E1%BB%93n1",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 51451,
+      "totalDurationStr": "14 giờ 17 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "14 Giờ | Khởi Đầu Nhận Một Triệu Điểm Kỹ Năng, Ta Tu Luyện Công Pháp Lên Max Cấp Không Giới Hạn Phim: Ta Có Một Triệu Điểm Kỹ Năng. Tóm tắt nội dung: Tô Thần mở gói quà tân thủ, may mắn nhận được phần thưởng Chí Tôn với một triệu điểm kỹ năng. Hắn có thể nâng công pháp lên cấp tối đa trong chớp mắt, bất chấp giới hạn huyết thống và thiên phú, ngay cả...",
+      "genres": [
+        "Tu tiên / Huyền huyễn"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/fOHhTBYf7X0/hqdefault.jpg",
+      "publishedAt": "2026-11-29T05:00:16+00:00",
+      "updatedAt": "2026-11-29T05:00:16+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "14 Giờ | Khởi Đầu Nhận Một Triệu Điểm Kỹ Năng, Ta Tu Luyện Công Pháp Lên Max Cấp Không Giới Hạn",
+          "url": "https://www.youtube.com/watch?v=fOHhTBYf7X0",
+          "id": "fOHhTBYf7X0",
+          "duration": 51451,
+          "durationStr": "14:17:31",
+          "publishedAt": "2026-11-29T05:00:16+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_6911",
+      "title": "Full P1 | Xuyên Không Thành Nữ Phụ Trong Tiểu Thuyết Mary Sue: Tôi Chém Giết Giữa Thế Giới Hoang Tàn",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 8035,
+      "totalDurationStr": "2 giờ 13 phút",
+      "totalViews": 7,
+      "totalLikes": 0,
+      "review": "🎬 【Xuyên Không Thành Nữ Phụ Trong Tiểu Thuyết Mary Sue: Tôi Điên Cuồng Chém Giết Giữa Thế Giới Hoang Tàn!】 ⚔️🔥 Bất ngờ xuyên không vào một cuốn tiểu thuyết Mary Sue, cô lại trở thành nữ phụ có số phận chẳng mấy tốt đẹp! Giữa thế giới hoang tàn đầy rẫy hiểm nguy, thay vì tranh giành tình cảm hay cam chịu vận mệnh đã được định sẵn, cô quyết định tự mình mở...",
+      "genres": [
+        "Đô thị / Ngôn tình",
+        "Xuyên không / Trọng sinh"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/Q10OkmUV6DI/hqdefault.jpg",
+      "publishedAt": "2026-11-29T04:44:50+00:00",
+      "updatedAt": "2026-11-29T04:44:50+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full P1 | Xuyên Không Thành Nữ Phụ Trong Tiểu Thuyết Mary Sue: Tôi Chém Giết Giữa Thế Giới Hoang Tàn",
+          "url": "https://www.youtube.com/watch?v=Q10OkmUV6DI",
+          "id": "Q10OkmUV6DI",
+          "duration": 8035,
+          "durationStr": "2:13:55",
+          "publishedAt": "2026-11-29T04:44:50+00:00",
+          "views": 7,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_6908",
       "title": "Lục Hoàng Tử Bị Hào Tộc Phục Kích, Nào Ngờ Triệu Hồi Vạn Quân!",
@@ -4071,7 +4222,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i2.ytimg.com/vi/E-VQ_FLQ5qk/hqdefault.jpg",
       "publishedAt": "2026-11-28T05:00:31+00:00",
       "updatedAt": "2026-11-28T05:00:31+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -4109,7 +4260,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i2.ytimg.com/vi/y2XwH1Mf9IU/hqdefault.jpg",
       "publishedAt": "2026-11-28T05:00:26+00:00",
       "updatedAt": "2026-11-28T05:00:26+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -4146,7 +4297,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i1.ytimg.com/vi/tO5SSxjuYQk/hqdefault.jpg",
       "publishedAt": "2026-11-28T05:00:19+00:00",
       "updatedAt": "2026-11-28T05:00:19+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -4183,7 +4334,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i4.ytimg.com/vi/OuLa1CsDvhs/hqdefault.jpg",
       "publishedAt": "2026-11-28T04:59:49+00:00",
       "updatedAt": "2026-11-28T04:59:49+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -4220,7 +4371,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i2.ytimg.com/vi/EDz9xdUCxV0/hqdefault.jpg",
       "publishedAt": "2026-11-28T04:58:07+00:00",
       "updatedAt": "2026-11-28T04:58:07+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
