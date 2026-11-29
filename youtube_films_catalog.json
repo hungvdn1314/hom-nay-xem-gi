@@ -6,7 +6,7 @@
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-11-29T18:45:43.185228+00:00",
+    "lastUpdated": "2026-11-29T19:00:57.589680+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -244,6 +244,109 @@
     }
   ],
   "films": [
+    {
+      "id": "film_883",
+      "title": "Kiếm Thần Trở Lại: Ta Và Con Lừa Suốt Mười Vạn Năm",
+      "channelId": "melacreview",
+      "channelName": "Mễ Lạc Review",
+      "channelUrl": "https://www.youtube.com/@M%E1%BB%85L%E1%BA%A1cReview",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLRjLK9-46RaA",
+      "totalParts": 5,
+      "partsStr": "5 phần",
+      "totalDurationSec": 85579,
+      "totalDurationStr": "23 giờ 46 phút",
+      "review": "Ta Và Con Lừa Suốt Mười Vạn Năm",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Xuyên không / Trọng sinh"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/1aIn0TtyGl4/hqdefault.jpg",
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 1+2",
+          "title": "Mùa 1 + Mùa 2 | Kiếm Thần Trở Lại: Ta Và Con Lừa Suốt Mười Vạn Năm",
+          "url": "https://www.youtube.com/watch?v=1aIn0TtyGl4",
+          "id": "1aIn0TtyGl4",
+          "duration": 31271,
+          "durationStr": "8:41:11",
+          "isRedundant": false,
+          "views": 92472,
+          "likes": 824,
+          "publishedAt": "2026-10-03T00:00:00+00:00",
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        },
+        {
+          "index": 2,
+          "label": "Mùa 3",
+          "title": "Mùa 3 | Kiếm Thần Trở Lại: Ta Và Con Lừa Suốt Mười Vạn Năm",
+          "url": "https://www.youtube.com/watch?v=iZVDaAZisaw",
+          "id": "iZVDaAZisaw",
+          "duration": 12381,
+          "durationStr": "3:26:21",
+          "isRedundant": false,
+          "views": 29598,
+          "likes": 201,
+          "publishedAt": "2026-10-13T00:00:00+00:00",
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        },
+        {
+          "index": 3,
+          "label": "Mùa 4",
+          "title": "Mùa 4 | Kiếm Thần Trở Lại: Ta Và Con Lừa Suốt Mười Vạn Năm",
+          "url": "https://www.youtube.com/watch?v=LYHv9N0iUcU",
+          "id": "LYHv9N0iUcU",
+          "duration": 15952,
+          "durationStr": "4:25:52",
+          "isRedundant": false,
+          "views": 20838,
+          "likes": 177,
+          "publishedAt": "2026-11-01T00:00:00+00:00",
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        },
+        {
+          "index": 4,
+          "label": "Mùa 5",
+          "title": "Mùa 5 | Kiếm Thần Trở Lại: Ta Và Con Lừa Suốt Mười Vạn Năm",
+          "url": "https://www.youtube.com/watch?v=zYpZDCoZJyY",
+          "id": "zYpZDCoZJyY",
+          "duration": 14624,
+          "durationStr": "4:03:44",
+          "isRedundant": false,
+          "publishedAt": "2026-11-11T01:11:05+00:00",
+          "views": 16044,
+          "likes": 109,
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        },
+        {
+          "index": 5,
+          "label": "Mùa 6",
+          "title": "Mùa 6 | Kiếm Thần Trở Lại: Ta Và Con Lừa Suốt Mười Vạn Năm",
+          "url": "https://www.youtube.com/watch?v=ZcLgRZ1csXI",
+          "id": "ZcLgRZ1csXI",
+          "duration": 11351,
+          "durationStr": "3:09:11",
+          "publishedAt": "2026-11-29T18:52:30+00:00",
+          "views": 8,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        }
+      ],
+      "totalViews": 158960,
+      "totalLikes": 1311,
+      "publishedAt": "2026-10-03T00:00:00+00:00",
+      "updatedAt": "2026-11-29T18:52:30+00:00",
+      "isRecent24h": true,
+      "channelIds": [
+        "melacreview"
+      ]
+    },
     {
       "id": "film_80",
       "title": "Thái Huyền Thai Châu Truyện",
@@ -4787,7 +4890,7 @@
       "thumbnail": "https://i.ytimg.com/vi/H4w5p5BEzL4/hqdefault.jpg",
       "publishedAt": "2026-11-15T00:00:00+00:00",
       "updatedAt": "2026-11-28T18:48:55+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -61808,94 +61911,6 @@
       "totalLikes": 108,
       "channelIds": [
         "vanmonggiao"
-      ]
-    },
-    {
-      "id": "film_883",
-      "title": "Kiếm Thần Trở Lại: Ta Và Con Lừa Suốt Mười Vạn Năm",
-      "channelId": "melacreview",
-      "channelName": "Mễ Lạc Review",
-      "channelUrl": "https://www.youtube.com/@M%E1%BB%85L%E1%BA%A1cReview",
-      "playlistUrl": "https://www.youtube.com/playlist?list=PLRjLK9-46RaA",
-      "totalParts": 4,
-      "partsStr": "4 phần",
-      "totalDurationSec": 74228,
-      "totalDurationStr": "20 giờ 37 phút",
-      "review": "Ta Và Con Lừa Suốt Mười Vạn Năm",
-      "genres": [
-        "Tu tiên / Huyền huyễn",
-        "Xuyên không / Trọng sinh"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/1aIn0TtyGl4/hqdefault.jpg",
-      "parts": [
-        {
-          "index": 1,
-          "label": "Mùa 1+2",
-          "title": "Mùa 1 + Mùa 2 | Kiếm Thần Trở Lại: Ta Và Con Lừa Suốt Mười Vạn Năm",
-          "url": "https://www.youtube.com/watch?v=1aIn0TtyGl4",
-          "id": "1aIn0TtyGl4",
-          "duration": 31271,
-          "durationStr": "8:41:11",
-          "isRedundant": false,
-          "views": 92472,
-          "likes": 824,
-          "publishedAt": "2026-10-03T00:00:00+00:00",
-          "channelId": "melacreview",
-          "channelName": "Mễ Lạc Review"
-        },
-        {
-          "index": 2,
-          "label": "Mùa 3",
-          "title": "Mùa 3 | Kiếm Thần Trở Lại: Ta Và Con Lừa Suốt Mười Vạn Năm",
-          "url": "https://www.youtube.com/watch?v=iZVDaAZisaw",
-          "id": "iZVDaAZisaw",
-          "duration": 12381,
-          "durationStr": "3:26:21",
-          "isRedundant": false,
-          "views": 29598,
-          "likes": 201,
-          "publishedAt": "2026-10-13T00:00:00+00:00",
-          "channelId": "melacreview",
-          "channelName": "Mễ Lạc Review"
-        },
-        {
-          "index": 3,
-          "label": "Mùa 4",
-          "title": "Mùa 4 | Kiếm Thần Trở Lại: Ta Và Con Lừa Suốt Mười Vạn Năm",
-          "url": "https://www.youtube.com/watch?v=LYHv9N0iUcU",
-          "id": "LYHv9N0iUcU",
-          "duration": 15952,
-          "durationStr": "4:25:52",
-          "isRedundant": false,
-          "views": 20838,
-          "likes": 177,
-          "publishedAt": "2026-11-01T00:00:00+00:00",
-          "channelId": "melacreview",
-          "channelName": "Mễ Lạc Review"
-        },
-        {
-          "index": 4,
-          "label": "Mùa 5",
-          "title": "Mùa 5 | Kiếm Thần Trở Lại: Ta Và Con Lừa Suốt Mười Vạn Năm",
-          "url": "https://www.youtube.com/watch?v=zYpZDCoZJyY",
-          "id": "zYpZDCoZJyY",
-          "duration": 14624,
-          "durationStr": "4:03:44",
-          "isRedundant": false,
-          "publishedAt": "2026-11-11T01:11:05+00:00",
-          "views": 16044,
-          "likes": 109,
-          "channelId": "melacreview",
-          "channelName": "Mễ Lạc Review"
-        }
-      ],
-      "totalViews": 158952,
-      "totalLikes": 1311,
-      "publishedAt": "2026-10-03T00:00:00+00:00",
-      "updatedAt": "2026-11-11T01:11:05+00:00",
-      "isRecent24h": false,
-      "channelIds": [
-        "melacreview"
       ]
     },
     {
