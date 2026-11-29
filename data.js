@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 6951,
+    "totalFilms": 6952,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-11-29T14:15:35.687373+00:00",
+    "lastUpdated": "2026-11-29T14:30:45.527436+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -180,7 +180,7 @@ window.FILMS_DATA = {
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 67,
+      "filmCount": 68,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -244,6 +244,102 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_6954",
+      "title": "P1 | Trọng Sinh Thành Gấu Mèo Nhỏ: Tôi Thức Tỉnh Hệ Thống Cảm Xúc, Dùng Điểm Cảm Xúc Đổi Lấy Kỹ Năng",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 8172,
+      "totalDurationStr": "2 giờ 16 phút",
+      "totalViews": 16,
+      "totalLikes": 2,
+      "review": "🎬 【Trọng Sinh Thành Gấu Mèo Nhỏ: Tôi Thức Tỉnh Hệ Thống Cảm Xúc, Dùng Điểm Cảm Xúc Đổi Lấy Kỹ Năng Nghịch Thiên!】 🦝✨ Bất ngờ trọng sinh thành một chú gấu mèo nhỏ đáng yêu, nhân vật chính tưởng chừng phải chấp nhận cuộc sống của một loài động vật bình thường. Nào ngờ, anh lại thức tỉnh Hệ Thống Cảm Xúc vô cùng đặc biệt! Chỉ cần thu thập điểm cảm xúc từ...",
+      "genres": [
+        "Hệ thống / Thức tỉnh",
+        "Xuyên không / Trọng sinh"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/8z3Uh4QOzfc/hqdefault.jpg",
+      "publishedAt": "2026-11-29T14:17:10+00:00",
+      "updatedAt": "2026-11-29T14:17:10+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "P1 | Trọng Sinh Thành Gấu Mèo Nhỏ: Tôi Thức Tỉnh Hệ Thống Cảm Xúc, Dùng Điểm Cảm Xúc Đổi Lấy Kỹ Năng",
+          "url": "https://www.youtube.com/watch?v=8z3Uh4QOzfc",
+          "id": "8z3Uh4QOzfc",
+          "duration": 8172,
+          "durationStr": "2:16:12",
+          "publishedAt": "2026-11-29T14:17:10+00:00",
+          "views": 16,
+          "likes": 2,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_323",
+      "title": "Phần 7: Lão Ăn Mày Tự Chôn Trong Chum, Thức Tỉnh Kỳ Năng Nghịch Thiên Tu Tiên",
+      "channelId": "naophangtutien",
+      "channelName": "Não Phẳng Tu Tiên",
+      "channelUrl": "https://www.youtube.com/@nao-phang",
+      "playlistUrl": null,
+      "totalParts": 2,
+      "partsStr": "2 phần",
+      "totalDurationSec": 18332,
+      "totalDurationStr": "5 giờ 05 phút",
+      "totalViews": 3334,
+      "totalLikes": 3,
+      "review": "",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/_1jysajPdqc/hqdefault.jpg",
+      "publishedAt": "2026-11-17T00:00:00+00:00",
+      "updatedAt": "2026-11-29T14:15:25+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 7",
+          "title": "Phần 7: Lão Ăn Mày Tự Chôn Trong Chum, Thức Tỉnh Kỳ Năng Nghịch Thiên Tu Tiên",
+          "url": "https://www.youtube.com/watch?v=_1jysajPdqc",
+          "id": "_1jysajPdqc",
+          "duration": 9075,
+          "durationStr": "2:31:15",
+          "publishedAt": "2026-11-17T00:00:00+00:00",
+          "views": 3300,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "naophangtutien",
+          "channelName": "Não Phẳng Tu Tiên"
+        },
+        {
+          "index": 2,
+          "label": "Phần 8",
+          "title": "Phần 8: Lão Ăn Mày Tự Chôn Trong Chum, Thức Tỉnh Kỳ Năng Nghịch Thiên Tu Tiên",
+          "url": "https://www.youtube.com/watch?v=9cZK3NxmUf0",
+          "id": "9cZK3NxmUf0",
+          "duration": 9257,
+          "durationStr": "2:34:17",
+          "publishedAt": "2026-11-29T14:15:25+00:00",
+          "views": 34,
+          "likes": 3,
+          "isRedundant": false,
+          "channelId": "naophangtutien",
+          "channelName": "Não Phẳng Tu Tiên"
+        }
+      ],
+      "channelIds": [
+        "naophangtutien"
+      ]
+    },
     {
       "id": "film_6952",
       "title": "14 Giờ Thỏa Mãn | Phu Nhân Thám Hoa Trọng Sinh, Hóa Giải Hiểu Lầm Và Viết Lại Cuộc Đời Đầy Tiếc Nuối",
@@ -40357,49 +40453,6 @@ window.FILMS_DATA = {
           "durationStr": "3:18:25",
           "publishedAt": "2026-11-17T00:00:00+00:00",
           "views": 8100,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "naophangtutien",
-          "channelName": "Não Phẳng Tu Tiên"
-        }
-      ],
-      "channelIds": [
-        "naophangtutien"
-      ]
-    },
-    {
-      "id": "film_323",
-      "title": "Phần 7: Lão Ăn Mày Tự Chôn Trong Chum, Thức Tỉnh Kỳ Năng Nghịch Thiên Tu Tiên",
-      "channelId": "naophangtutien",
-      "channelName": "Não Phẳng Tu Tiên",
-      "channelUrl": "https://www.youtube.com/@nao-phang",
-      "playlistUrl": null,
-      "totalParts": 1,
-      "partsStr": "1 phần (Phần 1)",
-      "totalDurationSec": 9075,
-      "totalDurationStr": "2 giờ 31 phút",
-      "totalViews": 3300,
-      "totalLikes": 0,
-      "review": "",
-      "genres": [
-        "Tu tiên / Huyền huyễn",
-        "Hệ thống / Thức tỉnh"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/_1jysajPdqc/hqdefault.jpg",
-      "publishedAt": "2026-11-17T00:00:00+00:00",
-      "updatedAt": "2026-11-17T00:00:00+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 7",
-          "title": "Phần 7: Lão Ăn Mày Tự Chôn Trong Chum, Thức Tỉnh Kỳ Năng Nghịch Thiên Tu Tiên",
-          "url": "https://www.youtube.com/watch?v=_1jysajPdqc",
-          "id": "_1jysajPdqc",
-          "duration": 9075,
-          "durationStr": "2:31:15",
-          "publishedAt": "2026-11-17T00:00:00+00:00",
-          "views": 3300,
           "likes": 0,
           "isRedundant": false,
           "channelId": "naophangtutien",
