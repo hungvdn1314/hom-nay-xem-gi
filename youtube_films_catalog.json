@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 6930,
+    "totalFilms": 6932,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-11-29T10:15:35.691525+00:00",
+    "lastUpdated": "2026-11-29T10:30:40.214960+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -68,7 +68,7 @@
       "id": "hh3dtrungquoc",
       "name": "Anime 3D Trung Quốc",
       "url": "https://www.youtube.com/@HH3dTrungQuocAI",
-      "filmCount": 351
+      "filmCount": 352
     },
     {
       "id": "zzzphim",
@@ -230,7 +230,7 @@
       "id": "mycherrysub2",
       "name": "Bản Tin Cherry",
       "url": "https://www.youtube.com/@MyCherrySub2",
-      "filmCount": 181,
+      "filmCount": 182,
       "groupId": "group_mycherrysub",
       "groupName": "Hệ Thống MyCherrySub"
     },
@@ -244,6 +244,80 @@
     }
   ],
   "films": [
+    {
+      "id": "film_6933",
+      "title": "Thiếu Niên Vô Linh Căn Bị Khinh Thường, Nghịch Thiên Tu Luyện Bí Thuật, Một Mình Trấn Áp Ma Chủ",
+      "channelId": "hh3dtrungquoc",
+      "channelName": "Anime 3D Trung Quốc",
+      "channelUrl": "https://www.youtube.com/@HH3dTrungQuocAI",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 10199,
+      "totalDurationStr": "2 giờ 49 phút",
+      "totalViews": 26,
+      "totalLikes": 2,
+      "review": "[ Full ] Thiếu Niên Vô Linh Căn Bị Khinh Thường, Nghịch Thiên Tu Luyện Bí Thuật, Một Mình Trấn Áp Ma Chủ Cập nhật Anime, Hoạt Hình Trung Quốc Hay Và Hấp Dẫn Hằng Ngày ! Video được dịch và thuyết minh bởi Anime 3D Trung Quốc",
+      "genres": [
+        "Tu tiên / Huyền huyễn"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/FfAx8e95bhY/hqdefault.jpg",
+      "publishedAt": "2026-11-29T10:23:49+00:00",
+      "updatedAt": "2026-11-29T10:23:49+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Thiếu Niên Vô Linh Căn Bị Khinh Thường, Nghịch Thiên Tu Luyện Bí Thuật, Một Mình Trấn Áp Ma Chủ",
+          "url": "https://www.youtube.com/watch?v=FfAx8e95bhY",
+          "id": "FfAx8e95bhY",
+          "duration": 10199,
+          "durationStr": "2:49:59",
+          "publishedAt": "2026-11-29T10:23:49+00:00",
+          "views": 26,
+          "likes": 2,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_6934",
+      "title": "[Full] Ngày Đầu Nhập Học, Hoa Khôi Thanh Mai Trúc Mã Bệnh Kiều Chỉ Muốn Nhốt Tôi Lại! | MyCherrySub",
+      "channelId": "mycherrysub2",
+      "channelName": "Bản Tin Cherry",
+      "channelUrl": "https://www.youtube.com/@MyCherrySub2",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 6076,
+      "totalDurationStr": "1 giờ 41 phút",
+      "totalViews": 143,
+      "totalLikes": 23,
+      "review": "📽Phim: [Full] Ngày Đầu Nhập Học, Hoa Khôi Thanh Mai Trúc Mã Bệnh Kiều Chỉ Muốn Nhốt Tôi Lại! | MyCherrySub Tóm tắt: Vừa đặt chân đến Đại học Tài chính Kinh tế Giang Thành làm thủ tục nhập học, tân sinh viên Trần Bạch An đã bị mẹ dọa cắt tiền sinh hoạt để ép đi gặp Lâm Uyển Tinh – cô bạn thanh mai trúc mã xa cách nhiều năm. Trái ngược với danh xưng \"hoa...",
+      "genres": [
+        "Đô thị / Ngôn tình"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/_KRhBIzS_zk/hqdefault.jpg",
+      "publishedAt": "2026-11-29T10:09:38+00:00",
+      "updatedAt": "2026-11-29T10:09:38+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "[Full] Ngày Đầu Nhập Học, Hoa Khôi Thanh Mai Trúc Mã Bệnh Kiều Chỉ Muốn Nhốt Tôi Lại! | MyCherrySub",
+          "url": "https://www.youtube.com/watch?v=_KRhBIzS_zk",
+          "id": "_KRhBIzS_zk",
+          "duration": 6076,
+          "durationStr": "1:41:16",
+          "publishedAt": "2026-11-29T10:09:38+00:00",
+          "views": 143,
+          "likes": 23,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_324",
       "title": "Phần 1: Một Giây Tu Luyện Vạn Năm, Phế Vật Nghịch Thiên Thành Võ Đế",
@@ -4192,7 +4266,7 @@
       "thumbnail": "https://i.ytimg.com/vi/mCjynakxYXk/hqdefault.jpg",
       "publishedAt": "2026-11-16T00:00:00+00:00",
       "updatedAt": "2026-11-28T10:21:52+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
