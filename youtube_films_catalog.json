@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 6898,
+    "totalFilms": 6901,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-11-29T03:00:44.271101+00:00",
+    "lastUpdated": "2026-11-29T03:15:37.286889+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -74,7 +74,7 @@
       "id": "zzzphim",
       "name": "Zzzphim",
       "url": "https://www.youtube.com/@Zzzphim",
-      "filmCount": 338
+      "filmCount": 339
     },
     {
       "id": "gianhireview",
@@ -130,7 +130,7 @@
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 658
+      "filmCount": 659
     },
     {
       "id": "naophangtutien",
@@ -202,7 +202,7 @@
       "id": "trumphimsinhton",
       "name": "Trùm Phim Sinh Tồn New",
       "url": "https://www.youtube.com/@Tr%C3%B9mPhimSinhT%E1%BB%93n1",
-      "filmCount": 326,
+      "filmCount": 327,
       "groupId": "group_trumphimsinhton",
       "groupName": "Hệ Thống Trùm Phim Sinh Tồn New"
     },
@@ -244,6 +244,119 @@
     }
   ],
   "films": [
+    {
+      "id": "film_6901",
+      "title": "Bị Chê Mặt Hung Dữ, Hoa Khôi Bật Khóc; Nào Ngờ Cô Là Bạn Gái Online Anh Thầm Thương!",
+      "channelId": "zzzphim",
+      "channelName": "Zzzphim",
+      "channelUrl": "https://www.youtube.com/@Zzzphim",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 8005,
+      "totalDurationStr": "2 giờ 13 phút",
+      "totalViews": 12,
+      "totalLikes": 1,
+      "review": "Bị Chê Mặt Hung Dữ, Hoa Khôi Bật Khóc; Nào Ngờ Cô Là Bạn Gái Online Anh Thầm Thương!",
+      "genres": [
+        "Đô thị / Ngôn tình"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/gfji4CFT3cY/hqdefault.jpg",
+      "publishedAt": "2026-11-29T03:06:38+00:00",
+      "updatedAt": "2026-11-29T03:06:38+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Bị Chê Mặt Hung Dữ, Hoa Khôi Bật Khóc; Nào Ngờ Cô Là Bạn Gái Online Anh Thầm Thương!",
+          "url": "https://www.youtube.com/watch?v=gfji4CFT3cY",
+          "id": "gfji4CFT3cY",
+          "duration": 8005,
+          "durationStr": "2:13:25",
+          "publishedAt": "2026-11-29T03:06:38+00:00",
+          "views": 12,
+          "likes": 1,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_6902",
+      "title": "14 GIỜ 30 THỎA MÃN | Mạt Thế: Trọng Sinh Trước 3 Tháng, Ta Tích Trữ Vật Tư Bảo Vệ Con Gái!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 52218,
+      "totalDurationStr": "14 giờ 30 phút",
+      "totalViews": 104,
+      "totalLikes": 9,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: MẠT THẾ TRỌNG SINH | 14H30 🌪️ Thẩm Uyển bất ngờ trọng sinh trở về 3 tháng trước mạt thế, khi lũ lụt, bão tuyết và nắng nóng kinh hoàng vẫn chưa ập đến. Biết trước thảm họa sắp nuốt chửng thế giới, cô chỉ có một mục tiêu duy nhất: tích trữ thật nhiều vật tư và bảo vệ con gái Mặc...",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Xuyên không / Trọng sinh"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/MccM_wEuoOQ/hqdefault.jpg",
+      "publishedAt": "2026-11-29T03:00:38+00:00",
+      "updatedAt": "2026-11-29T03:00:38+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "14 GIỜ 30 THỎA MÃN | Mạt Thế: Trọng Sinh Trước 3 Tháng, Ta Tích Trữ Vật Tư Bảo Vệ Con Gái!",
+          "url": "https://www.youtube.com/watch?v=MccM_wEuoOQ",
+          "id": "MccM_wEuoOQ",
+          "duration": 52218,
+          "durationStr": "14:30:18",
+          "publishedAt": "2026-11-29T03:00:38+00:00",
+          "views": 104,
+          "likes": 9,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_6903",
+      "title": "Thiếu Niên 18 Tuổi Thức Tỉnh Năng Lực Chữa Lành, Trong Cơ Thể Có Một Vị Thần | Trùm Phim Sinh Tồn",
+      "channelId": "trumphimsinhton",
+      "channelName": "Trùm Phim Sinh Tồn New",
+      "channelUrl": "https://www.youtube.com/@Tr%C3%B9mPhimSinhT%E1%BB%93n1",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 32216,
+      "totalDurationStr": "8 giờ 56 phút",
+      "totalViews": 40,
+      "totalLikes": 3,
+      "review": "Thiếu Niên 18 Tuổi Thức Tỉnh Năng Lực Chữa Lành, Trong Cơ Thể Có Một Vị Thần | Trùm Phim Sinh Tồn New Phim: Trong Cơ Thể Tôi Có Một Vị Thần. Tóm tắt nội dung: Thiếu niên 18 tuổi Dạ An Vũ từ nhỏ có tính cách trầm lặng, thường bị người khác hiểu lầm. Sau một sự cố bất ngờ, cậu phát hiện mình sở hữu năng lực chữa lành đặc biệt. Bạch Linh cùng các thành viên...",
+      "genres": [
+        "Cao võ / Dị năng",
+        "Sinh tồn / Mạt thế"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/OW948bRdjKY/hqdefault.jpg",
+      "publishedAt": "2026-11-29T03:00:15+00:00",
+      "updatedAt": "2026-11-29T03:00:15+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Thiếu Niên 18 Tuổi Thức Tỉnh Năng Lực Chữa Lành, Trong Cơ Thể Có Một Vị Thần | Trùm Phim Sinh Tồn",
+          "url": "https://www.youtube.com/watch?v=OW948bRdjKY",
+          "id": "OW948bRdjKY",
+          "duration": 32216,
+          "durationStr": "8:56:56",
+          "publishedAt": "2026-11-29T03:00:15+00:00",
+          "views": 40,
+          "likes": 3,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_6900",
       "title": "Full Phần 1 |【Mặt Trăng Đã Ngủ, Thỏ Con Yêu Qua Mạng Lại Bị Lộ Thân Phận!】",
@@ -4018,7 +4131,7 @@
       "thumbnail": "https://i4.ytimg.com/vi/clZ_0G3SfYs/hqdefault.jpg",
       "publishedAt": "2026-11-28T03:06:43+00:00",
       "updatedAt": "2026-11-28T03:06:43+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
