@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 6966,
+    "totalFilms": 6967,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-11-30T03:00:48.463658+00:00",
+    "lastUpdated": "2026-11-30T03:15:44.269465+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -154,7 +154,7 @@ window.FILMS_DATA = {
       "id": "daudauvietsub",
       "name": "Đậu Đậu Vietsub",
       "url": "https://www.youtube.com/@daudau.vietsub",
-      "filmCount": 351
+      "filmCount": 352
     },
     {
       "id": "godsub",
@@ -245,6 +245,44 @@ window.FILMS_DATA = {
   ],
   "films": [
     {
+      "id": "film_6969",
+      "title": "Mạt Thế Thao Túng Máu: Giả Phế Vật Nửa Tháng Bật Hệ Thống Độ Xe Thành Pháo Đài | Đậu Đậu Vietsub",
+      "channelId": "daudauvietsub",
+      "channelName": "Đậu Đậu Vietsub",
+      "channelUrl": "https://www.youtube.com/@daudau.vietsub",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 9475,
+      "totalDurationStr": "2 giờ 37 phút",
+      "totalViews": 59,
+      "totalLikes": 3,
+      "review": "Mạt Thế Thao Túng Máu: Giả Phế Vật Nửa Tháng Bật Hệ Thống Độ Xe Thành Pháo Đài | Đậu Đậu Vietsub 📋 TÓM TẮT : Lâm Diệp giả yếu giữa mạt thế, kích hoạt hệ thống sát lục, độ xe thành pháo đài, thao túng máu quét sạch quỷ dị và kẻ thù để vươn lên làm bá chủ 📋 THÔNG ĐIỆP TÍCH CỰC * Dù bị người đời gắn mác hay rơi vào nghịch cảnh khắc nghiệt, giá trị của bạn...",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/uFxfsn9GiX8/hqdefault.jpg",
+      "publishedAt": "2026-11-30T03:00:39+00:00",
+      "updatedAt": "2026-11-30T03:00:39+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Mạt Thế Thao Túng Máu: Giả Phế Vật Nửa Tháng Bật Hệ Thống Độ Xe Thành Pháo Đài | Đậu Đậu Vietsub",
+          "url": "https://www.youtube.com/watch?v=uFxfsn9GiX8",
+          "id": "uFxfsn9GiX8",
+          "duration": 9475,
+          "durationStr": "2:37:55",
+          "publishedAt": "2026-11-30T03:00:39+00:00",
+          "views": 59,
+          "likes": 3,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
       "id": "film_6967",
       "title": "9 GIỜ 40 | Xuyên Không Thành Lính Biên Ải, Dùng Chiến Thuật Hiện Đại Đánh Tan Đại Quân Tiên Bi!",
       "channelId": "2ksub",
@@ -253,8 +291,8 @@ window.FILMS_DATA = {
       "playlistUrl": null,
       "totalParts": 1,
       "partsStr": "1 phần (Phần 1)",
-      "totalDurationSec": 0,
-      "totalDurationStr": "Đang cập nhật",
+      "totalDurationSec": 34745,
+      "totalDurationStr": "9 giờ 39 phút",
       "totalViews": 0,
       "totalLikes": 0,
       "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: ⚔️ **Thẩm Liệt**, một lính đặc chủng hiện đại, bất ngờ xuyên không về thời cổ đại, trở thành tên lính ngốc bị mọi người khinh thường tại Hắc Hà Đôn. Nhờ kiến thức quân sự và kinh nghiệm chiến đấu, hắn nhanh chóng lập chiến công, từng bước thay đổi số phận. 🔥 Từ một binh lính thấp...",
@@ -273,8 +311,8 @@ window.FILMS_DATA = {
           "title": "9 GIỜ 40 | Xuyên Không Thành Lính Biên Ải, Dùng Chiến Thuật Hiện Đại Đánh Tan Đại Quân Tiên Bi!",
           "url": "https://www.youtube.com/watch?v=vM8QbMKRQUM",
           "id": "vM8QbMKRQUM",
-          "duration": 0,
-          "durationStr": "",
+          "duration": 34745,
+          "durationStr": "9:39:05",
           "publishedAt": "2026-11-30T03:00:26+00:00",
           "views": 0,
           "likes": 0,
@@ -291,8 +329,8 @@ window.FILMS_DATA = {
       "playlistUrl": null,
       "totalParts": 1,
       "partsStr": "1 phần (Phần 1)",
-      "totalDurationSec": 0,
-      "totalDurationStr": "Đang cập nhật",
+      "totalDurationSec": 74643,
+      "totalDurationStr": "20 giờ 44 phút",
       "totalViews": 0,
       "totalLikes": 0,
       "review": "20 Giờ Thỏa Mãn | Vạn Pháp Tiên Tôn: Thiếu Chủ Phế Vật Thức Tỉnh Hệ Thống Thiên Phú Thần Cấp | Trùm Phim Sinh Tồn New Tóm tắt nội dung: Tô Mộ Tiên xuyên không thành thiếu chủ dòng đích của tiên tộc Tô thị đã lưu lạc 70 năm. Vì bị đánh cắp linh căn, hắn trở thành phế vật mang tạp linh căn, chịu đủ sự khinh miệt và sỉ nhục từ con nuôi Tô Minh Hoàng, một...",
@@ -311,8 +349,8 @@ window.FILMS_DATA = {
           "title": "20 Giờ Thỏa Mãn | Vạn Pháp Tiên Tôn: Thiếu Chủ Phế Vật Thức Tỉnh Hệ Thống Thiên Phú Thần Cấp",
           "url": "https://www.youtube.com/watch?v=uKn82T82c8w",
           "id": "uKn82T82c8w",
-          "duration": 0,
-          "durationStr": "",
+          "duration": 74643,
+          "durationStr": "20:44:03",
           "publishedAt": "2026-11-30T03:00:26+00:00",
           "views": 0,
           "likes": 0,
@@ -4691,7 +4729,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i4.ytimg.com/vi/gfji4CFT3cY/hqdefault.jpg",
       "publishedAt": "2026-11-29T03:06:38+00:00",
       "updatedAt": "2026-11-29T03:06:38+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
