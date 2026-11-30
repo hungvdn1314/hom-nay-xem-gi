@@ -6,7 +6,7 @@
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-11-30T10:15:36.559312+00:00",
+    "lastUpdated": "2026-11-30T10:30:43.395541+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -244,6 +244,138 @@
     }
   ],
   "films": [
+    {
+      "id": "film_197",
+      "title": "Võng Du Thần Vực: Thức Tỉnh Thiên Phú Độc SSS+, Càng Giết Quái Độc Càng Mạnh!",
+      "channelId": "2ksub",
+      "channelIds": [
+        "2ksub"
+      ],
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 7,
+      "partsStr": "7 phần",
+      "totalDurationSec": 156962,
+      "totalDurationStr": "43 giờ 36 phút",
+      "totalViews": 211214,
+      "totalLikes": 123,
+      "review": "",
+      "genres": [
+        "Hệ thống / Thức tỉnh"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/YR0I5cQjWpk/hqdefault.jpg",
+      "publishedAt": "2026-11-02T00:00:00+00:00",
+      "updatedAt": "2026-11-30T10:15:27+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "22H30 THỎA MÃN | Võng Du Thần Vực: Thức Tỉnh Thiên Phú Độc SSS+, Càng Giết Quái Độc Càng Mạnh!",
+          "url": "https://www.youtube.com/watch?v=YR0I5cQjWpk",
+          "id": "YR0I5cQjWpk",
+          "duration": 81466,
+          "durationStr": "22:37:46",
+          "publishedAt": "2026-11-02T00:00:00+00:00",
+          "views": 140000,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "2ksub",
+          "channelName": "2K Sub"
+        },
+        {
+          "index": 2,
+          "label": "Mùa 5",
+          "title": "SS5 | Võng Du Thần Vực: Thức Tỉnh Thiên Phú Độc SSS+, Càng Giết Quái Độc Càng Mạnh!",
+          "url": "https://www.youtube.com/watch?v=figVrp9jxTU",
+          "id": "figVrp9jxTU",
+          "duration": 14805,
+          "durationStr": "4:06:45",
+          "publishedAt": "2026-11-06T00:00:00+00:00",
+          "views": 21000,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "2ksub",
+          "channelName": "2K Sub"
+        },
+        {
+          "index": 3,
+          "label": "Mùa 6",
+          "title": "SS6 | Võng Du Thần Vực: Thức Tỉnh Thiên Phú Độc SSS+, Càng Giết Quái Độc Càng Mạnh!",
+          "url": "https://www.youtube.com/watch?v=ePigHoridvY",
+          "id": "ePigHoridvY",
+          "duration": 13372,
+          "durationStr": "3:42:52",
+          "publishedAt": "2026-11-09T00:00:00+00:00",
+          "views": 17000,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "2ksub",
+          "channelName": "2K Sub"
+        },
+        {
+          "index": 4,
+          "label": "Mùa 7",
+          "title": "SS7 | Võng Du Thần Vực: Thức Tỉnh Thiên Phú Độc SSS+, Càng Giết Quái Độc Càng Mạnh!",
+          "url": "https://www.youtube.com/watch?v=7UFmYtcmFc0",
+          "id": "7UFmYtcmFc0",
+          "duration": 13444,
+          "durationStr": "3:44:04",
+          "publishedAt": "2026-11-14T00:00:00+00:00",
+          "views": 18000,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "2ksub",
+          "channelName": "2K Sub"
+        },
+        {
+          "index": 5,
+          "label": "Mùa 8",
+          "title": "SS8 | Võng Du Thần Vực: Thức Tỉnh Thiên Phú Độc SSS+, Càng Giết Quái Độc Càng Mạnh!",
+          "url": "https://www.youtube.com/watch?v=OIvEoblxkoY",
+          "id": "OIvEoblxkoY",
+          "duration": 9762,
+          "durationStr": "2:42:42",
+          "publishedAt": "2026-11-20T00:00:00+00:00",
+          "views": 12000,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "2ksub",
+          "channelName": "2K Sub"
+        },
+        {
+          "index": 6,
+          "label": "Mùa 9",
+          "title": "SS9 | Võng Du Thần Vực: Thức Tỉnh Thiên Phú Độc SSS+, Càng Giết Quái Độc Càng Mạnh!",
+          "url": "https://www.youtube.com/watch?v=KukMq0GJkvc",
+          "id": "KukMq0GJkvc",
+          "duration": 11967,
+          "durationStr": "3:19:27",
+          "publishedAt": "2026-11-25T09:00:30+00:00",
+          "views": 3078,
+          "likes": 111,
+          "isRedundant": false,
+          "channelId": "2ksub",
+          "channelName": "2K Sub"
+        },
+        {
+          "index": 7,
+          "label": "Mùa 10",
+          "title": "SS10 | Võng Du Thần Vực: Thức Tỉnh Thiên Phú Độc SSS+, Càng Giết Quái Độc Càng Mạnh!",
+          "url": "https://www.youtube.com/watch?v=-S-pJUYcf6A",
+          "id": "-S-pJUYcf6A",
+          "duration": 12146,
+          "durationStr": "3:22:26",
+          "publishedAt": "2026-11-30T10:15:27+00:00",
+          "views": 136,
+          "likes": 12,
+          "isRedundant": false,
+          "channelId": "2ksub",
+          "channelName": "2K Sub"
+        }
+      ]
+    },
     {
       "id": "film_6993",
       "title": "Mạt Thế Trăng Đỏ: Thức Tỉnh Tu La & Đồ Tể Đạp Máu Sinh Tồn Giữa Bầy Quỷ Dị | Đậu Đậu Vietsub",
@@ -4158,7 +4290,7 @@
       "thumbnail": "https://i3.ytimg.com/vi/FfAx8e95bhY/hqdefault.jpg",
       "publishedAt": "2026-11-29T10:23:49+00:00",
       "updatedAt": "2026-11-29T10:23:49+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -17220,123 +17352,6 @@
       ],
       "channelIds": [
         "naophangtutien"
-      ]
-    },
-    {
-      "id": "film_197",
-      "title": "Võng Du Thần Vực: Thức Tỉnh Thiên Phú Độc SSS+, Càng Giết Quái Độc Càng Mạnh!",
-      "channelId": "2ksub",
-      "channelIds": [
-        "2ksub"
-      ],
-      "channelName": "2K Sub",
-      "channelUrl": "https://www.youtube.com/@2KSUB2000",
-      "playlistUrl": null,
-      "totalParts": 6,
-      "partsStr": "6 phần",
-      "totalDurationSec": 144816,
-      "totalDurationStr": "40 giờ 13 phút",
-      "totalViews": 211078,
-      "totalLikes": 111,
-      "review": "",
-      "genres": [
-        "Hệ thống / Thức tỉnh"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/YR0I5cQjWpk/hqdefault.jpg",
-      "publishedAt": "2026-11-02T00:00:00+00:00",
-      "updatedAt": "2026-11-25T09:00:30+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 1",
-          "title": "22H30 THỎA MÃN | Võng Du Thần Vực: Thức Tỉnh Thiên Phú Độc SSS+, Càng Giết Quái Độc Càng Mạnh!",
-          "url": "https://www.youtube.com/watch?v=YR0I5cQjWpk",
-          "id": "YR0I5cQjWpk",
-          "duration": 81466,
-          "durationStr": "22:37:46",
-          "publishedAt": "2026-11-02T00:00:00+00:00",
-          "views": 140000,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "2ksub",
-          "channelName": "2K Sub"
-        },
-        {
-          "index": 2,
-          "label": "Mùa 5",
-          "title": "SS5 | Võng Du Thần Vực: Thức Tỉnh Thiên Phú Độc SSS+, Càng Giết Quái Độc Càng Mạnh!",
-          "url": "https://www.youtube.com/watch?v=figVrp9jxTU",
-          "id": "figVrp9jxTU",
-          "duration": 14805,
-          "durationStr": "4:06:45",
-          "publishedAt": "2026-11-06T00:00:00+00:00",
-          "views": 21000,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "2ksub",
-          "channelName": "2K Sub"
-        },
-        {
-          "index": 3,
-          "label": "Mùa 6",
-          "title": "SS6 | Võng Du Thần Vực: Thức Tỉnh Thiên Phú Độc SSS+, Càng Giết Quái Độc Càng Mạnh!",
-          "url": "https://www.youtube.com/watch?v=ePigHoridvY",
-          "id": "ePigHoridvY",
-          "duration": 13372,
-          "durationStr": "3:42:52",
-          "publishedAt": "2026-11-09T00:00:00+00:00",
-          "views": 17000,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "2ksub",
-          "channelName": "2K Sub"
-        },
-        {
-          "index": 4,
-          "label": "Mùa 7",
-          "title": "SS7 | Võng Du Thần Vực: Thức Tỉnh Thiên Phú Độc SSS+, Càng Giết Quái Độc Càng Mạnh!",
-          "url": "https://www.youtube.com/watch?v=7UFmYtcmFc0",
-          "id": "7UFmYtcmFc0",
-          "duration": 13444,
-          "durationStr": "3:44:04",
-          "publishedAt": "2026-11-14T00:00:00+00:00",
-          "views": 18000,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "2ksub",
-          "channelName": "2K Sub"
-        },
-        {
-          "index": 5,
-          "label": "Mùa 8",
-          "title": "SS8 | Võng Du Thần Vực: Thức Tỉnh Thiên Phú Độc SSS+, Càng Giết Quái Độc Càng Mạnh!",
-          "url": "https://www.youtube.com/watch?v=OIvEoblxkoY",
-          "id": "OIvEoblxkoY",
-          "duration": 9762,
-          "durationStr": "2:42:42",
-          "publishedAt": "2026-11-20T00:00:00+00:00",
-          "views": 12000,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "2ksub",
-          "channelName": "2K Sub"
-        },
-        {
-          "index": 6,
-          "label": "Mùa 9",
-          "title": "SS9 | Võng Du Thần Vực: Thức Tỉnh Thiên Phú Độc SSS+, Càng Giết Quái Độc Càng Mạnh!",
-          "url": "https://www.youtube.com/watch?v=KukMq0GJkvc",
-          "id": "KukMq0GJkvc",
-          "duration": 11967,
-          "durationStr": "3:19:27",
-          "publishedAt": "2026-11-25T09:00:30+00:00",
-          "views": 3078,
-          "likes": 111,
-          "isRedundant": false,
-          "channelId": "2ksub",
-          "channelName": "2K Sub"
-        }
       ]
     },
     {
