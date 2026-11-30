@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 6983,
+    "totalFilms": 6985,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-11-30T07:45:44.580970+00:00",
+    "lastUpdated": "2026-11-30T08:00:44.129988+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -32,7 +32,7 @@
       "id": "melacreview",
       "name": "Mễ Lạc Review",
       "url": "https://www.youtube.com/@M%E1%BB%85L%E1%BA%A1cReview",
-      "filmCount": 161
+      "filmCount": 162
     },
     {
       "id": "thienanhstudio9",
@@ -180,7 +180,7 @@
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 77,
+      "filmCount": 78,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -202,7 +202,7 @@
       "id": "trumphimsinhton",
       "name": "Trùm Phim Sinh Tồn New",
       "url": "https://www.youtube.com/@Tr%C3%B9mPhimSinhT%E1%BB%93n1",
-      "filmCount": 343,
+      "filmCount": 344,
       "groupId": "group_trumphimsinhton",
       "groupName": "Hệ Thống Trùm Phim Sinh Tồn New"
     },
@@ -244,6 +244,170 @@
     }
   ],
   "films": [
+    {
+      "id": "film_6987",
+      "title": "Toàn Dân Game Hóa: Ta Có Thể Sao Chép Vô Hạn Kỹ Năng Bị Động Sở Hữu Tỷ Lệ Rơi Đồ Tăng Hàng Triệu Lần",
+      "channelId": "trumphimsinhton",
+      "channelName": "Trùm Phim Sinh Tồn New",
+      "channelUrl": "https://www.youtube.com/@Tr%C3%B9mPhimSinhT%E1%BB%93n1",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 27202,
+      "totalDurationStr": "7 giờ 33 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "7 Giờ | Toàn Dân Game Hóa: Ta Có Thể Sao Chép Vô Hạn Kỹ Năng Bị Động, Sở Hữu Tỷ Lệ Rơi Đồ Tăng Hàng Triệu Lần | Trùm Phim Sinh Tồn New Tóm tắt nội dung: Trong thời đại toàn dân chuyển chức, nhân tộc trải khắp Ngân Hà, cường giả có thể hủy diệt tinh thần. Kiếp trước, Lăng Viêm thức tỉnh chức nghiệp duy nhất Kẻ Cướp Đoạt Bị Động, nhưng vì tỷ lệ thành công...",
+      "genres": [
+        "Trò chơi / Phó bản",
+        "Tu tiên / Huyền huyễn"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/nd14LoKn8B4/hqdefault.jpg",
+      "publishedAt": "2026-11-30T08:00:09+00:00",
+      "updatedAt": "2026-11-30T08:00:09+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Toàn Dân Game Hóa: Ta Có Thể Sao Chép Vô Hạn Kỹ Năng Bị Động Sở Hữu Tỷ Lệ Rơi Đồ Tăng Hàng Triệu Lần",
+          "url": "https://www.youtube.com/watch?v=nd14LoKn8B4",
+          "id": "nd14LoKn8B4",
+          "duration": 27202,
+          "durationStr": "7:33:22",
+          "publishedAt": "2026-11-30T08:00:09+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_448",
+      "title": "Không Gian Tích Trữ: Tôi Có Tứ Hợp Viện Sinh Tồn Tận Thế!",
+      "channelId": "thienanhstudio9",
+      "channelName": "Thiên Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@thienanhstudio9",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLPlyfpVdWEG0",
+      "totalParts": 4,
+      "partsStr": "4 phần",
+      "totalDurationSec": 45300,
+      "totalDurationStr": "12 giờ 35 phút",
+      "review": "Tôi Có Tứ Hợp Viện Sinh Tồn Tận Thế!",
+      "genres": [
+        "Sinh tồn / Mạt thế"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/QYcSkwfNXZc/hqdefault.jpg",
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full Phần 1 | Không Gian Tích Trữ: Tôi Có Tứ Hợp Viện Sinh Tồn Tận Thế!",
+          "url": "https://www.youtube.com/watch?v=QYcSkwfNXZc",
+          "id": "QYcSkwfNXZc",
+          "duration": 11336,
+          "durationStr": "3:08:56",
+          "isRedundant": false,
+          "views": 15074,
+          "likes": 362,
+          "publishedAt": "2026-10-26T00:00:00+00:00",
+          "channelId": "thienanhstudio9",
+          "channelName": "Thiên Ảnh Studio"
+        },
+        {
+          "index": 2,
+          "label": "Phần 2",
+          "title": "Full Phần 2 | Không Gian Tích Trữ: Tôi Có Tứ Hợp Viện Sinh Tồn Tận Thế!",
+          "url": "https://www.youtube.com/watch?v=u-gsw3nxJPw",
+          "id": "u-gsw3nxJPw",
+          "duration": 11831,
+          "durationStr": "3:17:11",
+          "isRedundant": false,
+          "views": 8074,
+          "likes": 220,
+          "publishedAt": "2026-11-08T00:00:00+00:00",
+          "channelId": "thienanhstudio9",
+          "channelName": "Thiên Ảnh Studio"
+        },
+        {
+          "index": 3,
+          "label": "Phần 3",
+          "title": "Full Phần 3 | Không Gian Tích Trữ: Tôi Có Tứ Hợp Viện Sinh Tồn Tận Thế!",
+          "url": "https://www.youtube.com/watch?v=cYRkGWDlZSY",
+          "id": "cYRkGWDlZSY",
+          "duration": 11010,
+          "durationStr": "3:03:30",
+          "publishedAt": "2026-11-16T13:17:21+00:00",
+          "views": 1098,
+          "likes": 45,
+          "isRedundant": false,
+          "channelId": "thienanhstudio9",
+          "channelName": "Thiên Ảnh Studio"
+        },
+        {
+          "index": 4,
+          "label": "Phần 4",
+          "title": "Full Phần 4 | Không Gian Tích Trữ: Tôi Có Tứ Hợp Viện Sinh Tồn Tận Thế!",
+          "url": "https://www.youtube.com/watch?v=EkPXKnM8cCg",
+          "id": "EkPXKnM8cCg",
+          "duration": 11123,
+          "durationStr": "3:05:23",
+          "publishedAt": "2026-11-30T07:53:13+00:00",
+          "views": 6,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "vananhstudio",
+          "channelName": "Vạn Ảnh Studio"
+        }
+      ],
+      "totalViews": 24252,
+      "totalLikes": 627,
+      "publishedAt": "2026-10-26T00:00:00+00:00",
+      "updatedAt": "2026-11-30T07:53:13+00:00",
+      "isRecent24h": true,
+      "channelIds": [
+        "thienanhstudio9",
+        "vananhstudio"
+      ]
+    },
+    {
+      "id": "film_6986",
+      "title": "Mùa 2 | Trò Chơi Mạt Thế Xâm Lấn: Nữ Phụ Hư Một Chút Thì Đã Sao",
+      "channelId": "melacreview",
+      "channelName": "Mễ Lạc Review",
+      "channelUrl": "https://www.youtube.com/@M%E1%BB%85L%E1%BA%A1cReview",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 9261,
+      "totalDurationStr": "2 giờ 34 phút",
+      "totalViews": 70,
+      "totalLikes": 6,
+      "review": "Ủng hộ AD qua Tpbank 0396 0012 601 (NTL) or ghé shopee dưới cmt Mùa 2 | Trò Chơi Mạt Thế Xâm Lấn: Nữ Phụ Hư Một Chút Thì Đã Sao Tám tiếng trước khi trò chơi mạt thế giáng lâm, Tô Niệm đã trọng sinh! Kiếp trước, cô chỉ là bàn đạp cho nguyên nữ chính Tô Điềm Điềm, cuối cùng bị đạp thẳng vào bầy tang thi cùng với em trai. Kiếp này, cô ra tay giành lại chiếc...",
+      "genres": [
+        "Đô thị / Ngôn tình",
+        "Sinh tồn / Mạt thế"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/m3qFqHfarok/hqdefault.jpg",
+      "publishedAt": "2026-11-30T07:46:27+00:00",
+      "updatedAt": "2026-11-30T07:46:27+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 2",
+          "title": "Mùa 2 | Trò Chơi Mạt Thế Xâm Lấn: Nữ Phụ Hư Một Chút Thì Đã Sao",
+          "url": "https://www.youtube.com/watch?v=m3qFqHfarok",
+          "id": "m3qFqHfarok",
+          "duration": 9261,
+          "durationStr": "2:34:21",
+          "publishedAt": "2026-11-30T07:46:27+00:00",
+          "views": 70,
+          "likes": 6,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_6985",
       "title": "【Mùa 1–2 | Vân Niệm: Cuộc Hôn Nhân Ngọt Ngào, Tình Yêu Ngập Tràn Hạnh Phúc!】",
@@ -4258,7 +4422,7 @@
       "thumbnail": "https://i4.ytimg.com/vi/OipvRtS-LG8/hqdefault.jpg",
       "publishedAt": "2026-11-29T08:00:37+00:00",
       "updatedAt": "2026-11-29T08:00:37+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -4296,7 +4460,7 @@
       "thumbnail": "https://i2.ytimg.com/vi/MgVjWjFGCiE/hqdefault.jpg",
       "publishedAt": "2026-11-29T08:00:13+00:00",
       "updatedAt": "2026-11-29T08:00:13+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -43554,78 +43718,6 @@
       ],
       "channelIds": [
         "vanmonggiao"
-      ]
-    },
-    {
-      "id": "film_448",
-      "title": "Không Gian Tích Trữ: Tôi Có Tứ Hợp Viện Sinh Tồn Tận Thế!",
-      "channelId": "thienanhstudio9",
-      "channelName": "Thiên Ảnh Studio",
-      "channelUrl": "https://www.youtube.com/@thienanhstudio9",
-      "playlistUrl": "https://www.youtube.com/playlist?list=PLPlyfpVdWEG0",
-      "totalParts": 3,
-      "partsStr": "3 phần",
-      "totalDurationSec": 34177,
-      "totalDurationStr": "9 giờ 29 phút",
-      "review": "Tôi Có Tứ Hợp Viện Sinh Tồn Tận Thế!",
-      "genres": [
-        "Sinh tồn / Mạt thế"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/QYcSkwfNXZc/hqdefault.jpg",
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 1",
-          "title": "Full Phần 1 | Không Gian Tích Trữ: Tôi Có Tứ Hợp Viện Sinh Tồn Tận Thế!",
-          "url": "https://www.youtube.com/watch?v=QYcSkwfNXZc",
-          "id": "QYcSkwfNXZc",
-          "duration": 11336,
-          "durationStr": "3:08:56",
-          "isRedundant": false,
-          "views": 15074,
-          "likes": 362,
-          "publishedAt": "2026-10-26T00:00:00+00:00",
-          "channelId": "thienanhstudio9",
-          "channelName": "Thiên Ảnh Studio"
-        },
-        {
-          "index": 2,
-          "label": "Phần 2",
-          "title": "Full Phần 2 | Không Gian Tích Trữ: Tôi Có Tứ Hợp Viện Sinh Tồn Tận Thế!",
-          "url": "https://www.youtube.com/watch?v=u-gsw3nxJPw",
-          "id": "u-gsw3nxJPw",
-          "duration": 11831,
-          "durationStr": "3:17:11",
-          "isRedundant": false,
-          "views": 8074,
-          "likes": 220,
-          "publishedAt": "2026-11-08T00:00:00+00:00",
-          "channelId": "thienanhstudio9",
-          "channelName": "Thiên Ảnh Studio"
-        },
-        {
-          "index": 3,
-          "label": "Phần 3",
-          "title": "Full Phần 3 | Không Gian Tích Trữ: Tôi Có Tứ Hợp Viện Sinh Tồn Tận Thế!",
-          "url": "https://www.youtube.com/watch?v=cYRkGWDlZSY",
-          "id": "cYRkGWDlZSY",
-          "duration": 11010,
-          "durationStr": "3:03:30",
-          "publishedAt": "2026-11-16T13:17:21+00:00",
-          "views": 1098,
-          "likes": 45,
-          "isRedundant": false,
-          "channelId": "thienanhstudio9",
-          "channelName": "Thiên Ảnh Studio"
-        }
-      ],
-      "totalViews": 24246,
-      "totalLikes": 627,
-      "publishedAt": "2026-10-26T00:00:00+00:00",
-      "updatedAt": "2026-11-16T13:17:21+00:00",
-      "isRecent24h": false,
-      "channelIds": [
-        "thienanhstudio9"
       ]
     },
     {
