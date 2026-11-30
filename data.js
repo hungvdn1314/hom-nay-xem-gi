@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 6964,
+    "totalFilms": 6966,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-11-30T02:45:33.018567+00:00",
+    "lastUpdated": "2026-11-30T03:00:48.463658+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -130,7 +130,7 @@ window.FILMS_DATA = {
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 671
+      "filmCount": 672
     },
     {
       "id": "naophangtutien",
@@ -202,7 +202,7 @@ window.FILMS_DATA = {
       "id": "trumphimsinhton",
       "name": "Trùm Phim Sinh Tồn New",
       "url": "https://www.youtube.com/@Tr%C3%B9mPhimSinhT%E1%BB%93n1",
-      "filmCount": 339,
+      "filmCount": 340,
       "groupId": "group_trumphimsinhton",
       "groupName": "Hệ Thống Trùm Phim Sinh Tồn New"
     },
@@ -244,6 +244,82 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_6967",
+      "title": "9 GIỜ 40 | Xuyên Không Thành Lính Biên Ải, Dùng Chiến Thuật Hiện Đại Đánh Tan Đại Quân Tiên Bi!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 0,
+      "totalDurationStr": "Đang cập nhật",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: ⚔️ **Thẩm Liệt**, một lính đặc chủng hiện đại, bất ngờ xuyên không về thời cổ đại, trở thành tên lính ngốc bị mọi người khinh thường tại Hắc Hà Đôn. Nhờ kiến thức quân sự và kinh nghiệm chiến đấu, hắn nhanh chóng lập chiến công, từng bước thay đổi số phận. 🔥 Từ một binh lính thấp...",
+      "genres": [
+        "Võ hiệp / Cổ trang",
+        "Xuyên không / Trọng sinh"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/vM8QbMKRQUM/hqdefault.jpg",
+      "publishedAt": "2026-11-30T03:00:26+00:00",
+      "updatedAt": "2026-11-30T03:00:26+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "9 GIỜ 40 | Xuyên Không Thành Lính Biên Ải, Dùng Chiến Thuật Hiện Đại Đánh Tan Đại Quân Tiên Bi!",
+          "url": "https://www.youtube.com/watch?v=vM8QbMKRQUM",
+          "id": "vM8QbMKRQUM",
+          "duration": 0,
+          "durationStr": "",
+          "publishedAt": "2026-11-30T03:00:26+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_6968",
+      "title": "20 Giờ Thỏa Mãn | Vạn Pháp Tiên Tôn: Thiếu Chủ Phế Vật Thức Tỉnh Hệ Thống Thiên Phú Thần Cấp",
+      "channelId": "trumphimsinhton",
+      "channelName": "Trùm Phim Sinh Tồn New",
+      "channelUrl": "https://www.youtube.com/@Tr%C3%B9mPhimSinhT%E1%BB%93n1",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 0,
+      "totalDurationStr": "Đang cập nhật",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "20 Giờ Thỏa Mãn | Vạn Pháp Tiên Tôn: Thiếu Chủ Phế Vật Thức Tỉnh Hệ Thống Thiên Phú Thần Cấp | Trùm Phim Sinh Tồn New Tóm tắt nội dung: Tô Mộ Tiên xuyên không thành thiếu chủ dòng đích của tiên tộc Tô thị đã lưu lạc 70 năm. Vì bị đánh cắp linh căn, hắn trở thành phế vật mang tạp linh căn, chịu đủ sự khinh miệt và sỉ nhục từ con nuôi Tô Minh Hoàng, một...",
+      "genres": [
+        "Hệ thống / Thức tỉnh",
+        "Tu tiên / Huyền huyễn"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/uKn82T82c8w/hqdefault.jpg",
+      "publishedAt": "2026-11-30T03:00:26+00:00",
+      "updatedAt": "2026-11-30T03:00:26+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "20 Giờ Thỏa Mãn | Vạn Pháp Tiên Tôn: Thiếu Chủ Phế Vật Thức Tỉnh Hệ Thống Thiên Phú Thần Cấp",
+          "url": "https://www.youtube.com/watch?v=uKn82T82c8w",
+          "id": "uKn82T82c8w",
+          "duration": 0,
+          "durationStr": "",
+          "publishedAt": "2026-11-30T03:00:26+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_6966",
       "title": "Full Phần 1 | Trò Chơi Kinh Dị: Bí Kíp Cho Ma Quỷ Ăn Để Sinh Tồn Trong Phó Bản!",
@@ -4653,7 +4729,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i2.ytimg.com/vi/MccM_wEuoOQ/hqdefault.jpg",
       "publishedAt": "2026-11-29T03:00:38+00:00",
       "updatedAt": "2026-11-29T03:00:38+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -4691,7 +4767,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i4.ytimg.com/vi/OW948bRdjKY/hqdefault.jpg",
       "publishedAt": "2026-11-29T03:00:15+00:00",
       "updatedAt": "2026-11-29T03:00:15+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -4728,7 +4804,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i2.ytimg.com/vi/e-_NvS-cgDI/hqdefault.jpg",
       "publishedAt": "2026-11-29T02:47:39+00:00",
       "updatedAt": "2026-11-29T02:47:39+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
