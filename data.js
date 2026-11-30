@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 6979,
+    "totalFilms": 6981,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-11-30T06:45:35.689791+00:00",
+    "lastUpdated": "2026-11-30T07:00:50.457135+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -124,7 +124,7 @@ window.FILMS_DATA = {
       "id": "huyensutieumuoi",
       "name": "Huyền Sư Tiểu Muội",
       "url": "https://www.youtube.com/@Huy%E1%BB%81nS%C6%B0Ti%E1%BB%83uMu%E1%BB%99i",
-      "filmCount": 60
+      "filmCount": 61
     },
     {
       "id": "2ksub",
@@ -202,7 +202,7 @@ window.FILMS_DATA = {
       "id": "trumphimsinhton",
       "name": "Trùm Phim Sinh Tồn New",
       "url": "https://www.youtube.com/@Tr%C3%B9mPhimSinhT%E1%BB%93n1",
-      "filmCount": 342,
+      "filmCount": 343,
       "groupId": "group_trumphimsinhton",
       "groupName": "Hệ Thống Trùm Phim Sinh Tồn New"
     },
@@ -244,6 +244,82 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_6982",
+      "title": "Full Bộ 01~110 | Thức Tỉnh Hệ Thống 18 Tầng Địa Ngục, Khống Chế Quỷ Lập Lại Trật Tự Nhân Gian",
+      "channelId": "huyensutieumuoi",
+      "channelName": "Huyền Sư Tiểu Muội",
+      "channelUrl": "https://www.youtube.com/@Huy%E1%BB%81nS%C6%B0Ti%E1%BB%83uMu%E1%BB%99i",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 7626,
+      "totalDurationStr": "2 giờ 07 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Trong thế giới dị năng giả coi mạng dân thường như cỏ rác, em gái Tô Hưu chết oan vì cuộc tư đấu của chúng. Đau đớn tột cùng, anh thức tỉnh Hệ thống Địa Ngục, khống chế Quỷ Gõ Cửa, Xe Buýt Ma và Quỷ Ô vô giải, càn quét cường giả lập lại trật tự nhân gian. 🔔 Nhấn chuông thông báo để không bỏ lỡ các tập phim kỳ ảo, tu chân và đô thị dị năng mới nhất mỗi...",
+      "genres": [
+        "Hệ thống / Thức tỉnh",
+        "Tu tiên / Huyền huyễn"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/Fk4Uk6C6PZA/hqdefault.jpg",
+      "publishedAt": "2026-11-30T07:00:23+00:00",
+      "updatedAt": "2026-11-30T07:00:23+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full Bộ 01~110 | Thức Tỉnh Hệ Thống 18 Tầng Địa Ngục, Khống Chế Quỷ Lập Lại Trật Tự Nhân Gian",
+          "url": "https://www.youtube.com/watch?v=Fk4Uk6C6PZA",
+          "id": "Fk4Uk6C6PZA",
+          "duration": 7626,
+          "durationStr": "2:07:06",
+          "publishedAt": "2026-11-30T07:00:23+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_6983",
+      "title": "6 Giờ | Nuôi Dưỡng Thần Minh: Ai Tin Nàng Thì Được Ban Phúc, Ai Mắng Nàng Thì Gặp Xui Xẻo",
+      "channelId": "trumphimsinhton",
+      "channelName": "Trùm Phim Sinh Tồn New",
+      "channelUrl": "https://www.youtube.com/@Tr%C3%B9mPhimSinhT%E1%BB%93n1",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 22527,
+      "totalDurationStr": "6 giờ 15 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "6 Giờ | Nuôi Dưỡng Thần Minh: Ai Tin Nàng Thì Được Ban Phúc, Ai Mắng Nàng Thì Gặp Xui Xẻo | Trùm Phim Sinh Tồn New Phim: Nuôi Dưỡng Thần Minh: Nàng Có Thể Ban Phúc. Tóm tắt nội dung: Họa thần Mãn Nguyệt bị ông nội đá khỏi Chủ Thần Giới, trọng sinh thành cô gái đáng thương cùng tên, chỉ sau một đêm từ thí sinh trở thành giám khảo chương trình tuyển tú....",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Sinh tồn / Mạt thế"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/8lkP2IvjJq0/hqdefault.jpg",
+      "publishedAt": "2026-11-30T07:00:17+00:00",
+      "updatedAt": "2026-11-30T07:00:17+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "6 Giờ | Nuôi Dưỡng Thần Minh: Ai Tin Nàng Thì Được Ban Phúc, Ai Mắng Nàng Thì Gặp Xui Xẻo",
+          "url": "https://www.youtube.com/watch?v=8lkP2IvjJq0",
+          "id": "8lkP2IvjJq0",
+          "duration": 22527,
+          "durationStr": "6:15:27",
+          "publishedAt": "2026-11-30T07:00:17+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_6981",
       "title": "[Full] Tình Cờ Qua Đêm Với Mỹ Nữ Lạ Không Ngờ Lại Là Cô Giáo Tiếng Anh Mới Chuyển Tới! | MyCherrySub",
@@ -4260,7 +4336,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i1.ytimg.com/vi/lxMIAOpSr2k/hqdefault.jpg",
       "publishedAt": "2026-11-29T07:00:13+00:00",
       "updatedAt": "2026-11-29T07:00:13+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -4298,7 +4374,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i1.ytimg.com/vi/84526fzrcuk/hqdefault.jpg",
       "publishedAt": "2026-11-29T07:00:03+00:00",
       "updatedAt": "2026-11-29T07:00:03+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
