@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 6993,
+    "totalFilms": 6996,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-11-30T10:45:31.771180+00:00",
+    "lastUpdated": "2026-11-30T11:00:53.804401+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -130,7 +130,7 @@
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 678
+      "filmCount": 679
     },
     {
       "id": "naophangtutien",
@@ -154,7 +154,7 @@
       "id": "daudauvietsub",
       "name": "Đậu Đậu Vietsub",
       "url": "https://www.youtube.com/@daudau.vietsub",
-      "filmCount": 354
+      "filmCount": 355
     },
     {
       "id": "godsub",
@@ -202,7 +202,7 @@
       "id": "trumphimsinhton",
       "name": "Trùm Phim Sinh Tồn New",
       "url": "https://www.youtube.com/@Tr%C3%B9mPhimSinhT%E1%BB%93n1",
-      "filmCount": 346,
+      "filmCount": 347,
       "groupId": "group_trumphimsinhton",
       "groupName": "Hệ Thống Trùm Phim Sinh Tồn New"
     },
@@ -244,6 +244,176 @@
     }
   ],
   "films": [
+    {
+      "id": "film_6996",
+      "title": "23 GIỜ 50 THỎA MÃN | Xuyên Không Làm Mẹ Kế 3 Con, Nữ Thần Y Đổi Đời Cả Gia Đình!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 85663,
+      "totalDurationStr": "23 giờ 47 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: ⚔️ **Diệp Hân Nhiên**, một cô gái có kiến thức y học hiện đại, bất ngờ xuyên không về thời cổ đại, bị ép gả cho **Tiêu Hoài An**, một thợ săn bị thương ở chân đang nuôi ba đứa trẻ. Từ một gia đình nghèo khó, nàng quyết tâm dùng y thuật và trí thông minh để thay đổi số phận. 🔥 Nhờ...",
+      "genres": [
+        "Đô thị / Ngôn tình",
+        "Võ hiệp / Cổ trang"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/LxWppJLg1RA/hqdefault.jpg",
+      "publishedAt": "2026-11-30T11:00:28+00:00",
+      "updatedAt": "2026-11-30T11:00:28+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "23 GIỜ 50 THỎA MÃN | Xuyên Không Làm Mẹ Kế 3 Con, Nữ Thần Y Đổi Đời Cả Gia Đình!",
+          "url": "https://www.youtube.com/watch?v=LxWppJLg1RA",
+          "id": "LxWppJLg1RA",
+          "duration": 85663,
+          "durationStr": "23:47:43",
+          "publishedAt": "2026-11-30T11:00:28+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_6998",
+      "title": "11 Giờ | Ai Dạy Anh Điều Khiển Cơ Nương Chỉ Số Tấn Công Bằng 0 Kiểu Này Vậy | Trùm Phim Sinh Tồn New",
+      "channelId": "trumphimsinhton",
+      "channelName": "Trùm Phim Sinh Tồn New",
+      "channelUrl": "https://www.youtube.com/@Tr%C3%B9mPhimSinhT%E1%BB%93n1",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 40804,
+      "totalDurationStr": "11 giờ 20 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "11 Giờ | Ai Dạy Anh Điều Khiển Cơ Nương Chỉ Số Tấn Công Bằng 0 Kiểu Này Vậy | Trùm Phim Sinh Tồn New Kiếp trước, Khương Không là phi công át chủ bài của Liên Hiệp Nhân Loại, vì bị phản bội mà rơi máy bay và xuyên không đến thế giới cơ nương. Sau ba năm ẩn mình, anh được phân phối cơ nương cấp A Vũ Hạc với chỉ số tấn công và khóa mục tiêu đều bằng 0. Nhờ...",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Xuyên không / Trọng sinh"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/VzpOQ-PtMsc/hqdefault.jpg",
+      "publishedAt": "2026-11-30T11:00:05+00:00",
+      "updatedAt": "2026-11-30T11:00:05+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "11 Giờ | Ai Dạy Anh Điều Khiển Cơ Nương Chỉ Số Tấn Công Bằng 0 Kiểu Này Vậy | Trùm Phim Sinh Tồn New",
+          "url": "https://www.youtube.com/watch?v=VzpOQ-PtMsc",
+          "id": "VzpOQ-PtMsc",
+          "duration": 40804,
+          "durationStr": "11:20:04",
+          "publishedAt": "2026-11-30T11:00:05+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_6997",
+      "title": "Tưởng Gặp Lừa Đảo Xuyên Biên Giới Hóa Ra Là Bố Già Của Nữ Võ Đế Dị Giới! | Đậu Đậu Vietsub",
+      "channelId": "daudauvietsub",
+      "channelName": "Đậu Đậu Vietsub",
+      "channelUrl": "https://www.youtube.com/@daudau.vietsub",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 19532,
+      "totalDurationStr": "5 giờ 25 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Tưởng Gặp Lừa Đảo Xuyên Biên Giới Hóa Ra Là Bố Già Của Nữ Võ Đế Dị Giới! | Đậu Đậu Vietsub 📋 TÓM TẮT : Lâm Phàm tưởng gặp lừa đảo nên bịa chuyện tu tiên, gửi đồ thường, nào ngờ giúp Nữ Võ Đế dị giới cứu nước, còn mình khỏi bệnh hóa mạnh 📋 THÔNG ĐIỆP TÍCH CỰC * Dù bị người đời gắn mác hay rơi vào nghịch cảnh khắc nghiệt, giá trị của bạn vẫn do chính bạn...",
+      "genres": [
+        "Cao võ / Dị năng",
+        "Tu tiên / Huyền huyễn"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/P_9rf8zZHzs/hqdefault.jpg",
+      "publishedAt": "2026-11-30T11:00:01+00:00",
+      "updatedAt": "2026-11-30T11:00:01+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Tưởng Gặp Lừa Đảo Xuyên Biên Giới Hóa Ra Là Bố Già Của Nữ Võ Đế Dị Giới! | Đậu Đậu Vietsub",
+          "url": "https://www.youtube.com/watch?v=P_9rf8zZHzs",
+          "id": "P_9rf8zZHzs",
+          "duration": 19532,
+          "durationStr": "5:25:32",
+          "publishedAt": "2026-11-30T11:00:01+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_6992",
+      "title": "Phần 1- 3(1): Phàm Nhân Tu Tiên – Tạp Dịch Ngoại Môn Mỗi Năm Tăng Một Cảnh Giới",
+      "channelId": "naophangtutien",
+      "channelName": "Não Phẳng Tu Tiên",
+      "channelUrl": "https://www.youtube.com/@nao-phang",
+      "playlistUrl": null,
+      "totalParts": 2,
+      "partsStr": "2 phần",
+      "totalDurationSec": 35781,
+      "totalDurationStr": "9 giờ 56 phút",
+      "totalViews": 118,
+      "totalLikes": 9,
+      "review": "Tên Phim: Phàm Nhân Tu Tiên – Tạp Dịch Ngoại Môn Mỗi Năm Tăng Một Cảnh Giới 👉 “Video này chạy bằng cơm với niềm đam mê 🥲 Ai thương thì donate cho ad có động lực tiếp tục nha! Không có gì ngoài lòng biết ơn 🚀” Từ khoá: ✔ Phàm Nhân Bách Thế Thư ✔ Phim Hoạt Hình Trung Quốc ✔ Hoạt Hình 3D ✔ Hoạt Hình Xuyên Không ✔ Hoạt Hình Cổ Trang ✔ Hoạt Hình TQ ✔ HHTQ ✔...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Võ hiệp / Cổ trang"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/qeb6hwqt5wQ/hqdefault.jpg",
+      "publishedAt": "2026-11-30T09:51:15+00:00",
+      "updatedAt": "2026-11-30T10:47:59+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1-3",
+          "title": "Phần 1- 3(1): Phàm Nhân Tu Tiên – Tạp Dịch Ngoại Môn Mỗi Năm Tăng Một Cảnh Giới",
+          "url": "https://www.youtube.com/watch?v=qeb6hwqt5wQ",
+          "id": "qeb6hwqt5wQ",
+          "duration": 14548,
+          "durationStr": "4:02:28",
+          "publishedAt": "2026-11-30T09:51:15+00:00",
+          "views": 66,
+          "likes": 6,
+          "isRedundant": false
+        },
+        {
+          "index": 2,
+          "label": "Phần 1-3",
+          "title": "Phần 1- 3(2): Phàm Nhân Tu Tiên – Tạp Dịch Ngoại Môn Mỗi Năm Tăng Một Cảnh Giới",
+          "url": "https://www.youtube.com/watch?v=yW3D8I1fDRY",
+          "id": "yW3D8I1fDRY",
+          "duration": 21233,
+          "durationStr": "5:53:53",
+          "publishedAt": "2026-11-30T10:47:59+00:00",
+          "views": 52,
+          "likes": 3,
+          "isRedundant": false,
+          "channelId": "naophangtutien",
+          "channelName": "Não Phẳng Tu Tiên"
+        }
+      ],
+      "channelIds": [
+        "naophangtutien"
+      ]
+    },
     {
       "id": "film_966",
       "title": "Phần 1, Hành Trình Sinh Tồn Chuyến Tàu T.ử Thần,  Thiên Tài Tâm Lý Dùng Trí Tuệ Phá Giải Quy Tắc",
@@ -581,44 +751,6 @@
           "publishedAt": "2026-11-30T09:57:31+00:00",
           "views": 4,
           "likes": 0,
-          "isRedundant": false
-        }
-      ]
-    },
-    {
-      "id": "film_6992",
-      "title": "Phần 1- 3(1): Phàm Nhân Tu Tiên – Tạp Dịch Ngoại Môn Mỗi Năm Tăng Một Cảnh Giới",
-      "channelId": "naophangtutien",
-      "channelName": "Não Phẳng Tu Tiên",
-      "channelUrl": "https://www.youtube.com/@nao-phang",
-      "playlistUrl": null,
-      "totalParts": 1,
-      "partsStr": "1 phần (Phần 1)",
-      "totalDurationSec": 14548,
-      "totalDurationStr": "4 giờ 02 phút",
-      "totalViews": 66,
-      "totalLikes": 6,
-      "review": "Tên Phim: Phàm Nhân Tu Tiên – Tạp Dịch Ngoại Môn Mỗi Năm Tăng Một Cảnh Giới 👉 “Video này chạy bằng cơm với niềm đam mê 🥲 Ai thương thì donate cho ad có động lực tiếp tục nha! Không có gì ngoài lòng biết ơn 🚀” Từ khoá: ✔ Phàm Nhân Bách Thế Thư ✔ Phim Hoạt Hình Trung Quốc ✔ Hoạt Hình 3D ✔ Hoạt Hình Xuyên Không ✔ Hoạt Hình Cổ Trang ✔ Hoạt Hình TQ ✔ HHTQ ✔...",
-      "genres": [
-        "Tu tiên / Huyền huyễn",
-        "Võ hiệp / Cổ trang"
-      ],
-      "thumbnail": "https://i2.ytimg.com/vi/qeb6hwqt5wQ/hqdefault.jpg",
-      "publishedAt": "2026-11-30T09:51:15+00:00",
-      "updatedAt": "2026-11-30T09:51:15+00:00",
-      "isRecent24h": true,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 1-3",
-          "title": "Phần 1- 3(1): Phàm Nhân Tu Tiên – Tạp Dịch Ngoại Môn Mỗi Năm Tăng Một Cảnh Giới",
-          "url": "https://www.youtube.com/watch?v=qeb6hwqt5wQ",
-          "id": "qeb6hwqt5wQ",
-          "duration": 14548,
-          "durationStr": "4:02:28",
-          "publishedAt": "2026-11-30T09:51:15+00:00",
-          "views": 66,
-          "likes": 6,
           "isRedundant": false
         }
       ]
@@ -4139,7 +4271,7 @@
       "thumbnail": "https://i1.ytimg.com/vi/hdqKN9pqr1I/hqdefault.jpg",
       "publishedAt": "2026-11-29T11:00:22+00:00",
       "updatedAt": "2026-11-29T11:00:22+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -4177,7 +4309,7 @@
       "thumbnail": "https://i2.ytimg.com/vi/Q_liLddcjwo/hqdefault.jpg",
       "publishedAt": "2026-11-29T11:00:21+00:00",
       "updatedAt": "2026-11-29T11:00:21+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -4215,7 +4347,7 @@
       "thumbnail": "https://i2.ytimg.com/vi/QpL-Tt_xg5E/hqdefault.jpg",
       "publishedAt": "2026-11-29T11:00:14+00:00",
       "updatedAt": "2026-11-29T11:00:14+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -4253,7 +4385,7 @@
       "thumbnail": "https://i2.ytimg.com/vi/mK0cAY6hgDg/hqdefault.jpg",
       "publishedAt": "2026-11-29T11:00:08+00:00",
       "updatedAt": "2026-11-29T11:00:08+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
