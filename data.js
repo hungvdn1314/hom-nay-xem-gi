@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7010,
+    "totalFilms": 7011,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-11-30T23:00:45.252035+00:00",
+    "lastUpdated": "2026-11-30T23:15:36.324301+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -202,7 +202,7 @@ window.FILMS_DATA = {
       "id": "trumphimsinhton",
       "name": "Trùm Phim Sinh Tồn New",
       "url": "https://www.youtube.com/@Tr%C3%B9mPhimSinhT%E1%BB%93n1",
-      "filmCount": 348,
+      "filmCount": 349,
       "groupId": "group_trumphimsinhton",
       "groupName": "Hệ Thống Trùm Phim Sinh Tồn New"
     },
@@ -244,6 +244,44 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_7013",
+      "title": "13 Giờ | Sinh Tồn Trên Quốc Lộ Vô Tận, Khởi Đầu Với Xe Ba Bánh Và Goblin | Trùm Phim Sinh Tồn New",
+      "channelId": "trumphimsinhton",
+      "channelName": "Trùm Phim Sinh Tồn New",
+      "channelUrl": "https://www.youtube.com/@Tr%C3%B9mPhimSinhT%E1%BB%93n1",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 48797,
+      "totalDurationStr": "13 giờ 33 phút",
+      "totalViews": 14,
+      "totalLikes": 1,
+      "review": "13 Giờ | Sinh Tồn Trên Quốc Lộ Vô Tận, Khởi Đầu Với Xe Ba Bánh Và Goblin | Trùm Phim Sinh Tồn New Phim: Ta Dẫn Goblin Sinh Tồn Giữa Tận Thế. Tóm tắt nội dung: Trần Phàm, một người làm công ăn lương, vô tình đọc được bình luận kỳ lạ rồi bị cuốn vào trò chơi sinh tồn chân thực toàn dân. Tại đây, tài sản và địa vị đều trở về con số không, mỗi người chỉ được...",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Trò chơi / Phó bản"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/ZHZT00HcnFc/hqdefault.jpg",
+      "publishedAt": "2026-11-30T23:00:33+00:00",
+      "updatedAt": "2026-11-30T23:00:33+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "13 Giờ | Sinh Tồn Trên Quốc Lộ Vô Tận, Khởi Đầu Với Xe Ba Bánh Và Goblin | Trùm Phim Sinh Tồn New",
+          "url": "https://www.youtube.com/watch?v=ZHZT00HcnFc",
+          "id": "ZHZT00HcnFc",
+          "duration": 48797,
+          "durationStr": "13:33:17",
+          "publishedAt": "2026-11-30T23:00:33+00:00",
+          "views": 14,
+          "likes": 1,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_430",
       "title": "Nàng Đến Từ Màn Đêm",
