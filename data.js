@@ -6,7 +6,7 @@ window.FILMS_DATA = {
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-11-30T06:00:55.629309+00:00",
+    "lastUpdated": "2026-11-30T06:15:42.659911+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -253,8 +253,8 @@ window.FILMS_DATA = {
       "playlistUrl": null,
       "totalParts": 1,
       "partsStr": "1 phần (Phần 1)",
-      "totalDurationSec": 0,
-      "totalDurationStr": "Đang cập nhật",
+      "totalDurationSec": 42853,
+      "totalDurationStr": "11 giờ 54 phút",
       "totalViews": 0,
       "totalLikes": 0,
       "review": "12 Giờ | Tu Tiên Trăm Năm Không Tăng Cảnh Giới, Ta Thức Tỉnh Hệ Thống Càng Mất Máu Càng Mạnh | Trùm Phim Sinh Tồn New Phim: Tu Tiên: Càng Mất Máu Càng Mạnh. Tóm tắt nội dung: Cố Trường Dạ xuyên không đến giới tu tiên, thức tỉnh hệ thống càng mất máu càng mạnh. Suốt hơn trăm năm không tăng tu vi, hắn dồn toàn bộ tài nguyên để tích lũy triệu điểm máu. Mang...",
@@ -273,8 +273,8 @@ window.FILMS_DATA = {
           "title": "12 Giờ | Tu Tiên Trăm Năm Không Tăng Cảnh Giới, Ta Thức Tỉnh Hệ Thống Càng Mất Máu Càng Mạnh",
           "url": "https://www.youtube.com/watch?v=GdY-56lhMlg",
           "id": "GdY-56lhMlg",
-          "duration": 0,
-          "durationStr": "",
+          "duration": 42853,
+          "durationStr": "11:54:13",
           "publishedAt": "2026-11-30T06:00:32+00:00",
           "views": 0,
           "likes": 0,
@@ -4394,7 +4394,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i3.ytimg.com/vi/fAmuWUqUDfc/hqdefault.jpg",
       "publishedAt": "2026-11-29T06:02:51+00:00",
       "updatedAt": "2026-11-29T06:02:51+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
