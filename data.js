@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 6975,
+    "totalFilms": 6978,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-11-30T05:45:34.920713+00:00",
+    "lastUpdated": "2026-11-30T06:00:55.629309+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -130,7 +130,7 @@ window.FILMS_DATA = {
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 674
+      "filmCount": 675
     },
     {
       "id": "naophangtutien",
@@ -180,7 +180,7 @@ window.FILMS_DATA = {
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 75,
+      "filmCount": 76,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -202,7 +202,7 @@ window.FILMS_DATA = {
       "id": "trumphimsinhton",
       "name": "Trùm Phim Sinh Tồn New",
       "url": "https://www.youtube.com/@Tr%C3%B9mPhimSinhT%E1%BB%93n1",
-      "filmCount": 341,
+      "filmCount": 342,
       "groupId": "group_trumphimsinhton",
       "groupName": "Hệ Thống Trùm Phim Sinh Tồn New"
     },
@@ -244,6 +244,120 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_6980",
+      "title": "12 Giờ | Tu Tiên Trăm Năm Không Tăng Cảnh Giới, Ta Thức Tỉnh Hệ Thống Càng Mất Máu Càng Mạnh",
+      "channelId": "trumphimsinhton",
+      "channelName": "Trùm Phim Sinh Tồn New",
+      "channelUrl": "https://www.youtube.com/@Tr%C3%B9mPhimSinhT%E1%BB%93n1",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 0,
+      "totalDurationStr": "Đang cập nhật",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "12 Giờ | Tu Tiên Trăm Năm Không Tăng Cảnh Giới, Ta Thức Tỉnh Hệ Thống Càng Mất Máu Càng Mạnh | Trùm Phim Sinh Tồn New Phim: Tu Tiên: Càng Mất Máu Càng Mạnh. Tóm tắt nội dung: Cố Trường Dạ xuyên không đến giới tu tiên, thức tỉnh hệ thống càng mất máu càng mạnh. Suốt hơn trăm năm không tăng tu vi, hắn dồn toàn bộ tài nguyên để tích lũy triệu điểm máu. Mang...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/GdY-56lhMlg/hqdefault.jpg",
+      "publishedAt": "2026-11-30T06:00:32+00:00",
+      "updatedAt": "2026-11-30T06:00:32+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "12 Giờ | Tu Tiên Trăm Năm Không Tăng Cảnh Giới, Ta Thức Tỉnh Hệ Thống Càng Mất Máu Càng Mạnh",
+          "url": "https://www.youtube.com/watch?v=GdY-56lhMlg",
+          "id": "GdY-56lhMlg",
+          "duration": 0,
+          "durationStr": "",
+          "publishedAt": "2026-11-30T06:00:32+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_6978",
+      "title": "11 GIỜ THỎA MÃN | Mạt Thế Thức Tỉnh Dãy Số Ăn Thần, Nuốt Thần Minh Để Tiến Hóa!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 40653,
+      "totalDurationStr": "11 giờ 17 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: ⚔️ **Tần Tư Dương** xuyên không đến Lam Tinh, nơi mặt trời bị chim khổng lồ nuốt chửng, khiến thế giới chìm trong đêm vĩnh hằng. Thần minh tàn sát nhân loại, buộc con người phải thức tỉnh sức mạnh Dãy Số để sinh tồn. 🔥 Trong khi người khác phải liều mạng săn thần, Tần Tư Dương lại...",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Ngự thú / Tiến hóa"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/j4njQWReMvo/hqdefault.jpg",
+      "publishedAt": "2026-11-30T06:00:16+00:00",
+      "updatedAt": "2026-11-30T06:00:16+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "11 GIỜ THỎA MÃN | Mạt Thế Thức Tỉnh Dãy Số Ăn Thần, Nuốt Thần Minh Để Tiến Hóa!",
+          "url": "https://www.youtube.com/watch?v=j4njQWReMvo",
+          "id": "j4njQWReMvo",
+          "duration": 40653,
+          "durationStr": "11:17:33",
+          "publishedAt": "2026-11-30T06:00:16+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_6979",
+      "title": "Full Phần 1 |【Ta Đã Hiện Nguyên Hình Rồi, Ngươi Lại Bảo Đây Là Thức Tỉnh Dị Năng?!】",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 9024,
+      "totalDurationStr": "2 giờ 30 phút",
+      "totalViews": 16,
+      "totalLikes": 2,
+      "review": "🎬 【Ta Đã Hiện Nguyên Hình Rồi, Ngươi Lại Bảo Đây Là Thức Tỉnh Dị Năng?!】 🐉⚡ Trong thời đại toàn dân thức tỉnh dị năng, nhân vật chính lại mang một thân phận vô cùng đặc biệt, hoàn toàn khác với người bình thường! Tưởng rằng khi hiện nguyên hình, thân phận thật sự của mình sẽ bị phát hiện, nào ngờ mọi người lại cho rằng đó là biểu hiện của một loại dị...",
+      "genres": [
+        "Cao võ / Dị năng",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/KgjmGo5TWsE/hqdefault.jpg",
+      "publishedAt": "2026-11-30T05:49:51+00:00",
+      "updatedAt": "2026-11-30T05:49:51+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full Phần 1 |【Ta Đã Hiện Nguyên Hình Rồi, Ngươi Lại Bảo Đây Là Thức Tỉnh Dị Năng?!】",
+          "url": "https://www.youtube.com/watch?v=KgjmGo5TWsE",
+          "id": "KgjmGo5TWsE",
+          "duration": 9024,
+          "durationStr": "2:30:24",
+          "publishedAt": "2026-11-30T05:49:51+00:00",
+          "views": 16,
+          "likes": 2,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_6975",
       "title": "Xuống Núi Tìm Chỗ Ăn Bám Nào Ngờ Vớ Trúng Tổng Tài Nghìn Tỷ | Đậu Đậu Vietsub",
@@ -4318,7 +4432,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i1.ytimg.com/vi/tkw0mFDByi0/hqdefault.jpg",
       "publishedAt": "2026-11-29T06:00:17+00:00",
       "updatedAt": "2026-11-29T06:00:17+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -4356,7 +4470,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i4.ytimg.com/vi/ot59kaC4Qvk/hqdefault.jpg",
       "publishedAt": "2026-11-29T06:00:01+00:00",
       "updatedAt": "2026-11-29T06:00:01+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
