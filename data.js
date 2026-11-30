@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7007,
+    "totalFilms": 7008,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-11-30T13:00:50.269135+00:00",
+    "lastUpdated": "2026-11-30T13:15:37.493419+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -180,7 +180,7 @@ window.FILMS_DATA = {
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 82,
+      "filmCount": 83,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -244,6 +244,44 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_7010",
+      "title": "Máy Bay Rơi Xuống Đảo Hoang: Tôi Hấp Thụ Năng Lượng Thiên Thạch, Thức Tỉnh Giao Tiếp Với Muôn Loài",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 8313,
+      "totalDurationStr": "2 giờ 18 phút",
+      "totalViews": 8,
+      "totalLikes": 0,
+      "review": "🎬 【Máy Bay Rơi Xuống Đảo Hoang: Tôi Hấp Thụ Năng Lượng Thiên Thạch, Thức Tỉnh Khả Năng Giao Tiếp Với Muôn Loài!】 ✈️🏝️ Sau một vụ tai nạn máy bay, nhân vật chính bất ngờ lưu lạc trên hòn đảo hoang đầy rẫy hiểm nguy. Giữa hoàn cảnh thiếu thốn lương thực và vật tư sinh tồn, anh tình cờ hấp thụ năng lượng từ thiên thạch, thức tỉnh một năng lực vô cùng đặc...",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/9X3kJEx6PXA/hqdefault.jpg",
+      "publishedAt": "2026-11-30T13:01:04+00:00",
+      "updatedAt": "2026-11-30T13:01:04+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Máy Bay Rơi Xuống Đảo Hoang: Tôi Hấp Thụ Năng Lượng Thiên Thạch, Thức Tỉnh Giao Tiếp Với Muôn Loài",
+          "url": "https://www.youtube.com/watch?v=9X3kJEx6PXA",
+          "id": "9X3kJEx6PXA",
+          "duration": 8313,
+          "durationStr": "2:18:33",
+          "publishedAt": "2026-11-30T13:01:04+00:00",
+          "views": 8,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7008",
       "title": "10 GIỜ 50 THỎA MÃN | Xuyên Không Đại Minh, 20 Tuổi Phong Quốc Công Nắm Trọn Cẩm Y Vệ!",
@@ -3865,7 +3903,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i2.ytimg.com/vi/--l5uq8ji0E/hqdefault.jpg",
       "publishedAt": "2026-11-29T13:15:31+00:00",
       "updatedAt": "2026-11-29T13:15:31+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
