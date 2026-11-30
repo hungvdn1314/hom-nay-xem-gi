@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 6959,
+    "totalFilms": 6960,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-11-30T01:00:46.791983+00:00",
+    "lastUpdated": "2026-11-30T01:15:38.127700+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -124,7 +124,7 @@
       "id": "huyensutieumuoi",
       "name": "Huyền Sư Tiểu Muội",
       "url": "https://www.youtube.com/@Huy%E1%BB%81nS%C6%B0Ti%E1%BB%83uMu%E1%BB%99i",
-      "filmCount": 58
+      "filmCount": 59
     },
     {
       "id": "2ksub",
@@ -245,6 +245,44 @@
   ],
   "films": [
     {
+      "id": "film_6962",
+      "title": "Full Bộ 01~231 | Xuyên Không Thành Dũng Sĩ Chiến Lực Âm 1, Đào Mộ Nhặt Được Đầu Mỹ Nữ Tóc Bạc",
+      "channelId": "huyensutieumuoi",
+      "channelName": "Huyền Sư Tiểu Muội",
+      "channelUrl": "https://www.youtube.com/@Huy%E1%BB%81nS%C6%B0Ti%E1%BB%83uMu%E1%BB%99i",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 16554,
+      "totalDurationStr": "4 giờ 35 phút",
+      "totalViews": 18,
+      "totalLikes": 0,
+      "review": "Bốn mươi hai tỷ người bị ném vào dị giới không phép thuật. Thanh niên chiến lực âm một Ngô Song vô tình đào mộ đánh thức Mia, đại tiểu thư chỉ còn cái đầu điều khiển tóc bạc sống. Cả hai cộng sinh sinh tử, dùng Huyết Mai Khôi và đại bác san phẳng quái vật. 🔔 Nhấn chuông thông báo để không bỏ lỡ các tập phim kỳ ảo, tu chân và đô thị dị năng mới nhất mỗi...",
+      "genres": [
+        "Đô thị / Ngôn tình",
+        "Xuyên không / Trọng sinh"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/ZzN1g_SO81c/hqdefault.jpg",
+      "publishedAt": "2026-11-30T01:02:24+00:00",
+      "updatedAt": "2026-11-30T01:02:24+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full Bộ 01~231 | Xuyên Không Thành Dũng Sĩ Chiến Lực Âm 1, Đào Mộ Nhặt Được Đầu Mỹ Nữ Tóc Bạc",
+          "url": "https://www.youtube.com/watch?v=ZzN1g_SO81c",
+          "id": "ZzN1g_SO81c",
+          "duration": 16554,
+          "durationStr": "4:35:54",
+          "publishedAt": "2026-11-30T01:02:24+00:00",
+          "views": 18,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
       "id": "film_1024",
       "title": "Ngự Quỷ Sư: Người Khác Triệu Hồi Lệ Quỷ, Ta Đánh Thức Tôn Ngộ Không Cấp Thần Thoại!",
       "channelId": "2ksub",
@@ -256,8 +294,8 @@
       "playlistUrl": null,
       "totalParts": 2,
       "partsStr": "2 phần",
-      "totalDurationSec": 18691,
-      "totalDurationStr": "5 giờ 11 phút",
+      "totalDurationSec": 31066,
+      "totalDurationStr": "8 giờ 37 phút",
       "totalViews": 143000,
       "totalLikes": 0,
       "review": "",
@@ -291,8 +329,8 @@
           "title": "SS3 | Ngự Quỷ Sư: Người Khác Triệu Hồi Lệ Quỷ, Ta Đánh Thức Tôn Ngộ Không Cấp Thần Thoại!",
           "url": "https://www.youtube.com/watch?v=M5cg9r0udyA",
           "id": "M5cg9r0udyA",
-          "duration": 0,
-          "durationStr": "",
+          "duration": 12375,
+          "durationStr": "3:26:15",
           "publishedAt": "2026-11-30T01:00:33+00:00",
           "views": 0,
           "likes": 0,
@@ -4428,7 +4466,7 @@
       "thumbnail": "https://i3.ytimg.com/vi/ZGsN3iVfFdM/hqdefault.jpg",
       "publishedAt": "2026-11-29T01:09:19+00:00",
       "updatedAt": "2026-11-29T01:09:19+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
