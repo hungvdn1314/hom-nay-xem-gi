@@ -6,7 +6,7 @@ window.FILMS_DATA = {
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-11-30T11:30:41.105574+00:00",
+    "lastUpdated": "2026-11-30T11:45:35.087600+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -245,6 +245,77 @@ window.FILMS_DATA = {
   ],
   "films": [
     {
+      "id": "film_6992",
+      "title": "Phần 1- 3(1): Phàm Nhân Tu Tiên – Tạp Dịch Ngoại Môn Mỗi Năm Tăng Một Cảnh Giới",
+      "channelId": "naophangtutien",
+      "channelName": "Não Phẳng Tu Tiên",
+      "channelUrl": "https://www.youtube.com/@nao-phang",
+      "playlistUrl": null,
+      "totalParts": 3,
+      "partsStr": "3 phần",
+      "totalDurationSec": 42214,
+      "totalDurationStr": "11 giờ 43 phút",
+      "totalViews": 184,
+      "totalLikes": 13,
+      "review": "Tên Phim: Phàm Nhân Tu Tiên – Tạp Dịch Ngoại Môn Mỗi Năm Tăng Một Cảnh Giới 👉 “Video này chạy bằng cơm với niềm đam mê 🥲 Ai thương thì donate cho ad có động lực tiếp tục nha! Không có gì ngoài lòng biết ơn 🚀” Từ khoá: ✔ Phàm Nhân Bách Thế Thư ✔ Phim Hoạt Hình Trung Quốc ✔ Hoạt Hình 3D ✔ Hoạt Hình Xuyên Không ✔ Hoạt Hình Cổ Trang ✔ Hoạt Hình TQ ✔ HHTQ ✔...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Võ hiệp / Cổ trang"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/qeb6hwqt5wQ/hqdefault.jpg",
+      "publishedAt": "2026-11-30T09:51:15+00:00",
+      "updatedAt": "2026-11-30T11:35:04+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1-3",
+          "title": "Phần 1- 3(1): Phàm Nhân Tu Tiên – Tạp Dịch Ngoại Môn Mỗi Năm Tăng Một Cảnh Giới",
+          "url": "https://www.youtube.com/watch?v=qeb6hwqt5wQ",
+          "id": "qeb6hwqt5wQ",
+          "duration": 14548,
+          "durationStr": "4:02:28",
+          "publishedAt": "2026-11-30T09:51:15+00:00",
+          "views": 66,
+          "likes": 6,
+          "isRedundant": false
+        },
+        {
+          "index": 2,
+          "label": "Phần 1-3",
+          "title": "Phần 1- 3(2): Phàm Nhân Tu Tiên – Tạp Dịch Ngoại Môn Mỗi Năm Tăng Một Cảnh Giới",
+          "url": "https://www.youtube.com/watch?v=yW3D8I1fDRY",
+          "id": "yW3D8I1fDRY",
+          "duration": 21233,
+          "durationStr": "5:53:53",
+          "publishedAt": "2026-11-30T10:47:59+00:00",
+          "views": 52,
+          "likes": 3,
+          "isRedundant": false,
+          "channelId": "naophangtutien",
+          "channelName": "Não Phẳng Tu Tiên"
+        },
+        {
+          "index": 3,
+          "label": "Phần 5",
+          "title": "Phần 5: Phàm Nhân Tu Tiên – Tạp Dịch Ngoại Môn: Mỗi Năm Tăng Một Cảnh Giới",
+          "url": "https://www.youtube.com/watch?v=-3NvPbt3wl0",
+          "id": "-3NvPbt3wl0",
+          "duration": 6433,
+          "durationStr": "1:47:13",
+          "publishedAt": "2026-11-30T11:35:04+00:00",
+          "views": 66,
+          "likes": 4,
+          "isRedundant": false,
+          "channelId": "naophangtutien",
+          "channelName": "Não Phẳng Tu Tiên"
+        }
+      ],
+      "channelIds": [
+        "naophangtutien"
+      ]
+    },
+    {
       "id": "film_6999",
       "title": "Full Tập 01~293 | Bị Đuổi Thức Tỉnh Ấn Ký Hoa Mai, Dùng Tu Vi Huyền Thuật Đỉnh Cao Trừ Tà Cứu Người",
       "channelId": "tieumuoingontinh",
@@ -432,62 +503,6 @@ window.FILMS_DATA = {
           "likes": 2,
           "isRedundant": false
         }
-      ]
-    },
-    {
-      "id": "film_6992",
-      "title": "Phần 1- 3(1): Phàm Nhân Tu Tiên – Tạp Dịch Ngoại Môn Mỗi Năm Tăng Một Cảnh Giới",
-      "channelId": "naophangtutien",
-      "channelName": "Não Phẳng Tu Tiên",
-      "channelUrl": "https://www.youtube.com/@nao-phang",
-      "playlistUrl": null,
-      "totalParts": 2,
-      "partsStr": "2 phần",
-      "totalDurationSec": 35781,
-      "totalDurationStr": "9 giờ 56 phút",
-      "totalViews": 118,
-      "totalLikes": 9,
-      "review": "Tên Phim: Phàm Nhân Tu Tiên – Tạp Dịch Ngoại Môn Mỗi Năm Tăng Một Cảnh Giới 👉 “Video này chạy bằng cơm với niềm đam mê 🥲 Ai thương thì donate cho ad có động lực tiếp tục nha! Không có gì ngoài lòng biết ơn 🚀” Từ khoá: ✔ Phàm Nhân Bách Thế Thư ✔ Phim Hoạt Hình Trung Quốc ✔ Hoạt Hình 3D ✔ Hoạt Hình Xuyên Không ✔ Hoạt Hình Cổ Trang ✔ Hoạt Hình TQ ✔ HHTQ ✔...",
-      "genres": [
-        "Tu tiên / Huyền huyễn",
-        "Võ hiệp / Cổ trang"
-      ],
-      "thumbnail": "https://i2.ytimg.com/vi/qeb6hwqt5wQ/hqdefault.jpg",
-      "publishedAt": "2026-11-30T09:51:15+00:00",
-      "updatedAt": "2026-11-30T10:47:59+00:00",
-      "isRecent24h": true,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 1-3",
-          "title": "Phần 1- 3(1): Phàm Nhân Tu Tiên – Tạp Dịch Ngoại Môn Mỗi Năm Tăng Một Cảnh Giới",
-          "url": "https://www.youtube.com/watch?v=qeb6hwqt5wQ",
-          "id": "qeb6hwqt5wQ",
-          "duration": 14548,
-          "durationStr": "4:02:28",
-          "publishedAt": "2026-11-30T09:51:15+00:00",
-          "views": 66,
-          "likes": 6,
-          "isRedundant": false
-        },
-        {
-          "index": 2,
-          "label": "Phần 1-3",
-          "title": "Phần 1- 3(2): Phàm Nhân Tu Tiên – Tạp Dịch Ngoại Môn Mỗi Năm Tăng Một Cảnh Giới",
-          "url": "https://www.youtube.com/watch?v=yW3D8I1fDRY",
-          "id": "yW3D8I1fDRY",
-          "duration": 21233,
-          "durationStr": "5:53:53",
-          "publishedAt": "2026-11-30T10:47:59+00:00",
-          "views": 52,
-          "likes": 3,
-          "isRedundant": false,
-          "channelId": "naophangtutien",
-          "channelName": "Não Phẳng Tu Tiên"
-        }
-      ],
-      "channelIds": [
-        "naophangtutien"
       ]
     },
     {
@@ -3981,7 +3996,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i.ytimg.com/vi/c5iiDKLQcZg/hqdefault.jpg",
       "publishedAt": "2026-11-04T00:00:00+00:00",
       "updatedAt": "2026-11-29T11:32:20+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
