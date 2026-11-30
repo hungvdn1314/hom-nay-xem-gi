@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 6970,
+    "totalFilms": 6971,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-11-30T04:00:52.658095+00:00",
+    "lastUpdated": "2026-11-30T04:15:39.543351+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -230,7 +230,7 @@ window.FILMS_DATA = {
       "id": "mycherrysub2",
       "name": "Bản Tin Cherry",
       "url": "https://www.youtube.com/@MyCherrySub2",
-      "filmCount": 183,
+      "filmCount": 184,
       "groupId": "group_mycherrysub",
       "groupName": "Hệ Thống MyCherrySub"
     },
@@ -245,6 +245,43 @@ window.FILMS_DATA = {
   ],
   "films": [
     {
+      "id": "film_6973",
+      "title": "[Full] Trốn Thanh Mai Độc Miệng Lên Đại Học Tôi Bị Cô Nàng Tới Tận Cửa Đòi Sống Chung! | MyCherrySub",
+      "channelId": "mycherrysub2",
+      "channelName": "Bản Tin Cherry",
+      "channelUrl": "https://www.youtube.com/@MyCherrySub2",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 10504,
+      "totalDurationStr": "2 giờ 55 phút",
+      "totalViews": 66,
+      "totalLikes": 9,
+      "review": "📽Phim: [Full] Trốn Thanh Mai Độc Miệng Lên Đại Học Tôi Bị Cô Nàng Tới Tận Cửa Đòi Sống Chung! | MyCherrySub Tóm tắt: Tưởng chừng đã thoát khỏi cô bạn thanh mai trúc mã kiêm \"oan gia\" Diệp Thanh Linh sau khi cố tình giấu kín nguyện vọng để lên Đại học Hải Thành học ngành Quản trị Kinh doanh, Lộc Hàng chưa kịp tận hưởng cuộc sống tự do một mình thì \"Diệp...",
+      "genres": [
+        "Đô thị / Ngôn tình"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/gPjDduGFrsQ/hqdefault.jpg",
+      "publishedAt": "2026-11-30T04:05:38+00:00",
+      "updatedAt": "2026-11-30T04:05:38+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "[Full] Trốn Thanh Mai Độc Miệng Lên Đại Học Tôi Bị Cô Nàng Tới Tận Cửa Đòi Sống Chung! | MyCherrySub",
+          "url": "https://www.youtube.com/watch?v=gPjDduGFrsQ",
+          "id": "gPjDduGFrsQ",
+          "duration": 10504,
+          "durationStr": "2:55:04",
+          "publishedAt": "2026-11-30T04:05:38+00:00",
+          "views": 66,
+          "likes": 9,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
       "id": "film_156",
       "title": "Sinh Tồn Tận Thế: Ta Nuôi Binh Đoàn Goblin Thành Đội Quân Bất Bại",
       "channelId": "daudauvietsub",
@@ -256,8 +293,8 @@ window.FILMS_DATA = {
       "playlistUrl": null,
       "totalParts": 3,
       "partsStr": "3 phần",
-      "totalDurationSec": 25115,
-      "totalDurationStr": "6 giờ 58 phút",
+      "totalDurationSec": 34345,
+      "totalDurationStr": "9 giờ 32 phút",
       "totalViews": 398800,
       "totalLikes": 0,
       "review": "Thông điệp tích cực: Dù bị người đời gắn mác hay rơi vào nghịch cảnh khắc nghiệt, giá trị của bạn vẫn do chính bạn định nghĩa. Giữ vững bản lĩnh, tinh thần đồng đội và chút lạc quan hài hước sẽ giúp bạn biến thử thách thành bàn đạp để vươn lên và bảo vệ những điều xứng đáng. Sinh Tồn Tận Thế: Ta Nuôi Binh Đoàn Goblin Thành Đội Quân Bất Bại | Đậu Đậu...",
@@ -305,8 +342,8 @@ window.FILMS_DATA = {
           "title": "Full Mùa 3 | Sinh Tồn Tận Thế: Ta Nuôi Binh Đoàn Goblin Thành Đội Quân Bất Bại | Đậu Đậu Vietsub",
           "url": "https://www.youtube.com/watch?v=sItZFEAO03Y",
           "id": "sItZFEAO03Y",
-          "duration": 0,
-          "durationStr": "",
+          "duration": 9230,
+          "durationStr": "2:33:50",
           "publishedAt": "2026-11-30T04:00:29+00:00",
           "views": 0,
           "likes": 0,
@@ -4801,7 +4838,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i2.ytimg.com/vi/-dVrfkpUUzg/hqdefault.jpg",
       "publishedAt": "2026-11-29T04:14:01+00:00",
       "updatedAt": "2026-11-29T04:14:01+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
