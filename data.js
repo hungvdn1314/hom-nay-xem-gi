@@ -6,7 +6,7 @@ window.FILMS_DATA = {
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-11-30T14:00:55.055816+00:00",
+    "lastUpdated": "2026-11-30T14:15:36.225423+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -253,8 +253,8 @@ window.FILMS_DATA = {
       "playlistUrl": null,
       "totalParts": 1,
       "partsStr": "1 phần (Phần 1)",
-      "totalDurationSec": 0,
-      "totalDurationStr": "Đang cập nhật",
+      "totalDurationSec": 36806,
+      "totalDurationStr": "10 giờ 13 phút",
       "totalViews": 0,
       "totalLikes": 0,
       "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: ⚔️ **Khương Lê** trọng sinh về thời điểm Trò Chơi Thần Tướng giáng lâm hiện thực. Nhờ ký ức kiếp trước và hiểu biết về thần thoại Hoa Hạ, hắn nắm giữ lợi thế mà những người chơi khác không có. 🔥 Trong phó bản tân thủ **Đại Náo Thiên Cung**, khi mọi người lựa chọn phe Thiên Đình...",
@@ -273,8 +273,8 @@ window.FILMS_DATA = {
           "title": "10 GIỜ THỎA MÃN | Trùng Sinh Nhớ Thần Thoại Hoa Hạ, Chọn Tôn Ngộ Không Đại Náo Thiên Cung!",
           "url": "https://www.youtube.com/watch?v=zA0mWJ3Uy5c",
           "id": "zA0mWJ3Uy5c",
-          "duration": 0,
-          "durationStr": "",
+          "duration": 36806,
+          "durationStr": "10:13:26",
           "publishedAt": "2026-11-30T14:00:29+00:00",
           "views": 0,
           "likes": 0,
@@ -3775,7 +3775,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i.ytimg.com/vi/_1jysajPdqc/hqdefault.jpg",
       "publishedAt": "2026-11-17T00:00:00+00:00",
       "updatedAt": "2026-11-29T14:15:25+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
