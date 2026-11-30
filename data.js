@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 6968,
+    "totalFilms": 6969,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-11-30T03:30:38.003080+00:00",
+    "lastUpdated": "2026-11-30T03:45:36.296196+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -180,7 +180,7 @@ window.FILMS_DATA = {
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 73,
+      "filmCount": 74,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -244,6 +244,43 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_6971",
+      "title": "Full END | 【Các Bảo Bối Ơi, Mẹ Thật Sự Là Mẹ Ruột Của Các Con Mà!】",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 22014,
+      "totalDurationStr": "6 giờ 06 phút",
+      "totalViews": 16,
+      "totalLikes": 0,
+      "review": "🎬 【Các Bảo Bối Ơi, Mẹ Thật Sự Là Mẹ Ruột Của Các Con Mà!】 👩‍👧‍👦💖 Rõ ràng là mẹ ruột của những đứa trẻ đáng yêu, vậy mà nữ chính lại phải tìm mọi cách để chứng minh thân phận của mình! Trước sự nghi ngờ và xa cách của các bảo bối, cô quyết tâm dùng tình yêu thương, sự chân thành và những hành động ấm áp để từng bước kéo gần khoảng cách giữa mẹ và các con....",
+      "genres": [
+        "Đô thị / Ngôn tình"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/6fKpGHn9Q2w/hqdefault.jpg",
+      "publishedAt": "2026-11-30T03:33:18+00:00",
+      "updatedAt": "2026-11-30T03:33:18+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full END | 【Các Bảo Bối Ơi, Mẹ Thật Sự Là Mẹ Ruột Của Các Con Mà!】",
+          "url": "https://www.youtube.com/watch?v=6fKpGHn9Q2w",
+          "id": "6fKpGHn9Q2w",
+          "duration": 22014,
+          "durationStr": "6:06:54",
+          "publishedAt": "2026-11-30T03:33:18+00:00",
+          "views": 16,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_6970",
       "title": "Full P2 01~138 | Trọng Sinh Giả Làm Cấp 0 Che Giấu Thực Lực, Ấp Nở Băng Long Vả Mặt Kẻ Thù",
