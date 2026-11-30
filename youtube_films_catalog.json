@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 6978,
+    "totalFilms": 6979,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-11-30T06:15:42.659911+00:00",
+    "lastUpdated": "2026-11-30T06:30:47.275930+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -230,7 +230,7 @@
       "id": "mycherrysub2",
       "name": "Bản Tin Cherry",
       "url": "https://www.youtube.com/@MyCherrySub2",
-      "filmCount": 184,
+      "filmCount": 185,
       "groupId": "group_mycherrysub",
       "groupName": "Hệ Thống MyCherrySub"
     },
@@ -244,6 +244,43 @@
     }
   ],
   "films": [
+    {
+      "id": "film_6981",
+      "title": "[Full] Tình Cờ Qua Đêm Với Mỹ Nữ Lạ Không Ngờ Lại Là Cô Giáo Tiếng Anh Mới Chuyển Tới! | MyCherrySub",
+      "channelId": "mycherrysub2",
+      "channelName": "Bản Tin Cherry",
+      "channelUrl": "https://www.youtube.com/@MyCherrySub2",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 9874,
+      "totalDurationStr": "2 giờ 44 phút",
+      "totalViews": 20,
+      "totalLikes": 2,
+      "review": "📽Phim: [Full] Tình Cờ Qua Đêm Với Mỹ Nữ Lạ Không Ngờ Lại Là Cô Giáo Tiếng Anh Mới Chuyển Tới! | MyCherrySub Tóm tắt: Sau một đêm tình cờ, nam sinh đại học Tô Thần bất ngờ phát hiện người phụ nữ nằm cạnh mình lại chính là Phương Thanh Tuyết – cô giáo tiếng Anh 25 tuổi xinh đẹp mới chuyển về trường. Chưa kịp hoàn hồn, anh nhận được tin sét đánh: cô đã mang...",
+      "genres": [
+        "Đô thị / Ngôn tình"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/AYInbJLW1os/hqdefault.jpg",
+      "publishedAt": "2026-11-30T06:25:08+00:00",
+      "updatedAt": "2026-11-30T06:25:08+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "[Full] Tình Cờ Qua Đêm Với Mỹ Nữ Lạ Không Ngờ Lại Là Cô Giáo Tiếng Anh Mới Chuyển Tới! | MyCherrySub",
+          "url": "https://www.youtube.com/watch?v=AYInbJLW1os",
+          "id": "AYInbJLW1os",
+          "duration": 9874,
+          "durationStr": "2:44:34",
+          "publishedAt": "2026-11-30T06:25:08+00:00",
+          "views": 20,
+          "likes": 2,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_6980",
       "title": "12 Giờ | Tu Tiên Trăm Năm Không Tăng Cảnh Giới, Ta Thức Tỉnh Hệ Thống Càng Mất Máu Càng Mạnh",
@@ -4356,7 +4393,7 @@
       "thumbnail": "https://i2.ytimg.com/vi/AKE7LKJri3o/hqdefault.jpg",
       "publishedAt": "2026-11-29T06:27:03+00:00",
       "updatedAt": "2026-11-29T06:27:03+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
