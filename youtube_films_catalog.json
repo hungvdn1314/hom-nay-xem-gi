@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 6971,
+    "totalFilms": 6975,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-11-30T04:45:40.834832+00:00",
+    "lastUpdated": "2026-11-30T05:00:48.585453+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -130,7 +130,7 @@
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 673
+      "filmCount": 674
     },
     {
       "id": "naophangtutien",
@@ -154,7 +154,7 @@
       "id": "daudauvietsub",
       "name": "Đậu Đậu Vietsub",
       "url": "https://www.youtube.com/@daudau.vietsub",
-      "filmCount": 352
+      "filmCount": 353
     },
     {
       "id": "godsub",
@@ -180,7 +180,7 @@
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 74,
+      "filmCount": 75,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -202,7 +202,7 @@
       "id": "trumphimsinhton",
       "name": "Trùm Phim Sinh Tồn New",
       "url": "https://www.youtube.com/@Tr%C3%B9mPhimSinhT%E1%BB%93n1",
-      "filmCount": 340,
+      "filmCount": 341,
       "groupId": "group_trumphimsinhton",
       "groupName": "Hệ Thống Trùm Phim Sinh Tồn New"
     },
@@ -244,6 +244,155 @@
     }
   ],
   "films": [
+    {
+      "id": "film_6975",
+      "title": "Xuống Núi Tìm Chỗ Ăn Bám Nào Ngờ Vớ Trúng Tổng Tài Nghìn Tỷ | Đậu Đậu Vietsub",
+      "channelId": "daudauvietsub",
+      "channelName": "Đậu Đậu Vietsub",
+      "channelUrl": "https://www.youtube.com/@daudau.vietsub",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 13446,
+      "totalDurationStr": "3 giờ 44 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Xuống Núi Tìm Chỗ Ăn Bám Nào Ngờ Vớ Trúng Tổng Tài Nghìn Tỷ | Đậu Đậu Vietsub 📋 TÓM TẮT : Lục Dã xuống núi, cưới Thẩm Mộ Tuyết, dùng y thuật, võ công và trí tuệ hóa giải âm mưu, bảo vệ người thân, lật đổ thế lực hãm hại 📋 THÔNG ĐIỆP TÍCH CỰC * Dù bị người đời gắn mác hay rơi vào nghịch cảnh khắc nghiệt, giá trị của bạn vẫn do chính bạn định nghĩa. Giữ...",
+      "genres": [
+        "Đô thị / Ngôn tình"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/2Q-XEx4lqRc/hqdefault.jpg",
+      "publishedAt": "2026-11-30T05:00:27+00:00",
+      "updatedAt": "2026-11-30T05:00:27+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Xuống Núi Tìm Chỗ Ăn Bám Nào Ngờ Vớ Trúng Tổng Tài Nghìn Tỷ | Đậu Đậu Vietsub",
+          "url": "https://www.youtube.com/watch?v=2Q-XEx4lqRc",
+          "id": "2Q-XEx4lqRc",
+          "duration": 13446,
+          "durationStr": "3:44:06",
+          "publishedAt": "2026-11-30T05:00:27+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_6977",
+      "title": "12 Giờ | Sinh Tồn Nhà Gỗ Hai Người: Ngôi Nhà Của Tôi Thiếu Nước Sẽ Chết Khát | Trùm Phim Sinh Tồn",
+      "channelId": "trumphimsinhton",
+      "channelName": "Trùm Phim Sinh Tồn New",
+      "channelUrl": "https://www.youtube.com/@Tr%C3%B9mPhimSinhT%E1%BB%93n1",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 42650,
+      "totalDurationStr": "11 giờ 50 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "12 Giờ | Sinh Tồn Nhà Gỗ Hai Người: Ngôi Nhà Của Tôi Thiếu Nước Sẽ Chết Khát | Trùm Phim Sinh Tồn New Tóm tắt nội dung: Toàn dân bị đưa đến dị giới, cứ hai người được phân một cây sống có khả năng ngăn chặn quái vật vào ban đêm, nhưng sẽ chết nếu thiếu nước quá lâu. Để sống sót, Vương Bình An và thanh mai trúc mã Lạc Ngưng Tuyết phải tìm nước trước khi...",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Trò chơi / Phó bản"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/iJAolGiQIjE/hqdefault.jpg",
+      "publishedAt": "2026-11-30T05:00:15+00:00",
+      "updatedAt": "2026-11-30T05:00:15+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "12 Giờ | Sinh Tồn Nhà Gỗ Hai Người: Ngôi Nhà Của Tôi Thiếu Nước Sẽ Chết Khát | Trùm Phim Sinh Tồn",
+          "url": "https://www.youtube.com/watch?v=iJAolGiQIjE",
+          "id": "iJAolGiQIjE",
+          "duration": 42650,
+          "durationStr": "11:50:50",
+          "publishedAt": "2026-11-30T05:00:15+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_6974",
+      "title": "21 GIỜ THỎA MÃN | Xuyên Không Tam Quốc, Ta Làm Quân Sư Giúp Tào Tháo Xưng Bá Thiên Hạ!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 76186,
+      "totalDurationStr": "21 giờ 09 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: ⚔️ **Đường Hiển**, một thanh niên giao đồ ăn thời hiện đại, bất ngờ xuyên không về thời Đông Hán loạn lạc, đúng lúc cuộc khởi nghĩa Khăn Vàng bùng nổ. Vừa tỉnh dậy đã bị quân địch bắt giữ, hắn phải dùng trí thông minh để thoát chết, rồi từng bước bước chân vào vòng xoáy tranh bá...",
+      "genres": [
+        "Xuyên không / Trọng sinh"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/xrI6V6AmlrM/hqdefault.jpg",
+      "publishedAt": "2026-11-30T05:00:11+00:00",
+      "updatedAt": "2026-11-30T05:00:11+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "21 GIỜ THỎA MÃN | Xuyên Không Tam Quốc, Ta Làm Quân Sư Giúp Tào Tháo Xưng Bá Thiên Hạ!",
+          "url": "https://www.youtube.com/watch?v=xrI6V6AmlrM",
+          "id": "xrI6V6AmlrM",
+          "duration": 76186,
+          "durationStr": "21:09:46",
+          "publishedAt": "2026-11-30T05:00:11+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_6976",
+      "title": "Full Phần 1 |【Vĩnh Viễn Cấp 1: Nhưng Ta Lại Là Kiếm Tiên Vô Địch, Một Kiếm Quét Ngang Thiên Hạ!】",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 10048,
+      "totalDurationStr": "2 giờ 47 phút",
+      "totalViews": 6,
+      "totalLikes": 1,
+      "review": "🎬 【Vĩnh Viễn Cấp 1: Nhưng Ta Lại Là Kiếm Tiên Vô Địch, Một Kiếm Quét Ngang Thiên Hạ!】 ⚔️🔥 Trong một thế giới nơi cấp độ và thực lực quyết định địa vị, nhân vật chính lại rơi vào hoàn cảnh trớ trêu: vĩnh viễn dừng lại ở cấp 1! Trong khi người khác không ngừng thăng cấp để trở nên mạnh mẽ, hắn lại sở hữu kiếm đạo vượt xa những giới hạn thông thường. Ai có...",
+      "genres": [
+        "Tu tiên / Huyền huyễn"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/KtYgOaIZcn0/hqdefault.jpg",
+      "publishedAt": "2026-11-30T04:52:08+00:00",
+      "updatedAt": "2026-11-30T04:52:08+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full Phần 1 |【Vĩnh Viễn Cấp 1: Nhưng Ta Lại Là Kiếm Tiên Vô Địch, Một Kiếm Quét Ngang Thiên Hạ!】",
+          "url": "https://www.youtube.com/watch?v=KtYgOaIZcn0",
+          "id": "KtYgOaIZcn0",
+          "duration": 10048,
+          "durationStr": "2:47:28",
+          "publishedAt": "2026-11-30T04:52:08+00:00",
+          "views": 6,
+          "likes": 1,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_6973",
       "title": "[Full] Trốn Thanh Mai Độc Miệng Lên Đại Học Tôi Bị Cô Nàng Tới Tận Cửa Đòi Sống Chung! | MyCherrySub",
@@ -4375,7 +4524,7 @@
       "thumbnail": "https://i3.ytimg.com/vi/bLuAGXub2AY/hqdefault.jpg",
       "publishedAt": "2026-11-29T05:00:22+00:00",
       "updatedAt": "2026-11-29T05:00:22+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -4413,7 +4562,7 @@
       "thumbnail": "https://i3.ytimg.com/vi/FI2QfG3ecec/hqdefault.jpg",
       "publishedAt": "2026-11-29T05:00:17+00:00",
       "updatedAt": "2026-11-29T05:00:17+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -4450,7 +4599,7 @@
       "thumbnail": "https://i3.ytimg.com/vi/fOHhTBYf7X0/hqdefault.jpg",
       "publishedAt": "2026-11-29T05:00:16+00:00",
       "updatedAt": "2026-11-29T05:00:16+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
