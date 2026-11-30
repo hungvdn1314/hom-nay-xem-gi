@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 7008,
+    "totalFilms": 7009,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-11-30T13:45:38.144674+00:00",
+    "lastUpdated": "2026-11-30T14:00:55.055816+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -130,7 +130,7 @@
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 681
+      "filmCount": 682
     },
     {
       "id": "naophangtutien",
@@ -244,6 +244,144 @@
     }
   ],
   "films": [
+    {
+      "id": "film_7011",
+      "title": "10 GIỜ THỎA MÃN | Trùng Sinh Nhớ Thần Thoại Hoa Hạ, Chọn Tôn Ngộ Không Đại Náo Thiên Cung!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 0,
+      "totalDurationStr": "Đang cập nhật",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: ⚔️ **Khương Lê** trọng sinh về thời điểm Trò Chơi Thần Tướng giáng lâm hiện thực. Nhờ ký ức kiếp trước và hiểu biết về thần thoại Hoa Hạ, hắn nắm giữ lợi thế mà những người chơi khác không có. 🔥 Trong phó bản tân thủ **Đại Náo Thiên Cung**, khi mọi người lựa chọn phe Thiên Đình...",
+      "genres": [
+        "Trò chơi / Phó bản",
+        "Xuyên không / Trọng sinh"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/zA0mWJ3Uy5c/hqdefault.jpg",
+      "publishedAt": "2026-11-30T14:00:29+00:00",
+      "updatedAt": "2026-11-30T14:00:29+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "10 GIỜ THỎA MÃN | Trùng Sinh Nhớ Thần Thoại Hoa Hạ, Chọn Tôn Ngộ Không Đại Náo Thiên Cung!",
+          "url": "https://www.youtube.com/watch?v=zA0mWJ3Uy5c",
+          "id": "zA0mWJ3Uy5c",
+          "duration": 0,
+          "durationStr": "",
+          "publishedAt": "2026-11-30T14:00:29+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_83",
+      "title": "Người Khác Ngự Thú, Tôi Ngự Thiên Sứ",
+      "channelId": "vanmonggiao",
+      "channelName": "Vân Mộng Studio",
+      "channelUrl": "https://www.youtube.com/@vanmonggiao",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLRQ3UriR_QzE",
+      "totalParts": 5,
+      "partsStr": "5 phần",
+      "totalDurationSec": 55059,
+      "totalDurationStr": "15 giờ 17 phút",
+      "review": "Người Khác Ngự Thú, Tôi Ngự Thiên Sứ",
+      "genres": [
+        "Ngự thú / Tiến hóa"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/ilJvqg3BTic/hqdefault.jpg",
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full Phần 1 | 【Người Khác Ngự Thú, Tôi Ngự Thiên Sứ】",
+          "url": "https://www.youtube.com/watch?v=ilJvqg3BTic",
+          "id": "ilJvqg3BTic",
+          "duration": 9405,
+          "durationStr": "2:36:45",
+          "isRedundant": false,
+          "channelId": "vanmonggiao",
+          "channelName": "Vân Mộng Studio"
+        },
+        {
+          "index": 2,
+          "label": "Phần 2",
+          "title": "Full Phần 2 | 【Người Khác Ngự Thú, Tôi Ngự Thiên Sứ】",
+          "url": "https://www.youtube.com/watch?v=_bpW9rVaGTM",
+          "id": "_bpW9rVaGTM",
+          "duration": 10357,
+          "durationStr": "2:52:37",
+          "isRedundant": false,
+          "views": 3403,
+          "likes": 74,
+          "publishedAt": "2026-10-28T00:00:00+00:00",
+          "channelId": "vanmonggiao",
+          "channelName": "Vân Mộng Studio"
+        },
+        {
+          "index": 3,
+          "label": "Phần 3",
+          "title": "Full Phần 3 | 【Người Khác Ngự Thú, Tôi Ngự Thiên Sứ】",
+          "url": "https://www.youtube.com/watch?v=M4A9xXsN8zQ",
+          "id": "M4A9xXsN8zQ",
+          "duration": 11961,
+          "durationStr": "3:19:21",
+          "isRedundant": false,
+          "publishedAt": "2026-11-10T10:40:15+00:00",
+          "views": 2429,
+          "likes": 52,
+          "channelId": "vanmonggiao",
+          "channelName": "Vân Mộng Studio"
+        },
+        {
+          "index": 4,
+          "label": "Phần 4",
+          "title": "Full Phần 4 | 【Người Khác Ngự Thú, Tôi Ngự Thiên Sứ】",
+          "url": "https://www.youtube.com/watch?v=IZiHUgEAAFc",
+          "id": "IZiHUgEAAFc",
+          "duration": 11509,
+          "durationStr": "3:11:49",
+          "publishedAt": "2026-11-22T00:00:00+00:00",
+          "views": 253,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "vananhstudio",
+          "channelName": "Vạn Ảnh Studio"
+        },
+        {
+          "index": 5,
+          "label": "Phần 5",
+          "title": "Full Phần 5 |【Người Khác Ngự Thú, Tôi Ngự Thiên Sứ】",
+          "url": "https://www.youtube.com/watch?v=OMEK-fAhG7M",
+          "id": "OMEK-fAhG7M",
+          "duration": 11827,
+          "durationStr": "3:17:07",
+          "publishedAt": "2026-11-30T13:56:26+00:00",
+          "views": 4,
+          "likes": 1,
+          "isRedundant": false,
+          "channelId": "vananhstudio",
+          "channelName": "Vạn Ảnh Studio"
+        }
+      ],
+      "updatedAt": "2026-11-30T13:56:26+00:00",
+      "isRecent24h": true,
+      "publishedAt": "2026-10-28T00:00:00+00:00",
+      "totalViews": 6089,
+      "totalLikes": 127,
+      "channelIds": [
+        "vanmonggiao",
+        "vananhstudio"
+      ]
+    },
     {
       "id": "film_7010",
       "title": "Máy Bay Rơi Xuống Đảo Hoang: Tôi Hấp Thụ Năng Lượng Thiên Thạch, Thức Tỉnh Giao Tiếp Với Muôn Loài",
@@ -3695,7 +3833,7 @@
       "thumbnail": "https://i2.ytimg.com/vi/QxCuRBvjitM/hqdefault.jpg",
       "publishedAt": "2026-11-29T14:00:34+00:00",
       "updatedAt": "2026-11-29T14:00:34+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3733,7 +3871,7 @@
       "thumbnail": "https://i3.ytimg.com/vi/Jv0ZUwLCUgg/hqdefault.jpg",
       "publishedAt": "2026-11-29T14:00:31+00:00",
       "updatedAt": "2026-11-29T14:00:31+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3773,7 +3911,7 @@
       "thumbnail": "https://i.ytimg.com/vi/USM4zJtNuao/hqdefault.jpg",
       "publishedAt": "2026-09-21T00:00:00+00:00",
       "updatedAt": "2026-11-29T14:00:27+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -27012,91 +27150,6 @@
       ],
       "channelIds": [
         "2ksub"
-      ]
-    },
-    {
-      "id": "film_83",
-      "title": "Người Khác Ngự Thú, Tôi Ngự Thiên Sứ",
-      "channelId": "vanmonggiao",
-      "channelName": "Vân Mộng Studio",
-      "channelUrl": "https://www.youtube.com/@vanmonggiao",
-      "playlistUrl": "https://www.youtube.com/playlist?list=PLRQ3UriR_QzE",
-      "totalParts": 4,
-      "partsStr": "4 phần",
-      "totalDurationSec": 43232,
-      "totalDurationStr": "12 giờ 00 phút",
-      "review": "Người Khác Ngự Thú, Tôi Ngự Thiên Sứ",
-      "genres": [
-        "Ngự thú / Tiến hóa"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/ilJvqg3BTic/hqdefault.jpg",
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 1",
-          "title": "Full Phần 1 | 【Người Khác Ngự Thú, Tôi Ngự Thiên Sứ】",
-          "url": "https://www.youtube.com/watch?v=ilJvqg3BTic",
-          "id": "ilJvqg3BTic",
-          "duration": 9405,
-          "durationStr": "2:36:45",
-          "isRedundant": false,
-          "channelId": "vanmonggiao",
-          "channelName": "Vân Mộng Studio"
-        },
-        {
-          "index": 2,
-          "label": "Phần 2",
-          "title": "Full Phần 2 | 【Người Khác Ngự Thú, Tôi Ngự Thiên Sứ】",
-          "url": "https://www.youtube.com/watch?v=_bpW9rVaGTM",
-          "id": "_bpW9rVaGTM",
-          "duration": 10357,
-          "durationStr": "2:52:37",
-          "isRedundant": false,
-          "views": 3403,
-          "likes": 74,
-          "publishedAt": "2026-10-28T00:00:00+00:00",
-          "channelId": "vanmonggiao",
-          "channelName": "Vân Mộng Studio"
-        },
-        {
-          "index": 3,
-          "label": "Phần 3",
-          "title": "Full Phần 3 | 【Người Khác Ngự Thú, Tôi Ngự Thiên Sứ】",
-          "url": "https://www.youtube.com/watch?v=M4A9xXsN8zQ",
-          "id": "M4A9xXsN8zQ",
-          "duration": 11961,
-          "durationStr": "3:19:21",
-          "isRedundant": false,
-          "publishedAt": "2026-11-10T10:40:15+00:00",
-          "views": 2429,
-          "likes": 52,
-          "channelId": "vanmonggiao",
-          "channelName": "Vân Mộng Studio"
-        },
-        {
-          "index": 4,
-          "label": "Phần 4",
-          "title": "Full Phần 4 | 【Người Khác Ngự Thú, Tôi Ngự Thiên Sứ】",
-          "url": "https://www.youtube.com/watch?v=IZiHUgEAAFc",
-          "id": "IZiHUgEAAFc",
-          "duration": 11509,
-          "durationStr": "3:11:49",
-          "publishedAt": "2026-11-22T00:00:00+00:00",
-          "views": 253,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "vananhstudio",
-          "channelName": "Vạn Ảnh Studio"
-        }
-      ],
-      "updatedAt": "2026-11-22T00:00:00+00:00",
-      "isRecent24h": false,
-      "publishedAt": "2026-10-28T00:00:00+00:00",
-      "totalViews": 6085,
-      "totalLikes": 126,
-      "channelIds": [
-        "vanmonggiao",
-        "vananhstudio"
       ]
     },
     {
