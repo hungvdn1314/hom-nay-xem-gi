@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7009,
+    "totalFilms": 7010,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-11-30T14:45:36.169766+00:00",
+    "lastUpdated": "2026-11-30T15:01:04.872437+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -130,7 +130,7 @@ window.FILMS_DATA = {
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 682
+      "filmCount": 683
     },
     {
       "id": "naophangtutien",
@@ -244,6 +244,44 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_7012",
+      "title": "7 GIỜ 50 | Ẩn Giấu Thực Lực, Một Mình Đối Đầu Yêu Vương, Thu Phục Thần Binh!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 28315,
+      "totalDurationStr": "7 giờ 51 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: ⚔️ **Tịch Mịch, tự Trường Phong**, bề ngoài chỉ là một thư đồng bình thường tại học cung, nhưng thực chất lại có lai lịch và thực lực vô cùng bí ẩn. Dù luôn khiêm tốn che giấu bản thân, hắn liên tục bị cuốn vào những cuộc tranh đấu giữa nhân tộc, yêu tộc và các thế lực tu luyện. 🔥...",
+      "genres": [
+        "Cao võ / Dị năng",
+        "Tu tiên / Huyền huyễn"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/neuZQwJtbZw/hqdefault.jpg",
+      "publishedAt": "2026-11-30T15:00:04+00:00",
+      "updatedAt": "2026-11-30T15:00:04+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "7 GIỜ 50 | Ẩn Giấu Thực Lực, Một Mình Đối Đầu Yêu Vương, Thu Phục Thần Binh!",
+          "url": "https://www.youtube.com/watch?v=neuZQwJtbZw",
+          "id": "neuZQwJtbZw",
+          "duration": 28315,
+          "durationStr": "7:51:55",
+          "publishedAt": "2026-11-30T15:00:04+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_31",
       "title": "Sinh Ra Mang Lời Nguyền Chết Yểu, Ta Tu Luyện Để Đoạt Lại Trường Sinh",
