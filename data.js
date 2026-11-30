@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7004,
+    "totalFilms": 7005,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-11-30T12:30:50.203647+00:00",
+    "lastUpdated": "2026-11-30T12:45:34.755379+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -74,7 +74,7 @@ window.FILMS_DATA = {
       "id": "zzzphim",
       "name": "Zzzphim",
       "url": "https://www.youtube.com/@Zzzphim",
-      "filmCount": 340
+      "filmCount": 341
     },
     {
       "id": "gianhireview",
@@ -244,6 +244,44 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_7007",
+      "title": "Trọng Sinh 1986, Thức Tỉnh Thiên Nhãn Săn Báu, Đổi Đời Giàu Có, Khiến Kẻ Thù Khóc Thét!",
+      "channelId": "zzzphim",
+      "channelName": "Zzzphim",
+      "channelUrl": "https://www.youtube.com/@Zzzphim",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 28265,
+      "totalDurationStr": "7 giờ 51 phút",
+      "totalViews": 19,
+      "totalLikes": 1,
+      "review": "Trọng Sinh 1986, Thức Tỉnh Thiên Nhãn Săn Báu, Đổi Đời Giàu Có, Khiến Kẻ Thù Khóc Thét!",
+      "genres": [
+        "Đô thị / Ngôn tình",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/suZa-l5FAss/hqdefault.jpg",
+      "publishedAt": "2026-11-30T12:39:29+00:00",
+      "updatedAt": "2026-11-30T12:39:29+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Trọng Sinh 1986, Thức Tỉnh Thiên Nhãn Săn Báu, Đổi Đời Giàu Có, Khiến Kẻ Thù Khóc Thét!",
+          "url": "https://www.youtube.com/watch?v=suZa-l5FAss",
+          "id": "suZa-l5FAss",
+          "duration": 28265,
+          "durationStr": "7:51:05",
+          "publishedAt": "2026-11-30T12:39:29+00:00",
+          "views": 19,
+          "likes": 1,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7006",
       "title": "Video Cuối Cùng Của MyCherrySub: Xuyên Thành Phản Diện Thiếu Gia Ngăn Cản Chị Em Nữ Chính Hắc Hoá!",
