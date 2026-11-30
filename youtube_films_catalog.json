@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 6963,
+    "totalFilms": 6964,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-11-30T02:40:19.316789+00:00",
+    "lastUpdated": "2026-11-30T02:45:33.018567+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -180,7 +180,7 @@
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 72,
+      "filmCount": 73,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -244,6 +244,44 @@
     }
   ],
   "films": [
+    {
+      "id": "film_6966",
+      "title": "Full Phần 1 | Trò Chơi Kinh Dị: Bí Kíp Cho Ma Quỷ Ăn Để Sinh Tồn Trong Phó Bản!",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 10447,
+      "totalDurationStr": "2 giờ 54 phút",
+      "totalViews": 4,
+      "totalLikes": 1,
+      "review": "🎬 【Trò Chơi Kinh Dị: Bí Kíp Cho Ma Quỷ Ăn Để Sinh Tồn Trong Phó Bản!】 👻🍜 Bị cuốn vào trò chơi kinh dị đầy rẫy những phó bản chết chóc, nhân vật chính phải tìm cách sinh tồn trước vô số ma quỷ đáng sợ! Trong khi những người chơi khác run rẩy tìm kiếm manh mối và cẩn thận tuân thủ các quy tắc, nhân vật chính lại lựa chọn một phương thức sinh tồn vô cùng...",
+      "genres": [
+        "Trò chơi / Phó bản",
+        "Quỷ dị / Linh dị"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/fXHqxqdUfo4/hqdefault.jpg",
+      "publishedAt": "2026-11-30T02:37:14+00:00",
+      "updatedAt": "2026-11-30T02:37:14+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full Phần 1 | Trò Chơi Kinh Dị: Bí Kíp Cho Ma Quỷ Ăn Để Sinh Tồn Trong Phó Bản!",
+          "url": "https://www.youtube.com/watch?v=fXHqxqdUfo4",
+          "id": "fXHqxqdUfo4",
+          "duration": 10447,
+          "durationStr": "2:54:07",
+          "publishedAt": "2026-11-30T02:37:14+00:00",
+          "views": 4,
+          "likes": 1,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_6965",
       "title": "Full Mùa 2–3 | Người Ta Livestream Bán Hàng Kiếm Tiền Tỷ, Còn Tôi Livestream Nhặt Phế Liệu",
