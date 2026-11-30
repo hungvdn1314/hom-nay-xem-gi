@@ -6,7 +6,7 @@
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-11-30T10:30:43.395541+00:00",
+    "lastUpdated": "2026-11-30T10:45:31.771180+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -244,6 +244,64 @@
     }
   ],
   "films": [
+    {
+      "id": "film_966",
+      "title": "Phần 1, Hành Trình Sinh Tồn Chuyến Tàu T.ử Thần,  Thiên Tài Tâm Lý Dùng Trí Tuệ Phá Giải Quy Tắc",
+      "channelId": "hh3dtrungquoc",
+      "channelName": "Anime 3D Trung Quốc",
+      "channelUrl": "https://www.youtube.com/@HH3dTrungQuocAI",
+      "playlistUrl": null,
+      "totalParts": 2,
+      "partsStr": "2 phần",
+      "totalDurationSec": 18614,
+      "totalDurationStr": "5 giờ 10 phút",
+      "totalViews": 35074,
+      "totalLikes": 523,
+      "review": "",
+      "genres": [
+        "Quỷ dị / Linh dị",
+        "Sinh tồn / Mạt thế"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/w59RmLcXozI/hqdefault.jpg",
+      "publishedAt": "2026-11-09T00:00:00+00:00",
+      "updatedAt": "2026-11-30T10:42:26+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Phần 1, Hành Trình Sinh Tồn Chuyến Tàu T.ử Thần,  Thiên Tài Tâm Lý Dùng Trí Tuệ Phá Giải Quy Tắc",
+          "url": "https://www.youtube.com/watch?v=w59RmLcXozI",
+          "id": "w59RmLcXozI",
+          "duration": 8146,
+          "durationStr": "2:15:46",
+          "publishedAt": "2026-11-09T00:00:00+00:00",
+          "views": 35063,
+          "likes": 523,
+          "isRedundant": false,
+          "channelId": "hh3dtrungquoc",
+          "channelName": "Anime 3D Trung Quốc"
+        },
+        {
+          "index": 2,
+          "label": "Phần 2",
+          "title": "Phần 2, Hành Trình Sinh Tồn Chuyến Tàu T.ử Thần,  Thiên Tài Tâm Lý Dùng Trí Tuệ Phá Giải Quy Tắc",
+          "url": "https://www.youtube.com/watch?v=azSQxmzzXJg",
+          "id": "azSQxmzzXJg",
+          "duration": 10468,
+          "durationStr": "2:54:28",
+          "publishedAt": "2026-11-30T10:42:26+00:00",
+          "views": 11,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "hh3dtrungquoc",
+          "channelName": "Anime 3D Trung Quốc"
+        }
+      ],
+      "channelIds": [
+        "hh3dtrungquoc"
+      ]
+    },
     {
       "id": "film_197",
       "title": "Võng Du Thần Vực: Thức Tỉnh Thiên Phú Độc SSS+, Càng Giết Quái Độc Càng Mạnh!",
@@ -4230,7 +4288,7 @@
       "thumbnail": "https://i3.ytimg.com/vi/2VU2YTdO5h8/hqdefault.jpg",
       "publishedAt": "2026-11-13T00:34:57+00:00",
       "updatedAt": "2026-11-29T10:42:49+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -71968,49 +72026,6 @@
           "publishedAt": "2026-11-09T00:00:00+00:00",
           "views": 29305,
           "likes": 510,
-          "isRedundant": false,
-          "channelId": "hh3dtrungquoc",
-          "channelName": "Anime 3D Trung Quốc"
-        }
-      ],
-      "channelIds": [
-        "hh3dtrungquoc"
-      ]
-    },
-    {
-      "id": "film_966",
-      "title": "Phần 1, Hành Trình Sinh Tồn Chuyến Tàu T.ử Thần,  Thiên Tài Tâm Lý Dùng Trí Tuệ Phá Giải Quy Tắc",
-      "channelId": "hh3dtrungquoc",
-      "channelName": "Anime 3D Trung Quốc",
-      "channelUrl": "https://www.youtube.com/@HH3dTrungQuocAI",
-      "playlistUrl": null,
-      "totalParts": 1,
-      "partsStr": "1 phần (Phần 1)",
-      "totalDurationSec": 8146,
-      "totalDurationStr": "2 giờ 15 phút",
-      "totalViews": 35063,
-      "totalLikes": 523,
-      "review": "",
-      "genres": [
-        "Quỷ dị / Linh dị",
-        "Sinh tồn / Mạt thế"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/w59RmLcXozI/hqdefault.jpg",
-      "publishedAt": "2026-11-09T00:00:00+00:00",
-      "updatedAt": "2026-11-09T00:00:00+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 1",
-          "title": "Phần 1, Hành Trình Sinh Tồn Chuyến Tàu T.ử Thần,  Thiên Tài Tâm Lý Dùng Trí Tuệ Phá Giải Quy Tắc",
-          "url": "https://www.youtube.com/watch?v=w59RmLcXozI",
-          "id": "w59RmLcXozI",
-          "duration": 8146,
-          "durationStr": "2:15:46",
-          "publishedAt": "2026-11-09T00:00:00+00:00",
-          "views": 35063,
-          "likes": 523,
           "isRedundant": false,
           "channelId": "hh3dtrungquoc",
           "channelName": "Anime 3D Trung Quốc"
