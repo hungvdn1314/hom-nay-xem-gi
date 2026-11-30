@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 6996,
+    "totalFilms": 6998,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-11-30T11:00:53.804401+00:00",
+    "lastUpdated": "2026-11-30T11:15:36.776644+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -106,7 +106,7 @@ window.FILMS_DATA = {
       "id": "tieumuoingontinh",
       "name": "Tiểu Muội Ngôn Tình",
       "url": "https://www.youtube.com/@TieuMuoiNgonTinh",
-      "filmCount": 89
+      "filmCount": 90
     },
     {
       "id": "cibiisub",
@@ -180,7 +180,7 @@ window.FILMS_DATA = {
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 80,
+      "filmCount": 81,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -244,6 +244,44 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_6999",
+      "title": "Full Tập 01~293 | Bị Đuổi Thức Tỉnh Ấn Ký Hoa Mai, Dùng Tu Vi Huyền Thuật Đỉnh Cao Trừ Tà Cứu Người",
+      "channelId": "tieumuoingontinh",
+      "channelName": "Tiểu Muội Ngôn Tình",
+      "channelUrl": "https://www.youtube.com/@TieuMuoiNgonTinh",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 0,
+      "totalDurationStr": "Đang cập nhật",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Bị nhà họ Tô hành hạ suốt 18 năm dưới mác thiên kim giả, Tô Tịch Vãn dứt tình ra đi, thức tỉnh ấn ký hoa mai và tu vi huyền thuật đỉnh cao. Nhận lại gia tộc hào môn họ Mộc, cô cùng Dạ Mặc Diễm trừ tà cứu người, vả mặt kẻ ác. ❖ Thể loại: Phim Hoạt Hình 3D, Donghua Thuyết Minh, Tiên Tôn Trùng Sinh Đô Thị, Cơ Giáp Mạt Nhật, Phim Ngôn Tình Tổng Tài, Phim...",
+      "genres": [
+        "Đô thị / Ngôn tình",
+        "Quỷ dị / Linh dị"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/eNvGNvz5lcQ/hqdefault.jpg",
+      "publishedAt": "2026-11-30T11:15:22+00:00",
+      "updatedAt": "2026-11-30T11:15:22+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Tập 1",
+          "title": "Full Tập 01~293 | Bị Đuổi Thức Tỉnh Ấn Ký Hoa Mai, Dùng Tu Vi Huyền Thuật Đỉnh Cao Trừ Tà Cứu Người",
+          "url": "https://www.youtube.com/watch?v=eNvGNvz5lcQ",
+          "id": "eNvGNvz5lcQ",
+          "duration": 0,
+          "durationStr": "",
+          "publishedAt": "2026-11-30T11:15:22+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_6996",
       "title": "23 GIỜ 50 THỎA MÃN | Xuyên Không Làm Mẹ Kế 3 Con, Nữ Thần Y Đổi Đời Cả Gia Đình!",
@@ -354,6 +392,44 @@ window.FILMS_DATA = {
           "publishedAt": "2026-11-30T11:00:01+00:00",
           "views": 0,
           "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_7000",
+      "title": "【Mùa 1–2 | Cửu U Trở Về: Ta Chính Là Chúa Tể Tối Cao, Thống Ngự Thiên Hạ!】",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 20227,
+      "totalDurationStr": "5 giờ 37 phút",
+      "totalViews": 24,
+      "totalLikes": 2,
+      "review": "🎬 【Mùa 1–2 | Cửu U Trở Về: Ta Chính Là Chúa Tể Tối Cao, Thống Ngự Thiên Hạ!】 🌑⚡ Trở về từ Cửu U thần bí, nhân vật chính mang theo thân phận và sức mạnh khiến thiên hạ phải kiêng dè! Giữa thế giới nơi cường giả vi tôn, các thế lực không ngừng tranh đấu để giành quyền thống trị, sự xuất hiện của hắn mở ra những biến động kinh thiên động địa. Với uy nghiêm...",
+      "genres": [
+        "Xuyên không / Trọng sinh",
+        "Tu tiên / Huyền huyễn"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/_5crAFKD4Go/hqdefault.jpg",
+      "publishedAt": "2026-11-30T10:55:16+00:00",
+      "updatedAt": "2026-11-30T10:55:16+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 1-2",
+          "title": "【Mùa 1–2 | Cửu U Trở Về: Ta Chính Là Chúa Tể Tối Cao, Thống Ngự Thiên Hạ!】",
+          "url": "https://www.youtube.com/watch?v=_5crAFKD4Go",
+          "id": "_5crAFKD4Go",
+          "duration": 20227,
+          "durationStr": "5:37:07",
+          "publishedAt": "2026-11-30T10:55:16+00:00",
+          "views": 24,
+          "likes": 2,
           "isRedundant": false
         }
       ]
@@ -4233,7 +4309,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i2.ytimg.com/vi/IiUoJC-0wAo/hqdefault.jpg",
       "publishedAt": "2026-11-29T11:15:10+00:00",
       "updatedAt": "2026-11-29T11:15:10+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
