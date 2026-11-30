@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 6967,
+    "totalFilms": 6968,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-11-30T03:15:44.269465+00:00",
+    "lastUpdated": "2026-11-30T03:30:38.003080+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -106,7 +106,7 @@
       "id": "tieumuoingontinh",
       "name": "Tiểu Muội Ngôn Tình",
       "url": "https://www.youtube.com/@TieuMuoiNgonTinh",
-      "filmCount": 88
+      "filmCount": 89
     },
     {
       "id": "cibiisub",
@@ -244,6 +244,44 @@
     }
   ],
   "films": [
+    {
+      "id": "film_6970",
+      "title": "Full P2 01~138 | Trọng Sinh Giả Làm Cấp 0 Che Giấu Thực Lực, Ấp Nở Băng Long Vả Mặt Kẻ Thù",
+      "channelId": "tieumuoingontinh",
+      "channelName": "Tiểu Muội Ngôn Tình",
+      "channelUrl": "https://www.youtube.com/@TieuMuoiNgonTinh",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 9121,
+      "totalDurationStr": "2 giờ 32 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Trọng sinh vào trò chơi mạt thế, nữ phụ Tô Niệm giả vờ làm phế vật cấp 0 để che giấu thực lực, bảo vệ em trai Tiểu Vọng. Cô liên tục nẫng tay trên cơ duyên của nữ chính Tô Điềm Điềm, ấp nở Băng Long, vả mặt kẻ thù và đổi đời. ❖ Thể loại: Phim Hoạt Hình 3D, Donghua Thuyết Minh, Tiên Tôn Trùng Sinh Đô Thị, Cơ Giáp Mạt Nhật, Phim Ngôn Tình Tổng Tài, Phim...",
+      "genres": [
+        "Đô thị / Ngôn tình",
+        "Xuyên không / Trọng sinh"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/ooPd11XOQWs/hqdefault.jpg",
+      "publishedAt": "2026-11-30T03:29:49+00:00",
+      "updatedAt": "2026-11-30T03:29:49+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 2",
+          "title": "Full P2 01~138 | Trọng Sinh Giả Làm Cấp 0 Che Giấu Thực Lực, Ấp Nở Băng Long Vả Mặt Kẻ Thù",
+          "url": "https://www.youtube.com/watch?v=ooPd11XOQWs",
+          "id": "ooPd11XOQWs",
+          "duration": 9121,
+          "durationStr": "2:32:01",
+          "publishedAt": "2026-11-30T03:29:49+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_6969",
       "title": "Mạt Thế Thao Túng Máu: Giả Phế Vật Nửa Tháng Bật Hệ Thống Độ Xe Thành Pháo Đài | Đậu Đậu Vietsub",
