@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 6957,
+    "totalFilms": 6959,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-11-30T00:45:36.107334+00:00",
+    "lastUpdated": "2026-11-30T01:00:46.791983+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -180,7 +180,7 @@
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 69,
+      "filmCount": 70,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -202,7 +202,7 @@
       "id": "trumphimsinhton",
       "name": "Trùm Phim Sinh Tồn New",
       "url": "https://www.youtube.com/@Tr%C3%B9mPhimSinhT%E1%BB%93n1",
-      "filmCount": 338,
+      "filmCount": 339,
       "groupId": "group_trumphimsinhton",
       "groupName": "Hệ Thống Trùm Phim Sinh Tồn New"
     },
@@ -244,6 +244,140 @@
     }
   ],
   "films": [
+    {
+      "id": "film_1024",
+      "title": "Ngự Quỷ Sư: Người Khác Triệu Hồi Lệ Quỷ, Ta Đánh Thức Tôn Ngộ Không Cấp Thần Thoại!",
+      "channelId": "2ksub",
+      "channelIds": [
+        "2ksub"
+      ],
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 2,
+      "partsStr": "2 phần",
+      "totalDurationSec": 18691,
+      "totalDurationStr": "5 giờ 11 phút",
+      "totalViews": 143000,
+      "totalLikes": 0,
+      "review": "",
+      "genres": [
+        "Quỷ dị / Linh dị",
+        "Trò chơi / Phó bản"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/JMZXJc2yNCI/hqdefault.jpg",
+      "publishedAt": "2026-11-08T00:00:00+00:00",
+      "updatedAt": "2026-11-30T01:00:33+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "5 GIỜ 10 | Ngự Quỷ Sư: Người Khác Triệu Hồi Lệ Quỷ, Ta Đánh Thức Tôn Ngộ Không Cấp Thần Thoại!",
+          "url": "https://www.youtube.com/watch?v=JMZXJc2yNCI",
+          "id": "JMZXJc2yNCI",
+          "duration": 18691,
+          "durationStr": "5:11:31",
+          "publishedAt": "2026-11-08T00:00:00+00:00",
+          "views": 143000,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "2ksub",
+          "channelName": "2K Sub"
+        },
+        {
+          "index": 2,
+          "label": "Mùa 3",
+          "title": "SS3 | Ngự Quỷ Sư: Người Khác Triệu Hồi Lệ Quỷ, Ta Đánh Thức Tôn Ngộ Không Cấp Thần Thoại!",
+          "url": "https://www.youtube.com/watch?v=M5cg9r0udyA",
+          "id": "M5cg9r0udyA",
+          "duration": 0,
+          "durationStr": "",
+          "publishedAt": "2026-11-30T01:00:33+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "2ksub",
+          "channelName": "2K Sub"
+        }
+      ]
+    },
+    {
+      "id": "film_6961",
+      "title": "Đệ Tử Ngoại Môn Kế Thừa Công Pháp Đệ Nhất Vạn Cổ, Thành Tựu Vô Thượng Đại Đế | Trùm Phim Sinh Tồn",
+      "channelId": "trumphimsinhton",
+      "channelName": "Trùm Phim Sinh Tồn New",
+      "channelUrl": "https://www.youtube.com/@Tr%C3%B9mPhimSinhT%E1%BB%93n1",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 38392,
+      "totalDurationStr": "10 giờ 39 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Đệ Tử Ngoại Môn Kế Thừa Công Pháp Đệ Nhất Vạn Cổ, Thành Tựu Vô Thượng Đại Đế | Trùm Phim Sinh Tồn New Phim: Cửu Chuyển Thần Đế. Tóm tắt nội dung: Tại Linh Vũ Đại Lục, vạn tộc san sát, thiên kiêu xuất hiện, cường giả vi tôn, mạng sống kẻ yếu như cỏ rác. Đinh Liệt vốn là đệ tử ngoại môn Thiên Kiếm Tông, phải chật vật để sinh tồn. Nhờ kế thừa công pháp đệ...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Sinh tồn / Mạt thế"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/3mFNbG7m9UE/hqdefault.jpg",
+      "publishedAt": "2026-11-30T01:00:05+00:00",
+      "updatedAt": "2026-11-30T01:00:05+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Đệ Tử Ngoại Môn Kế Thừa Công Pháp Đệ Nhất Vạn Cổ, Thành Tựu Vô Thượng Đại Đế | Trùm Phim Sinh Tồn",
+          "url": "https://www.youtube.com/watch?v=3mFNbG7m9UE",
+          "id": "3mFNbG7m9UE",
+          "duration": 38392,
+          "durationStr": "10:39:52",
+          "publishedAt": "2026-11-30T01:00:05+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_6960",
+      "title": "【Mùa 2 | Bé Gái Cá Chép May Mắn 3 Tuổi Rưỡi: Dị Thú Hoang Giới Xếp Hàng Dâng Rương Báu!】",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 8264,
+      "totalDurationStr": "2 giờ 17 phút",
+      "totalViews": 16,
+      "totalLikes": 0,
+      "review": "🎬 【Mùa 2 | Bé Gái Cá Chép May Mắn 3 Tuổi Rưỡi: Dị Thú Hoang Giới Xếp Hàng Dâng Rương Báu!】 👧🍀 Giữa Hoang Giới đầy rẫy hiểm nguy, nơi những người chơi phải vất vả tìm kiếm tài nguyên để sinh tồn, một cô bé mới 3 tuổi rưỡi lại sở hữu vận may khiến tất cả phải kinh ngạc! Với vận khí của cá chép may mắn, cô bé không những được các dị thú yêu quý mà còn khiến...",
+      "genres": [
+        "Ngự thú / Tiến hóa",
+        "Sinh tồn / Mạt thế"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/wZno3XW_XvQ/hqdefault.jpg",
+      "publishedAt": "2026-11-30T00:46:12+00:00",
+      "updatedAt": "2026-11-30T00:46:12+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 2",
+          "title": "【Mùa 2 | Bé Gái Cá Chép May Mắn 3 Tuổi Rưỡi: Dị Thú Hoang Giới Xếp Hàng Dâng Rương Báu!】",
+          "url": "https://www.youtube.com/watch?v=wZno3XW_XvQ",
+          "id": "wZno3XW_XvQ",
+          "duration": 8264,
+          "durationStr": "2:17:44",
+          "publishedAt": "2026-11-30T00:46:12+00:00",
+          "views": 16,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_6959",
       "title": "Full SS1 | Hệ Thống Cường Hóa Thần Cấp, Thăng Cấp Tức Thì Lên Cấp 999 | Akatsuki Review",
@@ -4334,7 +4468,7 @@
       "thumbnail": "https://i.ytimg.com/vi/8P-VpGtBPXM/hqdefault.jpg",
       "publishedAt": "2026-10-29T00:00:00+00:00",
       "updatedAt": "2026-11-29T01:00:24+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -4659,7 +4793,7 @@
       "thumbnail": "https://i3.ytimg.com/vi/2rXAGGtYHsE/hqdefault.jpg",
       "publishedAt": "2026-11-29T01:00:22+00:00",
       "updatedAt": "2026-11-29T01:00:22+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -4697,7 +4831,7 @@
       "thumbnail": "https://i1.ytimg.com/vi/L0MlWpOqOno/hqdefault.jpg",
       "publishedAt": "2026-11-29T00:45:39+00:00",
       "updatedAt": "2026-11-29T00:45:39+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -71416,49 +71550,6 @@
           "isRedundant": false,
           "channelId": "kasvietsub",
           "channelName": "Kas Vietsub"
-        }
-      ]
-    },
-    {
-      "id": "film_1024",
-      "title": "Ngự Quỷ Sư: Người Khác Triệu Hồi Lệ Quỷ, Ta Đánh Thức Tôn Ngộ Không Cấp Thần Thoại!",
-      "channelId": "2ksub",
-      "channelIds": [
-        "2ksub"
-      ],
-      "channelName": "2K Sub",
-      "channelUrl": "https://www.youtube.com/@2KSUB2000",
-      "playlistUrl": null,
-      "totalParts": 1,
-      "partsStr": "1 phần (Phần 1)",
-      "totalDurationSec": 18691,
-      "totalDurationStr": "5 giờ 11 phút",
-      "totalViews": 143000,
-      "totalLikes": 0,
-      "review": "",
-      "genres": [
-        "Quỷ dị / Linh dị",
-        "Trò chơi / Phó bản"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/JMZXJc2yNCI/hqdefault.jpg",
-      "publishedAt": "2026-11-08T00:00:00+00:00",
-      "updatedAt": "2026-11-08T00:00:00+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 1",
-          "title": "5 GIỜ 10 | Ngự Quỷ Sư: Người Khác Triệu Hồi Lệ Quỷ, Ta Đánh Thức Tôn Ngộ Không Cấp Thần Thoại!",
-          "url": "https://www.youtube.com/watch?v=JMZXJc2yNCI",
-          "id": "JMZXJc2yNCI",
-          "duration": 18691,
-          "durationStr": "5:11:31",
-          "publishedAt": "2026-11-08T00:00:00+00:00",
-          "views": 143000,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "2ksub",
-          "channelName": "2K Sub"
         }
       ]
     },
