@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 7005,
+    "totalFilms": 7007,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-11-30T12:45:34.755379+00:00",
+    "lastUpdated": "2026-11-30T13:00:50.269135+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -130,7 +130,7 @@
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 680
+      "filmCount": 681
     },
     {
       "id": "naophangtutien",
@@ -154,7 +154,7 @@
       "id": "daudauvietsub",
       "name": "Đậu Đậu Vietsub",
       "url": "https://www.youtube.com/@daudau.vietsub",
-      "filmCount": 356
+      "filmCount": 357
     },
     {
       "id": "godsub",
@@ -244,6 +244,180 @@
     }
   ],
   "films": [
+    {
+      "id": "film_7008",
+      "title": "10 GIỜ 50 THỎA MÃN | Xuyên Không Đại Minh, 20 Tuổi Phong Quốc Công Nắm Trọn Cẩm Y Vệ!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 39035,
+      "totalDurationStr": "10 giờ 50 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: ⚔️ **Chu Sở**, một tiến sĩ lịch sử thời hiện đại, bất ngờ xuyên không về triều Đại Minh dưới niên hiệu Chính Đức, trở thành đứa trẻ nghèo 9 tuổi. Bị bán làm thư đồng cho nhà họ Lục, hắn âm thầm tận dụng kiến thức lịch sử, trí thông minh và võ công để thay đổi số phận. 🔥 Từ một thư...",
+      "genres": [
+        "Xuyên không / Trọng sinh"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/4Q9POPlq-k8/hqdefault.jpg",
+      "publishedAt": "2026-11-30T13:00:12+00:00",
+      "updatedAt": "2026-11-30T13:00:12+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "10 GIỜ 50 THỎA MÃN | Xuyên Không Đại Minh, 20 Tuổi Phong Quốc Công Nắm Trọn Cẩm Y Vệ!",
+          "url": "https://www.youtube.com/watch?v=4Q9POPlq-k8",
+          "id": "4Q9POPlq-k8",
+          "duration": 39035,
+          "durationStr": "10:50:35",
+          "publishedAt": "2026-11-30T13:00:12+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_7009",
+      "title": "Full Mùa 1+2 | Bị Gia Tộc Trục Xuất Ra Vùng Cấm Tôi Dẫn Quân Đoàn Côn Trùng San Bằng Cả Thành Phố",
+      "channelId": "daudauvietsub",
+      "channelName": "Đậu Đậu Vietsub",
+      "channelUrl": "https://www.youtube.com/@daudau.vietsub",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 19391,
+      "totalDurationStr": "5 giờ 23 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Full Mùa 1+2 | Bị Gia Tộc Trục Xuất Ra Vùng Cấm Tôi Dẫn Quân Đoàn Côn Trùng San Bằng Cả Thành Phố 📋 TÓM TẮT : 📋 THÔNG ĐIỆP TÍCH CỰC * Dù bị người đời gắn mác hay rơi vào nghịch cảnh khắc nghiệt, giá trị của bạn vẫn do chính bạn định nghĩa. Giữ vững bản lĩnh, tinh thần đồng đội và chút lạc quan hài hước sẽ giúp bạn biến thử thách thành bàn đạp để vươn lên...",
+      "genres": [
+        "Trò chơi / Phó bản"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/yqGx14UBj2M/hqdefault.jpg",
+      "publishedAt": "2026-11-30T13:00:04+00:00",
+      "updatedAt": "2026-11-30T13:00:04+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 1+2",
+          "title": "Full Mùa 1+2 | Bị Gia Tộc Trục Xuất Ra Vùng Cấm Tôi Dẫn Quân Đoàn Côn Trùng San Bằng Cả Thành Phố",
+          "url": "https://www.youtube.com/watch?v=yqGx14UBj2M",
+          "id": "yqGx14UBj2M",
+          "duration": 19391,
+          "durationStr": "5:23:11",
+          "publishedAt": "2026-11-30T13:00:04+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_6257",
+      "title": "Mùa 1-3 | Thanh Niên Miễn Dịch Virus Zombie, Kết Nghĩa Với 4 Thi Vương Cấp 8 | Trùm Phim Sinh Tồn",
+      "channelId": "trumphimsinhton",
+      "channelName": "Trùm Phim Sinh Tồn New",
+      "channelUrl": "https://www.youtube.com/@Tr%C3%B9mPhimSinhT%E1%BB%93n1",
+      "playlistUrl": null,
+      "totalParts": 5,
+      "partsStr": "5 phần",
+      "totalDurationSec": 120990,
+      "totalDurationStr": "33 giờ 36 phút",
+      "totalViews": 141280,
+      "totalLikes": 2239,
+      "review": "Mùa 1-3 | Thanh Niên Miễn Dịch Virus Zombie, Kết Nghĩa Với 4 Thi Vương Cấp 8 | Trùm Phim Sinh Tồn Phim: Cẩm Nang Nằm Thắng Thời Tận Thế: Đến Thế Giới Sau 10 Năm Tận Thế – Mùa 1, 2, 3. Thanh niên mắc bệnh nan y Lý Tinh Nguyệt tỉnh dậy tại thành Tinh Hải, khi tận thế đã kéo dài 10 năm. Anh không chỉ miễn nhiễm virus zombie mà còn tình cờ kết nghĩa anh em...",
+      "genres": [
+        "Sinh tồn / Mạt thế"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/JaXEZlxa4Iw/hqdefault.jpg",
+      "publishedAt": "2026-10-26T00:00:00+00:00",
+      "updatedAt": "2026-11-30T13:00:03+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 3",
+          "title": "S6 | Thanh Niên Miễn Dịch Virus Zombie, Kết Nghĩa Với 4 Thi Vương Cấp 8 | Trùm Phim Sinh Tồn New",
+          "url": "https://www.youtube.com/watch?v=_wv33twf5WA",
+          "id": "_wv33twf5WA",
+          "duration": 17145,
+          "durationStr": "4:45:45",
+          "publishedAt": "2026-11-21T00:00:00+00:00",
+          "views": 5779,
+          "likes": 177,
+          "isRedundant": false,
+          "channelId": "trumphimsinhton",
+          "channelName": "Trùm Phim Sinh Tồn New"
+        },
+        {
+          "index": 2,
+          "label": "Mùa 1-3",
+          "title": "Mùa 1-3 | Thanh Niên Miễn Dịch Virus Zombie, Kết Nghĩa Với 4 Thi Vương Cấp 8 | Trùm Phim Sinh Tồn",
+          "url": "https://www.youtube.com/watch?v=JaXEZlxa4Iw",
+          "id": "JaXEZlxa4Iw",
+          "duration": 48159,
+          "durationStr": "13:22:39",
+          "publishedAt": "2026-10-26T00:00:00+00:00",
+          "views": 120800,
+          "likes": 1654,
+          "isRedundant": false
+        },
+        {
+          "index": 3,
+          "label": "Phần 4",
+          "title": "S7 | Thanh Niên Miễn Dịch Virus Zombie, Kết Nghĩa Với 4 Thi Vương Cấp 8 | Trùm Phim Sinh Tồn New",
+          "url": "https://www.youtube.com/watch?v=UTAupALVeSM",
+          "id": "UTAupALVeSM",
+          "duration": 12645,
+          "durationStr": "3:30:45",
+          "publishedAt": "2026-11-24T23:00:18+00:00",
+          "views": 2481,
+          "likes": 121,
+          "isRedundant": false,
+          "channelId": "trumphimsinhton",
+          "channelName": "Trùm Phim Sinh Tồn New"
+        },
+        {
+          "index": 4,
+          "label": "Phần 5",
+          "title": "S8 | Thanh Niên Miễn Dịch Virus Zombie, Kết Nghĩa Với 4 Thi Vương Cấp 8 | Trùm Phim Sinh Tồn New",
+          "url": "https://www.youtube.com/watch?v=XEGAz10uVPY",
+          "id": "XEGAz10uVPY",
+          "duration": 13499,
+          "durationStr": "3:44:59",
+          "publishedAt": "2026-11-30T13:00:03+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "trumphimsinhton",
+          "channelName": "Trùm Phim Sinh Tồn New"
+        },
+        {
+          "index": 5,
+          "label": "Mùa 4-5",
+          "title": "Mùa 4-5 | Thanh Niên Miễn Dịch Virus Zombie, Kết Nghĩa Với 4 Thi Vương Cấp 8 | Trùm Phim Sinh Tồn",
+          "url": "https://www.youtube.com/watch?v=yhp8NS2iD4g",
+          "id": "yhp8NS2iD4g",
+          "duration": 29542,
+          "durationStr": "8:12:22",
+          "publishedAt": "2026-11-15T00:00:00+00:00",
+          "views": 12220,
+          "likes": 287,
+          "isRedundant": false,
+          "channelId": "trumphimsinhton",
+          "channelName": "Trùm Phim Sinh Tồn New"
+        }
+      ],
+      "channelIds": [
+        "trumphimsinhton"
+      ]
+    },
     {
       "id": "film_7007",
       "title": "Trọng Sinh 1986, Thức Tỉnh Thiên Nhãn Săn Báu, Đổi Đời Giàu Có, Khiến Kẻ Thù Khóc Thét!",
@@ -3729,7 +3903,7 @@
       "thumbnail": "https://i2.ytimg.com/vi/maL9egJAiGs/hqdefault.jpg",
       "publishedAt": "2026-11-29T13:00:33+00:00",
       "updatedAt": "2026-11-29T13:00:33+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3767,7 +3941,7 @@
       "thumbnail": "https://i1.ytimg.com/vi/dz0nwtLyJ38/hqdefault.jpg",
       "publishedAt": "2026-11-29T13:00:20+00:00",
       "updatedAt": "2026-11-29T13:00:20+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3805,7 +3979,7 @@
       "thumbnail": "https://i3.ytimg.com/vi/FGFay3mVF3k/hqdefault.jpg",
       "publishedAt": "2026-11-29T13:00:07+00:00",
       "updatedAt": "2026-11-29T13:00:07+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3842,7 +4016,7 @@
       "thumbnail": "https://i2.ytimg.com/vi/E5ZX4RFvWjA/hqdefault.jpg",
       "publishedAt": "2026-11-29T12:48:13+00:00",
       "updatedAt": "2026-11-29T12:48:13+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -19432,91 +19606,6 @@
           "likes": 4,
           "isRedundant": false
         }
-      ]
-    },
-    {
-      "id": "film_6257",
-      "title": "Mùa 1-3 | Thanh Niên Miễn Dịch Virus Zombie, Kết Nghĩa Với 4 Thi Vương Cấp 8 | Trùm Phim Sinh Tồn",
-      "channelId": "trumphimsinhton",
-      "channelName": "Trùm Phim Sinh Tồn New",
-      "channelUrl": "https://www.youtube.com/@Tr%C3%B9mPhimSinhT%E1%BB%93n1",
-      "playlistUrl": null,
-      "totalParts": 4,
-      "partsStr": "4 phần",
-      "totalDurationSec": 107491,
-      "totalDurationStr": "29 giờ 51 phút",
-      "totalViews": 141280,
-      "totalLikes": 2239,
-      "review": "Mùa 1-3 | Thanh Niên Miễn Dịch Virus Zombie, Kết Nghĩa Với 4 Thi Vương Cấp 8 | Trùm Phim Sinh Tồn Phim: Cẩm Nang Nằm Thắng Thời Tận Thế: Đến Thế Giới Sau 10 Năm Tận Thế – Mùa 1, 2, 3. Thanh niên mắc bệnh nan y Lý Tinh Nguyệt tỉnh dậy tại thành Tinh Hải, khi tận thế đã kéo dài 10 năm. Anh không chỉ miễn nhiễm virus zombie mà còn tình cờ kết nghĩa anh em...",
-      "genres": [
-        "Sinh tồn / Mạt thế"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/JaXEZlxa4Iw/hqdefault.jpg",
-      "publishedAt": "2026-10-26T00:00:00+00:00",
-      "updatedAt": "2026-11-24T23:00:18+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 3",
-          "title": "S6 | Thanh Niên Miễn Dịch Virus Zombie, Kết Nghĩa Với 4 Thi Vương Cấp 8 | Trùm Phim Sinh Tồn New",
-          "url": "https://www.youtube.com/watch?v=_wv33twf5WA",
-          "id": "_wv33twf5WA",
-          "duration": 17145,
-          "durationStr": "4:45:45",
-          "publishedAt": "2026-11-21T00:00:00+00:00",
-          "views": 5779,
-          "likes": 177,
-          "isRedundant": false,
-          "channelId": "trumphimsinhton",
-          "channelName": "Trùm Phim Sinh Tồn New"
-        },
-        {
-          "index": 2,
-          "label": "Mùa 1-3",
-          "title": "Mùa 1-3 | Thanh Niên Miễn Dịch Virus Zombie, Kết Nghĩa Với 4 Thi Vương Cấp 8 | Trùm Phim Sinh Tồn",
-          "url": "https://www.youtube.com/watch?v=JaXEZlxa4Iw",
-          "id": "JaXEZlxa4Iw",
-          "duration": 48159,
-          "durationStr": "13:22:39",
-          "publishedAt": "2026-10-26T00:00:00+00:00",
-          "views": 120800,
-          "likes": 1654,
-          "isRedundant": false
-        },
-        {
-          "index": 3,
-          "label": "Phần 4",
-          "title": "S7 | Thanh Niên Miễn Dịch Virus Zombie, Kết Nghĩa Với 4 Thi Vương Cấp 8 | Trùm Phim Sinh Tồn New",
-          "url": "https://www.youtube.com/watch?v=UTAupALVeSM",
-          "id": "UTAupALVeSM",
-          "duration": 12645,
-          "durationStr": "3:30:45",
-          "publishedAt": "2026-11-24T23:00:18+00:00",
-          "views": 2481,
-          "likes": 121,
-          "isRedundant": false,
-          "channelId": "trumphimsinhton",
-          "channelName": "Trùm Phim Sinh Tồn New"
-        },
-        {
-          "index": 4,
-          "label": "Mùa 4-5",
-          "title": "Mùa 4-5 | Thanh Niên Miễn Dịch Virus Zombie, Kết Nghĩa Với 4 Thi Vương Cấp 8 | Trùm Phim Sinh Tồn",
-          "url": "https://www.youtube.com/watch?v=yhp8NS2iD4g",
-          "id": "yhp8NS2iD4g",
-          "duration": 29542,
-          "durationStr": "8:12:22",
-          "publishedAt": "2026-11-15T00:00:00+00:00",
-          "views": 12220,
-          "likes": 287,
-          "isRedundant": false,
-          "channelId": "trumphimsinhton",
-          "channelName": "Trùm Phim Sinh Tồn New"
-        }
-      ],
-      "channelIds": [
-        "trumphimsinhton"
       ]
     },
     {
