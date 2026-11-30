@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 6960,
+    "totalFilms": 6961,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-11-30T01:45:34.177440+00:00",
+    "lastUpdated": "2026-11-30T02:00:58.223944+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -130,7 +130,7 @@
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 670
+      "filmCount": 671
     },
     {
       "id": "naophangtutien",
@@ -244,6 +244,176 @@
     }
   ],
   "films": [
+    {
+      "id": "film_6963",
+      "title": "8 GIỜ | Xuyên Không Hỗn Độn Cộng Điểm, Nam Chính Liên Tục Phá Cảnh Trở Thành Bất Tử Chi Vương!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 0,
+      "totalDurationStr": "Đang cập nhật",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: ⚔️ **Cảnh Trường Phong** sở hữu thiên phú linh hồn **Hỗn Độn Cộng Điểm**, có khả năng tích lũy điểm để nâng cấp công pháp, võ đạo và sức mạnh bản thân. Từ một kẻ yếu thế, hắn liên tục xuyên qua những thế giới khác nhau, từng bước trở thành cường giả vượt xa người thường. 🔥 Nhờ khả...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Đô thị / Ngôn tình"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/-LhlYhh3AfM/hqdefault.jpg",
+      "publishedAt": "2026-11-30T02:00:37+00:00",
+      "updatedAt": "2026-11-30T02:00:37+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "8 GIỜ | Xuyên Không Hỗn Độn Cộng Điểm, Nam Chính Liên Tục Phá Cảnh Trở Thành Bất Tử Chi Vương!",
+          "url": "https://www.youtube.com/watch?v=-LhlYhh3AfM",
+          "id": "-LhlYhh3AfM",
+          "duration": 0,
+          "durationStr": "",
+          "publishedAt": "2026-11-30T02:00:37+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_3160",
+      "title": "Tình Báo Hàng Ngày: Từ Kẻ Đánh Cá Đến Cảnh Giới Thông Thần",
+      "channelId": "melacreview",
+      "channelName": "Mễ Lạc Review",
+      "channelUrl": "https://www.youtube.com/@M%E1%BB%85L%E1%BA%A1cReview",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLHqSPdwRgHMw",
+      "totalParts": 7,
+      "partsStr": "7 phần",
+      "totalDurationSec": 59221,
+      "totalDurationStr": "16 giờ 27 phút",
+      "review": "Từ Kẻ Đánh Cá Đến Cảnh Giới Thông Thần",
+      "genres": [
+        "Hoạt hình 3D Chọn Lọc"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/4K6Iz1sxiF4/hqdefault.jpg",
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Phần 1 (92 tập) | Tình Báo Hàng Ngày: Từ Kẻ Đánh Cá Đến Cảnh Giới Thông Thần",
+          "url": "https://www.youtube.com/watch?v=4K6Iz1sxiF4",
+          "id": "4K6Iz1sxiF4",
+          "duration": 8303,
+          "durationStr": "2:18:23",
+          "isRedundant": false,
+          "views": 31845,
+          "likes": 218,
+          "publishedAt": "2026-06-18T00:00:00+00:00",
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        },
+        {
+          "index": 2,
+          "label": "Phần 2",
+          "title": "Phần 2 (80 tập) | Tình Báo Hàng Ngày: Từ Kẻ Đánh Cá Đến Cảnh Giới Thông Thần",
+          "url": "https://www.youtube.com/watch?v=lcSebrpCxiM",
+          "id": "lcSebrpCxiM",
+          "duration": 6068,
+          "durationStr": "1:41:08",
+          "isRedundant": false,
+          "views": 12356,
+          "likes": 132,
+          "publishedAt": "2026-06-18T00:00:00+00:00",
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        },
+        {
+          "index": 3,
+          "label": "Phần 3",
+          "title": "Phần 3 (112 tập) | Tình Báo Hàng Ngày: Từ Kẻ Đánh Cá Đến Cảnh Giới Thông Thần",
+          "url": "https://www.youtube.com/watch?v=OKE-p2Ldpx0",
+          "id": "OKE-p2Ldpx0",
+          "duration": 8320,
+          "durationStr": "2:18:40",
+          "isRedundant": false,
+          "views": 27850,
+          "likes": 300,
+          "publishedAt": "2026-07-01T00:00:00+00:00",
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        },
+        {
+          "index": 4,
+          "label": "Mùa 4",
+          "title": "Mùa 4  | Tình Báo Hàng Ngày: Từ Kẻ Đánh Cá Đến Cảnh Giới Thông Thần",
+          "url": "https://www.youtube.com/watch?v=F8V-VvTCg1A",
+          "id": "F8V-VvTCg1A",
+          "duration": 7827,
+          "durationStr": "2:10:27",
+          "isRedundant": false,
+          "views": 13935,
+          "likes": 180,
+          "publishedAt": "2026-07-12T00:00:00+00:00",
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        },
+        {
+          "index": 5,
+          "label": "Mùa 5",
+          "title": "Mùa 5 | Tình Báo Hàng Ngày: Từ Kẻ Đánh Cá Đến Cảnh Giới Thông Thần",
+          "url": "https://www.youtube.com/watch?v=-kkrPvFO3yg",
+          "id": "-kkrPvFO3yg",
+          "duration": 8643,
+          "durationStr": "2:24:03",
+          "isRedundant": false,
+          "views": 19245,
+          "likes": 297,
+          "publishedAt": "2026-08-14T00:00:00+00:00",
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        },
+        {
+          "index": 6,
+          "label": "Mùa 6",
+          "title": "Mùa 6  | Tình Báo Hàng Ngày: Từ Kẻ Đánh Cá Đến Cảnh Giới Thông Thần",
+          "url": "https://www.youtube.com/watch?v=UvaaKC6xrZg",
+          "id": "UvaaKC6xrZg",
+          "duration": 8889,
+          "durationStr": "2:28:09",
+          "isRedundant": false,
+          "views": 26043,
+          "likes": 313,
+          "publishedAt": "2026-09-15T00:00:00+00:00",
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        },
+        {
+          "index": 7,
+          "label": "Mùa 7",
+          "title": "Mùa 7 | Tình Báo Hàng Ngày: Từ Kẻ Đánh Cá Đến Cảnh Giới Thông Thần",
+          "url": "https://www.youtube.com/watch?v=83FW6iJ3U5E",
+          "id": "83FW6iJ3U5E",
+          "duration": 11171,
+          "durationStr": "3:06:11",
+          "publishedAt": "2026-11-30T01:50:25+00:00",
+          "views": 73,
+          "likes": 8,
+          "isRedundant": false,
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        }
+      ],
+      "totalViews": 131347,
+      "totalLikes": 1448,
+      "publishedAt": "2026-06-18T00:00:00+00:00",
+      "updatedAt": "2026-11-30T01:50:25+00:00",
+      "isRecent24h": true,
+      "channelIds": [
+        "melacreview"
+      ]
+    },
     {
       "id": "film_809",
       "title": "Cả Nhà Đều Là Phản Diện, Tôi Mới Là Đại Boss!",
@@ -4486,7 +4656,7 @@
       "thumbnail": "https://i.ytimg.com/vi/XOP0bUoPgy8/hqdefault.jpg",
       "publishedAt": "2026-10-25T00:00:00+00:00",
       "updatedAt": "2026-11-29T02:00:13+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -168327,123 +168497,6 @@
       ],
       "channelIds": [
         "hhanime"
-      ]
-    },
-    {
-      "id": "film_3160",
-      "title": "Tình Báo Hàng Ngày: Từ Kẻ Đánh Cá Đến Cảnh Giới Thông Thần",
-      "channelId": "melacreview",
-      "channelName": "Mễ Lạc Review",
-      "channelUrl": "https://www.youtube.com/@M%E1%BB%85L%E1%BA%A1cReview",
-      "playlistUrl": "https://www.youtube.com/playlist?list=PLHqSPdwRgHMw",
-      "totalParts": 6,
-      "partsStr": "6 phần",
-      "totalDurationSec": 48050,
-      "totalDurationStr": "13 giờ 20 phút",
-      "review": "Từ Kẻ Đánh Cá Đến Cảnh Giới Thông Thần",
-      "genres": [
-        "Hoạt hình 3D Chọn Lọc"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/4K6Iz1sxiF4/hqdefault.jpg",
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 1",
-          "title": "Phần 1 (92 tập) | Tình Báo Hàng Ngày: Từ Kẻ Đánh Cá Đến Cảnh Giới Thông Thần",
-          "url": "https://www.youtube.com/watch?v=4K6Iz1sxiF4",
-          "id": "4K6Iz1sxiF4",
-          "duration": 8303,
-          "durationStr": "2:18:23",
-          "isRedundant": false,
-          "views": 31845,
-          "likes": 218,
-          "publishedAt": "2026-06-18T00:00:00+00:00",
-          "channelId": "melacreview",
-          "channelName": "Mễ Lạc Review"
-        },
-        {
-          "index": 2,
-          "label": "Phần 2",
-          "title": "Phần 2 (80 tập) | Tình Báo Hàng Ngày: Từ Kẻ Đánh Cá Đến Cảnh Giới Thông Thần",
-          "url": "https://www.youtube.com/watch?v=lcSebrpCxiM",
-          "id": "lcSebrpCxiM",
-          "duration": 6068,
-          "durationStr": "1:41:08",
-          "isRedundant": false,
-          "views": 12356,
-          "likes": 132,
-          "publishedAt": "2026-06-18T00:00:00+00:00",
-          "channelId": "melacreview",
-          "channelName": "Mễ Lạc Review"
-        },
-        {
-          "index": 3,
-          "label": "Phần 3",
-          "title": "Phần 3 (112 tập) | Tình Báo Hàng Ngày: Từ Kẻ Đánh Cá Đến Cảnh Giới Thông Thần",
-          "url": "https://www.youtube.com/watch?v=OKE-p2Ldpx0",
-          "id": "OKE-p2Ldpx0",
-          "duration": 8320,
-          "durationStr": "2:18:40",
-          "isRedundant": false,
-          "views": 27850,
-          "likes": 300,
-          "publishedAt": "2026-07-01T00:00:00+00:00",
-          "channelId": "melacreview",
-          "channelName": "Mễ Lạc Review"
-        },
-        {
-          "index": 4,
-          "label": "Mùa 4",
-          "title": "Mùa 4  | Tình Báo Hàng Ngày: Từ Kẻ Đánh Cá Đến Cảnh Giới Thông Thần",
-          "url": "https://www.youtube.com/watch?v=F8V-VvTCg1A",
-          "id": "F8V-VvTCg1A",
-          "duration": 7827,
-          "durationStr": "2:10:27",
-          "isRedundant": false,
-          "views": 13935,
-          "likes": 180,
-          "publishedAt": "2026-07-12T00:00:00+00:00",
-          "channelId": "melacreview",
-          "channelName": "Mễ Lạc Review"
-        },
-        {
-          "index": 5,
-          "label": "Mùa 5",
-          "title": "Mùa 5 | Tình Báo Hàng Ngày: Từ Kẻ Đánh Cá Đến Cảnh Giới Thông Thần",
-          "url": "https://www.youtube.com/watch?v=-kkrPvFO3yg",
-          "id": "-kkrPvFO3yg",
-          "duration": 8643,
-          "durationStr": "2:24:03",
-          "isRedundant": false,
-          "views": 19245,
-          "likes": 297,
-          "publishedAt": "2026-08-14T00:00:00+00:00",
-          "channelId": "melacreview",
-          "channelName": "Mễ Lạc Review"
-        },
-        {
-          "index": 6,
-          "label": "Mùa 6",
-          "title": "Mùa 6  | Tình Báo Hàng Ngày: Từ Kẻ Đánh Cá Đến Cảnh Giới Thông Thần",
-          "url": "https://www.youtube.com/watch?v=UvaaKC6xrZg",
-          "id": "UvaaKC6xrZg",
-          "duration": 8889,
-          "durationStr": "2:28:09",
-          "isRedundant": false,
-          "views": 26043,
-          "likes": 313,
-          "publishedAt": "2026-09-15T00:00:00+00:00",
-          "channelId": "melacreview",
-          "channelName": "Mễ Lạc Review"
-        }
-      ],
-      "totalViews": 131274,
-      "totalLikes": 1440,
-      "publishedAt": "2026-06-18T00:00:00+00:00",
-      "updatedAt": "2026-09-15T00:00:00+00:00",
-      "isRecent24h": false,
-      "channelIds": [
-        "melacreview"
       ]
     },
     {
