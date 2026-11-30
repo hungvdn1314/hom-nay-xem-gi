@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 6956,
+    "totalFilms": 6957,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-11-30T00:15:39.173770+00:00",
+    "lastUpdated": "2026-11-30T00:30:49.858996+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -188,7 +188,7 @@
       "id": "akatsukireview",
       "name": "Akatsuki Review",
       "url": "https://www.youtube.com/@Akatsuki-KT",
-      "filmCount": 129
+      "filmCount": 130
     },
     {
       "id": "mianhstudio",
@@ -244,6 +244,44 @@
     }
   ],
   "films": [
+    {
+      "id": "film_6959",
+      "title": "Full SS1 | Hệ Thống Cường Hóa Thần Cấp, Thăng Cấp Tức Thì Lên Cấp 999 | Akatsuki Review",
+      "channelId": "akatsukireview",
+      "channelName": "Akatsuki Review",
+      "channelUrl": "https://www.youtube.com/@Akatsuki-KT",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 7395,
+      "totalDurationStr": "2 giờ 03 phút",
+      "totalViews": 6,
+      "totalLikes": 0,
+      "review": "Chúc mọi người có những phút giây xem phim vui vẻ, nhớ để lại bình luận và cho mình một like + subcribe nhé Mọi Người Ủng Hộ Mình 1 Ly Cafe☕ Để Mình Có Động Lực Làm Video Với Nha🥰🥰🥰 VCB:1026377599",
+      "genres": [
+        "Hệ thống / Thức tỉnh",
+        "Tu tiên / Huyền huyễn"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/51WaTccdwsQ/hqdefault.jpg",
+      "publishedAt": "2026-11-30T00:24:58+00:00",
+      "updatedAt": "2026-11-30T00:24:58+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 1",
+          "title": "Full SS1 | Hệ Thống Cường Hóa Thần Cấp, Thăng Cấp Tức Thì Lên Cấp 999 | Akatsuki Review",
+          "url": "https://www.youtube.com/watch?v=51WaTccdwsQ",
+          "id": "51WaTccdwsQ",
+          "duration": 7395,
+          "durationStr": "2:03:15",
+          "publishedAt": "2026-11-30T00:24:58+00:00",
+          "views": 6,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_6958",
       "title": "10 Giờ | Toàn Dân Đua Xe Tận Thế: Nhà Xe Của Tôi Là Bá Chủ Đường Cao Tốc! | Trùm Phim Sinh Tồn New",
