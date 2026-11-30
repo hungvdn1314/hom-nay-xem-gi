@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 6985,
+    "totalFilms": 6988,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-11-30T08:45:35.185422+00:00",
+    "lastUpdated": "2026-11-30T09:00:51.184480+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -130,7 +130,7 @@ window.FILMS_DATA = {
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 676
+      "filmCount": 677
     },
     {
       "id": "naophangtutien",
@@ -180,7 +180,7 @@ window.FILMS_DATA = {
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 78,
+      "filmCount": 79,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -202,7 +202,7 @@ window.FILMS_DATA = {
       "id": "trumphimsinhton",
       "name": "Trùm Phim Sinh Tồn New",
       "url": "https://www.youtube.com/@Tr%C3%B9mPhimSinhT%E1%BB%93n1",
-      "filmCount": 344,
+      "filmCount": 345,
       "groupId": "group_trumphimsinhton",
       "groupName": "Hệ Thống Trùm Phim Sinh Tồn New"
     },
@@ -244,6 +244,120 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_6988",
+      "title": "13 GIỜ 30 THỎA MÃN | Sinh Tồn Cao Tốc, Thức Tỉnh Hệ Thống Ban Thuộc Tính Cho Quân Goblin!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 48797,
+      "totalDurationStr": "13 giờ 33 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: ⚔️ **Trần Phàm** bị cuốn vào thế giới sinh tồn toàn dân, nơi mỗi người phải lái phương tiện chạy trốn sương xám chết chóc, chiến đấu với quái vật và nâng cấp sào huyệt để tồn tại. 🔥 Hắn thức tỉnh **Hệ Thống Phú Từ Điều**, có khả năng ban thuộc tính đặc biệt cho Goblin và sào...",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/4z1aBYwkeR8/hqdefault.jpg",
+      "publishedAt": "2026-11-30T09:00:06+00:00",
+      "updatedAt": "2026-11-30T09:00:06+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "13 GIỜ 30 THỎA MÃN | Sinh Tồn Cao Tốc, Thức Tỉnh Hệ Thống Ban Thuộc Tính Cho Quân Goblin!",
+          "url": "https://www.youtube.com/watch?v=4z1aBYwkeR8",
+          "id": "4z1aBYwkeR8",
+          "duration": 48797,
+          "durationStr": "13:33:17",
+          "publishedAt": "2026-11-30T09:00:06+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_6990",
+      "title": "14 Giờ Thỏa Mãn | Thiếu Niên Không Thể Luyện Khí Nhưng Trong Cơ Thể Ta Có Một Thôn Thiên Ma",
+      "channelId": "trumphimsinhton",
+      "channelName": "Trùm Phim Sinh Tồn New",
+      "channelUrl": "https://www.youtube.com/@Tr%C3%B9mPhimSinhT%E1%BB%93n1",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 50604,
+      "totalDurationStr": "14 giờ 03 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "14 Giờ Thỏa Mãn | Thiếu Niên Không Thể Luyện Khí Nhưng Trong Cơ Thể Ta Có Một Thôn Thiên Ma | Trùm Phim Sinh Tồn New Phịm: Trong Cơ Thể Ta Có Một Thôn Thiên Ma – Người Bắt Yêu Đại Kỳ. Tóm tắt nội dung: Cuối thời Đại Kỳ, yêu ma hoành hành khiến dân chúng khiếp sợ. Đinh Phàm là một tiểu yêu bộ thuộc Lục Ty của Tróc Yêu Điện, đến năm 16 tuổi vẫn không thể...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Quỷ dị / Linh dị"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/8wpMyliHuJo/hqdefault.jpg",
+      "publishedAt": "2026-11-30T09:00:01+00:00",
+      "updatedAt": "2026-11-30T09:00:01+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "14 Giờ Thỏa Mãn | Thiếu Niên Không Thể Luyện Khí Nhưng Trong Cơ Thể Ta Có Một Thôn Thiên Ma",
+          "url": "https://www.youtube.com/watch?v=8wpMyliHuJo",
+          "id": "8wpMyliHuJo",
+          "duration": 50604,
+          "durationStr": "14:03:24",
+          "publishedAt": "2026-11-30T09:00:01+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_6989",
+      "title": "Ma Pháp Trượng Của Tôi Quét Ngang Tu Tiên Giới:Xuyên Không Thành Phế Vật, Thức Tỉnh Thiếu Nữ Ma Pháp",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 8239,
+      "totalDurationStr": "2 giờ 17 phút",
+      "totalViews": 12,
+      "totalLikes": 1,
+      "review": "🎬 【Ma Pháp Trượng Của Tôi Quét Ngang Tu Tiên Giới: Xuyên Không Thành Phế Vật, Ta Thức Tỉnh Hệ Thống Thiếu Nữ Ma Pháp!】 🪄🌸 Bất ngờ xuyên không đến thế giới tu tiên và trở thành một phế vật bị mọi người xem thường, nhân vật chính tưởng chừng không còn cơ hội nghịch thiên cải mệnh. Nào ngờ, thứ được thức tỉnh lại là Hệ Thống Thiếu Nữ Ma Pháp! Trong khi các...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/iESz5T5icRE/hqdefault.jpg",
+      "publishedAt": "2026-11-30T08:44:51+00:00",
+      "updatedAt": "2026-11-30T08:44:51+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Ma Pháp Trượng Của Tôi Quét Ngang Tu Tiên Giới:Xuyên Không Thành Phế Vật, Thức Tỉnh Thiếu Nữ Ma Pháp",
+          "url": "https://www.youtube.com/watch?v=iESz5T5icRE",
+          "id": "iESz5T5icRE",
+          "duration": 8239,
+          "durationStr": "2:17:19",
+          "publishedAt": "2026-11-30T08:44:51+00:00",
+          "views": 12,
+          "likes": 1,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_6987",
       "title": "Toàn Dân Game Hóa: Ta Có Thể Sao Chép Vô Hạn Kỹ Năng Bị Động Sở Hữu Tỷ Lệ Rơi Đồ Tăng Hàng Triệu Lần",
@@ -4139,7 +4253,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i2.ytimg.com/vi/ULxOXYQCLnc/hqdefault.jpg",
       "publishedAt": "2026-11-29T09:00:36+00:00",
       "updatedAt": "2026-11-29T09:00:36+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -4177,7 +4291,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i4.ytimg.com/vi/STYsass4Gz8/hqdefault.jpg",
       "publishedAt": "2026-11-29T09:00:27+00:00",
       "updatedAt": "2026-11-29T09:00:27+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -4215,7 +4329,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i4.ytimg.com/vi/_bth41aHf54/hqdefault.jpg",
       "publishedAt": "2026-11-29T08:52:30+00:00",
       "updatedAt": "2026-11-29T08:52:30+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
