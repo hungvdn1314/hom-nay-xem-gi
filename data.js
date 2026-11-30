@@ -6,7 +6,7 @@ window.FILMS_DATA = {
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-11-30T18:46:35.277273+00:00",
+    "lastUpdated": "2026-11-30T19:01:12.286279+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -3825,7 +3825,7 @@ window.FILMS_DATA = {
       "totalLikes": 1311,
       "publishedAt": "2026-10-03T00:00:00+00:00",
       "updatedAt": "2026-11-29T18:52:30+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "channelIds": [
         "melacreview"
       ]
