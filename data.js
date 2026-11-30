@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 6981,
+    "totalFilms": 6983,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-11-30T07:00:50.457135+00:00",
+    "lastUpdated": "2026-11-30T07:15:44.232020+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -130,7 +130,7 @@ window.FILMS_DATA = {
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 675
+      "filmCount": 676
     },
     {
       "id": "naophangtutien",
@@ -180,7 +180,7 @@ window.FILMS_DATA = {
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 76,
+      "filmCount": 77,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -244,6 +244,80 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_6985",
+      "title": "【Mùa 1–2 | Vân Niệm: Cuộc Hôn Nhân Ngọt Ngào, Tình Yêu Ngập Tràn Hạnh Phúc!】",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 16360,
+      "totalDurationStr": "4 giờ 32 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "🎬 【Mùa 1–2 | Vân Niệm: Cuộc Hôn Nhân Ngọt Ngào, Tình Yêu Ngập Tràn Hạnh Phúc!】 🌸💕 Hạnh phúc đôi khi không đến từ những điều xa hoa mà bắt nguồn từ sự quan tâm, thấu hiểu và yêu thương chân thành. Câu chuyện của Vân Niệm mở ra một hành trình tình yêu ngọt ngào, nơi những khoảnh khắc giản dị trong cuộc sống hôn nhân cũng trở thành những kỷ niệm đáng trân...",
+      "genres": [
+        "Đô thị / Ngôn tình"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/9fi2D3cXwyg/hqdefault.jpg",
+      "publishedAt": "2026-11-30T07:15:08+00:00",
+      "updatedAt": "2026-11-30T07:15:08+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 1-2",
+          "title": "【Mùa 1–2 | Vân Niệm: Cuộc Hôn Nhân Ngọt Ngào, Tình Yêu Ngập Tràn Hạnh Phúc!】",
+          "url": "https://www.youtube.com/watch?v=9fi2D3cXwyg",
+          "id": "9fi2D3cXwyg",
+          "duration": 16360,
+          "durationStr": "4:32:40",
+          "publishedAt": "2026-11-30T07:15:08+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_6984",
+      "title": "9 GIỜ | Xuyên Không Thành Thần Bị Dân Làng Ruồng Bỏ, Ta Thu Hương Hỏa Trở Thành Chân Quân!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 31968,
+      "totalDurationStr": "8 giờ 52 phút",
+      "totalViews": 129,
+      "totalLikes": 9,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: ⚔️ **Tô Thần** xuyên không đến Huyền Hoang Giới, trở thành một vị thần nhỏ sống nhờ hương hỏa tín ngưỡng. Sau ba tháng bảo vệ Hoang Đàm Thôn, hắn lại bị dân làng vong ân bội nghĩa, đòi phá bỏ tượng thần để thờ **Hắc Sơn Quân**. Tức giận, Tô Thần thu hồi toàn bộ phúc lành từng ban...",
+      "genres": [
+        "Xuyên không / Trọng sinh"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/2a1ObwpCtQ8/hqdefault.jpg",
+      "publishedAt": "2026-11-30T07:00:43+00:00",
+      "updatedAt": "2026-11-30T07:00:43+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "9 GIỜ | Xuyên Không Thành Thần Bị Dân Làng Ruồng Bỏ, Ta Thu Hương Hỏa Trở Thành Chân Quân!",
+          "url": "https://www.youtube.com/watch?v=2a1ObwpCtQ8",
+          "id": "2a1ObwpCtQ8",
+          "duration": 31968,
+          "durationStr": "8:52:48",
+          "publishedAt": "2026-11-30T07:00:43+00:00",
+          "views": 129,
+          "likes": 9,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_6982",
       "title": "Full Bộ 01~110 | Thức Tỉnh Hệ Thống 18 Tầng Địa Ngục, Khống Chế Quỷ Lập Lại Trật Tự Nhân Gian",
