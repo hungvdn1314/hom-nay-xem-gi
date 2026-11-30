@@ -6,7 +6,7 @@
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-11-30T15:15:33.545797+00:00",
+    "lastUpdated": "2026-11-30T15:30:43.931925+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -180,7 +180,7 @@
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 83,
+      "filmCount": 84,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -244,6 +244,94 @@
     }
   ],
   "films": [
+    {
+      "id": "film_437",
+      "title": "Cao Võ: Dị Năng Lôi Hệ Của Tôi Không Có Giới Hạn!",
+      "channelId": "thienanhstudio9",
+      "channelName": "Thiên Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@thienanhstudio9",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLWLgFgTMj4Fo",
+      "totalParts": 4,
+      "partsStr": "4 phần",
+      "totalDurationSec": 38671,
+      "totalDurationStr": "10 giờ 44 phút",
+      "review": "Dị Năng Lôi Hệ Của Tôi Không Có Giới Hạn!",
+      "genres": [
+        "Cao võ / Dị năng"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/4wcdX7v8AYg/hqdefault.jpg",
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full Phần 1 | Cao Võ: Dị Năng Lôi Hệ Của Tôi Không Có Giới Hạn!",
+          "url": "https://www.youtube.com/watch?v=4wcdX7v8AYg",
+          "id": "4wcdX7v8AYg",
+          "duration": 11583,
+          "durationStr": "3:13:03",
+          "isRedundant": false,
+          "views": 79755,
+          "likes": 1155,
+          "publishedAt": "2026-10-14T00:00:00+00:00",
+          "channelId": "thienanhstudio9",
+          "channelName": "Thiên Ảnh Studio"
+        },
+        {
+          "index": 2,
+          "label": "Phần 2",
+          "title": "Full Phần 2 | Cao Võ: Dị Năng Lôi Hệ Của Tôi Không Có Giới Hạn!",
+          "url": "https://www.youtube.com/watch?v=URDzAODXOmI",
+          "id": "URDzAODXOmI",
+          "duration": 9422,
+          "durationStr": "2:37:02",
+          "isRedundant": false,
+          "views": 3905,
+          "likes": 60,
+          "publishedAt": "2026-10-27T00:00:00+00:00",
+          "channelId": "thienanhstudio9",
+          "channelName": "Thiên Ảnh Studio"
+        },
+        {
+          "index": 3,
+          "label": "Phần 3",
+          "title": "Full Phần 3 | Cao Võ: Dị Năng Lôi Hệ Của Tôi Không Có Giới Hạn!",
+          "url": "https://www.youtube.com/watch?v=82c-84X1Hxg",
+          "id": "82c-84X1Hxg",
+          "duration": 9040,
+          "durationStr": "2:30:40",
+          "publishedAt": "2026-11-16T23:29:51+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "thienanhstudio9",
+          "channelName": "Thiên Ảnh Studio"
+        },
+        {
+          "index": 4,
+          "label": "Phần 4",
+          "title": "Full Phần 4  | Cao Võ : Dị Năng Lôi Hệ Của Tôi Không Có Giới Hạn!",
+          "url": "https://www.youtube.com/watch?v=2QZItSomWGc",
+          "id": "2QZItSomWGc",
+          "duration": 8626,
+          "durationStr": "2:23:46",
+          "publishedAt": "2026-11-30T15:16:10+00:00",
+          "views": 16,
+          "likes": 1,
+          "isRedundant": false,
+          "channelId": "vananhstudio",
+          "channelName": "Vạn Ảnh Studio"
+        }
+      ],
+      "totalViews": 83676,
+      "totalLikes": 1216,
+      "publishedAt": "2026-10-14T00:00:00+00:00",
+      "updatedAt": "2026-11-30T15:16:10+00:00",
+      "isRecent24h": true,
+      "channelIds": [
+        "thienanhstudio9",
+        "vananhstudio"
+      ]
+    },
     {
       "id": "film_7012",
       "title": "7 GIỜ 50 | Ẩn Giấu Thực Lực, Một Mình Đối Đầu Yêu Vương, Thu Phục Thần Binh!",
@@ -44026,78 +44114,6 @@
       ],
       "channelIds": [
         "hoathinhmonganh"
-      ]
-    },
-    {
-      "id": "film_437",
-      "title": "Cao Võ: Dị Năng Lôi Hệ Của Tôi Không Có Giới Hạn!",
-      "channelId": "thienanhstudio9",
-      "channelName": "Thiên Ảnh Studio",
-      "channelUrl": "https://www.youtube.com/@thienanhstudio9",
-      "playlistUrl": "https://www.youtube.com/playlist?list=PLWLgFgTMj4Fo",
-      "totalParts": 3,
-      "partsStr": "3 phần",
-      "totalDurationSec": 30045,
-      "totalDurationStr": "8 giờ 20 phút",
-      "review": "Dị Năng Lôi Hệ Của Tôi Không Có Giới Hạn!",
-      "genres": [
-        "Cao võ / Dị năng"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/4wcdX7v8AYg/hqdefault.jpg",
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 1",
-          "title": "Full Phần 1 | Cao Võ: Dị Năng Lôi Hệ Của Tôi Không Có Giới Hạn!",
-          "url": "https://www.youtube.com/watch?v=4wcdX7v8AYg",
-          "id": "4wcdX7v8AYg",
-          "duration": 11583,
-          "durationStr": "3:13:03",
-          "isRedundant": false,
-          "views": 79755,
-          "likes": 1155,
-          "publishedAt": "2026-10-14T00:00:00+00:00",
-          "channelId": "thienanhstudio9",
-          "channelName": "Thiên Ảnh Studio"
-        },
-        {
-          "index": 2,
-          "label": "Phần 2",
-          "title": "Full Phần 2 | Cao Võ: Dị Năng Lôi Hệ Của Tôi Không Có Giới Hạn!",
-          "url": "https://www.youtube.com/watch?v=URDzAODXOmI",
-          "id": "URDzAODXOmI",
-          "duration": 9422,
-          "durationStr": "2:37:02",
-          "isRedundant": false,
-          "views": 3905,
-          "likes": 60,
-          "publishedAt": "2026-10-27T00:00:00+00:00",
-          "channelId": "thienanhstudio9",
-          "channelName": "Thiên Ảnh Studio"
-        },
-        {
-          "index": 3,
-          "label": "Phần 3",
-          "title": "Full Phần 3 | Cao Võ: Dị Năng Lôi Hệ Của Tôi Không Có Giới Hạn!",
-          "url": "https://www.youtube.com/watch?v=82c-84X1Hxg",
-          "id": "82c-84X1Hxg",
-          "duration": 9040,
-          "durationStr": "2:30:40",
-          "publishedAt": "2026-11-16T23:29:51+00:00",
-          "views": 0,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "thienanhstudio9",
-          "channelName": "Thiên Ảnh Studio"
-        }
-      ],
-      "totalViews": 83660,
-      "totalLikes": 1215,
-      "publishedAt": "2026-10-14T00:00:00+00:00",
-      "updatedAt": "2026-11-16T23:29:51+00:00",
-      "isRecent24h": false,
-      "channelIds": [
-        "thienanhstudio9"
       ]
     },
     {
