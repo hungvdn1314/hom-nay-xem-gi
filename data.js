@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 6969,
+    "totalFilms": 6970,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-11-30T03:45:36.296196+00:00",
+    "lastUpdated": "2026-11-30T04:00:52.658095+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -130,7 +130,7 @@ window.FILMS_DATA = {
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 672
+      "filmCount": 673
     },
     {
       "id": "naophangtutien",
@@ -244,6 +244,116 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_156",
+      "title": "Sinh Tồn Tận Thế: Ta Nuôi Binh Đoàn Goblin Thành Đội Quân Bất Bại",
+      "channelId": "daudauvietsub",
+      "channelIds": [
+        "daudauvietsub"
+      ],
+      "channelName": "Đậu Đậu Vietsub",
+      "channelUrl": "https://www.youtube.com/@daudau.vietsub",
+      "playlistUrl": null,
+      "totalParts": 3,
+      "partsStr": "3 phần",
+      "totalDurationSec": 25115,
+      "totalDurationStr": "6 giờ 58 phút",
+      "totalViews": 398800,
+      "totalLikes": 0,
+      "review": "Thông điệp tích cực: Dù bị người đời gắn mác hay rơi vào nghịch cảnh khắc nghiệt, giá trị của bạn vẫn do chính bạn định nghĩa. Giữ vững bản lĩnh, tinh thần đồng đội và chút lạc quan hài hước sẽ giúp bạn biến thử thách thành bàn đạp để vươn lên và bảo vệ những điều xứng đáng. Sinh Tồn Tận Thế: Ta Nuôi Binh Đoàn Goblin Thành Đội Quân Bất Bại | Đậu Đậu...",
+      "genres": [
+        "Sinh tồn / Mạt thế"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/w3N7HxbJCw4/hqdefault.jpg",
+      "publishedAt": "2026-11-02T00:00:00+00:00",
+      "updatedAt": "2026-11-30T04:00:29+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Sinh Tồn Tận Thế: Ta Nuôi Binh Đoàn Goblin Thành Đội Quân Bất Bại | Đậu Đậu Vietsub",
+          "url": "https://www.youtube.com/watch?v=w3N7HxbJCw4",
+          "id": "w3N7HxbJCw4",
+          "duration": 12162,
+          "durationStr": "3:22:42",
+          "publishedAt": "2026-11-02T00:00:00+00:00",
+          "views": 397000,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "daudauvietsub",
+          "channelName": "Đậu Đậu Vietsub"
+        },
+        {
+          "index": 2,
+          "label": "Mùa 2",
+          "title": "Full Mùa 2 | Sinh Tồn Tận Thế: Ta Nuôi Binh Đoàn Goblin Thành Đội Quân Bất Bại | Đậu Đậu Vietsub",
+          "url": "https://www.youtube.com/watch?v=VrFw1EY1aPY",
+          "id": "VrFw1EY1aPY",
+          "duration": 12953,
+          "durationStr": "3:35:53",
+          "publishedAt": "2026-11-20T00:00:00+00:00",
+          "views": 1800,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "daudauvietsub",
+          "channelName": "Đậu Đậu Vietsub"
+        },
+        {
+          "index": 3,
+          "label": "Mùa 3",
+          "title": "Full Mùa 3 | Sinh Tồn Tận Thế: Ta Nuôi Binh Đoàn Goblin Thành Đội Quân Bất Bại | Đậu Đậu Vietsub",
+          "url": "https://www.youtube.com/watch?v=sItZFEAO03Y",
+          "id": "sItZFEAO03Y",
+          "duration": 0,
+          "durationStr": "",
+          "publishedAt": "2026-11-30T04:00:29+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "daudauvietsub",
+          "channelName": "Đậu Đậu Vietsub"
+        }
+      ]
+    },
+    {
+      "id": "film_6972",
+      "title": "19 GIỜ 20 THỎA MÃN | Đô Thị Võ Đạo: Bị Đào Chân Long Cốt, Ta Luyện Võ Trở Về Báo Thù!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 69797,
+      "totalDurationStr": "19 giờ 23 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: **ĐÔ THỊ VÕ ĐẠO – BỊ ĐÀO MẤT CHÂN LONG CỐT, TA TU LUYỆN NGHỊCH THIÊN TRỞ VỀ BÁO THÙ! | SS1–SS7 | 19H23** 🐉 **Diệp Sở** vốn mang huyết mạch Chân Long, nhưng từ nhỏ đã bị kẻ khác đào mất Chân Long Cốt, khiến Oán Long Khí hình thành, đe dọa tính mạng. Ba năm trước, hắn còn bị gia tộc...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Cao võ / Dị năng"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/lreQhpiR_OM/hqdefault.jpg",
+      "publishedAt": "2026-11-30T04:00:08+00:00",
+      "updatedAt": "2026-11-30T04:00:08+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "19 GIỜ 20 THỎA MÃN | Đô Thị Võ Đạo: Bị Đào Chân Long Cốt, Ta Luyện Võ Trở Về Báo Thù!",
+          "url": "https://www.youtube.com/watch?v=lreQhpiR_OM",
+          "id": "lreQhpiR_OM",
+          "duration": 69797,
+          "durationStr": "19:23:17",
+          "publishedAt": "2026-11-30T04:00:08+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_6971",
       "title": "Full END | 【Các Bảo Bối Ơi, Mẹ Thật Sự Là Mẹ Ruột Của Các Con Mà!】",
@@ -4729,7 +4839,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i1.ytimg.com/vi/4QXH7FdsjnQ/hqdefault.jpg",
       "publishedAt": "2026-11-29T04:00:38+00:00",
       "updatedAt": "2026-11-29T04:00:38+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -4767,7 +4877,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i1.ytimg.com/vi/dnq3vnidTqU/hqdefault.jpg",
       "publishedAt": "2026-11-29T03:59:48+00:00",
       "updatedAt": "2026-11-29T03:59:48+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -30951,63 +31061,6 @@ window.FILMS_DATA = {
       ],
       "channelIds": [
         "2ksub"
-      ]
-    },
-    {
-      "id": "film_156",
-      "title": "Sinh Tồn Tận Thế: Ta Nuôi Binh Đoàn Goblin Thành Đội Quân Bất Bại",
-      "channelId": "daudauvietsub",
-      "channelIds": [
-        "daudauvietsub"
-      ],
-      "channelName": "Đậu Đậu Vietsub",
-      "channelUrl": "https://www.youtube.com/@daudau.vietsub",
-      "playlistUrl": null,
-      "totalParts": 2,
-      "partsStr": "2 phần",
-      "totalDurationSec": 25115,
-      "totalDurationStr": "6 giờ 58 phút",
-      "totalViews": 398800,
-      "totalLikes": 0,
-      "review": "Thông điệp tích cực: Dù bị người đời gắn mác hay rơi vào nghịch cảnh khắc nghiệt, giá trị của bạn vẫn do chính bạn định nghĩa. Giữ vững bản lĩnh, tinh thần đồng đội và chút lạc quan hài hước sẽ giúp bạn biến thử thách thành bàn đạp để vươn lên và bảo vệ những điều xứng đáng. Sinh Tồn Tận Thế: Ta Nuôi Binh Đoàn Goblin Thành Đội Quân Bất Bại | Đậu Đậu...",
-      "genres": [
-        "Sinh tồn / Mạt thế"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/w3N7HxbJCw4/hqdefault.jpg",
-      "publishedAt": "2026-11-02T00:00:00+00:00",
-      "updatedAt": "2026-11-20T00:00:00+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 1",
-          "title": "Sinh Tồn Tận Thế: Ta Nuôi Binh Đoàn Goblin Thành Đội Quân Bất Bại | Đậu Đậu Vietsub",
-          "url": "https://www.youtube.com/watch?v=w3N7HxbJCw4",
-          "id": "w3N7HxbJCw4",
-          "duration": 12162,
-          "durationStr": "3:22:42",
-          "publishedAt": "2026-11-02T00:00:00+00:00",
-          "views": 397000,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "daudauvietsub",
-          "channelName": "Đậu Đậu Vietsub"
-        },
-        {
-          "index": 2,
-          "label": "Mùa 2",
-          "title": "Full Mùa 2 | Sinh Tồn Tận Thế: Ta Nuôi Binh Đoàn Goblin Thành Đội Quân Bất Bại | Đậu Đậu Vietsub",
-          "url": "https://www.youtube.com/watch?v=VrFw1EY1aPY",
-          "id": "VrFw1EY1aPY",
-          "duration": 12953,
-          "durationStr": "3:35:53",
-          "publishedAt": "2026-11-20T00:00:00+00:00",
-          "views": 1800,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "daudauvietsub",
-          "channelName": "Đậu Đậu Vietsub"
-        }
       ]
     },
     {
