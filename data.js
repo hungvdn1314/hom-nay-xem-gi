@@ -6,7 +6,7 @@ window.FILMS_DATA = {
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-11-30T01:15:38.127700+00:00",
+    "lastUpdated": "2026-11-30T01:30:48.998329+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -180,7 +180,7 @@ window.FILMS_DATA = {
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 70,
+      "filmCount": 71,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -244,6 +244,80 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_809",
+      "title": "Cả Nhà Đều Là Phản Diện, Tôi Mới Là Đại Boss!",
+      "channelId": "hoathinhmonganh",
+      "channelName": "Mộng Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@HoatHinhMongAnh",
+      "playlistUrl": null,
+      "totalParts": 3,
+      "partsStr": "3 phần",
+      "totalDurationSec": 24688,
+      "totalDurationStr": "6 giờ 51 phút",
+      "review": "【Cả Nhà Đều Là Phản Diện, Tôi Mới Là Đại Boss!】 Trong một gia đình mà ai ai cũng mang thân phận phản diện, từ những người thân quyền lực đến những kẻ sở hữu thủ đoạn đáng sợ, nữ chính tưởng chừng chỉ là một cô gái bình thường! Thế nhưng, chẳng ai ngờ rằng người đáng sợ nhất trong cả gia đình lại chính là nàng – Đại Boss thực sự đứng sau tất cả! Không cam...",
+      "genres": [
+        "Đô thị / Ngôn tình",
+        "Trò chơi / Phó bản"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/-5oIFeIBipk/hqdefault.jpg",
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full Phần 1 |【Cả Nhà Đều Là Phản Diện, Tôi Mới Là Đại Boss!】.",
+          "url": "https://www.youtube.com/watch?v=-5oIFeIBipk",
+          "id": "-5oIFeIBipk",
+          "duration": 7403,
+          "durationStr": "2:03:23",
+          "isRedundant": false,
+          "views": 88056,
+          "likes": 1638,
+          "publishedAt": "2026-10-30T00:00:00+00:00",
+          "channelId": "hoathinhmonganh",
+          "channelName": "Mộng Ảnh Studio"
+        },
+        {
+          "index": 2,
+          "label": "Phần 2",
+          "title": "Full Phần 2 |【Cả Nhà Đều Là Phản Diện, Tôi Mới Là Đại Boss!】",
+          "url": "https://www.youtube.com/watch?v=yd6MXolo_hQ",
+          "id": "yd6MXolo_hQ",
+          "duration": 8689,
+          "durationStr": "2:24:49",
+          "publishedAt": "2026-11-12T03:37:13+00:00",
+          "isRedundant": false,
+          "views": 6369,
+          "likes": 146,
+          "channelId": "hoathinhmonganh",
+          "channelName": "Mộng Ảnh Studio"
+        },
+        {
+          "index": 3,
+          "label": "Phần 3",
+          "title": "Full Phần 3 |【Cả Nhà Đều Là Phản Diện, Tôi Mới Là Đại Boss!】",
+          "url": "https://www.youtube.com/watch?v=n91XQYMMkYs",
+          "id": "n91XQYMMkYs",
+          "duration": 8596,
+          "durationStr": "2:23:16",
+          "publishedAt": "2026-11-30T01:25:56+00:00",
+          "views": 1,
+          "likes": 1,
+          "isRedundant": false,
+          "channelId": "vananhstudio",
+          "channelName": "Vạn Ảnh Studio"
+        }
+      ],
+      "totalViews": 94426,
+      "totalLikes": 1785,
+      "publishedAt": "2026-10-30T00:00:00+00:00",
+      "updatedAt": "2026-11-30T01:25:56+00:00",
+      "isRecent24h": true,
+      "channelIds": [
+        "hoathinhmonganh",
+        "vananhstudio"
+      ]
+    },
     {
       "id": "film_6962",
       "title": "Full Bộ 01~231 | Xuyên Không Thành Dũng Sĩ Chiến Lực Âm 1, Đào Mộ Nhặt Được Đầu Mỹ Nữ Tóc Bạc",
@@ -58846,64 +58920,6 @@ window.FILMS_DATA = {
       "totalLikes": 20,
       "channelIds": [
         "thienphatreview"
-      ]
-    },
-    {
-      "id": "film_809",
-      "title": "Cả Nhà Đều Là Phản Diện, Tôi Mới Là Đại Boss!",
-      "channelId": "hoathinhmonganh",
-      "channelName": "Mộng Ảnh Studio",
-      "channelUrl": "https://www.youtube.com/@HoatHinhMongAnh",
-      "playlistUrl": null,
-      "totalParts": 2,
-      "partsStr": "2 phần",
-      "totalDurationSec": 16092,
-      "totalDurationStr": "4 giờ 28 phút",
-      "review": "【Cả Nhà Đều Là Phản Diện, Tôi Mới Là Đại Boss!】 Trong một gia đình mà ai ai cũng mang thân phận phản diện, từ những người thân quyền lực đến những kẻ sở hữu thủ đoạn đáng sợ, nữ chính tưởng chừng chỉ là một cô gái bình thường! Thế nhưng, chẳng ai ngờ rằng người đáng sợ nhất trong cả gia đình lại chính là nàng – Đại Boss thực sự đứng sau tất cả! Không cam...",
-      "genres": [
-        "Đô thị / Ngôn tình",
-        "Trò chơi / Phó bản"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/-5oIFeIBipk/hqdefault.jpg",
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 1",
-          "title": "Full Phần 1 |【Cả Nhà Đều Là Phản Diện, Tôi Mới Là Đại Boss!】.",
-          "url": "https://www.youtube.com/watch?v=-5oIFeIBipk",
-          "id": "-5oIFeIBipk",
-          "duration": 7403,
-          "durationStr": "2:03:23",
-          "isRedundant": false,
-          "views": 88056,
-          "likes": 1638,
-          "publishedAt": "2026-10-30T00:00:00+00:00",
-          "channelId": "hoathinhmonganh",
-          "channelName": "Mộng Ảnh Studio"
-        },
-        {
-          "index": 2,
-          "label": "Phần 2",
-          "title": "Full Phần 2 |【Cả Nhà Đều Là Phản Diện, Tôi Mới Là Đại Boss!】",
-          "url": "https://www.youtube.com/watch?v=yd6MXolo_hQ",
-          "id": "yd6MXolo_hQ",
-          "duration": 8689,
-          "durationStr": "2:24:49",
-          "publishedAt": "2026-11-12T03:37:13+00:00",
-          "isRedundant": false,
-          "views": 6369,
-          "likes": 146,
-          "channelId": "hoathinhmonganh",
-          "channelName": "Mộng Ảnh Studio"
-        }
-      ],
-      "totalViews": 94425,
-      "totalLikes": 1784,
-      "publishedAt": "2026-10-30T00:00:00+00:00",
-      "updatedAt": "2026-11-12T03:37:13+00:00",
-      "isRecent24h": false,
-      "channelIds": [
-        "hoathinhmonganh"
       ]
     },
     {
