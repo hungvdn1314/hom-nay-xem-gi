@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 6998,
+    "totalFilms": 7002,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-11-30T11:45:35.087600+00:00",
+    "lastUpdated": "2026-11-30T12:01:08.014022+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -14,7 +14,7 @@
       "id": "thienphatreview",
       "name": "Thiên Phạt Review",
       "url": "https://www.youtube.com/@thienphatreview",
-      "filmCount": 294
+      "filmCount": 295
     },
     {
       "id": "tieuho_review",
@@ -130,7 +130,7 @@
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 679
+      "filmCount": 680
     },
     {
       "id": "naophangtutien",
@@ -154,7 +154,7 @@
       "id": "daudauvietsub",
       "name": "Đậu Đậu Vietsub",
       "url": "https://www.youtube.com/@daudau.vietsub",
-      "filmCount": 355
+      "filmCount": 356
     },
     {
       "id": "godsub",
@@ -202,7 +202,7 @@
       "id": "trumphimsinhton",
       "name": "Trùm Phim Sinh Tồn New",
       "url": "https://www.youtube.com/@Tr%C3%B9mPhimSinhT%E1%BB%93n1",
-      "filmCount": 347,
+      "filmCount": 348,
       "groupId": "group_trumphimsinhton",
       "groupName": "Hệ Thống Trùm Phim Sinh Tồn New"
     },
@@ -244,6 +244,157 @@
     }
   ],
   "films": [
+    {
+      "id": "film_7003",
+      "title": "Trùng Sinh Ngày Đại Hôn Tự Phế Đoạn Nghĩa Ta Hóa Kiếm Tu Vô Danh Chấn Động Thiên Hạ| Đậu Đậu Vietsub",
+      "channelId": "daudauvietsub",
+      "channelName": "Đậu Đậu Vietsub",
+      "channelUrl": "https://www.youtube.com/@daudau.vietsub",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 13341,
+      "totalDurationStr": "3 giờ 42 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Trùng Sinh Ngày Đại Hôn Tự Phế Đoạn Nghĩa Ta Hóa Kiếm Tu Vô Danh Chấn Động Thiên Hạ| Đậu Đậu Vietsub 📋 TÓM TẮT : Trùng sinh ngày đại hôn, Lâm Hàn bị ép giao tâm và linh căn cho Diệp Thiên Thần, tự phế đoạn nghĩa, hóa Kiếm Tu Vô Danh tung hoành, mặc sư môn tự chuốc họa. 📋 THÔNG ĐIỆP TÍCH CỰC * Dù bị người đời gắn mác hay rơi vào nghịch cảnh khắc nghiệt,...",
+      "genres": [
+        "Xuyên không / Trọng sinh",
+        "Tu tiên / Huyền huyễn"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/wM-Q6tCZU8Y/hqdefault.jpg",
+      "publishedAt": "2026-11-30T12:00:29+00:00",
+      "updatedAt": "2026-11-30T12:00:29+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Trùng Sinh Ngày Đại Hôn Tự Phế Đoạn Nghĩa Ta Hóa Kiếm Tu Vô Danh Chấn Động Thiên Hạ| Đậu Đậu Vietsub",
+          "url": "https://www.youtube.com/watch?v=wM-Q6tCZU8Y",
+          "id": "wM-Q6tCZU8Y",
+          "duration": 13341,
+          "durationStr": "3:42:21",
+          "publishedAt": "2026-11-30T12:00:29+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_7004",
+      "title": "7 Giờ | Hồng Hoang: Đóa Hắc Liên Này Trở Thành Đại Đệ Tử Hồng Quân | Trùm Phim Sinh Tồn New",
+      "channelId": "trumphimsinhton",
+      "channelName": "Trùm Phim Sinh Tồn New",
+      "channelUrl": "https://www.youtube.com/@Tr%C3%B9mPhimSinhT%E1%BB%93n1",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 25025,
+      "totalDurationStr": "6 giờ 57 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "7 Giờ | Hồng Hoang: Đóa Hắc Liên Này Trở Thành Đại Đệ Tử Hồng Quân | Trùm Phim Sinh Tồn New Phim: Hồng Hoang: Đóa Hắc Liên Này Quá Ngông Cuồng. Tóm tắt nội dung: Mặc Bạch xuyên không đến thế giới Hồng Hoang, hóa thân thành Thập Nhị Phẩm Hủy Diệt Hắc Liên đúng lúc Long Hán Đại Kiếp diễn ra. Sau khi thức tỉnh hệ thống lựa chọn thần cấp, hắn quyết định giúp...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Sinh tồn / Mạt thế"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/nbzeOzviq0c/hqdefault.jpg",
+      "publishedAt": "2026-11-30T12:00:20+00:00",
+      "updatedAt": "2026-11-30T12:00:20+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "7 Giờ | Hồng Hoang: Đóa Hắc Liên Này Trở Thành Đại Đệ Tử Hồng Quân | Trùm Phim Sinh Tồn New",
+          "url": "https://www.youtube.com/watch?v=nbzeOzviq0c",
+          "id": "nbzeOzviq0c",
+          "duration": 25025,
+          "durationStr": "6:57:05",
+          "publishedAt": "2026-11-30T12:00:20+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_7001",
+      "title": "Đoàn Tàu Mạt Thế: Ta Có Hệ Thống Dung Hợp Vạn Vật, Càng Đánh Càng Mạnh | Thiên Phạt Review",
+      "channelId": "thienphatreview",
+      "channelName": "Thiên Phạt Review",
+      "channelUrl": "https://www.youtube.com/@thienphatreview",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 24557,
+      "totalDurationStr": "6 giờ 49 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Đoàn Tàu Mạt Thế: Ta Có Hệ Thống Dung Hợp Vạn Vật, Càng Đánh Càng Mạnh! Phân tích các nhân vật, tình tiết và những màn chiến đấu hấp dẫn. Cập nhật những bộ phim, hoạt hình và truyện mới nhất. Gợi ý những tác phẩm đáng xem dành cho người yêu thích thế giới tu tiên và huyền huyễn. Nếu bạn đam mê những câu chuyện về tu luyện nghịch thiên, xuyên không đổi...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Sinh tồn / Mạt thế"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/plMCidM59V8/hqdefault.jpg",
+      "publishedAt": "2026-11-30T12:00:07+00:00",
+      "updatedAt": "2026-11-30T12:00:07+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Đoàn Tàu Mạt Thế: Ta Có Hệ Thống Dung Hợp Vạn Vật, Càng Đánh Càng Mạnh | Thiên Phạt Review",
+          "url": "https://www.youtube.com/watch?v=plMCidM59V8",
+          "id": "plMCidM59V8",
+          "duration": 24557,
+          "durationStr": "6:49:17",
+          "publishedAt": "2026-11-30T12:00:07+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_7002",
+      "title": "13 GIỜ 50 THỎA MÃN | Shipper Bị Khinh Thường, Dùng Trí Tuệ Lật Ngược Cuộc Chiến Hào Môn!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 49711,
+      "totalDurationStr": "13 giờ 48 phút",
+      "totalViews": 0,
+      "totalLikes": 2,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: ----------------------------------------------------------------------------------------------- ❌ Donate ủng hộ 2K Sub tại: ❌Liên hệ hỗ trợ: Phim được dịch bởi: 2K Sub -------------- - All content on this channel is authorized, enjoy them now - 本频道所有内容均已授权,请立即观看 - All Music,...",
+      "genres": [
+        "Đô thị / Ngôn tình"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/Qy17rgRiLr4/hqdefault.jpg",
+      "publishedAt": "2026-11-30T12:00:05+00:00",
+      "updatedAt": "2026-11-30T12:00:05+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "13 GIỜ 50 THỎA MÃN | Shipper Bị Khinh Thường, Dùng Trí Tuệ Lật Ngược Cuộc Chiến Hào Môn!",
+          "url": "https://www.youtube.com/watch?v=Qy17rgRiLr4",
+          "id": "Qy17rgRiLr4",
+          "duration": 49711,
+          "durationStr": "13:48:31",
+          "publishedAt": "2026-11-30T12:00:05+00:00",
+          "views": 0,
+          "likes": 2,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_6992",
       "title": "Phần 1- 3(1): Phàm Nhân Tu Tiên – Tạp Dịch Ngoại Môn Mỗi Năm Tăng Một Cảnh Giới",
@@ -3787,7 +3938,7 @@
       "thumbnail": "https://i4.ytimg.com/vi/soFLSQX8oGg/hqdefault.jpg",
       "publishedAt": "2026-11-29T12:00:31+00:00",
       "updatedAt": "2026-11-29T12:00:31+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3825,7 +3976,7 @@
       "thumbnail": "https://i2.ytimg.com/vi/Q-QpHk_94so/hqdefault.jpg",
       "publishedAt": "2026-11-29T12:00:08+00:00",
       "updatedAt": "2026-11-29T12:00:08+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3863,7 +4014,7 @@
       "thumbnail": "https://i3.ytimg.com/vi/VBeJNDFKzq0/hqdefault.jpg",
       "publishedAt": "2026-11-29T12:00:07+00:00",
       "updatedAt": "2026-11-29T12:00:07+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3901,7 +4052,7 @@
       "thumbnail": "https://i4.ytimg.com/vi/7WzWnqFhozQ/hqdefault.jpg",
       "publishedAt": "2026-11-29T12:00:06+00:00",
       "updatedAt": "2026-11-29T12:00:06+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3971,7 +4122,7 @@
       "totalLikes": 129,
       "publishedAt": "2026-10-01T00:00:00+00:00",
       "updatedAt": "2026-11-29T12:00:06+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "channelIds": [
         "thienphatreview"
       ]
