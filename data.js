@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7011,
+    "totalFilms": 7012,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-11-30T23:45:47.524672+00:00",
+    "lastUpdated": "2026-12-01T00:00:56.182934+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -180,7 +180,7 @@ window.FILMS_DATA = {
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 84,
+      "filmCount": 85,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -244,6 +244,44 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_7014",
+      "title": "Xuyên Nhanh Vạn Giới: Tôi Đóng Vai Nữ Phụ Độc Ác, Khiến Các Nam Thần Đều Si Mê Không Lối Thoát!",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 8291,
+      "totalDurationStr": "2 giờ 18 phút",
+      "totalViews": 6,
+      "totalLikes": 0,
+      "review": "🎬 【Xuyên Nhanh Vạn Giới: Tôi Đóng Vai Nữ Phụ Độc Ác, Nào Ngờ Khiến Các Nam Thần Đều Si Mê Không Lối Thoát!】 🌸💎 Xuyên qua muôn ngàn thế giới, nữ chính phải đảm nhận thân phận nữ phụ độc ác, trở thành nhân vật vốn bị mọi người ghét bỏ trong mỗi câu chuyện. Tưởng chừng chỉ cần hoàn thành vai diễn rồi rời đi, nào ngờ mọi chuyện lại diễn biến hoàn toàn trái...",
+      "genres": [
+        "Đô thị / Ngôn tình",
+        "Tu tiên / Huyền huyễn"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/l3Xn2WYwOEk/hqdefault.jpg",
+      "publishedAt": "2026-11-30T23:51:48+00:00",
+      "updatedAt": "2026-11-30T23:51:48+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Xuyên Nhanh Vạn Giới: Tôi Đóng Vai Nữ Phụ Độc Ác, Khiến Các Nam Thần Đều Si Mê Không Lối Thoát!",
+          "url": "https://www.youtube.com/watch?v=l3Xn2WYwOEk",
+          "id": "l3Xn2WYwOEk",
+          "duration": 8291,
+          "durationStr": "2:18:11",
+          "publishedAt": "2026-11-30T23:51:48+00:00",
+          "views": 6,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7013",
       "title": "13 Giờ | Sinh Tồn Trên Quốc Lộ Vô Tận, Khởi Đầu Với Xe Ba Bánh Và Goblin | Trùm Phim Sinh Tồn New",
