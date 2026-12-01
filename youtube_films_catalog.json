@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 7024,
+    "totalFilms": 7025,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-01T04:15:35.692462+00:00",
+    "lastUpdated": "2026-12-01T04:31:40.675442+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -180,7 +180,7 @@
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 89,
+      "filmCount": 90,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -245,6 +245,44 @@
   ],
   "films": [
     {
+      "id": "film_7027",
+      "title": "Full P1 | Thức Tỉnh Bãi Rác Vạn Giới: Phế Liệu Tiên Giới Vứt Bỏ, Ta Lại Coi Như Chí Bảo Nghịch Thiên",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 9893,
+      "totalDurationStr": "2 giờ 44 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "🎬 【Thức Tỉnh Bãi Rác Vạn Giới: Phế Liệu Tiên Giới Vứt Bỏ, Ta Lại Coi Như Chí Bảo Nghịch Thiên!】 ♻️✨ Nhân vật chính bất ngờ thức tỉnh Bãi Rác Vạn Giới, mở ra cơ hội tiếp xúc với những vật phẩm bị vứt bỏ từ các thế giới khác nhau! Những thứ bị tiên nhân xem là phế liệu vô dụng lại trở thành chí bảo quý giá trong mắt hắn. Trong khi người khác phải vất vả...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/wkl3_3PsEPQ/hqdefault.jpg",
+      "publishedAt": "2026-12-01T04:26:02+00:00",
+      "updatedAt": "2026-12-01T04:26:02+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full P1 | Thức Tỉnh Bãi Rác Vạn Giới: Phế Liệu Tiên Giới Vứt Bỏ, Ta Lại Coi Như Chí Bảo Nghịch Thiên",
+          "url": "https://www.youtube.com/watch?v=wkl3_3PsEPQ",
+          "id": "wkl3_3PsEPQ",
+          "duration": 9893,
+          "durationStr": "2:44:53",
+          "publishedAt": "2026-12-01T04:26:02+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
       "id": "film_7026",
       "title": "Phần 2 | Xuyên Không Với Xe Đồ Ăn Thông Hai Giới, Nào Ngờ Cứu Cả Thành Khỏi Thảm Họa Bão Tuyết!",
       "channelId": "zzzphim",
@@ -280,6 +318,138 @@
           "likes": 1,
           "isRedundant": false
         }
+      ]
+    },
+    {
+      "id": "film_1615",
+      "title": "Y Nữ Phong Hoa: Lưu Đày Bắc Cương",
+      "channelId": "melacreview",
+      "channelName": "Mễ Lạc Review",
+      "channelUrl": "https://www.youtube.com/@M%E1%BB%85L%E1%BA%A1cReview",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLetn3GQeJwCA",
+      "totalParts": 7,
+      "partsStr": "7 phần",
+      "totalDurationSec": 107475,
+      "totalDurationStr": "29 giờ 51 phút",
+      "review": "Lưu Đày Bắc Cương",
+      "genres": [
+        "Võ hiệp / Cổ trang"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/LOGR_-5AGwA/hqdefault.jpg",
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 1-3",
+          "title": "Mùa 1 - Mùa 3 | Y Nữ Phong Hoa: Lưu Đày Bắc Cương",
+          "url": "https://www.youtube.com/watch?v=LOGR_-5AGwA",
+          "id": "LOGR_-5AGwA",
+          "duration": 27885,
+          "durationStr": "7:44:45",
+          "isRedundant": false,
+          "views": 46206,
+          "likes": 303,
+          "publishedAt": "2026-08-31T00:00:00+00:00",
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        },
+        {
+          "index": 2,
+          "label": "Mùa 4-6",
+          "title": "Mùa 4 - Mùa 6 | Y Nữ Phong Hoa: Lưu Đày Bắc Cương",
+          "url": "https://www.youtube.com/watch?v=e1XR8MOocK8",
+          "id": "e1XR8MOocK8",
+          "duration": 33570,
+          "durationStr": "9:19:30",
+          "isRedundant": false,
+          "views": 30001,
+          "likes": 221,
+          "publishedAt": "2026-08-31T00:00:00+00:00",
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        },
+        {
+          "index": 3,
+          "label": "Mùa 11",
+          "title": "Mùa 11 | Y Nữ Phong Hoa: Lưu Đày Bắc Cương",
+          "url": "https://www.youtube.com/watch?v=X9VoCIQqIhQ",
+          "id": "X9VoCIQqIhQ",
+          "duration": 9835,
+          "durationStr": "2:43:55",
+          "isRedundant": false,
+          "views": 11978,
+          "likes": 47,
+          "publishedAt": "2026-10-02T00:00:00+00:00",
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        },
+        {
+          "index": 4,
+          "label": "Mùa 12",
+          "title": "Mùa 12 | Y Nữ Phong Hoa: Lưu Đày Bắc Cương",
+          "url": "https://www.youtube.com/watch?v=kUBKo_Rl_f0",
+          "id": "kUBKo_Rl_f0",
+          "duration": 8866,
+          "durationStr": "2:27:46",
+          "isRedundant": false,
+          "views": 7401,
+          "likes": 34,
+          "publishedAt": "2026-10-09T00:00:00+00:00",
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        },
+        {
+          "index": 5,
+          "label": "Mùa 13",
+          "title": "Mùa 13 | Y Nữ Phong Hoa: Lưu Đày Bắc Cương",
+          "url": "https://www.youtube.com/watch?v=dOrIElybh1s",
+          "id": "dOrIElybh1s",
+          "duration": 9659,
+          "durationStr": "2:40:59",
+          "isRedundant": false,
+          "views": 10915,
+          "likes": 22,
+          "publishedAt": "2026-10-17T00:00:00+00:00",
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        },
+        {
+          "index": 6,
+          "label": "Mùa 14",
+          "title": "Mùa 14 | Y Nữ Phong Hoa: Lưu Đày Bắc Cương",
+          "url": "https://www.youtube.com/watch?v=3Rci_jcwUwQ",
+          "id": "3Rci_jcwUwQ",
+          "duration": 8983,
+          "durationStr": "2:29:43",
+          "isRedundant": false,
+          "views": 4204,
+          "likes": 13,
+          "publishedAt": "2026-10-31T00:00:00+00:00",
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        },
+        {
+          "index": 7,
+          "label": "Mùa 15",
+          "title": "Mùa 15 | Y Nữ Phong Hoa: Lưu Đày Bắc Cương",
+          "url": "https://www.youtube.com/watch?v=bXtXB_azrGY",
+          "id": "bXtXB_azrGY",
+          "duration": 8677,
+          "durationStr": "2:24:37",
+          "publishedAt": "2026-12-01T04:01:34+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        }
+      ],
+      "totalViews": 110705,
+      "totalLikes": 640,
+      "publishedAt": "2026-08-31T00:00:00+00:00",
+      "updatedAt": "2026-12-01T04:01:34+00:00",
+      "isRecent24h": true,
+      "channelIds": [
+        "melacreview"
       ]
     },
     {
@@ -99708,123 +99878,6 @@
       "totalViews": 62493,
       "totalLikes": 794,
       "publishedAt": "2026-07-27T00:00:00+00:00",
-      "updatedAt": "2026-10-31T00:00:00+00:00",
-      "isRecent24h": false,
-      "channelIds": [
-        "melacreview"
-      ]
-    },
-    {
-      "id": "film_1615",
-      "title": "Y Nữ Phong Hoa: Lưu Đày Bắc Cương",
-      "channelId": "melacreview",
-      "channelName": "Mễ Lạc Review",
-      "channelUrl": "https://www.youtube.com/@M%E1%BB%85L%E1%BA%A1cReview",
-      "playlistUrl": "https://www.youtube.com/playlist?list=PLetn3GQeJwCA",
-      "totalParts": 6,
-      "partsStr": "6 phần",
-      "totalDurationSec": 98798,
-      "totalDurationStr": "27 giờ 26 phút",
-      "review": "Lưu Đày Bắc Cương",
-      "genres": [
-        "Võ hiệp / Cổ trang"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/LOGR_-5AGwA/hqdefault.jpg",
-      "parts": [
-        {
-          "index": 1,
-          "label": "Mùa 1-3",
-          "title": "Mùa 1 - Mùa 3 | Y Nữ Phong Hoa: Lưu Đày Bắc Cương",
-          "url": "https://www.youtube.com/watch?v=LOGR_-5AGwA",
-          "id": "LOGR_-5AGwA",
-          "duration": 27885,
-          "durationStr": "7:44:45",
-          "isRedundant": false,
-          "views": 46206,
-          "likes": 303,
-          "publishedAt": "2026-08-31T00:00:00+00:00",
-          "channelId": "melacreview",
-          "channelName": "Mễ Lạc Review"
-        },
-        {
-          "index": 2,
-          "label": "Mùa 4-6",
-          "title": "Mùa 4 - Mùa 6 | Y Nữ Phong Hoa: Lưu Đày Bắc Cương",
-          "url": "https://www.youtube.com/watch?v=e1XR8MOocK8",
-          "id": "e1XR8MOocK8",
-          "duration": 33570,
-          "durationStr": "9:19:30",
-          "isRedundant": false,
-          "views": 30001,
-          "likes": 221,
-          "publishedAt": "2026-08-31T00:00:00+00:00",
-          "channelId": "melacreview",
-          "channelName": "Mễ Lạc Review"
-        },
-        {
-          "index": 3,
-          "label": "Mùa 11",
-          "title": "Mùa 11 | Y Nữ Phong Hoa: Lưu Đày Bắc Cương",
-          "url": "https://www.youtube.com/watch?v=X9VoCIQqIhQ",
-          "id": "X9VoCIQqIhQ",
-          "duration": 9835,
-          "durationStr": "2:43:55",
-          "isRedundant": false,
-          "views": 11978,
-          "likes": 47,
-          "publishedAt": "2026-10-02T00:00:00+00:00",
-          "channelId": "melacreview",
-          "channelName": "Mễ Lạc Review"
-        },
-        {
-          "index": 4,
-          "label": "Mùa 12",
-          "title": "Mùa 12 | Y Nữ Phong Hoa: Lưu Đày Bắc Cương",
-          "url": "https://www.youtube.com/watch?v=kUBKo_Rl_f0",
-          "id": "kUBKo_Rl_f0",
-          "duration": 8866,
-          "durationStr": "2:27:46",
-          "isRedundant": false,
-          "views": 7401,
-          "likes": 34,
-          "publishedAt": "2026-10-09T00:00:00+00:00",
-          "channelId": "melacreview",
-          "channelName": "Mễ Lạc Review"
-        },
-        {
-          "index": 5,
-          "label": "Mùa 13",
-          "title": "Mùa 13 | Y Nữ Phong Hoa: Lưu Đày Bắc Cương",
-          "url": "https://www.youtube.com/watch?v=dOrIElybh1s",
-          "id": "dOrIElybh1s",
-          "duration": 9659,
-          "durationStr": "2:40:59",
-          "isRedundant": false,
-          "views": 10915,
-          "likes": 22,
-          "publishedAt": "2026-10-17T00:00:00+00:00",
-          "channelId": "melacreview",
-          "channelName": "Mễ Lạc Review"
-        },
-        {
-          "index": 6,
-          "label": "Mùa 14",
-          "title": "Mùa 14 | Y Nữ Phong Hoa: Lưu Đày Bắc Cương",
-          "url": "https://www.youtube.com/watch?v=3Rci_jcwUwQ",
-          "id": "3Rci_jcwUwQ",
-          "duration": 8983,
-          "durationStr": "2:29:43",
-          "isRedundant": false,
-          "views": 4204,
-          "likes": 13,
-          "publishedAt": "2026-10-31T00:00:00+00:00",
-          "channelId": "melacreview",
-          "channelName": "Mễ Lạc Review"
-        }
-      ],
-      "totalViews": 110705,
-      "totalLikes": 640,
-      "publishedAt": "2026-08-31T00:00:00+00:00",
       "updatedAt": "2026-10-31T00:00:00+00:00",
       "isRecent24h": false,
       "channelIds": [
