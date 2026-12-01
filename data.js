@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7036,
+    "totalFilms": 7037,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-01T07:45:45.223968+00:00",
+    "lastUpdated": "2026-12-01T08:00:42.936506+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -180,7 +180,7 @@ window.FILMS_DATA = {
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 92,
+      "filmCount": 93,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -244,6 +244,43 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_7039",
+      "title": "P1 | Đệ Nhất Trồng Trọt Sư Giữa Thế Giới Phế Thổ: Tinh Linh Của Tôi Lại Là Một Củ Khoai Tây Biết Nói",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 15415,
+      "totalDurationStr": "4 giờ 16 phút",
+      "totalViews": 21,
+      "totalLikes": 2,
+      "review": "🎬 【Đệ Nhất Trồng Trọt Sư Giữa Thế Giới Phế Thổ: Tinh Linh Của Tôi Lại Là Một Củ Khoai Tây Biết Nói!】 🌱🥔 Giữa thế giới phế thổ hoang tàn, nơi đất đai cằn cỗi và lương thực trở thành tài nguyên quý giá, nhân vật chính bước lên con đường trở thành Trồng Trọt Sư! Điều bất ngờ nhất chính là tinh linh đồng hành của nhân vật chính lại là một củ khoai tây biết...",
+      "genres": [
+        "Hoạt hình 3D Chọn Lọc"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/-dYH6qnT5q4/hqdefault.jpg",
+      "publishedAt": "2026-12-01T07:45:41+00:00",
+      "updatedAt": "2026-12-01T07:45:41+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "P1 | Đệ Nhất Trồng Trọt Sư Giữa Thế Giới Phế Thổ: Tinh Linh Của Tôi Lại Là Một Củ Khoai Tây Biết Nói",
+          "url": "https://www.youtube.com/watch?v=-dYH6qnT5q4",
+          "id": "-dYH6qnT5q4",
+          "duration": 15415,
+          "durationStr": "4:16:55",
+          "publishedAt": "2026-12-01T07:45:41+00:00",
+          "views": 21,
+          "likes": 2,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7038",
       "title": "5 Giờ | Nam Phụ Độc Ác Quyết Tâm Khiến Nữ Chính Hắc Hóa Nảy Sinh Tình Cảm | Trùm Phim Sinh Tồn New",
@@ -3471,7 +3508,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i3.ytimg.com/vi/nd14LoKn8B4/hqdefault.jpg",
       "publishedAt": "2026-11-30T08:00:09+00:00",
       "updatedAt": "2026-11-30T08:00:09+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3570,7 +3607,7 @@ window.FILMS_DATA = {
       "totalLikes": 627,
       "publishedAt": "2026-10-26T00:00:00+00:00",
       "updatedAt": "2026-11-30T07:53:13+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "channelIds": [
         "thienanhstudio9",
         "vananhstudio"
@@ -3597,7 +3634,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i2.ytimg.com/vi/m3qFqHfarok/hqdefault.jpg",
       "publishedAt": "2026-11-30T07:46:27+00:00",
       "updatedAt": "2026-11-30T07:46:27+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
