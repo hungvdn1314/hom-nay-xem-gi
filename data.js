@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7031,
+    "totalFilms": 7032,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-01T06:00:44.551818+00:00",
+    "lastUpdated": "2026-12-01T06:15:32.853729+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -130,7 +130,7 @@ window.FILMS_DATA = {
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 684
+      "filmCount": 685
     },
     {
       "id": "naophangtutien",
@@ -278,6 +278,44 @@ window.FILMS_DATA = {
           "publishedAt": "2026-12-01T06:00:25+00:00",
           "views": 0,
           "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_7034",
+      "title": "11 GIỜ THỎA MÃN | Xuyên Không Dị Giới, Vừa Vào Tù Đã Gặp Rồng Thần, Khuấy Đảo Cả Đế Quốc!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 39899,
+      "totalDurationStr": "11 giờ 04 phút",
+      "totalViews": 148,
+      "totalLikes": 5,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: ⚔️ **Dương Trì** vừa xuyên không đến dị giới đã bị nghi là gián điệp và giam vào **Hắc Thạch Tháp**, nơi tập trung những tù nhân sở hữu năng lực đáng sợ. Nhờ sự thông minh, gan lì và khả năng ứng biến, hắn tìm cách vượt ngục, hợp tác với các nhân vật nguy hiểm và làm quen với một...",
+      "genres": [
+        "Xuyên không / Trọng sinh",
+        "Cao võ / Dị năng"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/MGEEG_Iss84/hqdefault.jpg",
+      "publishedAt": "2026-12-01T06:00:15+00:00",
+      "updatedAt": "2026-12-01T06:00:15+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "11 GIỜ THỎA MÃN | Xuyên Không Dị Giới, Vừa Vào Tù Đã Gặp Rồng Thần, Khuấy Đảo Cả Đế Quốc!",
+          "url": "https://www.youtube.com/watch?v=MGEEG_Iss84",
+          "id": "MGEEG_Iss84",
+          "duration": 39899,
+          "durationStr": "11:04:59",
+          "publishedAt": "2026-12-01T06:00:15+00:00",
+          "views": 148,
+          "likes": 5,
           "isRedundant": false
         }
       ]
