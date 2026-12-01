@@ -6,7 +6,7 @@ window.FILMS_DATA = {
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-01T18:00:55.680609+00:00",
+    "lastUpdated": "2026-12-01T18:15:42.561126+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -244,6 +244,63 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_755",
+      "title": "Sơn Hải Tàng Khư, Bất Nhãn Khuy Thiên - Thiếu Niên Mù Mang Theo Kiếm Quan Xuất Thế",
+      "channelId": "melacreview",
+      "channelName": "Mễ Lạc Review",
+      "channelUrl": "https://www.youtube.com/@M%E1%BB%85L%E1%BA%A1cReview",
+      "playlistUrl": null,
+      "totalParts": 2,
+      "partsStr": "2 phần",
+      "totalDurationSec": 19995,
+      "totalDurationStr": "5 giờ 33 phút",
+      "review": "Ủng hộ AD qua Tpbank 0396 0012 601 (NTL) or ghé shopee dưới cmt Mùa 9 | Sơn Hải Tàng Khư, Bất Nhãn Khuy Thiên - Thiếu Niên Mù Mang Theo Kiếm Quan Xuất ThếLý Quan Kỳ bẩm sinh là một cậu bé mù phải chịu",
+      "genres": [
+        "Tu tiên / Huyền huyễn"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/saweAmok6kM/hqdefault.jpg",
+      "publishedAt": "2026-11-12T22:31:58+00:00",
+      "updatedAt": "2026-12-01T18:12:19+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 9",
+          "title": "Mùa 9 | Sơn Hải Tàng Khư, Bất Nhãn Khuy Thiên - Thiếu Niên Mù Mang Theo Kiếm Quan Xuất Thế",
+          "url": "https://www.youtube.com/watch?v=saweAmok6kM",
+          "id": "saweAmok6kM",
+          "duration": 9624,
+          "durationStr": "2:40:24",
+          "publishedAt": "2026-11-12T22:31:58+00:00",
+          "isRedundant": false,
+          "views": 9507,
+          "likes": 49,
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        },
+        {
+          "index": 2,
+          "label": "Mùa 10",
+          "title": "Mùa 10 | Sơn Hải Tàng Khư, Bất Nhãn Khuy Thiên - Thiếu Niên Mù Mang Theo Kiếm Quan Xuất Thế",
+          "url": "https://www.youtube.com/watch?v=VsBW7w6SnSE",
+          "id": "VsBW7w6SnSE",
+          "duration": 10371,
+          "durationStr": "2:52:51",
+          "publishedAt": "2026-12-01T18:12:19+00:00",
+          "views": 12,
+          "likes": 1,
+          "isRedundant": false,
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        }
+      ],
+      "totalViews": 9519,
+      "totalLikes": 50,
+      "channelIds": [
+        "melacreview"
+      ]
+    },
     {
       "id": "film_7065",
       "title": "Full Phần 1 | Sự Cứu Rỗi Năm Ấy Thanh Xuân Này, Em Xứng Đáng Được Yêu Thương | Lara Sub",
@@ -62397,48 +62454,6 @@ window.FILMS_DATA = {
           "channelId": "akatsukireview",
           "channelName": "Akatsuki Review"
         }
-      ]
-    },
-    {
-      "id": "film_755",
-      "title": "Sơn Hải Tàng Khư, Bất Nhãn Khuy Thiên - Thiếu Niên Mù Mang Theo Kiếm Quan Xuất Thế",
-      "channelId": "melacreview",
-      "channelName": "Mễ Lạc Review",
-      "channelUrl": "https://www.youtube.com/@M%E1%BB%85L%E1%BA%A1cReview",
-      "playlistUrl": null,
-      "totalParts": 1,
-      "partsStr": "1 phần (Phần 1)",
-      "totalDurationSec": 9624,
-      "totalDurationStr": "2 giờ 40 phút",
-      "review": "Ủng hộ AD qua Tpbank 0396 0012 601 (NTL) or ghé shopee dưới cmt Mùa 9 | Sơn Hải Tàng Khư, Bất Nhãn Khuy Thiên - Thiếu Niên Mù Mang Theo Kiếm Quan Xuất ThếLý Quan Kỳ bẩm sinh là một cậu bé mù phải chịu",
-      "genres": [
-        "Tu tiên / Huyền huyễn"
-      ],
-      "thumbnail": "https://i4.ytimg.com/vi/saweAmok6kM/hqdefault.jpg",
-      "publishedAt": "2026-11-12T22:31:58+00:00",
-      "updatedAt": "2026-11-12T22:31:58+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Mùa 9",
-          "title": "Mùa 9 | Sơn Hải Tàng Khư, Bất Nhãn Khuy Thiên - Thiếu Niên Mù Mang Theo Kiếm Quan Xuất Thế",
-          "url": "https://www.youtube.com/watch?v=saweAmok6kM",
-          "id": "saweAmok6kM",
-          "duration": 9624,
-          "durationStr": "2:40:24",
-          "publishedAt": "2026-11-12T22:31:58+00:00",
-          "isRedundant": false,
-          "views": 9507,
-          "likes": 49,
-          "channelId": "melacreview",
-          "channelName": "Mễ Lạc Review"
-        }
-      ],
-      "totalViews": 9507,
-      "totalLikes": 49,
-      "channelIds": [
-        "melacreview"
       ]
     },
     {
