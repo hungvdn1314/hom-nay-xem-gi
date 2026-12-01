@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 7025,
+    "totalFilms": 7028,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-01T04:45:36.518588+00:00",
+    "lastUpdated": "2026-12-01T05:00:49.934615+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -130,7 +130,7 @@
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 683
+      "filmCount": 684
     },
     {
       "id": "naophangtutien",
@@ -154,7 +154,7 @@
       "id": "daudauvietsub",
       "name": "Đậu Đậu Vietsub",
       "url": "https://www.youtube.com/@daudau.vietsub",
-      "filmCount": 359
+      "filmCount": 360
     },
     {
       "id": "godsub",
@@ -202,7 +202,7 @@
       "id": "trumphimsinhton",
       "name": "Trùm Phim Sinh Tồn New",
       "url": "https://www.youtube.com/@Tr%C3%B9mPhimSinhT%E1%BB%93n1",
-      "filmCount": 351,
+      "filmCount": 352,
       "groupId": "group_trumphimsinhton",
       "groupName": "Hệ Thống Trùm Phim Sinh Tồn New"
     },
@@ -244,6 +244,120 @@
     }
   ],
   "films": [
+    {
+      "id": "film_7028",
+      "title": "11 GIỜ 30 THỎA MÃN | Xuyên Không Giả Làm Thánh Tổ, Cả Tu Tiên Giới Quỳ Lạy Một Phàm Nhân!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 41258,
+      "totalDurationStr": "11 giờ 27 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: ⚔️ Nam chính vừa xuyên không đã bị cả **Thương Mang Thánh Địa** nhận nhầm là Nhân Tộc Thánh Tổ xuất quan. Dù ban đầu chỉ là phàm nhân không có tu vi, hắn vẫn phải giả làm cao thủ để giữ mạng, thậm chí còn bị giao nhiệm vụ ngăn chặn Ma tộc xâm lược. 🔥 Nhờ **Hệ Thống Lão Tổ**, hắn...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Xuyên không / Trọng sinh"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/-tigwivoNDA/hqdefault.jpg",
+      "publishedAt": "2026-12-01T05:00:27+00:00",
+      "updatedAt": "2026-12-01T05:00:27+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "11 GIỜ 30 THỎA MÃN | Xuyên Không Giả Làm Thánh Tổ, Cả Tu Tiên Giới Quỳ Lạy Một Phàm Nhân!",
+          "url": "https://www.youtube.com/watch?v=-tigwivoNDA",
+          "id": "-tigwivoNDA",
+          "duration": 41258,
+          "durationStr": "11:27:38",
+          "publishedAt": "2026-12-01T05:00:27+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_7030",
+      "title": "13 Giờ | Khởi Đầu Với Thú Sủng Yếu Nhất, Thiếu Niên Bồi Dưỡng Nó Tiến Hóa Thành Thần Miêu",
+      "channelId": "trumphimsinhton",
+      "channelName": "Trùm Phim Sinh Tồn New",
+      "channelUrl": "https://www.youtube.com/@Tr%C3%B9mPhimSinhT%E1%BB%93n1",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 47876,
+      "totalDurationStr": "13 giờ 17 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "13 Giờ | Khởi Đầu Với Thú Sủng Yếu Nhất, Thiếu Niên Bồi Dưỡng Nó Tiến Hóa Thành Thần Miêu | Trùm Phim Sinh Tồn New Phim: Thú Sủng Của Ta Chuyên Chọn Tiến Hóa Thần Cấp. Tóm tắt nội dung: Trong kỳ khảo hạch tân sinh của Học viện Ngự Thú, thiếu niên chỉ được phân một chú mèo lông ánh bạc có tư chất thấp nhất, không ai muốn nhận và phải chịu nhiều lời chế...",
+      "genres": [
+        "Ngự thú / Tiến hóa",
+        "Đô thị / Ngôn tình"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/1bDGKEmi1C4/hqdefault.jpg",
+      "publishedAt": "2026-12-01T05:00:22+00:00",
+      "updatedAt": "2026-12-01T05:00:22+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "13 Giờ | Khởi Đầu Với Thú Sủng Yếu Nhất, Thiếu Niên Bồi Dưỡng Nó Tiến Hóa Thành Thần Miêu",
+          "url": "https://www.youtube.com/watch?v=1bDGKEmi1C4",
+          "id": "1bDGKEmi1C4",
+          "duration": 47876,
+          "durationStr": "13:17:56",
+          "publishedAt": "2026-12-01T05:00:22+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_7029",
+      "title": "Shipper Xuyên Giới: Giao Một Ly Trà Sữa Giúp Cao Thủ Đột Phá Kim Đan! | Đậu Đậu Vietsub",
+      "channelId": "daudauvietsub",
+      "channelName": "Đậu Đậu Vietsub",
+      "channelUrl": "https://www.youtube.com/@daudau.vietsub",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 9333,
+      "totalDurationStr": "2 giờ 35 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Shipper Xuyên Giới: Giao Một Ly Trà Sữa Giúp Cao Thủ Đột Phá Kim Đan! | Đậu Đậu Vietsub 📋 TÓM TẮT : Shipper nghèo Lâm Diệp có hệ thống giao đồ ăn xuyên giới, giúp cao thủ đột phá, đổi đời giàu có, mở quán cơm chữa bệnh, khám phá bí ẩn 📋 THÔNG ĐIỆP TÍCH CỰC * Dù bị người đời gắn mác hay rơi vào nghịch cảnh khắc nghiệt, giá trị của bạn vẫn do chính bạn...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Đô thị / Ngôn tình"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/osVtGRoLei0/hqdefault.jpg",
+      "publishedAt": "2026-12-01T05:00:00+00:00",
+      "updatedAt": "2026-12-01T05:00:00+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Shipper Xuyên Giới: Giao Một Ly Trà Sữa Giúp Cao Thủ Đột Phá Kim Đan! | Đậu Đậu Vietsub",
+          "url": "https://www.youtube.com/watch?v=osVtGRoLei0",
+          "id": "osVtGRoLei0",
+          "duration": 9333,
+          "durationStr": "2:35:33",
+          "publishedAt": "2026-12-01T05:00:00+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7027",
       "title": "Full P1 | Thức Tỉnh Bãi Rác Vạn Giới: Phế Liệu Tiên Giới Vứt Bỏ, Ta Lại Coi Như Chí Bảo Nghịch Thiên",
@@ -3502,7 +3616,7 @@
       "thumbnail": "https://i3.ytimg.com/vi/2Q-XEx4lqRc/hqdefault.jpg",
       "publishedAt": "2026-11-30T05:00:27+00:00",
       "updatedAt": "2026-11-30T05:00:27+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3540,7 +3654,7 @@
       "thumbnail": "https://i2.ytimg.com/vi/iJAolGiQIjE/hqdefault.jpg",
       "publishedAt": "2026-11-30T05:00:15+00:00",
       "updatedAt": "2026-11-30T05:00:15+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3577,7 +3691,7 @@
       "thumbnail": "https://i1.ytimg.com/vi/xrI6V6AmlrM/hqdefault.jpg",
       "publishedAt": "2026-11-30T05:00:11+00:00",
       "updatedAt": "2026-11-30T05:00:11+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3614,7 +3728,7 @@
       "thumbnail": "https://i4.ytimg.com/vi/KtYgOaIZcn0/hqdefault.jpg",
       "publishedAt": "2026-11-30T04:52:08+00:00",
       "updatedAt": "2026-11-30T04:52:08+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
