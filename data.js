@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7042,
+    "totalFilms": 7044,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-01T09:15:39.314188+00:00",
+    "lastUpdated": "2026-12-01T09:31:44.247242+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -74,7 +74,7 @@ window.FILMS_DATA = {
       "id": "zzzphim",
       "name": "Zzzphim",
       "url": "https://www.youtube.com/@Zzzphim",
-      "filmCount": 342
+      "filmCount": 343
     },
     {
       "id": "gianhireview",
@@ -180,7 +180,7 @@ window.FILMS_DATA = {
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 94,
+      "filmCount": 95,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -244,6 +244,82 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_7046",
+      "title": "【Mùa 1–2 | Ta Chỉ Muốn Hóng Drama, Sao Lại Bỗng Trở Thành Bảo Bối Được Cả Nhà Cưng Chiều Thế Này?!】",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 16304,
+      "totalDurationStr": "4 giờ 31 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "🎬 【Mùa 1–2 | Ta Chỉ Muốn Hóng Drama, Sao Lại Bỗng Trở Thành Bảo Bối Được Cả Nhà Cưng Chiều Thế Này?!】 🍉😂 Nữ chính vốn chỉ muốn sống an nhàn, ngày ngày hóng drama và thưởng thức những câu chuyện thú vị của người khác. Nào ngờ, cuộc sống lại rẽ sang một hướng hoàn toàn bất ngờ khi cô trở thành bảo bối được cả gia đình yêu thương, cưng chiều hết mực! Từ một...",
+      "genres": [
+        "Đô thị / Ngôn tình",
+        "Xuyên không / Trọng sinh"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/dHz_ZvlA8YM/hqdefault.jpg",
+      "publishedAt": "2026-12-01T09:23:27+00:00",
+      "updatedAt": "2026-12-01T09:23:27+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 1-2",
+          "title": "【Mùa 1–2 | Ta Chỉ Muốn Hóng Drama, Sao Lại Bỗng Trở Thành Bảo Bối Được Cả Nhà Cưng Chiều Thế Này?!】",
+          "url": "https://www.youtube.com/watch?v=dHz_ZvlA8YM",
+          "id": "dHz_ZvlA8YM",
+          "duration": 16304,
+          "durationStr": "4:31:44",
+          "publishedAt": "2026-12-01T09:23:27+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_7045",
+      "title": "Phần 3 | Xuyên Không Với Xe Đồ Ăn, Một Bát Cháo Giúp 10 Vạn Quân Đánh Chiếm Kinh Thành!",
+      "channelId": "zzzphim",
+      "channelName": "Zzzphim",
+      "channelUrl": "https://www.youtube.com/@Zzzphim",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 7912,
+      "totalDurationStr": "2 giờ 11 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Xuyên Không Với Xe Đồ Ăn, Một Bát Cháo Giúp 10 Vạn Quân Đánh Chiếm Kinh Thành!",
+      "genres": [
+        "Võ hiệp / Cổ trang",
+        "Xuyên không / Trọng sinh"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/wbc6JZ5Su-o/hqdefault.jpg",
+      "publishedAt": "2026-12-01T09:18:45+00:00",
+      "updatedAt": "2026-12-01T09:18:45+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 3",
+          "title": "Phần 3 | Xuyên Không Với Xe Đồ Ăn, Một Bát Cháo Giúp 10 Vạn Quân Đánh Chiếm Kinh Thành!",
+          "url": "https://www.youtube.com/watch?v=wbc6JZ5Su-o",
+          "id": "wbc6JZ5Su-o",
+          "duration": 7912,
+          "durationStr": "2:11:52",
+          "publishedAt": "2026-12-01T09:18:45+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7044",
       "title": "7 GIỜ 30 | Hệ Thống Tăng Thọ | Từ Kẻ Mù Bị Khinh Thường, Ta Khổ Luyện Thành Cao Thủ Giang Hồ!",
