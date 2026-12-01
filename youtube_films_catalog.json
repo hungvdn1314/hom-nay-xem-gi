@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 7044,
+    "totalFilms": 7047,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-01T09:45:39.628429+00:00",
+    "lastUpdated": "2026-12-01T10:00:58.565960+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -130,7 +130,7 @@
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 688
+      "filmCount": 689
     },
     {
       "id": "naophangtutien",
@@ -154,7 +154,7 @@
       "id": "daudauvietsub",
       "name": "Đậu Đậu Vietsub",
       "url": "https://www.youtube.com/@daudau.vietsub",
-      "filmCount": 360
+      "filmCount": 361
     },
     {
       "id": "godsub",
@@ -202,7 +202,7 @@
       "id": "trumphimsinhton",
       "name": "Trùm Phim Sinh Tồn New",
       "url": "https://www.youtube.com/@Tr%C3%B9mPhimSinhT%E1%BB%93n1",
-      "filmCount": 356,
+      "filmCount": 357,
       "groupId": "group_trumphimsinhton",
       "groupName": "Hệ Thống Trùm Phim Sinh Tồn New"
     },
@@ -244,6 +244,120 @@
     }
   ],
   "films": [
+    {
+      "id": "film_7048",
+      "title": "Full Mùa 1-3 | Tận Thế Trăng Máu Ta Nâng Cấp Xe Bán Tải Thành Di Vật | Đậu Đậu Vietsub",
+      "channelId": "daudauvietsub",
+      "channelName": "Đậu Đậu Vietsub",
+      "channelUrl": "https://www.youtube.com/@daudau.vietsub",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 0,
+      "totalDurationStr": "Đang cập nhật",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Full Mùa 1-3 | Tận Thế Trăng Máu Ta Nâng Cấp Xe Bán Tải Thành Di Vật | Đậu Đậu Vietsub 📋 THÔNG ĐIỆP TÍCH CỰC * Dù bị người đời gắn mác hay rơi vào nghịch cảnh khắc nghiệt, giá trị của bạn vẫn do chính bạn định nghĩa. Giữ vững bản lĩnh, tinh thần đồng đội và chút lạc quan hài hước sẽ giúp bạn biến thử thách thành bàn đạp để vươn lên và bảo vệ những điều...",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/RDGnUU0Qpp8/hqdefault.jpg",
+      "publishedAt": "2026-12-01T10:00:39+00:00",
+      "updatedAt": "2026-12-01T10:00:39+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 1-3",
+          "title": "Full Mùa 1-3 | Tận Thế Trăng Máu Ta Nâng Cấp Xe Bán Tải Thành Di Vật | Đậu Đậu Vietsub",
+          "url": "https://www.youtube.com/watch?v=RDGnUU0Qpp8",
+          "id": "RDGnUU0Qpp8",
+          "duration": 0,
+          "durationStr": "",
+          "publishedAt": "2026-12-01T10:00:39+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_7047",
+      "title": "25 GIỜ 30 THỎA MÃN | Xuyên Không Vào Gia Tộc Kim Đan, Lão Tổ Đột Phá Nguyên Anh Trấn Thiên Hạ!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 92175,
+      "totalDurationStr": "25 giờ 36 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: ⚔️ **Từ Vân** sinh ra trong gia tộc tu tiên họ Từ, sở hữu thiên phú **Lôi – Hỏa song linh căn** hiếm có. Nhờ tư chất xuất chúng và không ngừng khổ luyện, hắn nhanh chóng vượt qua những thiên tài cùng thế hệ, từng bước trở thành trụ cột của gia tộc. 🔥 Từ Vân liên tục đột phá cảnh...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Xuyên không / Trọng sinh"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/SxerbpJdmGE/hqdefault.jpg",
+      "publishedAt": "2026-12-01T10:00:21+00:00",
+      "updatedAt": "2026-12-01T10:00:21+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "25 GIỜ 30 THỎA MÃN | Xuyên Không Vào Gia Tộc Kim Đan, Lão Tổ Đột Phá Nguyên Anh Trấn Thiên Hạ!",
+          "url": "https://www.youtube.com/watch?v=SxerbpJdmGE",
+          "id": "SxerbpJdmGE",
+          "duration": 92175,
+          "durationStr": "25:36:15",
+          "publishedAt": "2026-12-01T10:00:21+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_7049",
+      "title": "12 Giờ | Chỉ Muốn Nuôi Dạy Trẻ Mồ Côi Nhận Thưởng Hệ Thống, Nào Muốn Làm Võ Lâm Minh Chủ",
+      "channelId": "trumphimsinhton",
+      "channelName": "Trùm Phim Sinh Tồn New",
+      "channelUrl": "https://www.youtube.com/@Tr%C3%B9mPhimSinhT%E1%BB%93n1",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 44029,
+      "totalDurationStr": "12 giờ 13 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "12 Giờ | Chỉ Muốn Nuôi Dạy Trẻ Mồ Côi Nhận Thưởng Hệ Thống, Nào Muốn Làm Võ Lâm Minh Chủ | Trùm Phim Sinh Tồn New Phim: Ta Chỉ Là Viện Trưởng Cô Nhi Viện, Thật Sự Không Muốn Làm Võ Lâm Minh Chủ. Tóm tắt nội dung: Người hiện đại Trần Diệp xuyên không đến Đại Vũ Vương Triều, liên kết với hệ thống bồi dưỡng cô nhi, chỉ cần nuôi dạy trẻ mồ côi là có thể rút...",
+      "genres": [
+        "Hệ thống / Thức tỉnh",
+        "Sinh tồn / Mạt thế"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/BIZNio1lS6k/hqdefault.jpg",
+      "publishedAt": "2026-12-01T10:00:19+00:00",
+      "updatedAt": "2026-12-01T10:00:19+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "12 Giờ | Chỉ Muốn Nuôi Dạy Trẻ Mồ Côi Nhận Thưởng Hệ Thống, Nào Muốn Làm Võ Lâm Minh Chủ",
+          "url": "https://www.youtube.com/watch?v=BIZNio1lS6k",
+          "id": "BIZNio1lS6k",
+          "duration": 44029,
+          "durationStr": "12:13:49",
+          "publishedAt": "2026-12-01T10:00:19+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7046",
       "title": "【Mùa 1–2 | Ta Chỉ Muốn Hóng Drama, Sao Lại Bỗng Trở Thành Bảo Bối Được Cả Nhà Cưng Chiều Thế Này?!】",
@@ -3524,7 +3638,7 @@
       "thumbnail": "https://i3.ytimg.com/vi/nb7e8SOqChM/hqdefault.jpg",
       "publishedAt": "2026-11-30T10:00:17+00:00",
       "updatedAt": "2026-11-30T10:00:17+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3562,7 +3676,7 @@
       "thumbnail": "https://i2.ytimg.com/vi/1fwSnXIbfic/hqdefault.jpg",
       "publishedAt": "2026-11-30T10:00:02+00:00",
       "updatedAt": "2026-11-30T10:00:02+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3600,7 +3714,7 @@
       "thumbnail": "https://i2.ytimg.com/vi/MQeieT9oY9o/hqdefault.jpg",
       "publishedAt": "2026-11-30T10:00:00+00:00",
       "updatedAt": "2026-11-30T10:00:00+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3637,7 +3751,7 @@
       "thumbnail": "https://i1.ytimg.com/vi/PCzSBTMeK9o/hqdefault.jpg",
       "publishedAt": "2026-11-30T09:57:31+00:00",
       "updatedAt": "2026-11-30T09:57:31+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
