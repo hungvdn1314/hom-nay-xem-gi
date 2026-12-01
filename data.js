@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7051,
+    "totalFilms": 7052,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-01T11:30:43.636081+00:00",
+    "lastUpdated": "2026-12-01T11:45:34.057580+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -180,7 +180,7 @@ window.FILMS_DATA = {
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 96,
+      "filmCount": 97,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -244,6 +244,44 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_7054",
+      "title": "Full P1 |【Hai Vạn Danh Sách Sức Mạnh: Kẻ Giam Cầm Thần Linh, Thức Tỉnh Danh Sách 009 Nghịch Thiên!】",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 7488,
+      "totalDurationStr": "2 giờ 04 phút",
+      "totalViews": 8,
+      "totalLikes": 1,
+      "review": "🎬 Full P1 |【Hai Vạn Danh Sách Sức Mạnh: Kẻ Giam Cầm Thần Linh, Thức Tỉnh Danh Sách 009 Nghịch Thiên!】 ⚡🌌 Trong một thế giới tồn tại hai vạn danh sách sức mạnh thần bí, mỗi năng lực đều ẩn chứa những quyền năng và tiềm năng khác nhau. Nhân vật chính bất ngờ thức tỉnh Danh Sách 009 – Kẻ Giam Cầm Thần Linh, mở ra con đường phát triển sức mạnh vượt xa tưởng...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/K8NDij9XOno/hqdefault.jpg",
+      "publishedAt": "2026-12-01T11:40:24+00:00",
+      "updatedAt": "2026-12-01T11:40:24+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full P1 |【Hai Vạn Danh Sách Sức Mạnh: Kẻ Giam Cầm Thần Linh, Thức Tỉnh Danh Sách 009 Nghịch Thiên!】",
+          "url": "https://www.youtube.com/watch?v=K8NDij9XOno",
+          "id": "K8NDij9XOno",
+          "duration": 7488,
+          "durationStr": "2:04:48",
+          "publishedAt": "2026-12-01T11:40:24+00:00",
+          "views": 8,
+          "likes": 1,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7052",
       "title": "14 GIỜ THỎA MÃN | Võ Hiệp Giang Hồ: Cao Thủ Ẩn Thế Xuất Sơn, Khiến Thiên Hạ Tứ Tuyệt Chấn Động!",
@@ -3542,7 +3580,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i2.ytimg.com/vi/qeb6hwqt5wQ/hqdefault.jpg",
       "publishedAt": "2026-11-30T09:51:15+00:00",
       "updatedAt": "2026-11-30T11:35:04+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
