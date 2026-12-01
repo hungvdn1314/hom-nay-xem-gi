@@ -6,7 +6,7 @@ window.FILMS_DATA = {
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-01T14:01:01.544832+00:00",
+    "lastUpdated": "2026-12-01T14:15:46.122869+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -245,6 +245,63 @@ window.FILMS_DATA = {
   ],
   "films": [
     {
+      "id": "film_79",
+      "title": "Đấu Phá Thương Khung OVA Song Đế Chi Chiến Thuyết Minh 4K FULL (Tập Cuối)",
+      "channelId": "hhanime",
+      "channelName": "HHANIME CHANNEL",
+      "channelUrl": "https://www.youtube.com/@hhanimeofficial",
+      "playlistUrl": null,
+      "totalParts": 2,
+      "partsStr": "2 phần",
+      "totalDurationSec": 11642,
+      "totalDurationStr": "3 giờ 14 phút",
+      "totalViews": 2306,
+      "totalLikes": 0,
+      "review": "",
+      "genres": [
+        "Hoạt hình 3D Chọn Lọc"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/E3BWwe7JeRs/hqdefault.jpg",
+      "publishedAt": "2026-11-22T18:49:42.444191+00:00",
+      "updatedAt": "2026-12-01T14:10:24+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Đấu Phá Thương Khung OVA Song Đế Chi Chiến Thuyết Minh 4K FULL (Tập Cuối)",
+          "url": "https://www.youtube.com/watch?v=E3BWwe7JeRs",
+          "id": "E3BWwe7JeRs",
+          "duration": 5821,
+          "durationStr": "1:37:01",
+          "publishedAt": "2026-11-22T18:49:42.444191+00:00",
+          "views": 2300,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "hhanime",
+          "channelName": "HHANIME CHANNEL"
+        },
+        {
+          "index": 2,
+          "label": "Phần 2",
+          "title": "Đấu Phá Thương Khung OVA Song Đế Chi Chiến Thuyết Minh 4K FULL (Tập Cuối)",
+          "url": "https://www.youtube.com/watch?v=UAr_QEfiXCY",
+          "id": "UAr_QEfiXCY",
+          "duration": 5821,
+          "durationStr": "1:37:01",
+          "publishedAt": "2026-12-01T14:10:24+00:00",
+          "views": 6,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "hhanime",
+          "channelName": "HHANIME CHANNEL"
+        }
+      ],
+      "channelIds": [
+        "hhanime"
+      ]
+    },
+    {
       "id": "film_7063",
       "title": "8 GIỜ | Xuyên Không Thiên Tai: Nữ Chính Chỉ Muốn Nằm Thẳng, Ai Ngờ Xây Cả Lãnh Địa Giàu Nhất!",
       "channelId": "2ksub",
@@ -253,8 +310,8 @@ window.FILMS_DATA = {
       "playlistUrl": null,
       "totalParts": 1,
       "partsStr": "1 phần (Phần 1)",
-      "totalDurationSec": 0,
-      "totalDurationStr": "Đang cập nhật",
+      "totalDurationSec": 28968,
+      "totalDurationStr": "8 giờ 02 phút",
       "totalViews": 0,
       "totalLikes": 0,
       "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: ⚔️ **Từ Ân** bất ngờ xuyên không đến thế giới đầy thiên tai và ma thú. Vốn chỉ muốn nằm thẳng mặc kệ cuộc đời, cô lại vô tình cứu một bộ lạc thú nhân, kích hoạt **Hệ Thống Cứu Rỗi** và nhận được lệnh bài lãnh chúa. 🔥 Từ một vùng đất hoang vu, Từ Ân thành lập **Hàm Ngư Thôn**, thu...",
@@ -273,8 +330,8 @@ window.FILMS_DATA = {
           "title": "8 GIỜ | Xuyên Không Thiên Tai: Nữ Chính Chỉ Muốn Nằm Thẳng, Ai Ngờ Xây Cả Lãnh Địa Giàu Nhất!",
           "url": "https://www.youtube.com/watch?v=sBh8yhGaeT8",
           "id": "sBh8yhGaeT8",
-          "duration": 0,
-          "durationStr": "",
+          "duration": 28968,
+          "durationStr": "8:02:48",
           "publishedAt": "2026-12-01T14:00:37+00:00",
           "views": 0,
           "likes": 0,
@@ -28028,48 +28085,6 @@ window.FILMS_DATA = {
       ],
       "channelIds": [
         "2ksub"
-      ]
-    },
-    {
-      "id": "film_79",
-      "title": "Đấu Phá Thương Khung OVA Song Đế Chi Chiến Thuyết Minh 4K FULL (Tập Cuối)",
-      "channelId": "hhanime",
-      "channelName": "HHANIME CHANNEL",
-      "channelUrl": "https://www.youtube.com/@hhanimeofficial",
-      "playlistUrl": null,
-      "totalParts": 1,
-      "partsStr": "1 phần (Phần 1)",
-      "totalDurationSec": 5821,
-      "totalDurationStr": "1 giờ 37 phút",
-      "totalViews": 2300,
-      "totalLikes": 0,
-      "review": "",
-      "genres": [
-        "Hoạt hình 3D Chọn Lọc"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/E3BWwe7JeRs/hqdefault.jpg",
-      "publishedAt": "2026-11-22T18:49:42.444191+00:00",
-      "updatedAt": "2026-11-22T18:49:42.444191+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 1",
-          "title": "Đấu Phá Thương Khung OVA Song Đế Chi Chiến Thuyết Minh 4K FULL (Tập Cuối)",
-          "url": "https://www.youtube.com/watch?v=E3BWwe7JeRs",
-          "id": "E3BWwe7JeRs",
-          "duration": 5821,
-          "durationStr": "1:37:01",
-          "publishedAt": "2026-11-22T18:49:42.444191+00:00",
-          "views": 2300,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "hhanime",
-          "channelName": "HHANIME CHANNEL"
-        }
-      ],
-      "channelIds": [
-        "hhanime"
       ]
     },
     {
