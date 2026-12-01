@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 7052,
+    "totalFilms": 7054,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-01T11:45:34.057580+00:00",
+    "lastUpdated": "2026-12-01T12:00:51.774280+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -130,7 +130,7 @@
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 690
+      "filmCount": 691
     },
     {
       "id": "naophangtutien",
@@ -202,7 +202,7 @@
       "id": "trumphimsinhton",
       "name": "Trùm Phim Sinh Tồn New",
       "url": "https://www.youtube.com/@Tr%C3%B9mPhimSinhT%E1%BB%93n1",
-      "filmCount": 358,
+      "filmCount": 359,
       "groupId": "group_trumphimsinhton",
       "groupName": "Hệ Thống Trùm Phim Sinh Tồn New"
     },
@@ -244,6 +244,154 @@
     }
   ],
   "films": [
+    {
+      "id": "film_7056",
+      "title": "16 Giờ Thỏa Mãn: Bé Gái Có Khả Năng Giao Tiếp Với Muôn Thú Gặp Thế Tử Xuyên Không Mang Ký Ức Tận Thế",
+      "channelId": "trumphimsinhton",
+      "channelName": "Trùm Phim Sinh Tồn New",
+      "channelUrl": "https://www.youtube.com/@Tr%C3%B9mPhimSinhT%E1%BB%93n1",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 0,
+      "totalDurationStr": "Đang cập nhật",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "16 Giờ Thỏa Mãn: Bé Gái Có Khả Năng Giao Tiếp Với Muôn Thú Gặp Thế Tử Xuyên Không Mang Ký Ức Tận Thế | Trùm Phim Sinh Tồn New Phim: Đào Đào Đừng Hoảng, Ta Đến Rồi Đây. Tóm tắt nội dung: Vừa chào đời đã bị đánh tráo, Đào Đào vì có khả năng hiểu tiếng thú nên bị coi là đứa trẻ mang lại xui xẻo. May mắn thay, cô bé được Bùi Minh Vũ, thế tử phủ Thừa Ân Hầu,...",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Võ hiệp / Cổ trang"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/pGmxjOosnks/hqdefault.jpg",
+      "publishedAt": "2026-12-01T12:00:33+00:00",
+      "updatedAt": "2026-12-01T12:00:33+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "16 Giờ Thỏa Mãn: Bé Gái Có Khả Năng Giao Tiếp Với Muôn Thú Gặp Thế Tử Xuyên Không Mang Ký Ức Tận Thế",
+          "url": "https://www.youtube.com/watch?v=pGmxjOosnks",
+          "id": "pGmxjOosnks",
+          "duration": 0,
+          "durationStr": "",
+          "publishedAt": "2026-12-01T12:00:33+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_7055",
+      "title": "10 GIỜ THỎA MÃN | Sở Hữu Tiên Phủ Hai Thế Giới, Ta Trồng Đào Tiên Kiếm Tiền Tỷ!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 0,
+      "totalDurationStr": "Đang cập nhật",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: ⚔️ **Lâm Phong** vì cần tiền chữa bệnh cho cha nên định bán ngọc bội gia truyền, nào ngờ vô tình kích hoạt **Tiên Phủ Long Phượng**, không gian thần bí kết nối Lam Tinh hiện đại với đại lục Thương Lan. Tại đây, hắn gặp nữ tu **Tạ Thục Khả**, cùng chia sẻ quyền sở hữu tiên phủ. 🔥...",
+      "genres": [
+        "Hệ thống / Thức tỉnh"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/VXQXmue94rw/hqdefault.jpg",
+      "publishedAt": "2026-12-01T12:00:27+00:00",
+      "updatedAt": "2026-12-01T12:00:27+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "10 GIỜ THỎA MÃN | Sở Hữu Tiên Phủ Hai Thế Giới, Ta Trồng Đào Tiên Kiếm Tiền Tỷ!",
+          "url": "https://www.youtube.com/watch?v=VXQXmue94rw",
+          "id": "VXQXmue94rw",
+          "duration": 0,
+          "durationStr": "",
+          "publishedAt": "2026-12-01T12:00:27+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_1362",
+      "title": "Trò Chơi Sinh Tồn Cao Tốc: Nhận Hệ Thống Sào Huyệt, Triệu Hồi Goblin Xây Dựng Quân Đội Hùng Mạnh",
+      "channelId": "thienphatreview",
+      "channelName": "Thiên Phạt Review",
+      "channelUrl": "https://www.youtube.com/@thienphatreview",
+      "playlistUrl": null,
+      "totalParts": 3,
+      "partsStr": "3 phần",
+      "totalDurationSec": 19211,
+      "totalDurationStr": "5 giờ 20 phút",
+      "review": "Nhận Hệ Thống Sào Huyệt, Triệu Hồi Goblin Xây Dựng Quân Đội Hùng Mạnh",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Trò chơi / Phó bản"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/ibHgbFpFW8w/hqdefault.jpg",
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Trò Chơi Sinh Tồn Cao Tốc: Nhận Hệ Thống Sào Huyệt, Triệu Hồi Goblin Xây Dựng Quân Đội Hùng Mạnh",
+          "url": "https://www.youtube.com/watch?v=ibHgbFpFW8w",
+          "id": "ibHgbFpFW8w",
+          "duration": 9447,
+          "durationStr": "2:37:27",
+          "isRedundant": false,
+          "views": 4349,
+          "likes": 59,
+          "publishedAt": "2026-11-04T00:00:00+00:00",
+          "channelId": "thienphatreview",
+          "channelName": "Thiên Phạt Review"
+        },
+        {
+          "index": 2,
+          "label": "Phần 2",
+          "title": "P2 |Trò Chơi Sinh Tồn Cao Tốc: Nhận Hệ Thống Sào Huyệt, Triệu Hồi Goblin Xây Dựng Quân Đội Hùng Mạnh",
+          "url": "https://www.youtube.com/watch?v=4tBk6mhxSK0",
+          "id": "4tBk6mhxSK0",
+          "duration": 9764,
+          "durationStr": "2:42:44",
+          "publishedAt": "2026-11-28T12:00:39+00:00",
+          "views": 20,
+          "likes": 1,
+          "isRedundant": false,
+          "channelId": "thienphatreview",
+          "channelName": "Thiên Phạt Review"
+        },
+        {
+          "index": 3,
+          "label": "Phần 3",
+          "title": "P3 |Trò Chơi Sinh Tồn Cao Tốc: Nhận Hệ Thống Sào Huyệt, Triệu Hồi Goblin Xây Dựng Quân Đội Hùng Mạnh",
+          "url": "https://www.youtube.com/watch?v=4PLr9bRpSyo",
+          "id": "4PLr9bRpSyo",
+          "duration": 0,
+          "durationStr": "",
+          "publishedAt": "2026-12-01T12:00:20+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "thienphatreview",
+          "channelName": "Thiên Phạt Review"
+        }
+      ],
+      "totalViews": 4369,
+      "totalLikes": 60,
+      "publishedAt": "2026-11-04T00:00:00+00:00",
+      "updatedAt": "2026-12-01T12:00:20+00:00",
+      "isRecent24h": true,
+      "channelIds": [
+        "thienphatreview"
+      ]
+    },
     {
       "id": "film_7054",
       "title": "Full P1 |【Hai Vạn Danh Sách Sức Mạnh: Kẻ Giam Cầm Thần Linh, Thức Tỉnh Danh Sách 009 Nghịch Thiên!】",
@@ -3429,7 +3577,7 @@
       "thumbnail": "https://i4.ytimg.com/vi/wM-Q6tCZU8Y/hqdefault.jpg",
       "publishedAt": "2026-11-30T12:00:29+00:00",
       "updatedAt": "2026-11-30T12:00:29+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3467,7 +3615,7 @@
       "thumbnail": "https://i3.ytimg.com/vi/nbzeOzviq0c/hqdefault.jpg",
       "publishedAt": "2026-11-30T12:00:20+00:00",
       "updatedAt": "2026-11-30T12:00:20+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3505,7 +3653,7 @@
       "thumbnail": "https://i1.ytimg.com/vi/plMCidM59V8/hqdefault.jpg",
       "publishedAt": "2026-11-30T12:00:07+00:00",
       "updatedAt": "2026-11-30T12:00:07+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3542,7 +3690,7 @@
       "thumbnail": "https://i2.ytimg.com/vi/Qy17rgRiLr4/hqdefault.jpg",
       "publishedAt": "2026-11-30T12:00:05+00:00",
       "updatedAt": "2026-11-30T12:00:05+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -10880,64 +11028,6 @@
           "likes": 1,
           "isRedundant": false
         }
-      ]
-    },
-    {
-      "id": "film_1362",
-      "title": "Trò Chơi Sinh Tồn Cao Tốc: Nhận Hệ Thống Sào Huyệt, Triệu Hồi Goblin Xây Dựng Quân Đội Hùng Mạnh",
-      "channelId": "thienphatreview",
-      "channelName": "Thiên Phạt Review",
-      "channelUrl": "https://www.youtube.com/@thienphatreview",
-      "playlistUrl": null,
-      "totalParts": 2,
-      "partsStr": "2 phần",
-      "totalDurationSec": 19211,
-      "totalDurationStr": "5 giờ 20 phút",
-      "review": "Nhận Hệ Thống Sào Huyệt, Triệu Hồi Goblin Xây Dựng Quân Đội Hùng Mạnh",
-      "genres": [
-        "Sinh tồn / Mạt thế",
-        "Trò chơi / Phó bản"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/ibHgbFpFW8w/hqdefault.jpg",
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 1",
-          "title": "Trò Chơi Sinh Tồn Cao Tốc: Nhận Hệ Thống Sào Huyệt, Triệu Hồi Goblin Xây Dựng Quân Đội Hùng Mạnh",
-          "url": "https://www.youtube.com/watch?v=ibHgbFpFW8w",
-          "id": "ibHgbFpFW8w",
-          "duration": 9447,
-          "durationStr": "2:37:27",
-          "isRedundant": false,
-          "views": 4349,
-          "likes": 59,
-          "publishedAt": "2026-11-04T00:00:00+00:00",
-          "channelId": "thienphatreview",
-          "channelName": "Thiên Phạt Review"
-        },
-        {
-          "index": 2,
-          "label": "Phần 2",
-          "title": "P2 |Trò Chơi Sinh Tồn Cao Tốc: Nhận Hệ Thống Sào Huyệt, Triệu Hồi Goblin Xây Dựng Quân Đội Hùng Mạnh",
-          "url": "https://www.youtube.com/watch?v=4tBk6mhxSK0",
-          "id": "4tBk6mhxSK0",
-          "duration": 9764,
-          "durationStr": "2:42:44",
-          "publishedAt": "2026-11-28T12:00:39+00:00",
-          "views": 20,
-          "likes": 1,
-          "isRedundant": false,
-          "channelId": "thienphatreview",
-          "channelName": "Thiên Phạt Review"
-        }
-      ],
-      "totalViews": 4369,
-      "totalLikes": 60,
-      "publishedAt": "2026-11-04T00:00:00+00:00",
-      "updatedAt": "2026-11-28T12:00:39+00:00",
-      "isRecent24h": false,
-      "channelIds": [
-        "thienphatreview"
       ]
     },
     {
