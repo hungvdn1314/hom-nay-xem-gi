@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7061,
+    "totalFilms": 7063,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-01T15:15:39.431310+00:00",
+    "lastUpdated": "2026-12-01T15:30:44.932831+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -180,7 +180,7 @@ window.FILMS_DATA = {
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 99,
+      "filmCount": 100,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -224,7 +224,7 @@ window.FILMS_DATA = {
       "id": "larasub22",
       "name": "Lara Sub",
       "url": "https://www.youtube.com/@larasub22",
-      "filmCount": 11
+      "filmCount": 12
     },
     {
       "id": "mycherrysub2",
@@ -244,6 +244,81 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_7065",
+      "title": "Full Phần 1 | Sự Cứu Rỗi Năm Ấy Thanh Xuân Này, Em Xứng Đáng Được Yêu Thương | Lara Sub",
+      "channelId": "larasub22",
+      "channelName": "Lara Sub",
+      "channelUrl": "https://www.youtube.com/@larasub22",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 12265,
+      "totalDurationStr": "3 giờ 24 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Sự Cứu Rỗi Năm Ấy Thanh Xuân Này, Em Xứng Đáng Được Yêu Thương — Tuyển tập hoạt hình 3D đặc sắc từ kênh Lara Sub.",
+      "genres": [
+        "Đô thị / Ngôn tình"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/xKisPtM_Fck/hqdefault.jpg",
+      "publishedAt": "2026-12-01T15:25:47+00:00",
+      "updatedAt": "2026-12-01T15:25:47+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full Phần 1 | Sự Cứu Rỗi Năm Ấy Thanh Xuân Này, Em Xứng Đáng Được Yêu Thương | Lara Sub",
+          "url": "https://www.youtube.com/watch?v=xKisPtM_Fck",
+          "id": "xKisPtM_Fck",
+          "duration": 12265,
+          "durationStr": "3:24:25",
+          "publishedAt": "2026-12-01T15:25:47+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_7064",
+      "title": "Full Phần 1 | Toàn Dân Lãnh Chúa: Binh Chủng Nhân Tộc Của Ta Đến Từ Chiến Chùy Warhammer",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 10410,
+      "totalDurationStr": "2 giờ 53 phút",
+      "totalViews": 2,
+      "totalLikes": 0,
+      "review": "🎬 【Toàn Dân Lãnh Chúa: Binh Chủng Nhân Tộc Của Ta Đến Từ Chiến Chùy Warhammer, Thức Tỉnh Cây Công Nghệ Nghịch Thiên!】 ⚔️⚙️ Khi thời đại Toàn Dân Lãnh Chúa mở ra, mọi người đều phải phát triển lãnh địa, chiêu mộ binh chủng và tranh đoạt tài nguyên để sinh tồn. Thế nhưng, nhân vật chính lại sở hữu binh chủng Nhân Tộc đến từ thế giới Chiến Chùy Warhammer,...",
+      "genres": [
+        "Trò chơi / Phó bản",
+        "Tu tiên / Huyền huyễn"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/zBRF79OUOiA/hqdefault.jpg",
+      "publishedAt": "2026-12-01T15:17:30+00:00",
+      "updatedAt": "2026-12-01T15:17:30+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full Phần 1 | Toàn Dân Lãnh Chúa: Binh Chủng Nhân Tộc Của Ta Đến Từ Chiến Chùy Warhammer",
+          "url": "https://www.youtube.com/watch?v=zBRF79OUOiA",
+          "id": "zBRF79OUOiA",
+          "duration": 10410,
+          "durationStr": "2:53:30",
+          "publishedAt": "2026-12-01T15:17:30+00:00",
+          "views": 2,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_26",
       "title": "Bị Nguyền Chết Tuổi 40, Ta Kết 3 Đan Vượt Tam Sắc Lôi Kiếp",
@@ -4115,7 +4190,7 @@ window.FILMS_DATA = {
       "totalLikes": 1216,
       "publishedAt": "2026-10-14T00:00:00+00:00",
       "updatedAt": "2026-11-30T15:16:10+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "channelIds": [
         "thienanhstudio9",
         "vananhstudio"
