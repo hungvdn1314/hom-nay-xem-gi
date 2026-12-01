@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7049,
+    "totalFilms": 7051,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-01T11:01:04.089228+00:00",
+    "lastUpdated": "2026-12-01T11:16:42.258453+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -130,7 +130,7 @@ window.FILMS_DATA = {
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 689
+      "filmCount": 690
     },
     {
       "id": "naophangtutien",
@@ -154,7 +154,7 @@ window.FILMS_DATA = {
       "id": "daudauvietsub",
       "name": "Đậu Đậu Vietsub",
       "url": "https://www.youtube.com/@daudau.vietsub",
-      "filmCount": 361
+      "filmCount": 362
     },
     {
       "id": "godsub",
@@ -244,6 +244,82 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_7052",
+      "title": "14 GIỜ THỎA MÃN | Võ Hiệp Giang Hồ: Cao Thủ Ẩn Thế Xuất Sơn, Khiến Thiên Hạ Tứ Tuyệt Chấn Động!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 50196,
+      "totalDurationStr": "13 giờ 56 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: ⚔️ Giang hồ nổi sóng khi những cao thủ ẩn thế lần lượt xuất hiện, kéo theo cuộc tranh đoạt danh hiệu **Thiên Hạ Tứ Tuyệt**. Các thế lực võ lâm, hoàng thất và sát thủ liên tục đối đầu, khiến những bí mật cùng ân oán năm xưa dần được hé lộ. 🔥 **Lăng Tuyệt** nổi danh nhờ tốc độ xuất...",
+      "genres": [
+        "Võ hiệp / Cổ trang",
+        "Cao võ / Dị năng"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/HEltQc2e7Aw/hqdefault.jpg",
+      "publishedAt": "2026-12-01T11:00:36+00:00",
+      "updatedAt": "2026-12-01T11:00:36+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "14 GIỜ THỎA MÃN | Võ Hiệp Giang Hồ: Cao Thủ Ẩn Thế Xuất Sơn, Khiến Thiên Hạ Tứ Tuyệt Chấn Động!",
+          "url": "https://www.youtube.com/watch?v=HEltQc2e7Aw",
+          "id": "HEltQc2e7Aw",
+          "duration": 50196,
+          "durationStr": "13:56:36",
+          "publishedAt": "2026-12-01T11:00:36+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_7053",
+      "title": "Livestream Bán Rau Thắng Lớn Lật Mặt Tên Tổng Tài Tham Lam | Đậu Đậu Vietsub",
+      "channelId": "daudauvietsub",
+      "channelName": "Đậu Đậu Vietsub",
+      "channelUrl": "https://www.youtube.com/@daudau.vietsub",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 9852,
+      "totalDurationStr": "2 giờ 44 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Livestream Bán Rau Thắng Lớn Lật Mặt Tên Tổng Tài Tham Lam | Đậu Đậu Vietsub 📋 TÓM TẮT : Trần Mặc nhờ hệ thống cùng nhân viên livestream bán rau thắng lớn, lật mặt thâu tóm công ty Vương tổng tham lam, rồi tìm Lâm Chi Hạ mất tích. 📋 THÔNG ĐIỆP TÍCH CỰC * Dù bị người đời gắn mác hay rơi vào nghịch cảnh khắc nghiệt, giá trị của bạn vẫn do chính bạn định...",
+      "genres": [
+        "Đô thị / Ngôn tình",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/9cMhSoHBBko/hqdefault.jpg",
+      "publishedAt": "2026-12-01T11:00:24+00:00",
+      "updatedAt": "2026-12-01T11:00:24+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Livestream Bán Rau Thắng Lớn Lật Mặt Tên Tổng Tài Tham Lam | Đậu Đậu Vietsub",
+          "url": "https://www.youtube.com/watch?v=9cMhSoHBBko",
+          "id": "9cMhSoHBBko",
+          "duration": 9852,
+          "durationStr": "2:44:12",
+          "publishedAt": "2026-12-01T11:00:24+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7051",
       "title": "11 Giờ | Thời Đại Tinh Tế: Tiểu Đội Sinh Tồn Tại Học Viện Quân Sự, Đối Mặt Với Tinh Thú Hung Mãnh",
@@ -3537,7 +3613,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i2.ytimg.com/vi/eNvGNvz5lcQ/hqdefault.jpg",
       "publishedAt": "2026-11-30T11:15:22+00:00",
       "updatedAt": "2026-11-30T11:15:22+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
