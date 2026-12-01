@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 7054,
+    "totalFilms": 7056,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-01T12:00:51.774280+00:00",
+    "lastUpdated": "2026-12-01T12:15:40.469500+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -154,7 +154,7 @@
       "id": "daudauvietsub",
       "name": "Đậu Đậu Vietsub",
       "url": "https://www.youtube.com/@daudau.vietsub",
-      "filmCount": 362
+      "filmCount": 363
     },
     {
       "id": "godsub",
@@ -180,7 +180,7 @@
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 97,
+      "filmCount": 98,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -245,6 +245,43 @@
   ],
   "films": [
     {
+      "id": "film_7058",
+      "title": "Full P1 | Đại Lục Vạn Tộc: Mang Theo Hào Quang Nhân Vật Chính, Tôi Nằm Không Cũng Có Thể Chiến Thắng",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 6029,
+      "totalDurationStr": "1 giờ 40 phút",
+      "totalViews": 12,
+      "totalLikes": 0,
+      "review": "🎬 【Đại Lục Vạn Tộc: Mang Theo Hào Quang Nhân Vật Chính, Tôi Nằm Không Cũng Có Thể Chiến Thắng!】 🌍⚡ Giữa Đại Lục Vạn Tộc, nơi vô số chủng tộc tranh giành tài nguyên và quyền thống trị, nhân vật chính lại sở hữu một lợi thế vô cùng đặc biệt: Hào Quang Nhân Vật Chính! Trong khi người khác phải liều mạng tranh đoạt cơ duyên, khổ luyện để nâng cao thực lực,...",
+      "genres": [
+        "Hoạt hình 3D Chọn Lọc"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/keE5SH3fz2s/hqdefault.jpg",
+      "publishedAt": "2026-12-01T12:07:49+00:00",
+      "updatedAt": "2026-12-01T12:07:49+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full P1 | Đại Lục Vạn Tộc: Mang Theo Hào Quang Nhân Vật Chính, Tôi Nằm Không Cũng Có Thể Chiến Thắng",
+          "url": "https://www.youtube.com/watch?v=keE5SH3fz2s",
+          "id": "keE5SH3fz2s",
+          "duration": 6029,
+          "durationStr": "1:40:29",
+          "publishedAt": "2026-12-01T12:07:49+00:00",
+          "views": 12,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
       "id": "film_7056",
       "title": "16 Giờ Thỏa Mãn: Bé Gái Có Khả Năng Giao Tiếp Với Muôn Thú Gặp Thế Tử Xuyên Không Mang Ký Ức Tận Thế",
       "channelId": "trumphimsinhton",
@@ -253,8 +290,8 @@
       "playlistUrl": null,
       "totalParts": 1,
       "partsStr": "1 phần (Phần 1)",
-      "totalDurationSec": 0,
-      "totalDurationStr": "Đang cập nhật",
+      "totalDurationSec": 59585,
+      "totalDurationStr": "16 giờ 33 phút",
       "totalViews": 0,
       "totalLikes": 0,
       "review": "16 Giờ Thỏa Mãn: Bé Gái Có Khả Năng Giao Tiếp Với Muôn Thú Gặp Thế Tử Xuyên Không Mang Ký Ức Tận Thế | Trùm Phim Sinh Tồn New Phim: Đào Đào Đừng Hoảng, Ta Đến Rồi Đây. Tóm tắt nội dung: Vừa chào đời đã bị đánh tráo, Đào Đào vì có khả năng hiểu tiếng thú nên bị coi là đứa trẻ mang lại xui xẻo. May mắn thay, cô bé được Bùi Minh Vũ, thế tử phủ Thừa Ân Hầu,...",
@@ -273,8 +310,8 @@
           "title": "16 Giờ Thỏa Mãn: Bé Gái Có Khả Năng Giao Tiếp Với Muôn Thú Gặp Thế Tử Xuyên Không Mang Ký Ức Tận Thế",
           "url": "https://www.youtube.com/watch?v=pGmxjOosnks",
           "id": "pGmxjOosnks",
-          "duration": 0,
-          "durationStr": "",
+          "duration": 59585,
+          "durationStr": "16:33:05",
           "publishedAt": "2026-12-01T12:00:33+00:00",
           "views": 0,
           "likes": 0,
@@ -291,8 +328,8 @@
       "playlistUrl": null,
       "totalParts": 1,
       "partsStr": "1 phần (Phần 1)",
-      "totalDurationSec": 0,
-      "totalDurationStr": "Đang cập nhật",
+      "totalDurationSec": 36510,
+      "totalDurationStr": "10 giờ 08 phút",
       "totalViews": 0,
       "totalLikes": 0,
       "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: ⚔️ **Lâm Phong** vì cần tiền chữa bệnh cho cha nên định bán ngọc bội gia truyền, nào ngờ vô tình kích hoạt **Tiên Phủ Long Phượng**, không gian thần bí kết nối Lam Tinh hiện đại với đại lục Thương Lan. Tại đây, hắn gặp nữ tu **Tạ Thục Khả**, cùng chia sẻ quyền sở hữu tiên phủ. 🔥...",
@@ -310,11 +347,48 @@
           "title": "10 GIỜ THỎA MÃN | Sở Hữu Tiên Phủ Hai Thế Giới, Ta Trồng Đào Tiên Kiếm Tiền Tỷ!",
           "url": "https://www.youtube.com/watch?v=VXQXmue94rw",
           "id": "VXQXmue94rw",
-          "duration": 0,
-          "durationStr": "",
+          "duration": 36510,
+          "durationStr": "10:08:30",
           "publishedAt": "2026-12-01T12:00:27+00:00",
           "views": 0,
           "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_7057",
+      "title": "Lời Tiên Tri Ba Giây Và Ranh Giới Của Kẻ Giữ Nhật Ký | Đậu Đậu Vietsub",
+      "channelId": "daudauvietsub",
+      "channelName": "Đậu Đậu Vietsub",
+      "channelUrl": "https://www.youtube.com/@daudau.vietsub",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 9332,
+      "totalDurationStr": "2 giờ 35 phút",
+      "totalViews": 33,
+      "totalLikes": 1,
+      "review": "Lời Tiên Tri Ba Giây Và Ranh Giới Của Kẻ Giữ Nhật Ký | Đậu Đậu Vietsub 📋 TÓM TẮT : Trình Kiến Xuyên dùng hệ thống suy diễn hỗ trợ trạm đảo đối chiếu độ trễ dữ liệu, vạch trần sai lệch thời gian và bảo vệ an toàn biển 📋 THÔNG ĐIỆP TÍCH CỰC * Dù bị người đời gắn mác hay rơi vào nghịch cảnh khắc nghiệt, giá trị của bạn vẫn do chính bạn định nghĩa. Giữ vững...",
+      "genres": [
+        "Hệ thống / Thức tỉnh"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/4nYJAePUAzo/hqdefault.jpg",
+      "publishedAt": "2026-12-01T12:00:25+00:00",
+      "updatedAt": "2026-12-01T12:00:25+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Lời Tiên Tri Ba Giây Và Ranh Giới Của Kẻ Giữ Nhật Ký | Đậu Đậu Vietsub",
+          "url": "https://www.youtube.com/watch?v=4nYJAePUAzo",
+          "id": "4nYJAePUAzo",
+          "duration": 9332,
+          "durationStr": "2:35:32",
+          "publishedAt": "2026-12-01T12:00:25+00:00",
+          "views": 33,
+          "likes": 1,
           "isRedundant": false
         }
       ]
@@ -328,8 +402,8 @@
       "playlistUrl": null,
       "totalParts": 3,
       "partsStr": "3 phần",
-      "totalDurationSec": 19211,
-      "totalDurationStr": "5 giờ 20 phút",
+      "totalDurationSec": 26290,
+      "totalDurationStr": "7 giờ 18 phút",
       "review": "Nhận Hệ Thống Sào Huyệt, Triệu Hồi Goblin Xây Dựng Quân Đội Hùng Mạnh",
       "genres": [
         "Sinh tồn / Mạt thế",
@@ -373,8 +447,8 @@
           "title": "P3 |Trò Chơi Sinh Tồn Cao Tốc: Nhận Hệ Thống Sào Huyệt, Triệu Hồi Goblin Xây Dựng Quân Đội Hùng Mạnh",
           "url": "https://www.youtube.com/watch?v=4PLr9bRpSyo",
           "id": "4PLr9bRpSyo",
-          "duration": 0,
-          "durationStr": "",
+          "duration": 7079,
+          "durationStr": "1:57:59",
           "publishedAt": "2026-12-01T12:00:20+00:00",
           "views": 0,
           "likes": 0,
@@ -3539,7 +3613,7 @@
       "thumbnail": "https://i1.ytimg.com/vi/4F_bXRd7sBA/hqdefault.jpg",
       "publishedAt": "2026-11-30T12:09:50+00:00",
       "updatedAt": "2026-11-30T12:09:50+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
