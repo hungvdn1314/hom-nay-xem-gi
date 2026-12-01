@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7016,
+    "totalFilms": 7017,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-01T02:45:38.893936+00:00",
+    "lastUpdated": "2026-12-01T03:00:44.364724+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -202,7 +202,7 @@ window.FILMS_DATA = {
       "id": "trumphimsinhton",
       "name": "Trùm Phim Sinh Tồn New",
       "url": "https://www.youtube.com/@Tr%C3%B9mPhimSinhT%E1%BB%93n1",
-      "filmCount": 350,
+      "filmCount": 351,
       "groupId": "group_trumphimsinhton",
       "groupName": "Hệ Thống Trùm Phim Sinh Tồn New"
     },
@@ -244,6 +244,44 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_7019",
+      "title": "18 Giờ Thỏa Mãn | Thế Tử Ăn Chơi Nghịch Tập Thành Đệ Nhất Thái Phó, Công Chúa Cầu Xin Nối Tình Xưa",
+      "channelId": "trumphimsinhton",
+      "channelName": "Trùm Phim Sinh Tồn New",
+      "channelUrl": "https://www.youtube.com/@Tr%C3%B9mPhimSinhT%E1%BB%93n1",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 67764,
+      "totalDurationStr": "18 giờ 49 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "18 Giờ Thỏa Mãn | Thế Tử Ăn Chơi Nghịch Tập Thành Đệ Nhất Thái Phó, Công Chúa Cầu Xin Nối Tình Xưa | Trùm Phim Sinh Tồn New Phim: Xuyên Sách Đến Đại Càn Làm Công Tử Ăn Chơi. Tóm tắt nội dung: Sở Vân vốn là một người làm công thời hiện đại, sau khi gặp tai nạn giao thông đã xuyên vào một cuốn tiểu thuyết nữ tần tranh quyền đoạt thế, trở thành nhân vật...",
+      "genres": [
+        "Võ hiệp / Cổ trang",
+        "Đô thị / Ngôn tình"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/dEZDEHoRiUE/hqdefault.jpg",
+      "publishedAt": "2026-12-01T03:00:08+00:00",
+      "updatedAt": "2026-12-01T03:00:08+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "18 Giờ Thỏa Mãn | Thế Tử Ăn Chơi Nghịch Tập Thành Đệ Nhất Thái Phó, Công Chúa Cầu Xin Nối Tình Xưa",
+          "url": "https://www.youtube.com/watch?v=dEZDEHoRiUE",
+          "id": "dEZDEHoRiUE",
+          "duration": 67764,
+          "durationStr": "18:49:24",
+          "publishedAt": "2026-12-01T03:00:08+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7018",
       "title": "Thức Tỉnh Hệ Thống Sửa Gia Phả, Biến Mẹ Ruột Thành Nữ Tỷ Phú Số Một, Chị Gái Thành Ảnh Hậu!",
@@ -3314,7 +3352,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i2.ytimg.com/vi/uFxfsn9GiX8/hqdefault.jpg",
       "publishedAt": "2026-11-30T03:00:39+00:00",
       "updatedAt": "2026-11-30T03:00:39+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3352,7 +3390,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i3.ytimg.com/vi/vM8QbMKRQUM/hqdefault.jpg",
       "publishedAt": "2026-11-30T03:00:26+00:00",
       "updatedAt": "2026-11-30T03:00:26+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3390,7 +3428,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i2.ytimg.com/vi/uKn82T82c8w/hqdefault.jpg",
       "publishedAt": "2026-11-30T03:00:26+00:00",
       "updatedAt": "2026-11-30T03:00:26+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
