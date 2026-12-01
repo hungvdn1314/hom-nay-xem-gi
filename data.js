@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7019,
+    "totalFilms": 7021,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-01T03:15:41.212243+00:00",
+    "lastUpdated": "2026-12-01T03:30:48.133960+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -106,7 +106,7 @@ window.FILMS_DATA = {
       "id": "tieumuoingontinh",
       "name": "Tiểu Muội Ngôn Tình",
       "url": "https://www.youtube.com/@TieuMuoiNgonTinh",
-      "filmCount": 90
+      "filmCount": 91
     },
     {
       "id": "cibiisub",
@@ -136,7 +136,7 @@ window.FILMS_DATA = {
       "id": "naophangtutien",
       "name": "Não Phẳng Tu Tiên",
       "url": "https://www.youtube.com/@nao-phang",
-      "filmCount": 97
+      "filmCount": 98
     },
     {
       "id": "hoatrenmay3d",
@@ -244,6 +244,82 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_7022",
+      "title": "Full P3 01~151 | Bị Mẹ Ruột Chê Phá Gia, Nào Ngờ Cô Gái Lại Là Trùm Cuối Giới Ngầm Đô Thị",
+      "channelId": "tieumuoingontinh",
+      "channelName": "Tiểu Muội Ngôn Tình",
+      "channelUrl": "https://www.youtube.com/@TieuMuoiNgonTinh",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 8017,
+      "totalDurationStr": "2 giờ 13 phút",
+      "totalViews": 40,
+      "totalLikes": 11,
+      "review": "Bị cha mẹ ruột khinh miệt là đứa con gái lưu lạc vô dụng, Khương Ly âm thầm giấu kín thân phận Cửu Gia giới ngầm cùng nhiều danh hiệu đại sư. Được Thái tử gia Phó Tranh hết lòng che chở, cô từng bước vả mặt kẻ thù, giải cứu thuộc hạ và lật ngược ván cờ. ❖ Thể loại: Phim Hoạt Hình 3D, Donghua Thuyết Minh, Tiên Tôn Trùng Sinh Đô Thị, Cơ Giáp Mạt Nhật, Phim...",
+      "genres": [
+        "Đô thị / Ngôn tình",
+        "Tu tiên / Huyền huyễn"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/k-n2LPZN5jw/hqdefault.jpg",
+      "publishedAt": "2026-12-01T03:22:50+00:00",
+      "updatedAt": "2026-12-01T03:22:50+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 3",
+          "title": "Full P3 01~151 | Bị Mẹ Ruột Chê Phá Gia, Nào Ngờ Cô Gái Lại Là Trùm Cuối Giới Ngầm Đô Thị",
+          "url": "https://www.youtube.com/watch?v=k-n2LPZN5jw",
+          "id": "k-n2LPZN5jw",
+          "duration": 8017,
+          "durationStr": "2:13:37",
+          "publishedAt": "2026-12-01T03:22:50+00:00",
+          "views": 40,
+          "likes": 11,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_7023",
+      "title": "Phần 10: Phù Tiên Nhâ-Phù Đạo Tổ Sư",
+      "channelId": "naophangtutien",
+      "channelName": "Não Phẳng Tu Tiên",
+      "channelUrl": "https://www.youtube.com/@nao-phang",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 15250,
+      "totalDurationStr": "4 giờ 14 phút",
+      "totalViews": 35,
+      "totalLikes": 0,
+      "review": "Tên Phim: Phù Tiên Nhâ-Phù Đạo Tổ Sư 👉 “Video này chạy bằng cơm với niềm đam mê 🥲 Ai thương thì donate cho ad có động lực tiếp tục nha! Không có gì ngoài lòng biết ơn 🚀” Từ khoá: ✔ Phàm Nhân Bách Thế Thư ✔ Phim Hoạt Hình Trung Quốc ✔ Hoạt Hình 3D ✔ Hoạt Hình Xuyên Không ✔ Hoạt Hình Cổ Trang ✔ Hoạt Hình TQ ✔ HHTQ ✔ HH3D ✔ Hoạt Hình Hay Nhất ✔ Hoạt Hình Tu...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Võ hiệp / Cổ trang"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/DesSNrR8a94/hqdefault.jpg",
+      "publishedAt": "2026-12-01T03:22:04+00:00",
+      "updatedAt": "2026-12-01T03:22:04+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 10",
+          "title": "Phần 10: Phù Tiên Nhâ-Phù Đạo Tổ Sư",
+          "url": "https://www.youtube.com/watch?v=DesSNrR8a94",
+          "id": "DesSNrR8a94",
+          "duration": 15250,
+          "durationStr": "4:14:10",
+          "publishedAt": "2026-12-01T03:22:04+00:00",
+          "views": 35,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_71",
       "title": "Mua Hàng 0 Đồng: Ta Là Khoản Nợ Xấu Duy Nhất Của Ngân Hàng Minh Phủ",
@@ -3462,7 +3538,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i4.ytimg.com/vi/ooPd11XOQWs/hqdefault.jpg",
       "publishedAt": "2026-11-30T03:29:49+00:00",
       "updatedAt": "2026-11-30T03:29:49+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
