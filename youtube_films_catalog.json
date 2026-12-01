@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 7056,
+    "totalFilms": 7059,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-01T12:45:41.972018+00:00",
+    "lastUpdated": "2026-12-01T13:01:01.272184+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -130,7 +130,7 @@
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 691
+      "filmCount": 692
     },
     {
       "id": "naophangtutien",
@@ -154,7 +154,7 @@
       "id": "daudauvietsub",
       "name": "Đậu Đậu Vietsub",
       "url": "https://www.youtube.com/@daudau.vietsub",
-      "filmCount": 363
+      "filmCount": 364
     },
     {
       "id": "godsub",
@@ -180,7 +180,7 @@
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 98,
+      "filmCount": 99,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -244,6 +244,119 @@
     }
   ],
   "films": [
+    {
+      "id": "film_7060",
+      "title": "Sinh Tồn Giữa Bầy Thú Dữ Và Băng Nhóm Vũ Trang | Đậu Đậu Vietsub",
+      "channelId": "daudauvietsub",
+      "channelName": "Đậu Đậu Vietsub",
+      "channelUrl": "https://www.youtube.com/@daudau.vietsub",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 8354,
+      "totalDurationStr": "2 giờ 19 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Sinh Tồn Giữa Bầy Thú Dữ Và Băng Nhóm Vũ Trang | Đậu Đậu Vietsub 📋 TÓM TẮT : Sau tai nạn máy bay, nhóm người sống sót sinh tồn trước thú dữ, kẻ phản bội và băng nhóm trên đảo hoang, rồi giành tàu thoát hiểm thành công. 📋 THÔNG ĐIỆP TÍCH CỰC * Dù bị người đời gắn mác hay rơi vào nghịch cảnh khắc nghiệt, giá trị của bạn vẫn do chính bạn định nghĩa. Giữ...",
+      "genres": [
+        "Sinh tồn / Mạt thế"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/kYYTSBXU_-A/hqdefault.jpg",
+      "publishedAt": "2026-12-01T13:00:23+00:00",
+      "updatedAt": "2026-12-01T13:00:23+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Sinh Tồn Giữa Bầy Thú Dữ Và Băng Nhóm Vũ Trang | Đậu Đậu Vietsub",
+          "url": "https://www.youtube.com/watch?v=kYYTSBXU_-A",
+          "id": "kYYTSBXU_-A",
+          "duration": 8354,
+          "durationStr": "2:19:14",
+          "publishedAt": "2026-12-01T13:00:23+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_7059",
+      "title": "16 GIỜ 10 THỎA MÃN | Ngự Quỷ Tuần Thiên: Từ Chủ Quán Lẩu Thành Ma Đầu Chém Cao Thủ Thiên Bảng!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 58338,
+      "totalDurationStr": "16 giờ 12 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: ⚔️ **Lâm Nghiệp** vốn chỉ là chủ quán lẩu Dạ Lai Hương, vô tình tiếp đón những vị khách đến từ địa phủ. Từ một người bình thường, hắn bước chân vào thế giới huyền thuật, tiếp xúc với quỷ sai, đạo thuật và những bí mật đáng sợ của cõi âm. 🔥 Nhờ tu luyện **Ngũ Hành Ngự Quỷ Thuật**...",
+      "genres": [
+        "Quỷ dị / Linh dị",
+        "Cao võ / Dị năng"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/bCm-KEUTOAE/hqdefault.jpg",
+      "publishedAt": "2026-12-01T13:00:12+00:00",
+      "updatedAt": "2026-12-01T13:00:12+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "16 GIỜ 10 THỎA MÃN | Ngự Quỷ Tuần Thiên: Từ Chủ Quán Lẩu Thành Ma Đầu Chém Cao Thủ Thiên Bảng!",
+          "url": "https://www.youtube.com/watch?v=bCm-KEUTOAE",
+          "id": "bCm-KEUTOAE",
+          "duration": 58338,
+          "durationStr": "16:12:18",
+          "publishedAt": "2026-12-01T13:00:12+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_7061",
+      "title": "Show Hẹn Hò: Huyền Thoại Ban Nhạc Ở Thế Giới Song Song, Tôi Dùng Âm Nhạc Gốc Để Trở Thành Siêu Sao",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 10437,
+      "totalDurationStr": "2 giờ 53 phút",
+      "totalViews": 34,
+      "totalLikes": 3,
+      "review": "🎬 【Show Hẹn Hò: Huyền Thoại Ban Nhạc Ở Thế Giới Song Song, Tôi Dùng Âm Nhạc Gốc Để Trở Thành Siêu Sao!】 🎸🎶 Xuyên không đến một thế giới song song, nhân vật chính bất ngờ tham gia chương trình truyền hình hẹn hò, mở ra hành trình chinh phục giới giải trí đầy thú vị! Trong khi những người tham gia tìm cách gây ấn tượng với đối phương, anh lại thể hiện tài...",
+      "genres": [
+        "Đô thị / Ngôn tình",
+        "Xuyên không / Trọng sinh"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/dDbjWPVAW5o/hqdefault.jpg",
+      "publishedAt": "2026-12-01T12:52:13+00:00",
+      "updatedAt": "2026-12-01T12:52:13+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Show Hẹn Hò: Huyền Thoại Ban Nhạc Ở Thế Giới Song Song, Tôi Dùng Âm Nhạc Gốc Để Trở Thành Siêu Sao",
+          "url": "https://www.youtube.com/watch?v=dDbjWPVAW5o",
+          "id": "dDbjWPVAW5o",
+          "duration": 10437,
+          "durationStr": "2:53:57",
+          "publishedAt": "2026-12-01T12:52:13+00:00",
+          "views": 34,
+          "likes": 3,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7058",
       "title": "Full P1 | Đại Lục Vạn Tộc: Mang Theo Hào Quang Nhân Vật Chính, Tôi Nằm Không Cũng Có Thể Chiến Thắng",
@@ -3363,7 +3476,7 @@
       "thumbnail": "https://i1.ytimg.com/vi/4Q9POPlq-k8/hqdefault.jpg",
       "publishedAt": "2026-11-30T13:00:12+00:00",
       "updatedAt": "2026-11-30T13:00:12+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3400,7 +3513,7 @@
       "thumbnail": "https://i2.ytimg.com/vi/yqGx14UBj2M/hqdefault.jpg",
       "publishedAt": "2026-11-30T13:00:04+00:00",
       "updatedAt": "2026-11-30T13:00:04+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3437,7 +3550,7 @@
       "thumbnail": "https://i.ytimg.com/vi/JaXEZlxa4Iw/hqdefault.jpg",
       "publishedAt": "2026-10-26T00:00:00+00:00",
       "updatedAt": "2026-11-30T13:00:03+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
