@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7028,
+    "totalFilms": 7030,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-01T05:00:49.934615+00:00",
+    "lastUpdated": "2026-12-01T05:15:40.219767+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -136,7 +136,7 @@ window.FILMS_DATA = {
       "id": "naophangtutien",
       "name": "Não Phẳng Tu Tiên",
       "url": "https://www.youtube.com/@nao-phang",
-      "filmCount": 98
+      "filmCount": 99
     },
     {
       "id": "hoatrenmay3d",
@@ -180,7 +180,7 @@ window.FILMS_DATA = {
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 90,
+      "filmCount": 91,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -244,6 +244,81 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_7032",
+      "title": "Full Phần 1 |【Nghe Được Tiếng Lòng Của Phu Nhân, Hoắc Tổng Suýt Bị Đưa Vào Bệnh Viện Tâm Thần!】",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 11843,
+      "totalDurationStr": "3 giờ 17 phút",
+      "totalViews": 3,
+      "totalLikes": 0,
+      "review": "🎬 【Nghe Được Tiếng Lòng Của Phu Nhân, Hoắc Tổng Suýt Bị Đưa Vào Bệnh Viện Tâm Thần!】 💎😂 Vị tổng tài cao cao tại thượng của Hoắc gia bất ngờ phát hiện mình có thể nghe được tiếng lòng của phu nhân! Đằng sau vẻ ngoài dịu dàng của cô lại là vô số suy nghĩ hài hước và những lời bình phẩm khiến Hoắc Tổng không khỏi hoài nghi cuộc đời. Trớ trêu thay, khả năng...",
+      "genres": [
+        "Đô thị / Ngôn tình"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/dCoz9bk1eJw/hqdefault.jpg",
+      "publishedAt": "2026-12-01T05:10:00+00:00",
+      "updatedAt": "2026-12-01T05:10:00+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full Phần 1 |【Nghe Được Tiếng Lòng Của Phu Nhân, Hoắc Tổng Suýt Bị Đưa Vào Bệnh Viện Tâm Thần!】",
+          "url": "https://www.youtube.com/watch?v=dCoz9bk1eJw",
+          "id": "dCoz9bk1eJw",
+          "duration": 11843,
+          "durationStr": "3:17:23",
+          "publishedAt": "2026-12-01T05:10:00+00:00",
+          "views": 3,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_7031",
+      "title": "Phần 12: Phù Tiên Nhân-Phù Đạo Tổ Sư",
+      "channelId": "naophangtutien",
+      "channelName": "Não Phẳng Tu Tiên",
+      "channelUrl": "https://www.youtube.com/@nao-phang",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 14270,
+      "totalDurationStr": "3 giờ 57 phút",
+      "totalViews": 39,
+      "totalLikes": 2,
+      "review": "Tên Phim: Phù Tiên Nhân-Phù Đạo Tổ Sư 👉 “Video này chạy bằng cơm với niềm đam mê 🥲 Ai thương thì donate cho ad có động lực tiếp tục nha! Không có gì ngoài lòng biết ơn 🚀” Từ khoá: ✔ Phàm Nhân Bách Thế Thư ✔ Phim Hoạt Hình Trung Quốc ✔ Hoạt Hình 3D ✔ Hoạt Hình Xuyên Không ✔ Hoạt Hình Cổ Trang ✔ Hoạt Hình TQ ✔ HHTQ ✔ HH3D ✔ Hoạt Hình Hay Nhất ✔ Hoạt Hình...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Võ hiệp / Cổ trang"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/SIkIJsn09vE/hqdefault.jpg",
+      "publishedAt": "2026-12-01T05:05:05+00:00",
+      "updatedAt": "2026-12-01T05:05:05+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 12",
+          "title": "Phần 12: Phù Tiên Nhân-Phù Đạo Tổ Sư",
+          "url": "https://www.youtube.com/watch?v=SIkIJsn09vE",
+          "id": "SIkIJsn09vE",
+          "duration": 14270,
+          "durationStr": "3:57:50",
+          "publishedAt": "2026-12-01T05:05:05+00:00",
+          "views": 39,
+          "likes": 2,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7028",
       "title": "11 GIỜ 30 THỎA MÃN | Xuyên Không Giả Làm Thánh Tổ, Cả Tu Tiên Giới Quỳ Lạy Một Phàm Nhân!",
