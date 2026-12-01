@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 7037,
+    "totalFilms": 7039,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-01T08:00:42.936506+00:00",
+    "lastUpdated": "2026-12-01T08:15:43.731939+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -130,7 +130,7 @@
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 686
+      "filmCount": 687
     },
     {
       "id": "naophangtutien",
@@ -202,7 +202,7 @@
       "id": "trumphimsinhton",
       "name": "Trùm Phim Sinh Tồn New",
       "url": "https://www.youtube.com/@Tr%C3%B9mPhimSinhT%E1%BB%93n1",
-      "filmCount": 354,
+      "filmCount": 355,
       "groupId": "group_trumphimsinhton",
       "groupName": "Hệ Thống Trùm Phim Sinh Tồn New"
     },
@@ -244,6 +244,82 @@
     }
   ],
   "films": [
+    {
+      "id": "film_7041",
+      "title": "8 Giờ | Trở Thành Thần Của Thế Giới Thu Nhỏ, Ta Nuôi Dưỡng Văn Minh Từ Thời Nguyên Thủy",
+      "channelId": "trumphimsinhton",
+      "channelName": "Trùm Phim Sinh Tồn New",
+      "channelUrl": "https://www.youtube.com/@Tr%C3%B9mPhimSinhT%E1%BB%93n1",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 29770,
+      "totalDurationStr": "8 giờ 16 phút",
+      "totalViews": 19,
+      "totalLikes": 0,
+      "review": "8 Giờ | Trở Thành Thần Của Thế Giới Thu Nhỏ, Ta Nuôi Dưỡng Văn Minh Từ Thời Nguyên Thủy | Trùm Phim Sinh Tồn New Phim: Sáng Thế Thần Chí Cao, Tôi Có Được Trò Chơi Bồi Dưỡng Văn Minh. Tóm tắt nội dung: Giang Thần vô tình bước vào cuộc tranh bá giữa các chủng tộc, trở thành Sáng Thế Thần của một thế giới thu nhỏ. Thông qua việc nạp tiền để ban xuống thần...",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Trò chơi / Phó bản"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/lBxFQTizAAg/hqdefault.jpg",
+      "publishedAt": "2026-12-01T08:00:27+00:00",
+      "updatedAt": "2026-12-01T08:00:27+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "8 Giờ | Trở Thành Thần Của Thế Giới Thu Nhỏ, Ta Nuôi Dưỡng Văn Minh Từ Thời Nguyên Thủy",
+          "url": "https://www.youtube.com/watch?v=lBxFQTizAAg",
+          "id": "lBxFQTizAAg",
+          "duration": 29770,
+          "durationStr": "8:16:10",
+          "publishedAt": "2026-12-01T08:00:27+00:00",
+          "views": 19,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_7040",
+      "title": "7 GIỜ 30 | Mạt Thế Trọng Sinh: Thức Tỉnh Vật Tư Vô Hạn, Ta Nuôi Cả Quân Đoàn Dị Năng!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 27414,
+      "totalDurationStr": "7 giờ 36 phút",
+      "totalViews": 329,
+      "totalLikes": 19,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: ⚔️ **Thẩm Nghị** trọng sinh về thời điểm hắc vụ bao phủ thế giới, khiến nhân loại đối mặt với nạn thiếu lương thực, nước sạch và quái vật biến dị. Hắn kích hoạt **Hệ Thống Vật Tư Vô Hạn**, khởi đầu với khả năng tự động tạo ra một chai nước khoáng mỗi giây. 🔥 Nhờ nguồn vật tư không...",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Trò chơi / Phó bản"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/PLTb-ip8EDE/hqdefault.jpg",
+      "publishedAt": "2026-12-01T08:00:01+00:00",
+      "updatedAt": "2026-12-01T08:00:01+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "7 GIỜ 30 | Mạt Thế Trọng Sinh: Thức Tỉnh Vật Tư Vô Hạn, Ta Nuôi Cả Quân Đoàn Dị Năng!",
+          "url": "https://www.youtube.com/watch?v=PLTb-ip8EDE",
+          "id": "PLTb-ip8EDE",
+          "duration": 27414,
+          "durationStr": "7:36:54",
+          "publishedAt": "2026-12-01T08:00:01+00:00",
+          "views": 329,
+          "likes": 19,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7039",
       "title": "P1 | Đệ Nhất Trồng Trọt Sư Giữa Thế Giới Phế Thổ: Tinh Linh Của Tôi Lại Là Một Củ Khoai Tây Biết Nói",
