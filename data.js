@@ -6,7 +6,7 @@ window.FILMS_DATA = {
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-01T14:15:46.122869+00:00",
+    "lastUpdated": "2026-12-01T14:30:44.348761+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -244,6 +244,166 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_140",
+      "title": "Từ Nhỏ Được Lệ Quỷ Nuôi Lớn, Cứ Tưởng Mình Cũng Là Quỷ!",
+      "channelId": "hoathinhmonganh",
+      "channelName": "Mộng Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@HoatHinhMongAnh",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLAU6nEL_jxJY",
+      "totalParts": 5,
+      "partsStr": "5 phần",
+      "totalDurationSec": 49130,
+      "totalDurationStr": "13 giờ 38 phút",
+      "review": "Từ Nhỏ Được Lệ Quỷ Nuôi Lớn, Cứ Tưởng Mình Cũng Là Quỷ!",
+      "genres": [
+        "Quỷ dị / Linh dị"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/UY9PZnOP26Y/hqdefault.jpg",
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full Phần 1 | 【Từ Nhỏ Được Lệ Quỷ Nuôi Lớn, Cứ Tưởng Mình Cũng Là Quỷ!】",
+          "url": "https://www.youtube.com/watch?v=UY9PZnOP26Y",
+          "id": "UY9PZnOP26Y",
+          "duration": 16893,
+          "durationStr": "4:41:33",
+          "isRedundant": false,
+          "views": 15343,
+          "likes": 515,
+          "publishedAt": "2026-10-29T00:00:00+00:00",
+          "channelId": "hoathinhmonganh",
+          "channelName": "Mộng Ảnh Studio"
+        },
+        {
+          "index": 2,
+          "label": "Phần 2",
+          "title": "Full Phần 2 | 【Từ Nhỏ Được Lệ Quỷ Nuôi Lớn, Cứ Tưởng Mình Cũng Là Quỷ!】",
+          "url": "https://www.youtube.com/watch?v=md4YQ6DPl_E",
+          "id": "md4YQ6DPl_E",
+          "duration": 8042,
+          "durationStr": "2:14:02",
+          "isRedundant": false,
+          "views": 6674,
+          "likes": 186,
+          "publishedAt": "2026-11-04T00:00:00+00:00",
+          "channelId": "hoathinhmonganh",
+          "channelName": "Mộng Ảnh Studio"
+        },
+        {
+          "index": 3,
+          "label": "Phần 3",
+          "title": "Full Phần 3 | 【Từ Nhỏ Được Lệ Quỷ Nuôi Lớn, Cứ Tưởng Mình Cũng Là Quỷ!】",
+          "url": "https://www.youtube.com/watch?v=G9HgC9rwrOw",
+          "id": "G9HgC9rwrOw",
+          "duration": 7205,
+          "durationStr": "2:00:05",
+          "publishedAt": "2026-11-14T00:00:00+00:00",
+          "views": 1812,
+          "likes": 59,
+          "isRedundant": false,
+          "channelId": "hoathinhmonganh",
+          "channelName": "Mộng Ảnh Studio"
+        },
+        {
+          "index": 4,
+          "label": "Phần 4",
+          "title": "Full Phần 4 | 【Từ Nhỏ Được Lệ Quỷ Nuôi Lớn, Cứ Tưởng Mình Cũng Là Quỷ!】",
+          "url": "https://www.youtube.com/watch?v=dmFFDXQg4Dc",
+          "id": "dmFFDXQg4Dc",
+          "duration": 6806,
+          "durationStr": "1:53:26",
+          "publishedAt": "2026-11-20T00:00:00+00:00",
+          "views": 277,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "vananhstudio",
+          "channelName": "Vạn Ảnh Studio"
+        },
+        {
+          "index": 5,
+          "label": "Phần 5",
+          "title": "Full Phần 5 | 【Từ Nhỏ Được Lệ Quỷ Nuôi Lớn, Cứ Tưởng Mình Cũng Là Quỷ!】",
+          "url": "https://www.youtube.com/watch?v=_L8Cmc8MC38",
+          "id": "_L8Cmc8MC38",
+          "duration": 10184,
+          "durationStr": "2:49:44",
+          "publishedAt": "2026-12-01T14:17:57+00:00",
+          "views": 22,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "vananhstudio",
+          "channelName": "Vạn Ảnh Studio"
+        }
+      ],
+      "totalViews": 24128,
+      "totalLikes": 760,
+      "publishedAt": "2026-10-29T00:00:00+00:00",
+      "updatedAt": "2026-12-01T14:17:57+00:00",
+      "isRecent24h": true,
+      "channelIds": [
+        "hoathinhmonganh",
+        "vananhstudio"
+      ]
+    },
+    {
+      "id": "film_1696",
+      "title": "Xá Dạ Nhân",
+      "channelId": "melacreview",
+      "channelName": "Mễ Lạc Review",
+      "channelUrl": "https://www.youtube.com/@M%E1%BB%85L%E1%BA%A1cReview",
+      "playlistUrl": null,
+      "totalParts": 2,
+      "partsStr": "2 phần",
+      "totalDurationSec": 15998,
+      "totalDurationStr": "4 giờ 26 phút",
+      "review": "Xá Dạ Nhân. (1 video (Mùa 5))",
+      "genres": [
+        "Hoạt hình 3D Chọn Lọc"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/T_o2tLKS1lU/hqdefault.jpg",
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 5",
+          "title": "Mùa 5 | Xá Dạ Nhân",
+          "url": "https://www.youtube.com/watch?v=T_o2tLKS1lU",
+          "id": "T_o2tLKS1lU",
+          "duration": 8164,
+          "durationStr": "2:16:04",
+          "isRedundant": false,
+          "views": 10604,
+          "likes": 82,
+          "publishedAt": "2026-10-29T00:00:00+00:00",
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        },
+        {
+          "index": 2,
+          "label": "Mùa 6",
+          "title": "Mùa 6 | Xá Dạ Nhân",
+          "url": "https://www.youtube.com/watch?v=KedAlxRHK1M",
+          "id": "KedAlxRHK1M",
+          "duration": 7834,
+          "durationStr": "2:10:34",
+          "publishedAt": "2026-12-01T14:15:52+00:00",
+          "views": 88,
+          "likes": 5,
+          "isRedundant": false,
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        }
+      ],
+      "totalViews": 10692,
+      "totalLikes": 87,
+      "publishedAt": "2026-10-29T00:00:00+00:00",
+      "updatedAt": "2026-12-01T14:15:52+00:00",
+      "isRecent24h": true,
+      "channelIds": [
+        "melacreview"
+      ]
+    },
     {
       "id": "film_79",
       "title": "Đấu Phá Thương Khung OVA Song Đế Chi Chiến Thuyết Minh 4K FULL (Tập Cuối)",
@@ -34694,94 +34854,6 @@ window.FILMS_DATA = {
       "isRecent24h": false,
       "channelIds": [
         "thienanhstudio9",
-        "vananhstudio"
-      ]
-    },
-    {
-      "id": "film_140",
-      "title": "Từ Nhỏ Được Lệ Quỷ Nuôi Lớn, Cứ Tưởng Mình Cũng Là Quỷ!",
-      "channelId": "hoathinhmonganh",
-      "channelName": "Mộng Ảnh Studio",
-      "channelUrl": "https://www.youtube.com/@HoatHinhMongAnh",
-      "playlistUrl": "https://www.youtube.com/playlist?list=PLAU6nEL_jxJY",
-      "totalParts": 4,
-      "partsStr": "4 phần",
-      "totalDurationSec": 38946,
-      "totalDurationStr": "10 giờ 49 phút",
-      "review": "Từ Nhỏ Được Lệ Quỷ Nuôi Lớn, Cứ Tưởng Mình Cũng Là Quỷ!",
-      "genres": [
-        "Quỷ dị / Linh dị"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/UY9PZnOP26Y/hqdefault.jpg",
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 1",
-          "title": "Full Phần 1 | 【Từ Nhỏ Được Lệ Quỷ Nuôi Lớn, Cứ Tưởng Mình Cũng Là Quỷ!】",
-          "url": "https://www.youtube.com/watch?v=UY9PZnOP26Y",
-          "id": "UY9PZnOP26Y",
-          "duration": 16893,
-          "durationStr": "4:41:33",
-          "isRedundant": false,
-          "views": 15343,
-          "likes": 515,
-          "publishedAt": "2026-10-29T00:00:00+00:00",
-          "channelId": "hoathinhmonganh",
-          "channelName": "Mộng Ảnh Studio"
-        },
-        {
-          "index": 2,
-          "label": "Phần 2",
-          "title": "Full Phần 2 | 【Từ Nhỏ Được Lệ Quỷ Nuôi Lớn, Cứ Tưởng Mình Cũng Là Quỷ!】",
-          "url": "https://www.youtube.com/watch?v=md4YQ6DPl_E",
-          "id": "md4YQ6DPl_E",
-          "duration": 8042,
-          "durationStr": "2:14:02",
-          "isRedundant": false,
-          "views": 6674,
-          "likes": 186,
-          "publishedAt": "2026-11-04T00:00:00+00:00",
-          "channelId": "hoathinhmonganh",
-          "channelName": "Mộng Ảnh Studio"
-        },
-        {
-          "index": 3,
-          "label": "Phần 3",
-          "title": "Full Phần 3 | 【Từ Nhỏ Được Lệ Quỷ Nuôi Lớn, Cứ Tưởng Mình Cũng Là Quỷ!】",
-          "url": "https://www.youtube.com/watch?v=G9HgC9rwrOw",
-          "id": "G9HgC9rwrOw",
-          "duration": 7205,
-          "durationStr": "2:00:05",
-          "publishedAt": "2026-11-14T00:00:00+00:00",
-          "views": 1812,
-          "likes": 59,
-          "isRedundant": false,
-          "channelId": "hoathinhmonganh",
-          "channelName": "Mộng Ảnh Studio"
-        },
-        {
-          "index": 4,
-          "label": "Phần 4",
-          "title": "Full Phần 4 | 【Từ Nhỏ Được Lệ Quỷ Nuôi Lớn, Cứ Tưởng Mình Cũng Là Quỷ!】",
-          "url": "https://www.youtube.com/watch?v=dmFFDXQg4Dc",
-          "id": "dmFFDXQg4Dc",
-          "duration": 6806,
-          "durationStr": "1:53:26",
-          "publishedAt": "2026-11-20T00:00:00+00:00",
-          "views": 277,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "vananhstudio",
-          "channelName": "Vạn Ảnh Studio"
-        }
-      ],
-      "totalViews": 24106,
-      "totalLikes": 760,
-      "publishedAt": "2026-10-29T00:00:00+00:00",
-      "updatedAt": "2026-11-20T00:00:00+00:00",
-      "isRecent24h": false,
-      "channelIds": [
-        "hoathinhmonganh",
         "vananhstudio"
       ]
     },
@@ -107483,48 +107555,6 @@ window.FILMS_DATA = {
       ],
       "totalViews": 12266,
       "totalLikes": 54,
-      "publishedAt": "2026-10-29T00:00:00+00:00",
-      "updatedAt": "2026-10-29T00:00:00+00:00",
-      "isRecent24h": false,
-      "channelIds": [
-        "melacreview"
-      ]
-    },
-    {
-      "id": "film_1696",
-      "title": "Xá Dạ Nhân",
-      "channelId": "melacreview",
-      "channelName": "Mễ Lạc Review",
-      "channelUrl": "https://www.youtube.com/@M%E1%BB%85L%E1%BA%A1cReview",
-      "playlistUrl": null,
-      "totalParts": 1,
-      "partsStr": "1 phần (Phần 1)",
-      "totalDurationSec": 8164,
-      "totalDurationStr": "2 giờ 16 phút",
-      "review": "Xá Dạ Nhân. (1 video (Mùa 5))",
-      "genres": [
-        "Hoạt hình 3D Chọn Lọc"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/T_o2tLKS1lU/hqdefault.jpg",
-      "parts": [
-        {
-          "index": 1,
-          "label": "Mùa 5",
-          "title": "Mùa 5 | Xá Dạ Nhân",
-          "url": "https://www.youtube.com/watch?v=T_o2tLKS1lU",
-          "id": "T_o2tLKS1lU",
-          "duration": 8164,
-          "durationStr": "2:16:04",
-          "isRedundant": false,
-          "views": 10604,
-          "likes": 82,
-          "publishedAt": "2026-10-29T00:00:00+00:00",
-          "channelId": "melacreview",
-          "channelName": "Mễ Lạc Review"
-        }
-      ],
-      "totalViews": 10604,
-      "totalLikes": 82,
       "publishedAt": "2026-10-29T00:00:00+00:00",
       "updatedAt": "2026-10-29T00:00:00+00:00",
       "isRecent24h": false,
