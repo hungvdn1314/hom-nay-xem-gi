@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7041,
+    "totalFilms": 7042,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-01T09:00:44.648587+00:00",
+    "lastUpdated": "2026-12-01T09:15:39.314188+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -130,7 +130,7 @@ window.FILMS_DATA = {
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 687
+      "filmCount": 688
     },
     {
       "id": "naophangtutien",
@@ -245,6 +245,44 @@ window.FILMS_DATA = {
   ],
   "films": [
     {
+      "id": "film_7044",
+      "title": "7 GIỜ 30 | Hệ Thống Tăng Thọ | Từ Kẻ Mù Bị Khinh Thường, Ta Khổ Luyện Thành Cao Thủ Giang Hồ!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 27063,
+      "totalDurationStr": "7 giờ 31 phút",
+      "totalViews": 182,
+      "totalLikes": 9,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: ⚔️ **Lý Bình An** là một kiếm khách mù, từng bị người khác ức hiếp và mất đi cơ hội chữa sáng đôi mắt. Thế nhưng, hắn sở hữu năng lực đặc biệt giúp **tăng tuổi thọ, cải thiện khí huyết và nâng cao võ học** thông qua quá trình tu luyện. 🔥 Đồng hành cùng **Lão Ngưu**, Lý Bình An...",
+      "genres": [
+        "Cao võ / Dị năng",
+        "Võ hiệp / Cổ trang"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/zXSr_IdR80Q/hqdefault.jpg",
+      "publishedAt": "2026-12-01T09:00:34+00:00",
+      "updatedAt": "2026-12-01T09:00:34+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "7 GIỜ 30 | Hệ Thống Tăng Thọ | Từ Kẻ Mù Bị Khinh Thường, Ta Khổ Luyện Thành Cao Thủ Giang Hồ!",
+          "url": "https://www.youtube.com/watch?v=zXSr_IdR80Q",
+          "id": "zXSr_IdR80Q",
+          "duration": 27063,
+          "durationStr": "7:31:03",
+          "publishedAt": "2026-12-01T09:00:34+00:00",
+          "views": 182,
+          "likes": 9,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
       "id": "film_7043",
       "title": "17 Giờ Thỏa Mãn | Thế Giới Nữ Tôn: Thoát Mỏ Quặng, Nam Nhân Tu Tiên Lọt Mắt Các Nữ Cường Giả",
       "channelId": "trumphimsinhton",
@@ -253,8 +291,8 @@ window.FILMS_DATA = {
       "playlistUrl": null,
       "totalParts": 1,
       "partsStr": "1 phần (Phần 1)",
-      "totalDurationSec": 0,
-      "totalDurationStr": "Đang cập nhật",
+      "totalDurationSec": 64137,
+      "totalDurationStr": "17 giờ 48 phút",
       "totalViews": 0,
       "totalLikes": 0,
       "review": "17 Giờ Thỏa Mãn | Thế Giới Nữ Tôn: Thoát Mỏ Quặng, Nam Nhân Tu Tiên Lọt Mắt Các Nữ Cường Giả | Trùm Phim Sinh Tồn New Phim: Nữ Tôn: Bắt Đầu Từ Nô Lệ Mỏ, Nghịch Thiên Cải Mệnh. Tóm tắt nội dung: Ôn Tiểu Phàm rơi vào thế giới tu tiên nữ tôn, trở thành nô lệ khai khoáng thấp kém nhất của Vân Lam Tông. Sau khi cửu tử nhất sinh thoát khỏi hầm mỏ, hắn phát...",
@@ -273,8 +311,8 @@ window.FILMS_DATA = {
           "title": "17 Giờ Thỏa Mãn | Thế Giới Nữ Tôn: Thoát Mỏ Quặng, Nam Nhân Tu Tiên Lọt Mắt Các Nữ Cường Giả",
           "url": "https://www.youtube.com/watch?v=FilWAuhfDe8",
           "id": "FilWAuhfDe8",
-          "duration": 0,
-          "durationStr": "",
+          "duration": 64137,
+          "durationStr": "17:48:57",
           "publishedAt": "2026-12-01T09:00:32+00:00",
           "views": 0,
           "likes": 0,
