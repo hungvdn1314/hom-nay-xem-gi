@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 7035,
+    "totalFilms": 7036,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-01T07:00:43.765972+00:00",
+    "lastUpdated": "2026-12-01T07:15:42.793553+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -202,7 +202,7 @@
       "id": "trumphimsinhton",
       "name": "Trùm Phim Sinh Tồn New",
       "url": "https://www.youtube.com/@Tr%C3%B9mPhimSinhT%E1%BB%93n1",
-      "filmCount": 353,
+      "filmCount": 354,
       "groupId": "group_trumphimsinhton",
       "groupName": "Hệ Thống Trùm Phim Sinh Tồn New"
     },
@@ -244,6 +244,44 @@
     }
   ],
   "films": [
+    {
+      "id": "film_7038",
+      "title": "5 Giờ | Nam Phụ Độc Ác Quyết Tâm Khiến Nữ Chính Hắc Hóa Nảy Sinh Tình Cảm | Trùm Phim Sinh Tồn New",
+      "channelId": "trumphimsinhton",
+      "channelName": "Trùm Phim Sinh Tồn New",
+      "channelUrl": "https://www.youtube.com/@Tr%C3%B9mPhimSinhT%E1%BB%93n1",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 20838,
+      "totalDurationStr": "5 giờ 47 phút",
+      "totalViews": 15,
+      "totalLikes": 2,
+      "review": "5 Giờ | Nam Phụ Độc Ác Quyết Tâm Khiến Nữ Chính Hắc Hóa Nảy Sinh Tình Cảm | Trùm Phim Sinh Tồn New Phim: Xuyên Sách Thành Phản Diện, Trở Thành Ánh Trăng Đen Trong Lòng Nữ Chính. Tóm tắt nội dung: Nam chính vô tình xuyên vào tiểu thuyết, trở thành nam phụ độc ác từng bắt nạt thanh mai trúc mã Tô Giản Khê để lấy lòng Liễu Hiểu Diệp. Biết Tô Giản Khê sẽ...",
+      "genres": [
+        "Đô thị / Ngôn tình",
+        "Sinh tồn / Mạt thế"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/Tn4HRidh4Uo/hqdefault.jpg",
+      "publishedAt": "2026-12-01T07:00:39+00:00",
+      "updatedAt": "2026-12-01T07:00:39+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "5 Giờ | Nam Phụ Độc Ác Quyết Tâm Khiến Nữ Chính Hắc Hóa Nảy Sinh Tình Cảm | Trùm Phim Sinh Tồn New",
+          "url": "https://www.youtube.com/watch?v=Tn4HRidh4Uo",
+          "id": "Tn4HRidh4Uo",
+          "duration": 20838,
+          "durationStr": "5:47:18",
+          "publishedAt": "2026-12-01T07:00:39+00:00",
+          "views": 15,
+          "likes": 2,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7036",
       "title": "4 GIỜ 40 | Hệ Thống Triệu Hồi | Sở Hữu Quân Đoàn Vô Hạn, Ta Xây Dựng Đế Quốc Giữa Mạt Thế!",
@@ -3596,7 +3634,7 @@
       "thumbnail": "https://i2.ytimg.com/vi/9fi2D3cXwyg/hqdefault.jpg",
       "publishedAt": "2026-11-30T07:15:08+00:00",
       "updatedAt": "2026-11-30T07:15:08+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3633,7 +3671,7 @@
       "thumbnail": "https://i3.ytimg.com/vi/2a1ObwpCtQ8/hqdefault.jpg",
       "publishedAt": "2026-11-30T07:00:43+00:00",
       "updatedAt": "2026-11-30T07:00:43+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
