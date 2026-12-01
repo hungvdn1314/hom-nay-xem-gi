@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7048,
+    "totalFilms": 7049,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-01T10:45:32.233909+00:00",
+    "lastUpdated": "2026-12-01T11:01:04.089228+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -202,7 +202,7 @@ window.FILMS_DATA = {
       "id": "trumphimsinhton",
       "name": "Trùm Phim Sinh Tồn New",
       "url": "https://www.youtube.com/@Tr%C3%B9mPhimSinhT%E1%BB%93n1",
-      "filmCount": 357,
+      "filmCount": 358,
       "groupId": "group_trumphimsinhton",
       "groupName": "Hệ Thống Trùm Phim Sinh Tồn New"
     },
@@ -244,6 +244,44 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_7051",
+      "title": "11 Giờ | Thời Đại Tinh Tế: Tiểu Đội Sinh Tồn Tại Học Viện Quân Sự, Đối Mặt Với Tinh Thú Hung Mãnh",
+      "channelId": "trumphimsinhton",
+      "channelName": "Trùm Phim Sinh Tồn New",
+      "channelUrl": "https://www.youtube.com/@Tr%C3%B9mPhimSinhT%E1%BB%93n1",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 40734,
+      "totalDurationStr": "11 giờ 18 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "11 Giờ | Thời Đại Tinh Tế: Tiểu Đội Sinh Tồn Tại Học Viện Quân Sự, Đối Mặt Với Tinh Thú Hung Mãnh | Trùm Phim Sinh Tồn New Phim: Cả Tinh Tế Đều Biết Tiểu Đội Chúng Tôi Rất Giàu. Tóm tắt nội dung: Giang Vãn Chi vốn là chuyên gia phân tích hàng đầu trong lĩnh vực trò chơi, vô tình xuyên không đến thời đại tinh tế và trở thành tân sinh viên trường quân sự....",
+      "genres": [
+        "Cao võ / Dị năng",
+        "Sinh tồn / Mạt thế"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/qEdWkUQbYdk/hqdefault.jpg",
+      "publishedAt": "2026-12-01T11:00:04+00:00",
+      "updatedAt": "2026-12-01T11:00:04+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "11 Giờ | Thời Đại Tinh Tế: Tiểu Đội Sinh Tồn Tại Học Viện Quân Sự, Đối Mặt Với Tinh Thú Hung Mãnh",
+          "url": "https://www.youtube.com/watch?v=qEdWkUQbYdk",
+          "id": "qEdWkUQbYdk",
+          "duration": 40734,
+          "durationStr": "11:18:54",
+          "publishedAt": "2026-12-01T11:00:04+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7050",
       "title": "Full Phần 1 | Siêu Thị Nhà Tôi Kết Nối Với Đại Đường: Xuyên Không Mang Theo Cả Cửa Hàng",
@@ -3537,7 +3575,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i1.ytimg.com/vi/LxWppJLg1RA/hqdefault.jpg",
       "publishedAt": "2026-11-30T11:00:28+00:00",
       "updatedAt": "2026-11-30T11:00:28+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3575,7 +3613,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i3.ytimg.com/vi/VzpOQ-PtMsc/hqdefault.jpg",
       "publishedAt": "2026-11-30T11:00:05+00:00",
       "updatedAt": "2026-11-30T11:00:05+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3613,7 +3651,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i1.ytimg.com/vi/P_9rf8zZHzs/hqdefault.jpg",
       "publishedAt": "2026-11-30T11:00:01+00:00",
       "updatedAt": "2026-11-30T11:00:01+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3651,7 +3689,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i4.ytimg.com/vi/_5crAFKD4Go/hqdefault.jpg",
       "publishedAt": "2026-11-30T10:55:16+00:00",
       "updatedAt": "2026-11-30T10:55:16+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
