@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7021,
+    "totalFilms": 7022,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-01T03:30:48.133960+00:00",
+    "lastUpdated": "2026-12-01T03:45:38.002580+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -180,7 +180,7 @@ window.FILMS_DATA = {
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 88,
+      "filmCount": 89,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -244,6 +244,43 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_7024",
+      "title": "Full Phần 1 |【Rạp Chiếu Phim Vô Hạn: Tôi Dựa Vào Cái Chết Để Leo Lên Top 1 Bảng Xếp Hạng Nổi Tiếng!】",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 12759,
+      "totalDurationStr": "3 giờ 32 phút",
+      "totalViews": 16,
+      "totalLikes": 0,
+      "review": "🎬 【Rạp Chiếu Phim Vô Hạn: Tôi Dựa Vào Cái Chết Để Leo Lên Top 1 Bảng Xếp Hạng Nổi Tiếng!】 🎥👻 Bước vào Rạp Chiếu Phim Vô Hạn đầy bí ẩn, nhân vật chính phải tham gia những bộ phim kinh dị với các thử thách sinh tử khó lường. Trong khi những người khác tìm mọi cách để sống sót, anh lại lựa chọn một con đường hoàn toàn khác biệt: tận dụng cái chết trong phó...",
+      "genres": [
+        "Quỷ dị / Linh dị"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/Jym270Wuif4/hqdefault.jpg",
+      "publishedAt": "2026-12-01T03:34:47+00:00",
+      "updatedAt": "2026-12-01T03:34:47+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full Phần 1 |【Rạp Chiếu Phim Vô Hạn: Tôi Dựa Vào Cái Chết Để Leo Lên Top 1 Bảng Xếp Hạng Nổi Tiếng!】",
+          "url": "https://www.youtube.com/watch?v=Jym270Wuif4",
+          "id": "Jym270Wuif4",
+          "duration": 12759,
+          "durationStr": "3:32:39",
+          "publishedAt": "2026-12-01T03:34:47+00:00",
+          "views": 16,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7022",
       "title": "Full P3 01~151 | Bị Mẹ Ruột Chê Phá Gia, Nào Ngờ Cô Gái Lại Là Trùm Cuối Giới Ngầm Đô Thị",
@@ -3500,7 +3537,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i3.ytimg.com/vi/6fKpGHn9Q2w/hqdefault.jpg",
       "publishedAt": "2026-11-30T03:33:18+00:00",
       "updatedAt": "2026-11-30T03:33:18+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
