@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7032,
+    "totalFilms": 7033,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-01T06:15:32.853729+00:00",
+    "lastUpdated": "2026-12-01T06:30:41.078149+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -68,7 +68,7 @@ window.FILMS_DATA = {
       "id": "hh3dtrungquoc",
       "name": "Anime 3D Trung Quốc",
       "url": "https://www.youtube.com/@HH3dTrungQuocAI",
-      "filmCount": 352
+      "filmCount": 353
     },
     {
       "id": "zzzphim",
@@ -244,6 +244,43 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_7035",
+      "title": "P2, Thức Tỉnh Hệ Thống Ngôn Xuất Pháp Tuỳ, Thanh Niên Giả Câm Suốt 18 Năm Một Lời Định Thiên Hạ",
+      "channelId": "hh3dtrungquoc",
+      "channelName": "Anime 3D Trung Quốc",
+      "channelUrl": "https://www.youtube.com/@HH3dTrungQuocAI",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 7331,
+      "totalDurationStr": "2 giờ 02 phút",
+      "totalViews": 12,
+      "totalLikes": 0,
+      "review": "[ Full ] P2, Thức Tỉnh Hệ Thống Ngôn Xuất Pháp Tuỳ, Thanh Niên Giả Câm Suốt 18 Năm Một Lời Định Thiên Hạ Cập nhật Anime, Hoạt Hình Trung Quốc Hay Và Hấp Dẫn Hằng Ngày ! Video được dịch và thuyết minh bởi Anime 3D Trung Quốc",
+      "genres": [
+        "Hệ thống / Thức tỉnh"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/AcIJGHRChRE/hqdefault.jpg",
+      "publishedAt": "2026-12-01T06:27:37+00:00",
+      "updatedAt": "2026-12-01T06:27:37+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 2",
+          "title": "P2, Thức Tỉnh Hệ Thống Ngôn Xuất Pháp Tuỳ, Thanh Niên Giả Câm Suốt 18 Năm Một Lời Định Thiên Hạ",
+          "url": "https://www.youtube.com/watch?v=AcIJGHRChRE",
+          "id": "AcIJGHRChRE",
+          "duration": 7331,
+          "durationStr": "2:02:11",
+          "publishedAt": "2026-12-01T06:27:37+00:00",
+          "views": 12,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7033",
       "title": "10 Giờ | Hồn Xuyên Đại Minh, Bị Nhầm Là Hoàng Tử, Ta Được Các Thế Lực Khuyên Lên Ngôi",
@@ -3634,7 +3671,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i2.ytimg.com/vi/AYInbJLW1os/hqdefault.jpg",
       "publishedAt": "2026-11-30T06:25:08+00:00",
       "updatedAt": "2026-11-30T06:25:08+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
