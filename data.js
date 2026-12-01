@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7023,
+    "totalFilms": 7024,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-01T04:00:46.495033+00:00",
+    "lastUpdated": "2026-12-01T04:15:35.692462+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -74,7 +74,7 @@ window.FILMS_DATA = {
       "id": "zzzphim",
       "name": "Zzzphim",
       "url": "https://www.youtube.com/@Zzzphim",
-      "filmCount": 341
+      "filmCount": 342
     },
     {
       "id": "gianhireview",
@@ -244,6 +244,44 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_7026",
+      "title": "Phần 2 | Xuyên Không Với Xe Đồ Ăn Thông Hai Giới, Nào Ngờ Cứu Cả Thành Khỏi Thảm Họa Bão Tuyết!",
+      "channelId": "zzzphim",
+      "channelName": "Zzzphim",
+      "channelUrl": "https://www.youtube.com/@Zzzphim",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 12540,
+      "totalDurationStr": "3 giờ 29 phút",
+      "totalViews": 10,
+      "totalLikes": 1,
+      "review": "Nợ 200 Triệu, Dùng Xe Đồ Ăn Xuyên Không Giữa Hiện Đại Và Cổ Đại, Buôn Vật Tư Kiếm Trăm Triệu",
+      "genres": [
+        "Xuyên không / Trọng sinh",
+        "Võ hiệp / Cổ trang"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/lcKPLrBmysU/hqdefault.jpg",
+      "publishedAt": "2026-12-01T04:12:04+00:00",
+      "updatedAt": "2026-12-01T04:12:04+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 2",
+          "title": "Phần 2 | Xuyên Không Với Xe Đồ Ăn Thông Hai Giới, Nào Ngờ Cứu Cả Thành Khỏi Thảm Họa Bão Tuyết!",
+          "url": "https://www.youtube.com/watch?v=lcKPLrBmysU",
+          "id": "lcKPLrBmysU",
+          "duration": 12540,
+          "durationStr": "3:29:00",
+          "publishedAt": "2026-12-01T04:12:04+00:00",
+          "views": 10,
+          "likes": 1,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7025",
       "title": "Sinh Tồn Trên Đường Cao Tốc: Nâng Cấp Xe Nát Và Vượt Qua Thảm Họa Vô Tận | Đậu Đậu Vietsub",
@@ -3443,7 +3481,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i4.ytimg.com/vi/gPjDduGFrsQ/hqdefault.jpg",
       "publishedAt": "2026-11-30T04:05:38+00:00",
       "updatedAt": "2026-11-30T04:05:38+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
