@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 7047,
+    "totalFilms": 7048,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-01T10:00:58.565960+00:00",
+    "lastUpdated": "2026-12-01T10:15:42.669267+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -180,7 +180,7 @@
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 95,
+      "filmCount": 96,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -245,6 +245,115 @@
   ],
   "films": [
     {
+      "id": "film_7050",
+      "title": "Full Phần 1 | Siêu Thị Nhà Tôi Kết Nối Với Đại Đường: Xuyên Không Mang Theo Cả Cửa Hàng",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 8621,
+      "totalDurationStr": "2 giờ 23 phút",
+      "totalViews": 11,
+      "totalLikes": 2,
+      "review": "🎬 【Siêu Thị Nhà Tôi Kết Nối Với Đại Đường: Xuyên Không Mang Theo Cả Cửa Hàng, Dùng Mì Gói Đổi Lấy Ngọc Bội Của Hoàng Hậu!】 🏯🍜 Bất ngờ phát hiện siêu thị nhà mình có thể kết nối với thời Đại Đường, nhân vật chính mở ra một con đường giao thương xuyên thời không vô cùng độc đáo! Những món hàng bình dân ở thời hiện đại lại trở thành vật phẩm quý hiếm trong...",
+      "genres": [
+        "Xuyên không / Trọng sinh"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/xmrBGY5iH58/hqdefault.jpg",
+      "publishedAt": "2026-12-01T10:09:09+00:00",
+      "updatedAt": "2026-12-01T10:09:09+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full Phần 1 | Siêu Thị Nhà Tôi Kết Nối Với Đại Đường: Xuyên Không Mang Theo Cả Cửa Hàng",
+          "url": "https://www.youtube.com/watch?v=xmrBGY5iH58",
+          "id": "xmrBGY5iH58",
+          "duration": 8621,
+          "durationStr": "2:23:41",
+          "publishedAt": "2026-12-01T10:09:09+00:00",
+          "views": 11,
+          "likes": 2,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_1946",
+      "title": "Tình Báo Mỗi Ngày: Từ Ngư Phu Đến Võ Đạo Thông Thần",
+      "channelId": "naophangtutien",
+      "channelIds": [
+        "naophangtutien"
+      ],
+      "channelName": "Não Phẳng Tu Tiên",
+      "channelUrl": "https://www.youtube.com/@nao-phang",
+      "playlistUrl": null,
+      "totalParts": 3,
+      "partsStr": "3 phần",
+      "totalDurationSec": 55579,
+      "totalDurationStr": "15 giờ 26 phút",
+      "totalViews": 160046,
+      "totalLikes": 5,
+      "review": "",
+      "genres": [
+        "Cao võ / Dị năng"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/3plEmzzTs8U/hqdefault.jpg",
+      "publishedAt": "2026-08-18T00:00:00+00:00",
+      "updatedAt": "2026-12-01T10:02:38+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1-5",
+          "title": "Phần 1-5: Tình Báo Mỗi Ngày: Từ Ngư Phu Đến Võ Đạo Thông Thần",
+          "url": "https://www.youtube.com/watch?v=3plEmzzTs8U",
+          "id": "3plEmzzTs8U",
+          "duration": 35895,
+          "durationStr": "9:58:15",
+          "publishedAt": "2026-08-18T00:00:00+00:00",
+          "views": 143000,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "naophangtutien",
+          "channelName": "Não Phẳng Tu Tiên"
+        },
+        {
+          "index": 2,
+          "label": "Phần 6",
+          "title": "Phần 6: Tình Báo Mỗi Ngày: Từ Ngư Phu Đến Võ Đạo Thông Thần",
+          "url": "https://www.youtube.com/watch?v=2GYSZhyr1mI",
+          "id": "2GYSZhyr1mI",
+          "duration": 8739,
+          "durationStr": "2:25:39",
+          "publishedAt": "2026-09-23T00:00:00+00:00",
+          "views": 17000,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "naophangtutien",
+          "channelName": "Não Phẳng Tu Tiên"
+        },
+        {
+          "index": 3,
+          "label": "Phần 7",
+          "title": "Phần 7: Tình Báo Mỗi Ngày: Từ Ngư Phu Đến Võ Đạo Thông Thần",
+          "url": "https://www.youtube.com/watch?v=88yrfSrf5Y4",
+          "id": "88yrfSrf5Y4",
+          "duration": 10945,
+          "durationStr": "3:02:25",
+          "publishedAt": "2026-12-01T10:02:38+00:00",
+          "views": 46,
+          "likes": 5,
+          "isRedundant": false,
+          "channelId": "naophangtutien",
+          "channelName": "Não Phẳng Tu Tiên"
+        }
+      ]
+    },
+    {
       "id": "film_7048",
       "title": "Full Mùa 1-3 | Tận Thế Trăng Máu Ta Nâng Cấp Xe Bán Tải Thành Di Vật | Đậu Đậu Vietsub",
       "channelId": "daudauvietsub",
@@ -253,8 +362,8 @@
       "playlistUrl": null,
       "totalParts": 1,
       "partsStr": "1 phần (Phần 1)",
-      "totalDurationSec": 0,
-      "totalDurationStr": "Đang cập nhật",
+      "totalDurationSec": 47419,
+      "totalDurationStr": "13 giờ 10 phút",
       "totalViews": 0,
       "totalLikes": 0,
       "review": "Full Mùa 1-3 | Tận Thế Trăng Máu Ta Nâng Cấp Xe Bán Tải Thành Di Vật | Đậu Đậu Vietsub 📋 THÔNG ĐIỆP TÍCH CỰC * Dù bị người đời gắn mác hay rơi vào nghịch cảnh khắc nghiệt, giá trị của bạn vẫn do chính bạn định nghĩa. Giữ vững bản lĩnh, tinh thần đồng đội và chút lạc quan hài hước sẽ giúp bạn biến thử thách thành bàn đạp để vươn lên và bảo vệ những điều...",
@@ -273,8 +382,8 @@
           "title": "Full Mùa 1-3 | Tận Thế Trăng Máu Ta Nâng Cấp Xe Bán Tải Thành Di Vật | Đậu Đậu Vietsub",
           "url": "https://www.youtube.com/watch?v=RDGnUU0Qpp8",
           "id": "RDGnUU0Qpp8",
-          "duration": 0,
-          "durationStr": "",
+          "duration": 47419,
+          "durationStr": "13:10:19",
           "publishedAt": "2026-12-01T10:00:39+00:00",
           "views": 0,
           "likes": 0,
@@ -162524,63 +162633,6 @@
           "views": 18,
           "likes": 0,
           "isRedundant": false
-        }
-      ]
-    },
-    {
-      "id": "film_1946",
-      "title": "Tình Báo Mỗi Ngày: Từ Ngư Phu Đến Võ Đạo Thông Thần",
-      "channelId": "naophangtutien",
-      "channelIds": [
-        "naophangtutien"
-      ],
-      "channelName": "Não Phẳng Tu Tiên",
-      "channelUrl": "https://www.youtube.com/@nao-phang",
-      "playlistUrl": null,
-      "totalParts": 2,
-      "partsStr": "2 phần",
-      "totalDurationSec": 44634,
-      "totalDurationStr": "12 giờ 23 phút",
-      "totalViews": 160000,
-      "totalLikes": 0,
-      "review": "",
-      "genres": [
-        "Cao võ / Dị năng"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/3plEmzzTs8U/hqdefault.jpg",
-      "publishedAt": "2026-08-18T00:00:00+00:00",
-      "updatedAt": "2026-09-23T00:00:00+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 1-5",
-          "title": "Phần 1-5: Tình Báo Mỗi Ngày: Từ Ngư Phu Đến Võ Đạo Thông Thần",
-          "url": "https://www.youtube.com/watch?v=3plEmzzTs8U",
-          "id": "3plEmzzTs8U",
-          "duration": 35895,
-          "durationStr": "9:58:15",
-          "publishedAt": "2026-08-18T00:00:00+00:00",
-          "views": 143000,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "naophangtutien",
-          "channelName": "Não Phẳng Tu Tiên"
-        },
-        {
-          "index": 2,
-          "label": "Phần 6",
-          "title": "Phần 6: Tình Báo Mỗi Ngày: Từ Ngư Phu Đến Võ Đạo Thông Thần",
-          "url": "https://www.youtube.com/watch?v=2GYSZhyr1mI",
-          "id": "2GYSZhyr1mI",
-          "duration": 8739,
-          "durationStr": "2:25:39",
-          "publishedAt": "2026-09-23T00:00:00+00:00",
-          "views": 17000,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "naophangtutien",
-          "channelName": "Não Phẳng Tu Tiên"
         }
       ]
     },
