@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 7030,
+    "totalFilms": 7031,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-01T05:45:34.381316+00:00",
+    "lastUpdated": "2026-12-01T06:00:44.551818+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -202,7 +202,7 @@
       "id": "trumphimsinhton",
       "name": "Trùm Phim Sinh Tồn New",
       "url": "https://www.youtube.com/@Tr%C3%B9mPhimSinhT%E1%BB%93n1",
-      "filmCount": 352,
+      "filmCount": 353,
       "groupId": "group_trumphimsinhton",
       "groupName": "Hệ Thống Trùm Phim Sinh Tồn New"
     },
@@ -244,6 +244,44 @@
     }
   ],
   "films": [
+    {
+      "id": "film_7033",
+      "title": "10 Giờ | Hồn Xuyên Đại Minh, Bị Nhầm Là Hoàng Tử, Ta Được Các Thế Lực Khuyên Lên Ngôi",
+      "channelId": "trumphimsinhton",
+      "channelName": "Trùm Phim Sinh Tồn New",
+      "channelUrl": "https://www.youtube.com/@Tr%C3%B9mPhimSinhT%E1%BB%93n1",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 38296,
+      "totalDurationStr": "10 giờ 38 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "10 Giờ | Hồn Xuyên Đại Minh, Bị Nhầm Là Hoàng Tử, Ta Được Các Thế Lực Khuyên Lên Ngôi | Trùm Phim Sinh Tồn New Phim: Hồn Xuyên Đại Minh: Hoàng Tử Giả Cứu Vãn Giang Sơn. Tóm tắt nội dung: Lục An xuyên không về thời loạn cuối triều Minh, bị sơn tặc nhầm là hoàng tử gặp nạn và định đem đổi lấy tiền thưởng. Sau khi được một nhóm nghĩa sĩ giải cứu, hắn nhiều...",
+      "genres": [
+        "Võ hiệp / Cổ trang",
+        "Sinh tồn / Mạt thế"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/auRQW0dz44o/hqdefault.jpg",
+      "publishedAt": "2026-12-01T06:00:25+00:00",
+      "updatedAt": "2026-12-01T06:00:25+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "10 Giờ | Hồn Xuyên Đại Minh, Bị Nhầm Là Hoàng Tử, Ta Được Các Thế Lực Khuyên Lên Ngôi",
+          "url": "https://www.youtube.com/watch?v=auRQW0dz44o",
+          "id": "auRQW0dz44o",
+          "duration": 38296,
+          "durationStr": "10:38:16",
+          "publishedAt": "2026-12-01T06:00:25+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7031",
       "title": "Phần 12: Phù Tiên Nhân-Phù Đạo Tổ Sư",
@@ -3596,7 +3634,7 @@
       "thumbnail": "https://i4.ytimg.com/vi/GdY-56lhMlg/hqdefault.jpg",
       "publishedAt": "2026-11-30T06:00:32+00:00",
       "updatedAt": "2026-11-30T06:00:32+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3634,7 +3672,7 @@
       "thumbnail": "https://i3.ytimg.com/vi/j4njQWReMvo/hqdefault.jpg",
       "publishedAt": "2026-11-30T06:00:16+00:00",
       "updatedAt": "2026-11-30T06:00:16+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3672,7 +3710,7 @@
       "thumbnail": "https://i4.ytimg.com/vi/KgjmGo5TWsE/hqdefault.jpg",
       "publishedAt": "2026-11-30T05:49:51+00:00",
       "updatedAt": "2026-11-30T05:49:51+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
