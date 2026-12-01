@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 7039,
+    "totalFilms": 7041,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-01T08:45:30.738505+00:00",
+    "lastUpdated": "2026-12-01T09:00:44.648587+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -180,7 +180,7 @@
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 93,
+      "filmCount": 94,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -202,7 +202,7 @@
       "id": "trumphimsinhton",
       "name": "Trùm Phim Sinh Tồn New",
       "url": "https://www.youtube.com/@Tr%C3%B9mPhimSinhT%E1%BB%93n1",
-      "filmCount": 355,
+      "filmCount": 356,
       "groupId": "group_trumphimsinhton",
       "groupName": "Hệ Thống Trùm Phim Sinh Tồn New"
     },
@@ -244,6 +244,82 @@
     }
   ],
   "films": [
+    {
+      "id": "film_7043",
+      "title": "17 Giờ Thỏa Mãn | Thế Giới Nữ Tôn: Thoát Mỏ Quặng, Nam Nhân Tu Tiên Lọt Mắt Các Nữ Cường Giả",
+      "channelId": "trumphimsinhton",
+      "channelName": "Trùm Phim Sinh Tồn New",
+      "channelUrl": "https://www.youtube.com/@Tr%C3%B9mPhimSinhT%E1%BB%93n1",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 0,
+      "totalDurationStr": "Đang cập nhật",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "17 Giờ Thỏa Mãn | Thế Giới Nữ Tôn: Thoát Mỏ Quặng, Nam Nhân Tu Tiên Lọt Mắt Các Nữ Cường Giả | Trùm Phim Sinh Tồn New Phim: Nữ Tôn: Bắt Đầu Từ Nô Lệ Mỏ, Nghịch Thiên Cải Mệnh. Tóm tắt nội dung: Ôn Tiểu Phàm rơi vào thế giới tu tiên nữ tôn, trở thành nô lệ khai khoáng thấp kém nhất của Vân Lam Tông. Sau khi cửu tử nhất sinh thoát khỏi hầm mỏ, hắn phát...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Sinh tồn / Mạt thế"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/FilWAuhfDe8/hqdefault.jpg",
+      "publishedAt": "2026-12-01T09:00:32+00:00",
+      "updatedAt": "2026-12-01T09:00:32+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "17 Giờ Thỏa Mãn | Thế Giới Nữ Tôn: Thoát Mỏ Quặng, Nam Nhân Tu Tiên Lọt Mắt Các Nữ Cường Giả",
+          "url": "https://www.youtube.com/watch?v=FilWAuhfDe8",
+          "id": "FilWAuhfDe8",
+          "duration": 0,
+          "durationStr": "",
+          "publishedAt": "2026-12-01T09:00:32+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_7042",
+      "title": "P1 | Trọng Sinh Thành Hổ: Thức Tỉnh Hệ Thống Khí Vận, Ta Xưng Vương Trong Thời Đại Linh Khí Phục Tô",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 15058,
+      "totalDurationStr": "4 giờ 10 phút",
+      "totalViews": 38,
+      "totalLikes": 7,
+      "review": "🎬 【Trọng Sinh Thành Hổ: Thức Tỉnh Hệ Thống Khí Vận Vô Địch, Ta Xưng Vương Trong Thời Đại Linh Khí Phục Tô!】 🐯⚡ Bất ngờ trọng sinh thành một con hổ giữa thời đại linh khí phục tô, nhân vật chính phải đối mặt với một thế giới đang không ngừng biến đổi! Khi vạn vật bắt đầu tiến hóa, vô số dị thú thức tỉnh sức mạnh, hắn lại may mắn kích hoạt Hệ Thống Khí Vận...",
+      "genres": [
+        "Hệ thống / Thức tỉnh",
+        "Ngự thú / Tiến hóa"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/pzSebAO2dfo/hqdefault.jpg",
+      "publishedAt": "2026-12-01T08:36:33+00:00",
+      "updatedAt": "2026-12-01T08:36:33+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "P1 | Trọng Sinh Thành Hổ: Thức Tỉnh Hệ Thống Khí Vận, Ta Xưng Vương Trong Thời Đại Linh Khí Phục Tô",
+          "url": "https://www.youtube.com/watch?v=pzSebAO2dfo",
+          "id": "pzSebAO2dfo",
+          "duration": 15058,
+          "durationStr": "4:10:58",
+          "publishedAt": "2026-12-01T08:36:33+00:00",
+          "views": 38,
+          "likes": 7,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7031",
       "title": "Phần 12: Phù Tiên Nhân-Phù Đạo Tổ Sư",
@@ -3485,7 +3561,7 @@
       "thumbnail": "https://i1.ytimg.com/vi/4z1aBYwkeR8/hqdefault.jpg",
       "publishedAt": "2026-11-30T09:00:06+00:00",
       "updatedAt": "2026-11-30T09:00:06+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3523,7 +3599,7 @@
       "thumbnail": "https://i1.ytimg.com/vi/8wpMyliHuJo/hqdefault.jpg",
       "publishedAt": "2026-11-30T09:00:01+00:00",
       "updatedAt": "2026-11-30T09:00:01+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
