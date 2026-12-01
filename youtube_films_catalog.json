@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 7014,
+    "totalFilms": 7015,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-01T01:30:50.726172+00:00",
+    "lastUpdated": "2026-12-01T01:45:34.914743+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -180,7 +180,7 @@
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 86,
+      "filmCount": 87,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -244,6 +244,44 @@
     }
   ],
   "films": [
+    {
+      "id": "film_7017",
+      "title": "Full Phần 1 |【Không Ngờ Tôi Lại Xuyên Không Đến Thế Giới Sinh Tồn Trên Đường Cao Tốc Giữa Tận Thế!】",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 8779,
+      "totalDurationStr": "2 giờ 26 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "🎬 【Không Ngờ Tôi Lại Xuyên Không Đến Thế Giới Sinh Tồn Trên Đường Cao Tốc Giữa Tận Thế!】 🚗🌍 Bất ngờ xuyên không đến một thế giới tận thế, nhân vật chính phải bắt đầu hành trình sinh tồn trên con đường cao tốc tưởng chừng kéo dài vô tận! Không còn cuộc sống bình yên, mọi người buộc phải tìm kiếm lương thực, thu thập vật tư và nâng cấp phương tiện để đối...",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Xuyên không / Trọng sinh"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/PuU2ZSelBJc/hqdefault.jpg",
+      "publishedAt": "2026-12-01T01:45:18+00:00",
+      "updatedAt": "2026-12-01T01:45:18+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full Phần 1 |【Không Ngờ Tôi Lại Xuyên Không Đến Thế Giới Sinh Tồn Trên Đường Cao Tốc Giữa Tận Thế!】",
+          "url": "https://www.youtube.com/watch?v=PuU2ZSelBJc",
+          "id": "PuU2ZSelBJc",
+          "duration": 8779,
+          "durationStr": "2:26:19",
+          "publishedAt": "2026-12-01T01:45:18+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7016",
       "title": "15 Giờ Thỏa Mãn | Chàng Béo Thức Tỉnh Hệ Thống Nam Thần, Từ Học Sinh Đội Sổ Đến Đạt Điểm Tuyệt Đối",
