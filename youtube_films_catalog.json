@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 7033,
+    "totalFilms": 7035,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-01T06:45:52.623762+00:00",
+    "lastUpdated": "2026-12-01T07:00:43.765972+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -130,7 +130,7 @@
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 685
+      "filmCount": 686
     },
     {
       "id": "naophangtutien",
@@ -180,7 +180,7 @@
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 91,
+      "filmCount": 92,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -244,6 +244,81 @@
     }
   ],
   "films": [
+    {
+      "id": "film_7036",
+      "title": "4 GIỜ 40 | Hệ Thống Triệu Hồi | Sở Hữu Quân Đoàn Vô Hạn, Ta Xây Dựng Đế Quốc Giữa Mạt Thế!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 16892,
+      "totalDurationStr": "4 giờ 41 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: ⚔️ **Tô Hiểu** sống trong thế giới bị sương mù đen bao phủ, quái vật tàn sát nhân loại. Trong khi những người thức tỉnh dị năng phải chịu tác dụng phụ đáng sợ, hắn lại sở hữu **năng lực Triệu Hồi Sư**, có thể tiêu hao điểm năng lượng để triệu hồi chiến binh và sinh vật mạnh mẽ. 🔥...",
+      "genres": [
+        "Trò chơi / Phó bản",
+        "Sinh tồn / Mạt thế"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/lIiNX2OlTUY/hqdefault.jpg",
+      "publishedAt": "2026-12-01T07:00:14+00:00",
+      "updatedAt": "2026-12-01T07:00:14+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "4 GIỜ 40 | Hệ Thống Triệu Hồi | Sở Hữu Quân Đoàn Vô Hạn, Ta Xây Dựng Đế Quốc Giữa Mạt Thế!",
+          "url": "https://www.youtube.com/watch?v=lIiNX2OlTUY",
+          "id": "lIiNX2OlTUY",
+          "duration": 16892,
+          "durationStr": "4:41:32",
+          "publishedAt": "2026-12-01T07:00:14+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_7037",
+      "title": "P1 | Tiếng Lòng Bị Bại Lộ, Ta Bỗng Nổi Tiếng Khắp Triều Đình, Trở Thành Phúc Tinh Của Cả Vương Triều",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 14979,
+      "totalDurationStr": "4 giờ 09 phút",
+      "totalViews": 7,
+      "totalLikes": 2,
+      "review": "🎬 【Tiếng Lòng Bị Bại Lộ, Ta Bỗng Nổi Tiếng Khắp Triều Đình, Trở Thành Phúc Tinh Của Cả Vương Triều!】 🏯😂 Giữa chốn triều đình đầy rẫy những bí mật và âm mưu, nhân vật chính bất ngờ rơi vào tình huống khó tin khi những suy nghĩ thầm kín của mình bị người khác nghe thấy! Tưởng chừng việc tiếng lòng bị bại lộ sẽ mang đến vô số rắc rối, nào ngờ lại trở thành...",
+      "genres": [
+        "Võ hiệp / Cổ trang"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/Fdosl7HYHb8/hqdefault.jpg",
+      "publishedAt": "2026-12-01T06:56:50+00:00",
+      "updatedAt": "2026-12-01T06:56:50+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "P1 | Tiếng Lòng Bị Bại Lộ, Ta Bỗng Nổi Tiếng Khắp Triều Đình, Trở Thành Phúc Tinh Của Cả Vương Triều",
+          "url": "https://www.youtube.com/watch?v=Fdosl7HYHb8",
+          "id": "Fdosl7HYHb8",
+          "duration": 14979,
+          "durationStr": "4:09:39",
+          "publishedAt": "2026-12-01T06:56:50+00:00",
+          "views": 7,
+          "likes": 2,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7035",
       "title": "P2, Thức Tỉnh Hệ Thống Ngôn Xuất Pháp Tuỳ, Thanh Niên Giả Câm Suốt 18 Năm Một Lời Định Thiên Hạ",
@@ -3596,7 +3671,7 @@
       "thumbnail": "https://i3.ytimg.com/vi/Fk4Uk6C6PZA/hqdefault.jpg",
       "publishedAt": "2026-11-30T07:00:23+00:00",
       "updatedAt": "2026-11-30T07:00:23+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3634,7 +3709,7 @@
       "thumbnail": "https://i1.ytimg.com/vi/8lkP2IvjJq0/hqdefault.jpg",
       "publishedAt": "2026-11-30T07:00:17+00:00",
       "updatedAt": "2026-11-30T07:00:17+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
