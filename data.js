@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7101,
+    "totalFilms": 7102,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-02T15:16:35.861318+00:00",
+    "lastUpdated": "2026-12-02T15:30:40.900917+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -180,7 +180,7 @@ window.FILMS_DATA = {
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 113,
+      "filmCount": 114,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -244,6 +244,44 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_7104",
+      "title": "Full Phần 1 | Sinh Tồn Quốc Vận: Bé Cá Chép May Mắn Ra Tay Cứu Vận Mệnh Hoa Hạ!",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 8093,
+      "totalDurationStr": "2 giờ 14 phút",
+      "totalViews": 16,
+      "totalLikes": 2,
+      "review": "🎬 【Sinh Tồn Quốc Vận: Bé Cá Chép May Mắn Ra Tay Cứu Vận Mệnh Hoa Hạ!】 👧🍀 Khi trò chơi Sinh Tồn Quốc Vận giáng lâm, vận mệnh của mỗi quốc gia đều gắn liền với những thử thách sinh tồn khắc nghiệt. Giữa thời khắc nguy nan, một cô bé mang phúc khí của Cá Chép May Mắn bất ngờ xuất hiện, trở thành niềm hy vọng của Hoa Hạ! Trong khi những tuyển thủ khác phải...",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Trò chơi / Phó bản"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/Qdq6HpuZINw/hqdefault.jpg",
+      "publishedAt": "2026-12-02T15:19:58+00:00",
+      "updatedAt": "2026-12-02T15:19:58+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full Phần 1 | Sinh Tồn Quốc Vận: Bé Cá Chép May Mắn Ra Tay Cứu Vận Mệnh Hoa Hạ!",
+          "url": "https://www.youtube.com/watch?v=Qdq6HpuZINw",
+          "id": "Qdq6HpuZINw",
+          "duration": 8093,
+          "durationStr": "2:14:53",
+          "publishedAt": "2026-12-02T15:19:58+00:00",
+          "views": 16,
+          "likes": 2,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7103",
       "title": "8 GIỜ 40 | Quốc Vận Dị Giới: Săn Ma Thú, Thu Thập Thần Khí Và Mang Tài Nguyên Về Cứu Quốc Gia!",
@@ -3188,7 +3226,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i1.ytimg.com/vi/xKisPtM_Fck/hqdefault.jpg",
       "publishedAt": "2026-12-01T15:25:47+00:00",
       "updatedAt": "2026-12-01T15:25:47+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3226,7 +3264,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i3.ytimg.com/vi/zBRF79OUOiA/hqdefault.jpg",
       "publishedAt": "2026-12-01T15:17:30+00:00",
       "updatedAt": "2026-12-01T15:17:30+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
