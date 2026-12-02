@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7098,
+    "totalFilms": 7099,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-02T14:15:41.009431+00:00",
+    "lastUpdated": "2026-12-02T14:30:43.517853+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -92,7 +92,7 @@ window.FILMS_DATA = {
       "id": "mycherrysub",
       "name": "MyCherrySub",
       "url": "https://www.youtube.com/@MyCherrySub",
-      "filmCount": 510,
+      "filmCount": 511,
       "groupId": "group_mycherrysub",
       "groupName": "Hệ Thống MyCherrySub"
     },
@@ -244,6 +244,43 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_7101",
+      "title": "[Full 1] Con Gái Bạn Thân Của Mẹ Đến Ở Nhờ Nhà Tôi Hoá Ra Lại Là 1 Tiểu Loli Hợp Pháp! | MyCherrySub",
+      "channelId": "mycherrysub",
+      "channelName": "MyCherrySub",
+      "channelUrl": "https://www.youtube.com/@MyCherrySub",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 8158,
+      "totalDurationStr": "2 giờ 15 phút",
+      "totalViews": 2,
+      "totalLikes": 0,
+      "review": "📽Phim: [Full 1] Con Gái Bạn Thân Của Mẹ Đến Ở Nhờ Nhà Tôi Hoá Ra Lại Là 1 Tiểu Loli Hợp Pháp! | MyCherrySub Tóm tắt: Cuộc sống độc thân cày game tự do của Vu Niên Niên bất ngờ bị đảo lộn khi mẹ anh gửi Hoa Tuế Tuế – con gái 22 tuổi của bạn thân bà – đến ở nhờ ba tháng để tiện đi thực tập. Mang ngoại hình nhỏ nhắn hệt như học sinh cấp hai nhưng tính cách...",
+      "genres": [
+        "Trò chơi / Phó bản"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/grnmLDqScsY/hqdefault.jpg",
+      "publishedAt": "2026-12-02T14:30:02+00:00",
+      "updatedAt": "2026-12-02T14:30:02+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "[Full 1] Con Gái Bạn Thân Của Mẹ Đến Ở Nhờ Nhà Tôi Hoá Ra Lại Là 1 Tiểu Loli Hợp Pháp! | MyCherrySub",
+          "url": "https://www.youtube.com/watch?v=grnmLDqScsY",
+          "id": "grnmLDqScsY",
+          "duration": 8158,
+          "durationStr": "2:15:58",
+          "publishedAt": "2026-12-02T14:30:02+00:00",
+          "views": 2,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7100",
       "title": "7 GIỜ 30 | Xuyên Không Thành Ma Cà Rồng, Ta Gia Nhập Hiệp Hội Thợ Săn Và Săn Chính Đồng Loại!",
@@ -3240,7 +3277,7 @@ window.FILMS_DATA = {
       "totalLikes": 760,
       "publishedAt": "2026-10-29T00:00:00+00:00",
       "updatedAt": "2026-12-01T14:17:57+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "channelIds": [
         "hoathinhmonganh",
         "vananhstudio"
@@ -3298,7 +3335,7 @@ window.FILMS_DATA = {
       "totalLikes": 87,
       "publishedAt": "2026-10-29T00:00:00+00:00",
       "updatedAt": "2026-12-01T14:15:52+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "channelIds": [
         "melacreview"
       ]
