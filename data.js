@@ -6,7 +6,7 @@ window.FILMS_DATA = {
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-02T12:00:53.787588+00:00",
+    "lastUpdated": "2026-12-02T12:15:34.873529+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -253,8 +253,8 @@ window.FILMS_DATA = {
       "playlistUrl": null,
       "totalParts": 4,
       "partsStr": "4 phần",
-      "totalDurationSec": 30220,
-      "totalDurationStr": "8 giờ 23 phút",
+      "totalDurationSec": 41709,
+      "totalDurationStr": "11 giờ 35 phút",
       "review": "",
       "genres": [
         "Sinh tồn / Mạt thế",
@@ -316,8 +316,8 @@ window.FILMS_DATA = {
           "title": "Phần 4 | Sinh Tồn Mạt Thế: Trọng Sinh Trước 3 Tháng, Ta Mang Con Tích Trữ Vật Tư Chống Thiên Tai",
           "url": "https://www.youtube.com/watch?v=6TpQjnSR_iY",
           "id": "6TpQjnSR_iY",
-          "duration": 0,
-          "durationStr": "",
+          "duration": 11489,
+          "durationStr": "3:11:29",
           "publishedAt": "2026-12-02T12:00:25+00:00",
           "views": 0,
           "likes": 0,
@@ -3735,7 +3735,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i4.ytimg.com/vi/keE5SH3fz2s/hqdefault.jpg",
       "publishedAt": "2026-12-01T12:07:49+00:00",
       "updatedAt": "2026-12-01T12:07:49+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
