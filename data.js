@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7080,
+    "totalFilms": 7081,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-02T08:30:50.106291+00:00",
+    "lastUpdated": "2026-12-02T08:45:35.357793+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -180,7 +180,7 @@ window.FILMS_DATA = {
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 107,
+      "filmCount": 108,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -244,6 +244,44 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_7083",
+      "title": "P1 | Yêu Đương Trong Phó Bản Kinh Dị: Vừa Đi Dự Đám Tang Bạn Học, Tôi Đã Bị Nam Quỷ Đẹp Trai Si Tình",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 10107,
+      "totalDurationStr": "2 giờ 48 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "🎬 【Yêu Đương Trong Phó Bản Kinh Dị: Vừa Đi Dự Đám Tang Bạn Học, Tôi Đã Bị Nam Quỷ Đẹp Trai Si Tình Bám Theo!】 👻🌹 Tưởng chừng chỉ là một lần đến dự đám tang của bạn học, nào ngờ nữ chính lại vô tình bước vào một câu chuyện tình yêu đầy quỷ dị! Cô bất ngờ bị một nam quỷ đẹp trai, si tình bám theo không rời. Giữa thế giới phó bản kinh dị đầy rẫy hiểm nguy,...",
+      "genres": [
+        "Quỷ dị / Linh dị",
+        "Trò chơi / Phó bản"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/O2SLKWIZvDU/hqdefault.jpg",
+      "publishedAt": "2026-12-02T08:43:13+00:00",
+      "updatedAt": "2026-12-02T08:43:13+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "P1 | Yêu Đương Trong Phó Bản Kinh Dị: Vừa Đi Dự Đám Tang Bạn Học, Tôi Đã Bị Nam Quỷ Đẹp Trai Si Tình",
+          "url": "https://www.youtube.com/watch?v=O2SLKWIZvDU",
+          "id": "O2SLKWIZvDU",
+          "duration": 10107,
+          "durationStr": "2:48:27",
+          "publishedAt": "2026-12-02T08:43:13+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7082",
       "title": "13 GIỜ THỎA MÃN | Cao Võ: Nhân Viên Thời Vụ Săn Tội Phạm, Cộng Điểm Tạo Hóa Thành Cường Giả!",
@@ -3849,7 +3887,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i1.ytimg.com/vi/pzSebAO2dfo/hqdefault.jpg",
       "publishedAt": "2026-12-01T08:36:33+00:00",
       "updatedAt": "2026-12-01T08:36:33+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3887,7 +3925,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i4.ytimg.com/vi/SIkIJsn09vE/hqdefault.jpg",
       "publishedAt": "2026-12-01T05:05:05+00:00",
       "updatedAt": "2026-12-01T08:34:08+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
