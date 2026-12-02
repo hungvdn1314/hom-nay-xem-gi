@@ -6,7 +6,7 @@
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-02T13:31:23.210844+00:00",
+    "lastUpdated": "2026-12-02T13:45:46.929335+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -253,8 +253,8 @@
       "playlistUrl": null,
       "totalParts": 1,
       "partsStr": "1 phần (Phần 1)",
-      "totalDurationSec": 0,
-      "totalDurationStr": "Đang cập nhật",
+      "totalDurationSec": 22265,
+      "totalDurationStr": "6 giờ 11 phút",
       "totalViews": 0,
       "totalLikes": 0,
       "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: ⚔️ **Khúc Tĩnh** bất ngờ bị kéo vào **Trò Chơi Ác Quỷ** thông qua một ứng dụng bí ẩn trên điện thoại. Tại đây, những sinh vật kỳ dị đóng vai trọng tài, ép người chơi tham gia các thử thách chết người. Chỉ một quyết định sai lầm cũng có thể khiến họ mất mạng. 🔥 Nhờ khả năng suy...",
@@ -273,13 +273,99 @@
           "title": "6 GIỜ | Game Kinh Dị: Bị Ác Quỷ Ép Chơi Trò Sinh Tử, Ta Tìm Kẽ Hở Để Sống Sót!",
           "url": "https://www.youtube.com/watch?v=tnGrr0LJbH4",
           "id": "tnGrr0LJbH4",
-          "duration": 0,
-          "durationStr": "",
+          "duration": 22265,
+          "durationStr": "6:11:05",
           "publishedAt": "2026-12-02T13:30:32+00:00",
           "views": 0,
           "likes": 0,
           "isRedundant": false
         }
+      ]
+    },
+    {
+      "id": "film_7031",
+      "title": "Phần 12: Phù Tiên Nhân-Phù Đạo Tổ Sư",
+      "channelId": "naophangtutien",
+      "channelName": "Não Phẳng Tu Tiên",
+      "channelUrl": "https://www.youtube.com/@nao-phang",
+      "playlistUrl": null,
+      "totalParts": 4,
+      "partsStr": "4 phần",
+      "totalDurationSec": 67450,
+      "totalDurationStr": "18 giờ 44 phút",
+      "totalViews": 275,
+      "totalLikes": 21,
+      "review": "Tên Phim: Phù Tiên Nhân-Phù Đạo Tổ Sư 👉 “Video này chạy bằng cơm với niềm đam mê 🥲 Ai thương thì donate cho ad có động lực tiếp tục nha! Không có gì ngoài lòng biết ơn 🚀” Từ khoá: ✔ Phàm Nhân Bách Thế Thư ✔ Phim Hoạt Hình Trung Quốc ✔ Hoạt Hình 3D ✔ Hoạt Hình Xuyên Không ✔ Hoạt Hình Cổ Trang ✔ Hoạt Hình TQ ✔ HHTQ ✔ HH3D ✔ Hoạt Hình Hay Nhất ✔ Hoạt Hình...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Võ hiệp / Cổ trang"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/SIkIJsn09vE/hqdefault.jpg",
+      "publishedAt": "2026-12-01T05:05:05+00:00",
+      "updatedAt": "2026-12-02T13:27:52+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 11",
+          "title": "Phần 11: Phù Tiên Nhân- Phù Đạo Tổ Sư",
+          "url": "https://www.youtube.com/watch?v=21So7geKhw0",
+          "id": "21So7geKhw0",
+          "duration": 20143,
+          "durationStr": "5:35:43",
+          "publishedAt": "2026-12-01T05:37:46+00:00",
+          "views": 24,
+          "likes": 1,
+          "isRedundant": false,
+          "channelId": "naophangtutien",
+          "channelName": "Não Phẳng Tu Tiên"
+        },
+        {
+          "index": 2,
+          "label": "Phần 12",
+          "title": "Phần 12: Phù Tiên Nhân-Phù Đạo Tổ Sư",
+          "url": "https://www.youtube.com/watch?v=SIkIJsn09vE",
+          "id": "SIkIJsn09vE",
+          "duration": 14270,
+          "durationStr": "3:57:50",
+          "publishedAt": "2026-12-01T05:05:05+00:00",
+          "views": 39,
+          "likes": 2,
+          "isRedundant": false
+        },
+        {
+          "index": 3,
+          "label": "Phần 13",
+          "title": "Phần 13: Phù Tiên Nhân - Phù Đạo Tổ Sư",
+          "url": "https://www.youtube.com/watch?v=jvmHFyqU3Hc",
+          "id": "jvmHFyqU3Hc",
+          "duration": 17354,
+          "durationStr": "4:49:14",
+          "publishedAt": "2026-12-01T08:34:08+00:00",
+          "views": 36,
+          "likes": 3,
+          "isRedundant": false,
+          "channelId": "naophangtutien",
+          "channelName": "Não Phẳng Tu Tiên"
+        },
+        {
+          "index": 4,
+          "label": "Phần 18",
+          "title": "Phần 18: Phù Tiên Nhân - Phù Đạo Tổ Sư",
+          "url": "https://www.youtube.com/watch?v=G_ErRWNQZLA",
+          "id": "G_ErRWNQZLA",
+          "duration": 15683,
+          "durationStr": "4:21:23",
+          "publishedAt": "2026-12-02T13:27:52+00:00",
+          "views": 176,
+          "likes": 15,
+          "isRedundant": false,
+          "channelId": "naophangtutien",
+          "channelName": "Não Phẳng Tu Tiên"
+        }
+      ],
+      "channelIds": [
+        "naophangtutien"
       ]
     },
     {
@@ -3749,7 +3835,7 @@
       "totalLikes": 4524,
       "publishedAt": "2026-10-10T00:00:00+00:00",
       "updatedAt": "2026-12-01T13:43:14+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "channelIds": [
         "melacreview"
       ]
@@ -4652,77 +4738,6 @@
           "likes": 7,
           "isRedundant": false
         }
-      ]
-    },
-    {
-      "id": "film_7031",
-      "title": "Phần 12: Phù Tiên Nhân-Phù Đạo Tổ Sư",
-      "channelId": "naophangtutien",
-      "channelName": "Não Phẳng Tu Tiên",
-      "channelUrl": "https://www.youtube.com/@nao-phang",
-      "playlistUrl": null,
-      "totalParts": 3,
-      "partsStr": "3 phần",
-      "totalDurationSec": 51767,
-      "totalDurationStr": "14 giờ 22 phút",
-      "totalViews": 99,
-      "totalLikes": 6,
-      "review": "Tên Phim: Phù Tiên Nhân-Phù Đạo Tổ Sư 👉 “Video này chạy bằng cơm với niềm đam mê 🥲 Ai thương thì donate cho ad có động lực tiếp tục nha! Không có gì ngoài lòng biết ơn 🚀” Từ khoá: ✔ Phàm Nhân Bách Thế Thư ✔ Phim Hoạt Hình Trung Quốc ✔ Hoạt Hình 3D ✔ Hoạt Hình Xuyên Không ✔ Hoạt Hình Cổ Trang ✔ Hoạt Hình TQ ✔ HHTQ ✔ HH3D ✔ Hoạt Hình Hay Nhất ✔ Hoạt Hình...",
-      "genres": [
-        "Tu tiên / Huyền huyễn",
-        "Võ hiệp / Cổ trang"
-      ],
-      "thumbnail": "https://i4.ytimg.com/vi/SIkIJsn09vE/hqdefault.jpg",
-      "publishedAt": "2026-12-01T05:05:05+00:00",
-      "updatedAt": "2026-12-01T08:34:08+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 11",
-          "title": "Phần 11: Phù Tiên Nhân- Phù Đạo Tổ Sư",
-          "url": "https://www.youtube.com/watch?v=21So7geKhw0",
-          "id": "21So7geKhw0",
-          "duration": 20143,
-          "durationStr": "5:35:43",
-          "publishedAt": "2026-12-01T05:37:46+00:00",
-          "views": 24,
-          "likes": 1,
-          "isRedundant": false,
-          "channelId": "naophangtutien",
-          "channelName": "Não Phẳng Tu Tiên"
-        },
-        {
-          "index": 2,
-          "label": "Phần 12",
-          "title": "Phần 12: Phù Tiên Nhân-Phù Đạo Tổ Sư",
-          "url": "https://www.youtube.com/watch?v=SIkIJsn09vE",
-          "id": "SIkIJsn09vE",
-          "duration": 14270,
-          "durationStr": "3:57:50",
-          "publishedAt": "2026-12-01T05:05:05+00:00",
-          "views": 39,
-          "likes": 2,
-          "isRedundant": false
-        },
-        {
-          "index": 3,
-          "label": "Phần 13",
-          "title": "Phần 13: Phù Tiên Nhân - Phù Đạo Tổ Sư",
-          "url": "https://www.youtube.com/watch?v=jvmHFyqU3Hc",
-          "id": "jvmHFyqU3Hc",
-          "duration": 17354,
-          "durationStr": "4:49:14",
-          "publishedAt": "2026-12-01T08:34:08+00:00",
-          "views": 36,
-          "likes": 3,
-          "isRedundant": false,
-          "channelId": "naophangtutien",
-          "channelName": "Não Phẳng Tu Tiên"
-        }
-      ],
-      "channelIds": [
-        "naophangtutien"
       ]
     },
     {
