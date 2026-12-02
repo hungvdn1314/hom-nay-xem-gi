@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 7097,
+    "totalFilms": 7098,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-02T13:45:46.929335+00:00",
+    "lastUpdated": "2026-12-02T14:00:51.376596+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -130,7 +130,7 @@
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 704
+      "filmCount": 705
     },
     {
       "id": "naophangtutien",
@@ -244,6 +244,43 @@
     }
   ],
   "films": [
+    {
+      "id": "film_7100",
+      "title": "7 GIỜ 30 | Xuyên Không Thành Ma Cà Rồng, Ta Gia Nhập Hiệp Hội Thợ Săn Và Săn Chính Đồng Loại!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 27203,
+      "totalDurationStr": "7 giờ 33 phút",
+      "totalViews": 0,
+      "totalLikes": 1,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: ⚔️ **Lục Châu** xuyên không đến thế giới đầy rẫy dị ma, phát hiện bản thân đã biến thành **Huyết Tộc**. Khác với ma cà rồng thông thường, hắn không sợ ánh nắng mặt trời, thánh thủy và sở hữu khả năng hồi phục đáng kinh ngạc. 🔥 Nhờ hút máu để gia tăng thực lực, Lục Châu nhanh chóng...",
+      "genres": [
+        "Xuyên không / Trọng sinh"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/kRVgg3JVq24/hqdefault.jpg",
+      "publishedAt": "2026-12-02T14:00:14+00:00",
+      "updatedAt": "2026-12-02T14:00:14+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "7 GIỜ 30 | Xuyên Không Thành Ma Cà Rồng, Ta Gia Nhập Hiệp Hội Thợ Săn Và Săn Chính Đồng Loại!",
+          "url": "https://www.youtube.com/watch?v=kRVgg3JVq24",
+          "id": "kRVgg3JVq24",
+          "duration": 27203,
+          "durationStr": "7:33:23",
+          "publishedAt": "2026-12-02T14:00:14+00:00",
+          "views": 0,
+          "likes": 1,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7098",
       "title": "6 GIỜ | Game Kinh Dị: Bị Ác Quỷ Ép Chơi Trò Sinh Tử, Ta Tìm Kẽ Hở Để Sống Sót!",
@@ -3344,7 +3381,7 @@
       "thumbnail": "https://i4.ytimg.com/vi/sBh8yhGaeT8/hqdefault.jpg",
       "publishedAt": "2026-12-01T14:00:37+00:00",
       "updatedAt": "2026-12-01T14:00:37+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3382,7 +3419,7 @@
       "thumbnail": "https://i1.ytimg.com/vi/P7vLWjPkwL8/hqdefault.jpg",
       "publishedAt": "2026-11-27T00:17:57+00:00",
       "updatedAt": "2026-12-01T13:49:46+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3437,7 +3474,7 @@
       "thumbnail": "https://i2.ytimg.com/vi/aXoJuo9t-5E/hqdefault.jpg",
       "publishedAt": "2026-12-01T13:46:17+00:00",
       "updatedAt": "2026-12-01T13:46:17+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3475,7 +3512,7 @@
       "thumbnail": "https://i3.ytimg.com/vi/j9y3ykXDrn0/hqdefault.jpg",
       "publishedAt": "2026-11-20T08:04:56+00:00",
       "updatedAt": "2026-12-01T13:45:59+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
