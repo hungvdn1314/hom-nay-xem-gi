@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 7070,
+    "totalFilms": 7071,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-02T03:30:41.751592+00:00",
+    "lastUpdated": "2026-12-02T03:45:48.698762+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -180,7 +180,7 @@
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 104,
+      "filmCount": 105,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -244,6 +244,43 @@
     }
   ],
   "films": [
+    {
+      "id": "film_7073",
+      "title": "P1 |Quy Tắc Người Giả Điều Thứ Nhất: Tuyệt Đối Đừng Để Tên Mình Xuất Hiện Trong Thực Đơn Của Tống Từ",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 8818,
+      "totalDurationStr": "2 giờ 26 phút",
+      "totalViews": 5,
+      "totalLikes": 0,
+      "review": "🎬 【Quy Tắc Người Giả Điều Thứ Nhất: Tuyệt Đối Đừng Để Tên Mình Xuất Hiện Trong Thực Đơn Của Tống Từ!】 👻🍴 Khi những Người Giả bí ẩn xuất hiện, ranh giới giữa con người và các tồn tại quỷ dị ngày càng trở nên mong manh. Thế nhưng, giữa thế giới đầy rẫy hiểm nguy ấy, Tống Từ lại trở thành một nhân vật khiến chính những Người Giả cũng phải khiếp sợ! Một quy...",
+      "genres": [
+        "Quỷ dị / Linh dị"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/CPP3bK47sGE/hqdefault.jpg",
+      "publishedAt": "2026-12-02T03:39:51+00:00",
+      "updatedAt": "2026-12-02T03:39:51+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "P1 |Quy Tắc Người Giả Điều Thứ Nhất: Tuyệt Đối Đừng Để Tên Mình Xuất Hiện Trong Thực Đơn Của Tống Từ",
+          "url": "https://www.youtube.com/watch?v=CPP3bK47sGE",
+          "id": "CPP3bK47sGE",
+          "duration": 8818,
+          "durationStr": "2:26:58",
+          "publishedAt": "2026-12-02T03:39:51+00:00",
+          "views": 5,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7072",
       "title": "Full Phần 1 | Để Ngăn Ta Tự Sát, Toàn Bộ Nội Tạng Trong Cơ Thể Đều Thức Tỉnh Ý Thức Riêng?!",
@@ -3805,7 +3842,7 @@
       "thumbnail": "https://i3.ytimg.com/vi/Jym270Wuif4/hqdefault.jpg",
       "publishedAt": "2026-12-01T03:34:47+00:00",
       "updatedAt": "2026-12-01T03:34:47+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
