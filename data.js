@@ -6,7 +6,7 @@ window.FILMS_DATA = {
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-02T01:00:48.671923+00:00",
+    "lastUpdated": "2026-12-02T01:15:37.638934+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -245,176 +245,6 @@ window.FILMS_DATA = {
   ],
   "films": [
     {
-      "id": "film_7066",
-      "title": "P1 | Xuyên Sách Đến Tận Thế: Tôi Và Đại Phản Diện Bất Ngờ Dùng Chung Một Không Gian Tích Trữ Vật Tư",
-      "channelId": "vananhstudio",
-      "channelName": "Vạn Ảnh Studio",
-      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
-      "playlistUrl": null,
-      "totalParts": 1,
-      "partsStr": "1 phần (Phần 1)",
-      "totalDurationSec": 8245,
-      "totalDurationStr": "2 giờ 17 phút",
-      "totalViews": 17,
-      "totalLikes": 0,
-      "review": "🎬 【Xuyên Sách Đến Tận Thế: Tôi Và Đại Phản Diện Bất Ngờ Dùng Chung Một Không Gian Tích Trữ Vật Tư!】 🌍📦 Bất ngờ xuyên vào một cuốn tiểu thuyết tận thế, nữ chính quyết tâm tích trữ lương thực và vật tư để chuẩn bị cho cuộc chiến sinh tồn sắp tới. Nào ngờ, không gian tích trữ tưởng chừng chỉ thuộc về riêng mình lại được dùng chung với Đại Phản Diện trong...",
-      "genres": [
-        "Sinh tồn / Mạt thế",
-        "Đô thị / Ngôn tình"
-      ],
-      "thumbnail": "https://i2.ytimg.com/vi/5eav006Wstc/hqdefault.jpg",
-      "publishedAt": "2026-12-02T00:36:07+00:00",
-      "updatedAt": "2026-12-02T00:36:07+00:00",
-      "isRecent24h": true,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 1",
-          "title": "P1 | Xuyên Sách Đến Tận Thế: Tôi Và Đại Phản Diện Bất Ngờ Dùng Chung Một Không Gian Tích Trữ Vật Tư",
-          "url": "https://www.youtube.com/watch?v=5eav006Wstc",
-          "id": "5eav006Wstc",
-          "duration": 8245,
-          "durationStr": "2:17:25",
-          "publishedAt": "2026-12-02T00:36:07+00:00",
-          "views": 17,
-          "likes": 0,
-          "isRedundant": false
-        }
-      ]
-    },
-    {
-      "id": "film_755",
-      "title": "Sơn Hải Tàng Khư, Bất Nhãn Khuy Thiên - Thiếu Niên Mù Mang Theo Kiếm Quan Xuất Thế",
-      "channelId": "melacreview",
-      "channelName": "Mễ Lạc Review",
-      "channelUrl": "https://www.youtube.com/@M%E1%BB%85L%E1%BA%A1cReview",
-      "playlistUrl": null,
-      "totalParts": 2,
-      "partsStr": "2 phần",
-      "totalDurationSec": 19995,
-      "totalDurationStr": "5 giờ 33 phút",
-      "review": "Ủng hộ AD qua Tpbank 0396 0012 601 (NTL) or ghé shopee dưới cmt Mùa 9 | Sơn Hải Tàng Khư, Bất Nhãn Khuy Thiên - Thiếu Niên Mù Mang Theo Kiếm Quan Xuất ThếLý Quan Kỳ bẩm sinh là một cậu bé mù phải chịu",
-      "genres": [
-        "Tu tiên / Huyền huyễn"
-      ],
-      "thumbnail": "https://i4.ytimg.com/vi/saweAmok6kM/hqdefault.jpg",
-      "publishedAt": "2026-11-12T22:31:58+00:00",
-      "updatedAt": "2026-12-01T18:12:19+00:00",
-      "isRecent24h": true,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Mùa 9",
-          "title": "Mùa 9 | Sơn Hải Tàng Khư, Bất Nhãn Khuy Thiên - Thiếu Niên Mù Mang Theo Kiếm Quan Xuất Thế",
-          "url": "https://www.youtube.com/watch?v=saweAmok6kM",
-          "id": "saweAmok6kM",
-          "duration": 9624,
-          "durationStr": "2:40:24",
-          "publishedAt": "2026-11-12T22:31:58+00:00",
-          "isRedundant": false,
-          "views": 9507,
-          "likes": 49,
-          "channelId": "melacreview",
-          "channelName": "Mễ Lạc Review"
-        },
-        {
-          "index": 2,
-          "label": "Mùa 10",
-          "title": "Mùa 10 | Sơn Hải Tàng Khư, Bất Nhãn Khuy Thiên - Thiếu Niên Mù Mang Theo Kiếm Quan Xuất Thế",
-          "url": "https://www.youtube.com/watch?v=VsBW7w6SnSE",
-          "id": "VsBW7w6SnSE",
-          "duration": 10371,
-          "durationStr": "2:52:51",
-          "publishedAt": "2026-12-01T18:12:19+00:00",
-          "views": 12,
-          "likes": 1,
-          "isRedundant": false,
-          "channelId": "melacreview",
-          "channelName": "Mễ Lạc Review"
-        }
-      ],
-      "totalViews": 9519,
-      "totalLikes": 50,
-      "channelIds": [
-        "melacreview"
-      ]
-    },
-    {
-      "id": "film_7065",
-      "title": "Full Phần 1 | Sự Cứu Rỗi Năm Ấy Thanh Xuân Này, Em Xứng Đáng Được Yêu Thương | Lara Sub",
-      "channelId": "larasub22",
-      "channelName": "Lara Sub",
-      "channelUrl": "https://www.youtube.com/@larasub22",
-      "playlistUrl": null,
-      "totalParts": 1,
-      "partsStr": "1 phần (Phần 1)",
-      "totalDurationSec": 12265,
-      "totalDurationStr": "3 giờ 24 phút",
-      "totalViews": 0,
-      "totalLikes": 0,
-      "review": "Sự Cứu Rỗi Năm Ấy Thanh Xuân Này, Em Xứng Đáng Được Yêu Thương — Tuyển tập hoạt hình 3D đặc sắc từ kênh Lara Sub.",
-      "genres": [
-        "Đô thị / Ngôn tình"
-      ],
-      "thumbnail": "https://i1.ytimg.com/vi/xKisPtM_Fck/hqdefault.jpg",
-      "publishedAt": "2026-12-01T15:25:47+00:00",
-      "updatedAt": "2026-12-01T15:25:47+00:00",
-      "isRecent24h": true,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 1",
-          "title": "Full Phần 1 | Sự Cứu Rỗi Năm Ấy Thanh Xuân Này, Em Xứng Đáng Được Yêu Thương | Lara Sub",
-          "url": "https://www.youtube.com/watch?v=xKisPtM_Fck",
-          "id": "xKisPtM_Fck",
-          "duration": 12265,
-          "durationStr": "3:24:25",
-          "publishedAt": "2026-12-01T15:25:47+00:00",
-          "views": 0,
-          "likes": 0,
-          "isRedundant": false
-        }
-      ]
-    },
-    {
-      "id": "film_7064",
-      "title": "Full Phần 1 | Toàn Dân Lãnh Chúa: Binh Chủng Nhân Tộc Của Ta Đến Từ Chiến Chùy Warhammer",
-      "channelId": "vananhstudio",
-      "channelName": "Vạn Ảnh Studio",
-      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
-      "playlistUrl": null,
-      "totalParts": 1,
-      "partsStr": "1 phần (Phần 1)",
-      "totalDurationSec": 10410,
-      "totalDurationStr": "2 giờ 53 phút",
-      "totalViews": 2,
-      "totalLikes": 0,
-      "review": "🎬 【Toàn Dân Lãnh Chúa: Binh Chủng Nhân Tộc Của Ta Đến Từ Chiến Chùy Warhammer, Thức Tỉnh Cây Công Nghệ Nghịch Thiên!】 ⚔️⚙️ Khi thời đại Toàn Dân Lãnh Chúa mở ra, mọi người đều phải phát triển lãnh địa, chiêu mộ binh chủng và tranh đoạt tài nguyên để sinh tồn. Thế nhưng, nhân vật chính lại sở hữu binh chủng Nhân Tộc đến từ thế giới Chiến Chùy Warhammer,...",
-      "genres": [
-        "Trò chơi / Phó bản",
-        "Tu tiên / Huyền huyễn"
-      ],
-      "thumbnail": "https://i3.ytimg.com/vi/zBRF79OUOiA/hqdefault.jpg",
-      "publishedAt": "2026-12-01T15:17:30+00:00",
-      "updatedAt": "2026-12-01T15:17:30+00:00",
-      "isRecent24h": true,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 1",
-          "title": "Full Phần 1 | Toàn Dân Lãnh Chúa: Binh Chủng Nhân Tộc Của Ta Đến Từ Chiến Chùy Warhammer",
-          "url": "https://www.youtube.com/watch?v=zBRF79OUOiA",
-          "id": "zBRF79OUOiA",
-          "duration": 10410,
-          "durationStr": "2:53:30",
-          "publishedAt": "2026-12-01T15:17:30+00:00",
-          "views": 2,
-          "likes": 0,
-          "isRedundant": false
-        }
-      ]
-    },
-    {
       "id": "film_26",
       "title": "Bị Nguyền Chết Tuổi 40, Ta Kết 3 Đan Vượt Tam Sắc Lôi Kiếp",
       "channelId": "2ksub",
@@ -424,19 +254,19 @@ window.FILMS_DATA = {
       "channelName": "2K Sub",
       "channelUrl": "https://www.youtube.com/@2KSUB2000",
       "playlistUrl": null,
-      "totalParts": 21,
-      "partsStr": "21 phần",
-      "totalDurationSec": 436050,
-      "totalDurationStr": "121 giờ 07 phút",
-      "totalViews": 423200,
-      "totalLikes": 0,
+      "totalParts": 22,
+      "partsStr": "22 phần",
+      "totalDurationSec": 443181,
+      "totalDurationStr": "123 giờ 06 phút",
+      "totalViews": 423259,
+      "totalLikes": 9,
       "review": "",
       "genres": [
         "Tu tiên / Huyền huyễn"
       ],
       "thumbnail": "https://i.ytimg.com/vi/8P-VpGtBPXM/hqdefault.jpg",
       "publishedAt": "2026-10-29T00:00:00+00:00",
-      "updatedAt": "2026-12-01T15:00:02+00:00",
+      "updatedAt": "2026-12-02T01:00:22+00:00",
       "isRecent24h": true,
       "parts": [
         {
@@ -753,6 +583,191 @@ window.FILMS_DATA = {
           "isRedundant": false,
           "channelId": "2ksub",
           "channelName": "2K Sub"
+        },
+        {
+          "index": 22,
+          "label": "Mùa 6",
+          "title": "SS6 PART 4 | Bị Nguyền Chết Tuổi 40, Ta Kết 3 Đan Vượt Tam Sắc Lôi Kiếp | Hà Vô Tà Tu Tiên Ký",
+          "url": "https://www.youtube.com/watch?v=Bw9iXhXZIqA",
+          "id": "Bw9iXhXZIqA",
+          "duration": 7131,
+          "durationStr": "1:58:51",
+          "publishedAt": "2026-12-02T01:00:22+00:00",
+          "views": 59,
+          "likes": 9,
+          "isRedundant": false,
+          "channelId": "2ksub",
+          "channelName": "2K Sub"
+        }
+      ]
+    },
+    {
+      "id": "film_7066",
+      "title": "P1 | Xuyên Sách Đến Tận Thế: Tôi Và Đại Phản Diện Bất Ngờ Dùng Chung Một Không Gian Tích Trữ Vật Tư",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 8245,
+      "totalDurationStr": "2 giờ 17 phút",
+      "totalViews": 17,
+      "totalLikes": 0,
+      "review": "🎬 【Xuyên Sách Đến Tận Thế: Tôi Và Đại Phản Diện Bất Ngờ Dùng Chung Một Không Gian Tích Trữ Vật Tư!】 🌍📦 Bất ngờ xuyên vào một cuốn tiểu thuyết tận thế, nữ chính quyết tâm tích trữ lương thực và vật tư để chuẩn bị cho cuộc chiến sinh tồn sắp tới. Nào ngờ, không gian tích trữ tưởng chừng chỉ thuộc về riêng mình lại được dùng chung với Đại Phản Diện trong...",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Đô thị / Ngôn tình"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/5eav006Wstc/hqdefault.jpg",
+      "publishedAt": "2026-12-02T00:36:07+00:00",
+      "updatedAt": "2026-12-02T00:36:07+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "P1 | Xuyên Sách Đến Tận Thế: Tôi Và Đại Phản Diện Bất Ngờ Dùng Chung Một Không Gian Tích Trữ Vật Tư",
+          "url": "https://www.youtube.com/watch?v=5eav006Wstc",
+          "id": "5eav006Wstc",
+          "duration": 8245,
+          "durationStr": "2:17:25",
+          "publishedAt": "2026-12-02T00:36:07+00:00",
+          "views": 17,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_755",
+      "title": "Sơn Hải Tàng Khư, Bất Nhãn Khuy Thiên - Thiếu Niên Mù Mang Theo Kiếm Quan Xuất Thế",
+      "channelId": "melacreview",
+      "channelName": "Mễ Lạc Review",
+      "channelUrl": "https://www.youtube.com/@M%E1%BB%85L%E1%BA%A1cReview",
+      "playlistUrl": null,
+      "totalParts": 2,
+      "partsStr": "2 phần",
+      "totalDurationSec": 19995,
+      "totalDurationStr": "5 giờ 33 phút",
+      "review": "Ủng hộ AD qua Tpbank 0396 0012 601 (NTL) or ghé shopee dưới cmt Mùa 9 | Sơn Hải Tàng Khư, Bất Nhãn Khuy Thiên - Thiếu Niên Mù Mang Theo Kiếm Quan Xuất ThếLý Quan Kỳ bẩm sinh là một cậu bé mù phải chịu",
+      "genres": [
+        "Tu tiên / Huyền huyễn"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/saweAmok6kM/hqdefault.jpg",
+      "publishedAt": "2026-11-12T22:31:58+00:00",
+      "updatedAt": "2026-12-01T18:12:19+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 9",
+          "title": "Mùa 9 | Sơn Hải Tàng Khư, Bất Nhãn Khuy Thiên - Thiếu Niên Mù Mang Theo Kiếm Quan Xuất Thế",
+          "url": "https://www.youtube.com/watch?v=saweAmok6kM",
+          "id": "saweAmok6kM",
+          "duration": 9624,
+          "durationStr": "2:40:24",
+          "publishedAt": "2026-11-12T22:31:58+00:00",
+          "isRedundant": false,
+          "views": 9507,
+          "likes": 49,
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        },
+        {
+          "index": 2,
+          "label": "Mùa 10",
+          "title": "Mùa 10 | Sơn Hải Tàng Khư, Bất Nhãn Khuy Thiên - Thiếu Niên Mù Mang Theo Kiếm Quan Xuất Thế",
+          "url": "https://www.youtube.com/watch?v=VsBW7w6SnSE",
+          "id": "VsBW7w6SnSE",
+          "duration": 10371,
+          "durationStr": "2:52:51",
+          "publishedAt": "2026-12-01T18:12:19+00:00",
+          "views": 12,
+          "likes": 1,
+          "isRedundant": false,
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        }
+      ],
+      "totalViews": 9519,
+      "totalLikes": 50,
+      "channelIds": [
+        "melacreview"
+      ]
+    },
+    {
+      "id": "film_7065",
+      "title": "Full Phần 1 | Sự Cứu Rỗi Năm Ấy Thanh Xuân Này, Em Xứng Đáng Được Yêu Thương | Lara Sub",
+      "channelId": "larasub22",
+      "channelName": "Lara Sub",
+      "channelUrl": "https://www.youtube.com/@larasub22",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 12265,
+      "totalDurationStr": "3 giờ 24 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Sự Cứu Rỗi Năm Ấy Thanh Xuân Này, Em Xứng Đáng Được Yêu Thương — Tuyển tập hoạt hình 3D đặc sắc từ kênh Lara Sub.",
+      "genres": [
+        "Đô thị / Ngôn tình"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/xKisPtM_Fck/hqdefault.jpg",
+      "publishedAt": "2026-12-01T15:25:47+00:00",
+      "updatedAt": "2026-12-01T15:25:47+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full Phần 1 | Sự Cứu Rỗi Năm Ấy Thanh Xuân Này, Em Xứng Đáng Được Yêu Thương | Lara Sub",
+          "url": "https://www.youtube.com/watch?v=xKisPtM_Fck",
+          "id": "xKisPtM_Fck",
+          "duration": 12265,
+          "durationStr": "3:24:25",
+          "publishedAt": "2026-12-01T15:25:47+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_7064",
+      "title": "Full Phần 1 | Toàn Dân Lãnh Chúa: Binh Chủng Nhân Tộc Của Ta Đến Từ Chiến Chùy Warhammer",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 10410,
+      "totalDurationStr": "2 giờ 53 phút",
+      "totalViews": 2,
+      "totalLikes": 0,
+      "review": "🎬 【Toàn Dân Lãnh Chúa: Binh Chủng Nhân Tộc Của Ta Đến Từ Chiến Chùy Warhammer, Thức Tỉnh Cây Công Nghệ Nghịch Thiên!】 ⚔️⚙️ Khi thời đại Toàn Dân Lãnh Chúa mở ra, mọi người đều phải phát triển lãnh địa, chiêu mộ binh chủng và tranh đoạt tài nguyên để sinh tồn. Thế nhưng, nhân vật chính lại sở hữu binh chủng Nhân Tộc đến từ thế giới Chiến Chùy Warhammer,...",
+      "genres": [
+        "Trò chơi / Phó bản",
+        "Tu tiên / Huyền huyễn"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/zBRF79OUOiA/hqdefault.jpg",
+      "publishedAt": "2026-12-01T15:17:30+00:00",
+      "updatedAt": "2026-12-01T15:17:30+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full Phần 1 | Toàn Dân Lãnh Chúa: Binh Chủng Nhân Tộc Của Ta Đến Từ Chiến Chùy Warhammer",
+          "url": "https://www.youtube.com/watch?v=zBRF79OUOiA",
+          "id": "zBRF79OUOiA",
+          "duration": 10410,
+          "durationStr": "2:53:30",
+          "publishedAt": "2026-12-01T15:17:30+00:00",
+          "views": 2,
+          "likes": 0,
+          "isRedundant": false
         }
       ]
     },
