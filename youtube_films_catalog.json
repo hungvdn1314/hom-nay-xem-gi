@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 7065,
+    "totalFilms": 7066,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-02T02:15:40.308571+00:00",
+    "lastUpdated": "2026-12-02T02:30:40.942337+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -180,7 +180,7 @@
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 102,
+      "filmCount": 103,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -244,6 +244,43 @@
     }
   ],
   "films": [
+    {
+      "id": "film_7068",
+      "title": "Full Phần 1 |【Tận Thế Giáng Lâm: Kẻ Thù Không Đội Trời Chung Bất Ngờ Tìm Đến Tận Cửa!】",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 7082,
+      "totalDurationStr": "1 giờ 58 phút",
+      "totalViews": 17,
+      "totalLikes": 2,
+      "review": "🎬 【Tận Thế Giáng Lâm: Kẻ Thù Không Đội Trời Chung Bất Ngờ Tìm Đến Tận Cửa!】 🌍🔥 Khi tận thế bất ngờ giáng xuống, trật tự xã hội sụp đổ, con người phải đối mặt với vô số hiểm nguy và cuộc chiến sinh tồn khốc liệt. Thế nhưng, giữa hoàn cảnh hỗn loạn ấy, nhân vật chính lại gặp phải một tình huống không thể ngờ tới: kẻ thù không đội trời chung bất ngờ tìm đến...",
+      "genres": [
+        "Sinh tồn / Mạt thế"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/I2I4NTfuCGk/hqdefault.jpg",
+      "publishedAt": "2026-12-02T02:18:29+00:00",
+      "updatedAt": "2026-12-02T02:18:29+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full Phần 1 |【Tận Thế Giáng Lâm: Kẻ Thù Không Đội Trời Chung Bất Ngờ Tìm Đến Tận Cửa!】",
+          "url": "https://www.youtube.com/watch?v=I2I4NTfuCGk",
+          "id": "I2I4NTfuCGk",
+          "duration": 7082,
+          "durationStr": "1:58:02",
+          "publishedAt": "2026-12-02T02:18:29+00:00",
+          "views": 17,
+          "likes": 2,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_2005",
       "title": "Ẩn Tu Với Hệ Thống Điểm Danh, Một Ngày Ta Bước Thẳng Tới Đại Đế",
@@ -3962,7 +3999,7 @@
       "thumbnail": "https://i3.ytimg.com/vi/fwlUuFgpHnU/hqdefault.jpg",
       "publishedAt": "2026-12-01T02:29:06+00:00",
       "updatedAt": "2026-12-01T02:29:06+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
