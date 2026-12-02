@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 7081,
+    "totalFilms": 7082,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-02T08:45:35.357793+00:00",
+    "lastUpdated": "2026-12-02T09:01:00.740800+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -130,7 +130,7 @@
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 698
+      "filmCount": 699
     },
     {
       "id": "naophangtutien",
@@ -244,6 +244,44 @@
     }
   ],
   "films": [
+    {
+      "id": "film_7084",
+      "title": "14 GIỜ THỎA MÃN | Ngự Thú: Thức Tỉnh Siêu Hạn Cộng Hưởng, Khế Ước Rồng Chinh Phục Đấu Trường!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 52529,
+      "totalDurationStr": "14 giờ 35 phút",
+      "totalViews": 0,
+      "totalLikes": 1,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: ⚔️ **Tần Yến Thanh**, một Ngự Thú Sư 20 tuổi, thức tỉnh thiên phú **Siêu Hạn Cộng Hưởng** và bắt đầu hành trình khế ước linh thú. Đồng hành cùng hắn là **Vân Trì**, một long chủng đặc biệt sở hữu thêm thuộc tính hắc ám. 🔥 Nhờ thiên phú cộng hưởng và khả năng phối hợp với linh thú,...",
+      "genres": [
+        "Ngự thú / Tiến hóa",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/R7uhfVajvWE/hqdefault.jpg",
+      "publishedAt": "2026-12-02T09:00:21+00:00",
+      "updatedAt": "2026-12-02T09:00:21+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "14 GIỜ THỎA MÃN | Ngự Thú: Thức Tỉnh Siêu Hạn Cộng Hưởng, Khế Ước Rồng Chinh Phục Đấu Trường!",
+          "url": "https://www.youtube.com/watch?v=R7uhfVajvWE",
+          "id": "R7uhfVajvWE",
+          "duration": 52529,
+          "durationStr": "14:35:29",
+          "publishedAt": "2026-12-02T09:00:21+00:00",
+          "views": 0,
+          "likes": 1,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7083",
       "title": "P1 | Yêu Đương Trong Phó Bản Kinh Dị: Vừa Đi Dự Đám Tang Bạn Học, Tôi Đã Bị Nam Quỷ Đẹp Trai Si Tình",
@@ -3811,7 +3849,7 @@
       "thumbnail": "https://i3.ytimg.com/vi/zXSr_IdR80Q/hqdefault.jpg",
       "publishedAt": "2026-12-01T09:00:34+00:00",
       "updatedAt": "2026-12-01T09:00:34+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3849,7 +3887,7 @@
       "thumbnail": "https://i3.ytimg.com/vi/FilWAuhfDe8/hqdefault.jpg",
       "publishedAt": "2026-12-01T09:00:32+00:00",
       "updatedAt": "2026-12-01T09:00:32+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
