@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 7099,
+    "totalFilms": 7100,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-02T14:30:43.517853+00:00",
+    "lastUpdated": "2026-12-02T14:45:34.991079+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -130,7 +130,7 @@
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 705
+      "filmCount": 706
     },
     {
       "id": "naophangtutien",
@@ -180,7 +180,7 @@
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 112,
+      "filmCount": 113,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -244,6 +244,117 @@
     }
   ],
   "films": [
+    {
+      "id": "film_174",
+      "title": "Quỷ Dị Xâm Lấn: Dị Văn Của Người Trực Ca",
+      "channelId": "vanmonggiao",
+      "channelName": "Vân Mộng Studio",
+      "channelUrl": "https://www.youtube.com/@vanmonggiao",
+      "playlistUrl": null,
+      "totalParts": 3,
+      "partsStr": "3 phần",
+      "totalDurationSec": 24831,
+      "totalDurationStr": "6 giờ 53 phút",
+      "review": "【Quỷ Dị Xâm Lấn: Dị Văn Của Người Trực Ca】Cô Gái Công Sở Nhu Gia Trong Lúc Đi Làm Thêm Bất Ngờ Bị Cuốn Vào Một Thử Thách Quy Tắc Kỳ Lạ! Chỉ muốn kiếm thêm thu nhập bằng công việc trực ca, Nhu Gia không ngờ mình lại bị cuốn vào một thử thách quỷ dị đầy những quy tắc chết chóc! Cửa hàng quen thuộc bỗng trở nên đáng sợ, những vị khách kỳ lạ liên tục xuất...",
+      "genres": [
+        "Quỷ dị / Linh dị"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/e9FXJAk2qHI/hqdefault.jpg",
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full Phần 1 | Quỷ Dị Xâm Lấn: Dị Văn Của Người Trực Ca",
+          "url": "https://www.youtube.com/watch?v=e9FXJAk2qHI",
+          "id": "e9FXJAk2qHI",
+          "duration": 7707,
+          "durationStr": "2:08:27",
+          "isRedundant": false,
+          "views": 84640,
+          "likes": 2139,
+          "publishedAt": "2026-11-01T00:00:00+00:00",
+          "channelId": "vanmonggiao",
+          "channelName": "Vân Mộng Studio"
+        },
+        {
+          "index": 2,
+          "label": "Phần 2",
+          "title": "Full Phần 2 | Quỷ Dị Xâm Lấn: Dị Văn Của Người Trực Ca",
+          "url": "https://www.youtube.com/watch?v=5wSPnW_oVgk",
+          "id": "5wSPnW_oVgk",
+          "duration": 9668,
+          "durationStr": "2:41:08",
+          "publishedAt": "2026-11-21T07:08:59+00:00",
+          "views": 8,
+          "likes": 1,
+          "isRedundant": false,
+          "channelId": "vanmonggiao",
+          "channelName": "Vân Mộng Studio"
+        },
+        {
+          "index": 3,
+          "label": "Mùa 3",
+          "title": "【Mùa 3】Quỷ Dị Xâm Lấn: Dị Văn Của Người Trực Ca!",
+          "url": "https://www.youtube.com/watch?v=6JewXIYLv1g",
+          "id": "6JewXIYLv1g",
+          "duration": 7456,
+          "durationStr": "2:04:16",
+          "publishedAt": "2026-12-02T14:33:09+00:00",
+          "views": 8,
+          "likes": 1,
+          "isRedundant": false,
+          "channelId": "vananhstudio",
+          "channelName": "Vạn Ảnh Studio"
+        }
+      ],
+      "totalViews": 84656,
+      "totalLikes": 2141,
+      "publishedAt": "2026-11-01T00:00:00+00:00",
+      "updatedAt": "2026-12-02T14:33:09+00:00",
+      "isRecent24h": true,
+      "channelIds": [
+        "vanmonggiao",
+        "vananhstudio"
+      ]
+    },
+    {
+      "id": "film_7102",
+      "title": "8 GIỜ | Xuyên Không Cuối Thời Minh, Ta Biến Sơn Trại Nghèo Thành Khu Du Lịch Kiếm Tiền Tỷ!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 28709,
+      "totalDurationStr": "7 giờ 58 phút",
+      "totalViews": 182,
+      "totalLikes": 7,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: ⚔️ **Hạ Văn Giai** xuyên không về cuối thời Minh, trở thành đại vương **Thanh Phong Trại**, một sơn trại nghèo đến mức chẳng còn gì để ăn. Đúng lúc tuyệt vọng, hắn phát hiện có thể đón những đoàn khách du lịch từ thời hiện đại đến Đại Minh tham quan. 🔥 Nhờ tận dụng cơ hội này, Hạ...",
+      "genres": [
+        "Xuyên không / Trọng sinh",
+        "Tu tiên / Huyền huyễn"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/XZcKDjRmwYc/hqdefault.jpg",
+      "publishedAt": "2026-12-02T14:30:14+00:00",
+      "updatedAt": "2026-12-02T14:30:14+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "8 GIỜ | Xuyên Không Cuối Thời Minh, Ta Biến Sơn Trại Nghèo Thành Khu Du Lịch Kiếm Tiền Tỷ!",
+          "url": "https://www.youtube.com/watch?v=XZcKDjRmwYc",
+          "id": "XZcKDjRmwYc",
+          "duration": 28709,
+          "durationStr": "7:58:29",
+          "publishedAt": "2026-12-02T14:30:14+00:00",
+          "views": 182,
+          "likes": 7,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7101",
       "title": "[Full 1] Con Gái Bạn Thân Của Mẹ Đến Ở Nhờ Nhà Tôi Hoá Ra Lại Là 1 Tiểu Loli Hợp Pháp! | MyCherrySub",
@@ -33028,63 +33139,6 @@
       ],
       "channelIds": [
         "huyensutieumuoi"
-      ]
-    },
-    {
-      "id": "film_174",
-      "title": "Quỷ Dị Xâm Lấn: Dị Văn Của Người Trực Ca",
-      "channelId": "vanmonggiao",
-      "channelName": "Vân Mộng Studio",
-      "channelUrl": "https://www.youtube.com/@vanmonggiao",
-      "playlistUrl": null,
-      "totalParts": 2,
-      "partsStr": "2 phần",
-      "totalDurationSec": 17375,
-      "totalDurationStr": "4 giờ 49 phút",
-      "review": "【Quỷ Dị Xâm Lấn: Dị Văn Của Người Trực Ca】Cô Gái Công Sở Nhu Gia Trong Lúc Đi Làm Thêm Bất Ngờ Bị Cuốn Vào Một Thử Thách Quy Tắc Kỳ Lạ! Chỉ muốn kiếm thêm thu nhập bằng công việc trực ca, Nhu Gia không ngờ mình lại bị cuốn vào một thử thách quỷ dị đầy những quy tắc chết chóc! Cửa hàng quen thuộc bỗng trở nên đáng sợ, những vị khách kỳ lạ liên tục xuất...",
-      "genres": [
-        "Quỷ dị / Linh dị"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/e9FXJAk2qHI/hqdefault.jpg",
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 1",
-          "title": "Full Phần 1 | Quỷ Dị Xâm Lấn: Dị Văn Của Người Trực Ca",
-          "url": "https://www.youtube.com/watch?v=e9FXJAk2qHI",
-          "id": "e9FXJAk2qHI",
-          "duration": 7707,
-          "durationStr": "2:08:27",
-          "isRedundant": false,
-          "views": 84640,
-          "likes": 2139,
-          "publishedAt": "2026-11-01T00:00:00+00:00",
-          "channelId": "vanmonggiao",
-          "channelName": "Vân Mộng Studio"
-        },
-        {
-          "index": 2,
-          "label": "Phần 2",
-          "title": "Full Phần 2 | Quỷ Dị Xâm Lấn: Dị Văn Của Người Trực Ca",
-          "url": "https://www.youtube.com/watch?v=5wSPnW_oVgk",
-          "id": "5wSPnW_oVgk",
-          "duration": 9668,
-          "durationStr": "2:41:08",
-          "publishedAt": "2026-11-21T07:08:59+00:00",
-          "views": 8,
-          "likes": 1,
-          "isRedundant": false,
-          "channelId": "vanmonggiao",
-          "channelName": "Vân Mộng Studio"
-        }
-      ],
-      "totalViews": 84648,
-      "totalLikes": 2140,
-      "publishedAt": "2026-11-01T00:00:00+00:00",
-      "updatedAt": "2026-11-21T07:08:59+00:00",
-      "isRecent24h": false,
-      "channelIds": [
-        "vanmonggiao"
       ]
     },
     {
