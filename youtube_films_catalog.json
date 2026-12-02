@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 7093,
+    "totalFilms": 7094,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-02T12:45:43.271286+00:00",
+    "lastUpdated": "2026-12-02T13:01:08.888966+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -154,7 +154,7 @@
       "id": "daudauvietsub",
       "name": "Đậu Đậu Vietsub",
       "url": "https://www.youtube.com/@daudau.vietsub",
-      "filmCount": 370
+      "filmCount": 371
     },
     {
       "id": "godsub",
@@ -244,6 +244,44 @@
     }
   ],
   "films": [
+    {
+      "id": "film_7096",
+      "title": "Từ Kẻ Vô Dị Năng Bị Phản Bội Đến Chúa Tể Tang Thi Thao Túng Cục Diện Mạt Thế | Đậu Đậu Vietsub",
+      "channelId": "daudauvietsub",
+      "channelName": "Đậu Đậu Vietsub",
+      "channelUrl": "https://www.youtube.com/@daudau.vietsub",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 10197,
+      "totalDurationStr": "2 giờ 49 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Từ Kẻ Vô Dị Năng Bị Phản Bội Đến Chúa Tể Tang Thi Thao Túng Cục Diện Mạt Thế | Đậu Đậu Vietsub 📋 TÓM TẮT : Kỷ Xuyên bị phản bội, hóa thành Tang Thi Vương có khả năng thôn phệ tinh hạch. Anh tập hợp đồng minh, trả thù kẻ ác và từng bước chinh phục các căn cứ mạt thế 📋 THÔNG ĐIỆP TÍCH CỰC * Dù bị người đời gắn mác hay rơi vào nghịch cảnh khắc nghiệt, giá...",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Cao võ / Dị năng"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/ofp4omZpdpM/hqdefault.jpg",
+      "publishedAt": "2026-12-02T13:00:07+00:00",
+      "updatedAt": "2026-12-02T13:00:07+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Từ Kẻ Vô Dị Năng Bị Phản Bội Đến Chúa Tể Tang Thi Thao Túng Cục Diện Mạt Thế | Đậu Đậu Vietsub",
+          "url": "https://www.youtube.com/watch?v=ofp4omZpdpM",
+          "id": "ofp4omZpdpM",
+          "duration": 10197,
+          "durationStr": "2:49:57",
+          "publishedAt": "2026-12-02T13:00:07+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_549",
       "title": "Sinh Tồn Mạt Thế: Trọng Sinh Trước 3 Tháng, Ta Mang Con Tích Trữ Vật Tư Chống Thiên Tai",
@@ -3622,7 +3660,7 @@
       "thumbnail": "https://i4.ytimg.com/vi/kYYTSBXU_-A/hqdefault.jpg",
       "publishedAt": "2026-12-01T13:00:23+00:00",
       "updatedAt": "2026-12-01T13:00:23+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3660,7 +3698,7 @@
       "thumbnail": "https://i3.ytimg.com/vi/bCm-KEUTOAE/hqdefault.jpg",
       "publishedAt": "2026-12-01T13:00:12+00:00",
       "updatedAt": "2026-12-01T13:00:12+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3698,7 +3736,7 @@
       "thumbnail": "https://i1.ytimg.com/vi/dDbjWPVAW5o/hqdefault.jpg",
       "publishedAt": "2026-12-01T12:52:13+00:00",
       "updatedAt": "2026-12-01T12:52:13+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
