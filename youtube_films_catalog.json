@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 7095,
+    "totalFilms": 7097,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-02T13:15:33.689943+00:00",
+    "lastUpdated": "2026-12-02T13:31:23.210844+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -130,7 +130,7 @@
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 703
+      "filmCount": 704
     },
     {
       "id": "naophangtutien",
@@ -180,7 +180,7 @@
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 111,
+      "filmCount": 112,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -244,6 +244,82 @@
     }
   ],
   "films": [
+    {
+      "id": "film_7098",
+      "title": "6 GIỜ | Game Kinh Dị: Bị Ác Quỷ Ép Chơi Trò Sinh Tử, Ta Tìm Kẽ Hở Để Sống Sót!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 0,
+      "totalDurationStr": "Đang cập nhật",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: ⚔️ **Khúc Tĩnh** bất ngờ bị kéo vào **Trò Chơi Ác Quỷ** thông qua một ứng dụng bí ẩn trên điện thoại. Tại đây, những sinh vật kỳ dị đóng vai trọng tài, ép người chơi tham gia các thử thách chết người. Chỉ một quyết định sai lầm cũng có thể khiến họ mất mạng. 🔥 Nhờ khả năng suy...",
+      "genres": [
+        "Quỷ dị / Linh dị",
+        "Trò chơi / Phó bản"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/tnGrr0LJbH4/hqdefault.jpg",
+      "publishedAt": "2026-12-02T13:30:32+00:00",
+      "updatedAt": "2026-12-02T13:30:32+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "6 GIỜ | Game Kinh Dị: Bị Ác Quỷ Ép Chơi Trò Sinh Tử, Ta Tìm Kẽ Hở Để Sống Sót!",
+          "url": "https://www.youtube.com/watch?v=tnGrr0LJbH4",
+          "id": "tnGrr0LJbH4",
+          "duration": 0,
+          "durationStr": "",
+          "publishedAt": "2026-12-02T13:30:32+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_7099",
+      "title": "Full Phần 2 |【Nghịch Tập Tận Thế_ Bắt Đầu Từ Việc Cướp Trước Cơ Duyên Của Nữ Chính Nguyên Tác!】",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 9658,
+      "totalDurationStr": "2 giờ 40 phút",
+      "totalViews": 5,
+      "totalLikes": 1,
+      "review": "🎬 Full Phần 2 | 【Nghịch Tập Tận Thế: Bắt Đầu Từ Việc Cướp Trước Cơ Duyên Của Nữ Chính Nguyên Tác!】 🌍⚡ Xuyên vào thế giới tận thế đầy rẫy hiểm nguy, nữ chính quyết tâm thoát khỏi vận mệnh đã được định sẵn trong nguyên tác! Nhờ lợi thế biết trước cốt truyện, cô chủ động cướp trước cơ duyên của nữ chính nguyên tác, tích lũy tài nguyên và từng bước nâng cao...",
+      "genres": [
+        "Đô thị / Ngôn tình",
+        "Sinh tồn / Mạt thế"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/kBWUB7-kpkk/hqdefault.jpg",
+      "publishedAt": "2026-12-02T13:26:21+00:00",
+      "updatedAt": "2026-12-02T13:26:21+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 2",
+          "title": "Full Phần 2 |【Nghịch Tập Tận Thế_ Bắt Đầu Từ Việc Cướp Trước Cơ Duyên Của Nữ Chính Nguyên Tác!】",
+          "url": "https://www.youtube.com/watch?v=kBWUB7-kpkk",
+          "id": "kBWUB7-kpkk",
+          "duration": 9658,
+          "durationStr": "2:40:58",
+          "publishedAt": "2026-12-02T13:26:21+00:00",
+          "views": 5,
+          "likes": 1,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7096",
       "title": "Từ Kẻ Vô Dị Năng Bị Phản Bội Đến Chúa Tể Tang Thi Thao Túng Cục Diện Mạt Thế | Đậu Đậu Vietsub",
