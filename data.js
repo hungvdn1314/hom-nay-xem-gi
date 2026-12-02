@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7063,
+    "totalFilms": 7064,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-02T00:30:44.190678+00:00",
+    "lastUpdated": "2026-12-02T00:45:33.269642+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -180,7 +180,7 @@ window.FILMS_DATA = {
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 100,
+      "filmCount": 101,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -244,6 +244,44 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_7066",
+      "title": "P1 | Xuyên Sách Đến Tận Thế: Tôi Và Đại Phản Diện Bất Ngờ Dùng Chung Một Không Gian Tích Trữ Vật Tư",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 8245,
+      "totalDurationStr": "2 giờ 17 phút",
+      "totalViews": 17,
+      "totalLikes": 0,
+      "review": "🎬 【Xuyên Sách Đến Tận Thế: Tôi Và Đại Phản Diện Bất Ngờ Dùng Chung Một Không Gian Tích Trữ Vật Tư!】 🌍📦 Bất ngờ xuyên vào một cuốn tiểu thuyết tận thế, nữ chính quyết tâm tích trữ lương thực và vật tư để chuẩn bị cho cuộc chiến sinh tồn sắp tới. Nào ngờ, không gian tích trữ tưởng chừng chỉ thuộc về riêng mình lại được dùng chung với Đại Phản Diện trong...",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Đô thị / Ngôn tình"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/5eav006Wstc/hqdefault.jpg",
+      "publishedAt": "2026-12-02T00:36:07+00:00",
+      "updatedAt": "2026-12-02T00:36:07+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "P1 | Xuyên Sách Đến Tận Thế: Tôi Và Đại Phản Diện Bất Ngờ Dùng Chung Một Không Gian Tích Trữ Vật Tư",
+          "url": "https://www.youtube.com/watch?v=5eav006Wstc",
+          "id": "5eav006Wstc",
+          "duration": 8245,
+          "durationStr": "2:17:25",
+          "publishedAt": "2026-12-02T00:36:07+00:00",
+          "views": 17,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_755",
       "title": "Sơn Hải Tàng Khư, Bất Nhãn Khuy Thiên - Thiếu Niên Mù Mang Theo Kiếm Quan Xuất Thế",
