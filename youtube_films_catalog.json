@@ -6,7 +6,7 @@
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-02T10:00:45.917974+00:00",
+    "lastUpdated": "2026-12-02T10:15:33.342955+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -253,8 +253,8 @@
       "playlistUrl": null,
       "totalParts": 1,
       "partsStr": "1 phần (Phần 1)",
-      "totalDurationSec": 0,
-      "totalDurationStr": "Đang cập nhật",
+      "totalDurationSec": 55245,
+      "totalDurationStr": "15 giờ 20 phút",
       "totalViews": 0,
       "totalLikes": 0,
       "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: ⚔️ **Lạc Viễn** là đệ tử Thanh Sơn Tông nổi tiếng nghịch ngợm, chuyên gây ra những chuyện khiến tông chủ và trưởng lão đau đầu. Tuy nhiên, hắn lại có tư duy tu tiên khác thường, sử dụng kiến thức khoa học để nghiên cứu linh căn, cải tạo công pháp và tìm ra những phương pháp tu...",
@@ -272,8 +272,8 @@
           "title": "15 GIỜ 20 THỎA MÃN | Tu Tiên Hài Hước: Đệ Tử Phế Nghịch Thiên, Dùng Khoa Học Cải Tạo Linh Căn!",
           "url": "https://www.youtube.com/watch?v=mqywGrx6leM",
           "id": "mqywGrx6leM",
-          "duration": 0,
-          "durationStr": "",
+          "duration": 55245,
+          "durationStr": "15:20:45",
           "publishedAt": "2026-12-02T10:00:31+00:00",
           "views": 0,
           "likes": 0,
@@ -3661,7 +3661,7 @@
       "thumbnail": "https://i1.ytimg.com/vi/xmrBGY5iH58/hqdefault.jpg",
       "publishedAt": "2026-12-01T10:09:09+00:00",
       "updatedAt": "2026-12-01T10:09:09+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3701,7 +3701,7 @@
       "thumbnail": "https://i.ytimg.com/vi/3plEmzzTs8U/hqdefault.jpg",
       "publishedAt": "2026-08-18T00:00:00+00:00",
       "updatedAt": "2026-12-01T10:02:38+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
