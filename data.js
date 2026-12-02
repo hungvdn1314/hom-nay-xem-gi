@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7078,
+    "totalFilms": 7079,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-02T06:45:40.542694+00:00",
+    "lastUpdated": "2026-12-02T07:00:55.070243+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -130,7 +130,7 @@ window.FILMS_DATA = {
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 696
+      "filmCount": 697
     },
     {
       "id": "naophangtutien",
@@ -244,6 +244,44 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_7081",
+      "title": "17 GIỜ 30 THỎA MÃN | Quỷ Đế Tái Xuất, Đích Nữ Từ Phế Vật Trở Thành Cường Giả Thần Giới!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 63362,
+      "totalDurationStr": "17 giờ 36 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: ⚔️ **Diệp Thanh Nguyệt** xuyên không thành đích nữ Định An Hầu phủ, bị kế mẫu và thứ nữ hãm hại, đào mất linh cốt rồi vứt ra bãi tha ma. May mắn sống sót, nàng bắt đầu con đường tu luyện, quyết tâm báo thù những kẻ đã hủy hoại cuộc đời mình. 🔥 Nhờ thiên phú xuất chúng, không gian...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Võ hiệp / Cổ trang"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/lqFVgx-Rd2s/hqdefault.jpg",
+      "publishedAt": "2026-12-02T07:00:17+00:00",
+      "updatedAt": "2026-12-02T07:00:17+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "17 GIỜ 30 THỎA MÃN | Quỷ Đế Tái Xuất, Đích Nữ Từ Phế Vật Trở Thành Cường Giả Thần Giới!",
+          "url": "https://www.youtube.com/watch?v=lqFVgx-Rd2s",
+          "id": "lqFVgx-Rd2s",
+          "duration": 63362,
+          "durationStr": "17:36:02",
+          "publishedAt": "2026-12-02T07:00:17+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7080",
       "title": "Mùa 1 | Chuyến Tàu Bí Ẩn: Dị Năng Giáng Thế",
@@ -3980,7 +4018,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i1.ytimg.com/vi/Tn4HRidh4Uo/hqdefault.jpg",
       "publishedAt": "2026-12-01T07:00:39+00:00",
       "updatedAt": "2026-12-01T07:00:39+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -4018,7 +4056,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i1.ytimg.com/vi/lIiNX2OlTUY/hqdefault.jpg",
       "publishedAt": "2026-12-01T07:00:14+00:00",
       "updatedAt": "2026-12-01T07:00:14+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -4055,7 +4093,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i3.ytimg.com/vi/Fdosl7HYHb8/hqdefault.jpg",
       "publishedAt": "2026-12-01T06:56:50+00:00",
       "updatedAt": "2026-12-01T06:56:50+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
