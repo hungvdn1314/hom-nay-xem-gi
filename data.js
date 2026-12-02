@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7091,
+    "totalFilms": 7093,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-02T11:45:36.427969+00:00",
+    "lastUpdated": "2026-12-02T12:00:53.787588+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -130,7 +130,7 @@ window.FILMS_DATA = {
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 701
+      "filmCount": 702
     },
     {
       "id": "naophangtutien",
@@ -154,7 +154,7 @@ window.FILMS_DATA = {
       "id": "daudauvietsub",
       "name": "Đậu Đậu Vietsub",
       "url": "https://www.youtube.com/@daudau.vietsub",
-      "filmCount": 369
+      "filmCount": 370
     },
     {
       "id": "godsub",
@@ -244,6 +244,170 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_549",
+      "title": "Sinh Tồn Mạt Thế: Trọng Sinh Trước 3 Tháng, Ta Mang Con Tích Trữ Vật Tư Chống Thiên Tai",
+      "channelId": "thienphatreview",
+      "channelName": "Thiên Phạt Review",
+      "channelUrl": "https://www.youtube.com/@thienphatreview",
+      "playlistUrl": null,
+      "totalParts": 4,
+      "partsStr": "4 phần",
+      "totalDurationSec": 30220,
+      "totalDurationStr": "8 giờ 23 phút",
+      "review": "",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Xuyên không / Trọng sinh"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/2hSMue2QyDM/hqdefault.jpg",
+      "publishedAt": "2026-11-11T04:00:07+00:00",
+      "updatedAt": "2026-12-02T12:00:25+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Sinh Tồn Mạt Thế: Trọng Sinh Trước 3 Tháng, Ta Mang Con Tích Trữ Vật Tư Chống Thiên Tai",
+          "url": "https://www.youtube.com/watch?v=2hSMue2QyDM",
+          "id": "2hSMue2QyDM",
+          "duration": 10840,
+          "durationStr": "3:00:40",
+          "isRedundant": false,
+          "publishedAt": "2026-11-11T04:00:07+00:00",
+          "views": 2726,
+          "likes": 46,
+          "channelId": "thienphatreview",
+          "channelName": "Thiên Phạt Review"
+        },
+        {
+          "index": 2,
+          "label": "Phần 2",
+          "title": "Phần 2 | Sinh Tồn Mạt Thế: Trọng Sinh Trước 3 Tháng, Ta Mang Con Tích Trữ Vật Tư Chống Thiên Tai",
+          "url": "https://www.youtube.com/watch?v=7vYbS1txyIU",
+          "id": "7vYbS1txyIU",
+          "duration": 10059,
+          "durationStr": "2:47:39",
+          "publishedAt": "2026-11-12T00:00:05+00:00",
+          "isRedundant": false,
+          "views": 3672,
+          "likes": 78,
+          "channelId": "thienphatreview",
+          "channelName": "Thiên Phạt Review"
+        },
+        {
+          "index": 3,
+          "label": "Phần 3",
+          "title": "Phần 3 | Sinh Tồn Mạt Thế: Trọng Sinh Trước 3 Tháng, Ta Mang Con Tích Trữ Vật Tư Chống Thiên Tai",
+          "url": "https://www.youtube.com/watch?v=1cUXrHo6Krk",
+          "id": "1cUXrHo6Krk",
+          "duration": 9321,
+          "durationStr": "2:35:21",
+          "publishedAt": "2026-11-15T11:00:06+00:00",
+          "views": 1918,
+          "likes": 54,
+          "isRedundant": false,
+          "channelId": "thienphatreview",
+          "channelName": "Thiên Phạt Review"
+        },
+        {
+          "index": 4,
+          "label": "Phần 4",
+          "title": "Phần 4 | Sinh Tồn Mạt Thế: Trọng Sinh Trước 3 Tháng, Ta Mang Con Tích Trữ Vật Tư Chống Thiên Tai",
+          "url": "https://www.youtube.com/watch?v=6TpQjnSR_iY",
+          "id": "6TpQjnSR_iY",
+          "duration": 0,
+          "durationStr": "",
+          "publishedAt": "2026-12-02T12:00:25+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "thienphatreview",
+          "channelName": "Thiên Phạt Review"
+        }
+      ],
+      "totalViews": 8316,
+      "totalLikes": 178,
+      "channelIds": [
+        "thienphatreview"
+      ]
+    },
+    {
+      "id": "film_7094",
+      "title": "18 GIỜ 30 THỎA MÃN | Võ Đạo Nghịch Tập: Đúc Lại Đan Điền, Từ Kẻ Bị Khinh Thường Thành Cường Giả!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 66850,
+      "totalDurationStr": "18 giờ 34 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: ⚔️ **Diệp Vô Nhai** từng là thiên tài sở hữu **Thuần Dương Huyết Mạch**, nhưng bị kẻ xấu hãm hại, phá hủy đan điền và cướp mất huyết mạch. Vị hôn thê **Liễu Như Yên** lập tức đòi hủy hôn, nào ngờ tỷ tỷ nàng là **Liễu Khuynh Thành**, một thiên tài Kiếm Thể, lại đồng ý gả thay. 🔥...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Cao võ / Dị năng"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/oFbMysyWTdg/hqdefault.jpg",
+      "publishedAt": "2026-12-02T12:00:10+00:00",
+      "updatedAt": "2026-12-02T12:00:10+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "18 GIỜ 30 THỎA MÃN | Võ Đạo Nghịch Tập: Đúc Lại Đan Điền, Từ Kẻ Bị Khinh Thường Thành Cường Giả!",
+          "url": "https://www.youtube.com/watch?v=oFbMysyWTdg",
+          "id": "oFbMysyWTdg",
+          "duration": 66850,
+          "durationStr": "18:34:10",
+          "publishedAt": "2026-12-02T12:00:10+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_7095",
+      "title": "Full Mùa 1+ 2 |  Thế Triệu Hồi Sư: Chia Sẻ 50% Sức Mạnh Quân Đoàn Càn Quét Quỷ Dị | Đậu Đậu VietSub",
+      "channelId": "daudauvietsub",
+      "channelName": "Đậu Đậu Vietsub",
+      "channelUrl": "https://www.youtube.com/@daudau.vietsub",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 22964,
+      "totalDurationStr": "6 giờ 22 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Full Mùa 1+ 2 | Thế Triệu Hồi Sư: Chia Sẻ 50% Sức Mạnh Quân Đoàn Càn Quét Quỷ Dị | Đậu Đậu VietSub 📋 TÓM TẮT : Tô Hiểu dùng chuỗi Triệu Hồi Sư giữa sương đen, cùng đồng đội diệt quái, trừ kẻ phản bội, lên cấp ba và lập căn cứ Sơ Quang Ma Đô 📋 THÔNG ĐIỆP TÍCH CỰC * Dù bị người đời gắn mác hay rơi vào nghịch cảnh khắc nghiệt, giá trị của bạn vẫn do chính...",
+      "genres": [
+        "Trò chơi / Phó bản",
+        "Quỷ dị / Linh dị"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/7TLkfjL48M8/hqdefault.jpg",
+      "publishedAt": "2026-12-02T12:00:06+00:00",
+      "updatedAt": "2026-12-02T12:00:06+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 1+2",
+          "title": "Full Mùa 1+ 2 |  Thế Triệu Hồi Sư: Chia Sẻ 50% Sức Mạnh Quân Đoàn Càn Quét Quỷ Dị | Đậu Đậu VietSub",
+          "url": "https://www.youtube.com/watch?v=7TLkfjL48M8",
+          "id": "7TLkfjL48M8",
+          "duration": 22964,
+          "durationStr": "6:22:44",
+          "publishedAt": "2026-12-02T12:00:06+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_6014",
       "title": "Full Phần 1 |【Tiệm Vàng Mã Bất Ngờ Đón Một Vị Quỷ Dị Đứng Đầu!】",
@@ -3609,7 +3773,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i1.ytimg.com/vi/pGmxjOosnks/hqdefault.jpg",
       "publishedAt": "2026-12-01T12:00:33+00:00",
       "updatedAt": "2026-12-01T12:00:33+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3646,7 +3810,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i3.ytimg.com/vi/VXQXmue94rw/hqdefault.jpg",
       "publishedAt": "2026-12-01T12:00:27+00:00",
       "updatedAt": "2026-12-01T12:00:27+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3683,7 +3847,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i1.ytimg.com/vi/4nYJAePUAzo/hqdefault.jpg",
       "publishedAt": "2026-12-01T12:00:25+00:00",
       "updatedAt": "2026-12-01T12:00:25+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3768,7 +3932,7 @@ window.FILMS_DATA = {
       "totalLikes": 60,
       "publishedAt": "2026-11-04T00:00:00+00:00",
       "updatedAt": "2026-12-01T12:00:20+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "channelIds": [
         "thienphatreview"
       ]
@@ -51749,79 +51913,6 @@ window.FILMS_DATA = {
           "channelName": "Thiên Phạt Review"
         }
       ],
-      "channelIds": [
-        "thienphatreview"
-      ]
-    },
-    {
-      "id": "film_549",
-      "title": "Sinh Tồn Mạt Thế: Trọng Sinh Trước 3 Tháng, Ta Mang Con Tích Trữ Vật Tư Chống Thiên Tai",
-      "channelId": "thienphatreview",
-      "channelName": "Thiên Phạt Review",
-      "channelUrl": "https://www.youtube.com/@thienphatreview",
-      "playlistUrl": null,
-      "totalParts": 3,
-      "partsStr": "3 phần",
-      "totalDurationSec": 30220,
-      "totalDurationStr": "8 giờ 23 phút",
-      "review": "",
-      "genres": [
-        "Sinh tồn / Mạt thế",
-        "Xuyên không / Trọng sinh"
-      ],
-      "thumbnail": "https://i3.ytimg.com/vi/2hSMue2QyDM/hqdefault.jpg",
-      "publishedAt": "2026-11-11T04:00:07+00:00",
-      "updatedAt": "2026-11-15T11:00:06+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 1",
-          "title": "Sinh Tồn Mạt Thế: Trọng Sinh Trước 3 Tháng, Ta Mang Con Tích Trữ Vật Tư Chống Thiên Tai",
-          "url": "https://www.youtube.com/watch?v=2hSMue2QyDM",
-          "id": "2hSMue2QyDM",
-          "duration": 10840,
-          "durationStr": "3:00:40",
-          "isRedundant": false,
-          "publishedAt": "2026-11-11T04:00:07+00:00",
-          "views": 2726,
-          "likes": 46,
-          "channelId": "thienphatreview",
-          "channelName": "Thiên Phạt Review"
-        },
-        {
-          "index": 2,
-          "label": "Phần 2",
-          "title": "Phần 2 | Sinh Tồn Mạt Thế: Trọng Sinh Trước 3 Tháng, Ta Mang Con Tích Trữ Vật Tư Chống Thiên Tai",
-          "url": "https://www.youtube.com/watch?v=7vYbS1txyIU",
-          "id": "7vYbS1txyIU",
-          "duration": 10059,
-          "durationStr": "2:47:39",
-          "publishedAt": "2026-11-12T00:00:05+00:00",
-          "isRedundant": false,
-          "views": 3672,
-          "likes": 78,
-          "channelId": "thienphatreview",
-          "channelName": "Thiên Phạt Review"
-        },
-        {
-          "index": 3,
-          "label": "Phần 3",
-          "title": "Phần 3 | Sinh Tồn Mạt Thế: Trọng Sinh Trước 3 Tháng, Ta Mang Con Tích Trữ Vật Tư Chống Thiên Tai",
-          "url": "https://www.youtube.com/watch?v=1cUXrHo6Krk",
-          "id": "1cUXrHo6Krk",
-          "duration": 9321,
-          "durationStr": "2:35:21",
-          "publishedAt": "2026-11-15T11:00:06+00:00",
-          "views": 1918,
-          "likes": 54,
-          "isRedundant": false,
-          "channelId": "thienphatreview",
-          "channelName": "Thiên Phạt Review"
-        }
-      ],
-      "totalViews": 8316,
-      "totalLikes": 178,
       "channelIds": [
         "thienphatreview"
       ]
