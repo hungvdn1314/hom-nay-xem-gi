@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7082,
+    "totalFilms": 7083,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-02T09:30:43.166881+00:00",
+    "lastUpdated": "2026-12-02T09:45:32.495635+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -74,7 +74,7 @@ window.FILMS_DATA = {
       "id": "zzzphim",
       "name": "Zzzphim",
       "url": "https://www.youtube.com/@Zzzphim",
-      "filmCount": 345
+      "filmCount": 346
     },
     {
       "id": "gianhireview",
@@ -244,6 +244,43 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_7085",
+      "title": "Bé Gái 5 Tuổi Sở Hữu Thần Lực Cõng Mẹ Xông Vào Quân Doanh Tìm Cha",
+      "channelId": "zzzphim",
+      "channelName": "Zzzphim",
+      "channelUrl": "https://www.youtube.com/@Zzzphim",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 6916,
+      "totalDurationStr": "1 giờ 55 phút",
+      "totalViews": 11,
+      "totalLikes": 0,
+      "review": "Bé Gái 5 Tuổi Sở Hữu Thần Lực Cõng Mẹ Xông Vào Quân Doanh Tìm Cha, Khiến Tướng Quân Lạnh Lùng Phải Đổi Thái Độ",
+      "genres": [
+        "Võ hiệp / Cổ trang"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/iEcXfZ4Bht4/hqdefault.jpg",
+      "publishedAt": "2026-12-02T09:39:28+00:00",
+      "updatedAt": "2026-12-02T09:39:28+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Bé Gái 5 Tuổi Sở Hữu Thần Lực Cõng Mẹ Xông Vào Quân Doanh Tìm Cha",
+          "url": "https://www.youtube.com/watch?v=iEcXfZ4Bht4",
+          "id": "iEcXfZ4Bht4",
+          "duration": 6916,
+          "durationStr": "1:55:16",
+          "publishedAt": "2026-12-02T09:39:28+00:00",
+          "views": 11,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7084",
       "title": "14 GIỜ THỎA MÃN | Ngự Thú: Thức Tỉnh Siêu Hạn Cộng Hưởng, Khế Ước Rồng Chinh Phục Đấu Trường!",
