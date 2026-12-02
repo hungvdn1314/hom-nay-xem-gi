@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 7074,
+    "totalFilms": 7076,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-02T05:01:08.778680+00:00",
+    "lastUpdated": "2026-12-02T05:15:41.896944+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -130,7 +130,7 @@
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 694
+      "filmCount": 695
     },
     {
       "id": "naophangtutien",
@@ -154,7 +154,7 @@
       "id": "daudauvietsub",
       "name": "Đậu Đậu Vietsub",
       "url": "https://www.youtube.com/@daudau.vietsub",
-      "filmCount": 366
+      "filmCount": 367
     },
     {
       "id": "godsub",
@@ -244,6 +244,82 @@
     }
   ],
   "films": [
+    {
+      "id": "film_7077",
+      "title": "11 GIỜ 30 THỎA MÃN | Sáng Tạo Phó Bản Quỷ Dị, Từ Minh Hôn Đến Bệnh Viện Tâm Thần Cấp SSS!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 41669,
+      "totalDurationStr": "11 giờ 34 phút",
+      "totalViews": 338,
+      "totalLikes": 31,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: ⚔️ **Lâm Nghiệp** sống trong thế giới nơi các quốc gia tranh đấu bằng những phó bản kinh dị, thắng được thưởng, thua phải chịu thiên tai. Khi Đại Hạ đứng trước nguy cơ diệt vong, hắn được chọn làm **người thiết kế phó bản**, sử dụng những câu chuyện quỷ dị để chống lại các quốc...",
+      "genres": [
+        "Quỷ dị / Linh dị",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/26gTifNfyvE/hqdefault.jpg",
+      "publishedAt": "2026-12-02T05:00:06+00:00",
+      "updatedAt": "2026-12-02T05:00:06+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "11 GIỜ 30 THỎA MÃN | Sáng Tạo Phó Bản Quỷ Dị, Từ Minh Hôn Đến Bệnh Viện Tâm Thần Cấp SSS!",
+          "url": "https://www.youtube.com/watch?v=26gTifNfyvE",
+          "id": "26gTifNfyvE",
+          "duration": 41669,
+          "durationStr": "11:34:29",
+          "publishedAt": "2026-12-02T05:00:06+00:00",
+          "views": 338,
+          "likes": 31,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_7078",
+      "title": "Tiến Hóa Thần Sủng: Rắn Phế Vật Lôi Hệ Tiến Hóa Thành  Thánh Linh | Đậu Đậu Vietsub",
+      "channelId": "daudauvietsub",
+      "channelName": "Đậu Đậu Vietsub",
+      "channelUrl": "https://www.youtube.com/@daudau.vietsub",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 9703,
+      "totalDurationStr": "2 giờ 41 phút",
+      "totalViews": 19,
+      "totalLikes": 1,
+      "review": "Tiến Hóa Thần Sủng: Rắn Phế Vật Lôi Hệ Tiến Hóa Thành Thánh Linh | Đậu Đậu Vietsub 📋 TÓM TẮT : Phong Dật Tu thức tỉnh Xà Linh hệ Lôi bị coi thường, nhờ Hệ thống mở khóa gen, cùng bạn bè vượt sát hạch, lên đường tới Khu cách ly. 📋 THÔNG ĐIỆP TÍCH CỰC * Dù bị người đời gắn mác hay rơi vào nghịch cảnh khắc nghiệt, giá trị của bạn vẫn do chính bạn định...",
+      "genres": [
+        "Ngự thú / Tiến hóa",
+        "Tu tiên / Huyền huyễn"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/5OZKOXaYY5s/hqdefault.jpg",
+      "publishedAt": "2026-12-02T05:00:03+00:00",
+      "updatedAt": "2026-12-02T05:00:03+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Tiến Hóa Thần Sủng: Rắn Phế Vật Lôi Hệ Tiến Hóa Thành  Thánh Linh | Đậu Đậu Vietsub",
+          "url": "https://www.youtube.com/watch?v=5OZKOXaYY5s",
+          "id": "5OZKOXaYY5s",
+          "duration": 9703,
+          "durationStr": "2:41:43",
+          "publishedAt": "2026-12-02T05:00:03+00:00",
+          "views": 19,
+          "likes": 1,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7076",
       "title": "P1 | Thức Tỉnh Hệ Thống Sáng Tạo: Quyến Thuộc Đầu Tiên Lại Là Một Cao Tăng Vác Súng Phóng Tên Lửa",
@@ -3962,7 +4038,7 @@
       "thumbnail": "https://i1.ytimg.com/vi/dCoz9bk1eJw/hqdefault.jpg",
       "publishedAt": "2026-12-01T05:10:00+00:00",
       "updatedAt": "2026-12-01T05:10:00+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
