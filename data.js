@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7094,
+    "totalFilms": 7095,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-02T13:01:08.888966+00:00",
+    "lastUpdated": "2026-12-02T13:15:33.689943+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -130,7 +130,7 @@ window.FILMS_DATA = {
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 702
+      "filmCount": 703
     },
     {
       "id": "naophangtutien",
@@ -278,6 +278,44 @@ window.FILMS_DATA = {
           "publishedAt": "2026-12-02T13:00:07+00:00",
           "views": 0,
           "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_7097",
+      "title": "7 GIỜ 40 | Game Sinh Tồn Quốc Vận: Dùng Trí Tuệ Vượt Hiểm Cảnh, Đánh Bại Các Đội Tuyển Đối Địch!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 27841,
+      "totalDurationStr": "7 giờ 44 phút",
+      "totalViews": 368,
+      "totalLikes": 22,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: ⚔️ **Tề Vũ** cùng những tuyển thủ đại diện quốc gia bước vào trò chơi sinh tồn hoang dã, nơi mỗi thất bại đều ảnh hưởng đến vận mệnh đất nước. Giữa sự chế giễu của khán giả và các đội đối địch, họ phải tìm cách sống sót bằng nguồn vật tư ít ỏi. 🔥 Bằng kinh nghiệm sinh tồn, săn...",
+      "genres": [
+        "Trò chơi / Phó bản",
+        "Sinh tồn / Mạt thế"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/_B58V1frj1w/hqdefault.jpg",
+      "publishedAt": "2026-12-02T13:00:03+00:00",
+      "updatedAt": "2026-12-02T13:00:03+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "7 GIỜ 40 | Game Sinh Tồn Quốc Vận: Dùng Trí Tuệ Vượt Hiểm Cảnh, Đánh Bại Các Đội Tuyển Đối Địch!",
+          "url": "https://www.youtube.com/watch?v=_B58V1frj1w",
+          "id": "_B58V1frj1w",
+          "duration": 27841,
+          "durationStr": "7:44:01",
+          "publishedAt": "2026-12-02T13:00:03+00:00",
+          "views": 368,
+          "likes": 22,
           "isRedundant": false
         }
       ]
