@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7102,
+    "totalFilms": 7103,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-02T23:30:42.997525+00:00",
+    "lastUpdated": "2026-12-02T23:45:41.961340+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -180,7 +180,7 @@ window.FILMS_DATA = {
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 114,
+      "filmCount": 115,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -244,6 +244,43 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_7105",
+      "title": "Full Phần 1 |【Streamer Đừng Tấu Hài Nữa, Cư Dân Mạng Cười Đến Phát Điên Rồi!】",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 9133,
+      "totalDurationStr": "2 giờ 32 phút",
+      "totalViews": 3,
+      "totalLikes": 0,
+      "review": "🎬 【Streamer Đừng Tấu Hài Nữa, Cư Dân Mạng Cười Đến Phát Điên Rồi!】 📱😂 Trong khi các streamer thi nhau tìm kiếm chủ đề hấp dẫn để thu hút người xem, nhân vật chính lại nổi bật nhờ phong cách livestream hài hước chẳng giống ai! Những màn đối đáp bá đạo, cách xử lý tình huống độc đáo cùng những pha tấu hài khó đỡ khiến khán giả không thể nhịn cười. Tưởng...",
+      "genres": [
+        "Đô thị / Ngôn tình"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/YzDQHkTxMao/hqdefault.jpg",
+      "publishedAt": "2026-12-02T23:42:10+00:00",
+      "updatedAt": "2026-12-02T23:42:10+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full Phần 1 |【Streamer Đừng Tấu Hài Nữa, Cư Dân Mạng Cười Đến Phát Điên Rồi!】",
+          "url": "https://www.youtube.com/watch?v=YzDQHkTxMao",
+          "id": "YzDQHkTxMao",
+          "duration": 9133,
+          "durationStr": "2:32:13",
+          "publishedAt": "2026-12-02T23:42:10+00:00",
+          "views": 3,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_80",
       "title": "Thái Huyền Thai Châu Truyện",
