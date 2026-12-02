@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7090,
+    "totalFilms": 7091,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-02T11:30:50.284842+00:00",
+    "lastUpdated": "2026-12-02T11:45:36.427969+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -74,7 +74,7 @@ window.FILMS_DATA = {
       "id": "zzzphim",
       "name": "Zzzphim",
       "url": "https://www.youtube.com/@Zzzphim",
-      "filmCount": 346
+      "filmCount": 347
     },
     {
       "id": "gianhireview",
@@ -180,7 +180,7 @@ window.FILMS_DATA = {
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 110,
+      "filmCount": 111,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -244,6 +244,100 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_6014",
+      "title": "Full Phần 1 |【Tiệm Vàng Mã Bất Ngờ Đón Một Vị Quỷ Dị Đứng Đầu!】",
+      "channelId": "mianhstudio",
+      "channelName": "Mị Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@M%E1%BB%8B%E1%BA%A2nhStudio",
+      "playlistUrl": null,
+      "totalParts": 2,
+      "partsStr": "2 phần",
+      "totalDurationSec": 17729,
+      "totalDurationStr": "4 giờ 55 phút",
+      "totalViews": 923,
+      "totalLikes": 19,
+      "review": "🎬 【Tiệm Vàng Mã Bất Ngờ Đón Một Vị Quỷ Dị Đứng Đầu!】 🏮 Ngồi sau quầy, Tô Mặc vẫn cầm bút làm đồ mã như thường lệ. Thấy có khách, anh chỉ nói một câu đơn giản: “Chỗ tôi bán đồ mã.” Ai ngờ người vừa ghé tiệm lại là một vị quỷ dị đứng đầu! 👻 Giữa những bộ áo giấy và hình nhân bày kín tiệm, cuộc trò chuyện với vị khách ấy khiến buổi bán hàng thường ngày trở...",
+      "genres": [
+        "Quỷ dị / Linh dị"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/L4f87UPnW0o/hqdefault.jpg",
+      "publishedAt": "2026-11-17T10:56:40+00:00",
+      "updatedAt": "2026-12-02T11:37:23+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full Phần 1 |【Tiệm Vàng Mã Bất Ngờ Đón Một Vị Quỷ Dị Đứng Đầu!】",
+          "url": "https://www.youtube.com/watch?v=L4f87UPnW0o",
+          "id": "L4f87UPnW0o",
+          "duration": 9095,
+          "durationStr": "2:31:35",
+          "publishedAt": "2026-11-17T10:56:40+00:00",
+          "views": 915,
+          "likes": 19,
+          "isRedundant": false
+        },
+        {
+          "index": 2,
+          "label": "Phần 2",
+          "title": "Full Phần 2 |【Tiệm Vàng Mã Bất Ngờ Đón Một Vị Quỷ Dị Đứng Đầu!】",
+          "url": "https://www.youtube.com/watch?v=Iiz5dphMO7k",
+          "id": "Iiz5dphMO7k",
+          "duration": 8634,
+          "durationStr": "2:23:54",
+          "publishedAt": "2026-12-02T11:37:23+00:00",
+          "views": 8,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "vananhstudio",
+          "channelName": "Vạn Ảnh Studio"
+        }
+      ],
+      "channelIds": [
+        "mianhstudio",
+        "vananhstudio"
+      ]
+    },
+    {
+      "id": "film_7093",
+      "title": "Trọng Sinh Nhường Ngôi Công Chúa, Nào Ngờ Giả Thiên Kim Dẫn Cả Nhà Lật Ngược Kinh Thành!",
+      "channelId": "zzzphim",
+      "channelName": "Zzzphim",
+      "channelUrl": "https://www.youtube.com/@Zzzphim",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 9259,
+      "totalDurationStr": "2 giờ 34 phút",
+      "totalViews": 13,
+      "totalLikes": 1,
+      "review": "Trọng Sinh Nhường Ngôi Công Chúa, Nào Ngờ Giả Thiên Kim Dẫn Cả Nhà Lật Ngược Kinh Thành!",
+      "genres": [
+        "Võ hiệp / Cổ trang",
+        "Đô thị / Ngôn tình"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/ZJgXGGSHAQ4/hqdefault.jpg",
+      "publishedAt": "2026-12-02T11:36:19+00:00",
+      "updatedAt": "2026-12-02T11:36:19+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Trọng Sinh Nhường Ngôi Công Chúa, Nào Ngờ Giả Thiên Kim Dẫn Cả Nhà Lật Ngược Kinh Thành!",
+          "url": "https://www.youtube.com/watch?v=ZJgXGGSHAQ4",
+          "id": "ZJgXGGSHAQ4",
+          "duration": 9259,
+          "durationStr": "2:34:19",
+          "publishedAt": "2026-12-02T11:36:19+00:00",
+          "views": 13,
+          "likes": 1,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7091",
       "title": "31 GIỜ 30 THỎA MÃN | Xuyên Không Thành Phản Diện, Ta Dùng Mưu Kế Khuấy Đảo Cả Tu Tiên Giới!",
@@ -3700,7 +3794,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i4.ytimg.com/vi/K8NDij9XOno/hqdefault.jpg",
       "publishedAt": "2026-12-01T11:40:24+00:00",
       "updatedAt": "2026-12-01T11:40:24+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -44656,43 +44750,6 @@ window.FILMS_DATA = {
       ],
       "channelIds": [
         "hoatrenmay3d"
-      ]
-    },
-    {
-      "id": "film_6014",
-      "title": "Full Phần 1 |【Tiệm Vàng Mã Bất Ngờ Đón Một Vị Quỷ Dị Đứng Đầu!】",
-      "channelId": "mianhstudio",
-      "channelName": "Mị Ảnh Studio",
-      "channelUrl": "https://www.youtube.com/@M%E1%BB%8B%E1%BA%A2nhStudio",
-      "playlistUrl": null,
-      "totalParts": 1,
-      "partsStr": "1 phần (Phần 1)",
-      "totalDurationSec": 9095,
-      "totalDurationStr": "2 giờ 31 phút",
-      "totalViews": 915,
-      "totalLikes": 19,
-      "review": "🎬 【Tiệm Vàng Mã Bất Ngờ Đón Một Vị Quỷ Dị Đứng Đầu!】 🏮 Ngồi sau quầy, Tô Mặc vẫn cầm bút làm đồ mã như thường lệ. Thấy có khách, anh chỉ nói một câu đơn giản: “Chỗ tôi bán đồ mã.” Ai ngờ người vừa ghé tiệm lại là một vị quỷ dị đứng đầu! 👻 Giữa những bộ áo giấy và hình nhân bày kín tiệm, cuộc trò chuyện với vị khách ấy khiến buổi bán hàng thường ngày trở...",
-      "genres": [
-        "Quỷ dị / Linh dị"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/L4f87UPnW0o/hqdefault.jpg",
-      "publishedAt": "2026-11-17T10:56:40+00:00",
-      "updatedAt": "2026-11-17T10:56:40+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 1",
-          "title": "Full Phần 1 |【Tiệm Vàng Mã Bất Ngờ Đón Một Vị Quỷ Dị Đứng Đầu!】",
-          "url": "https://www.youtube.com/watch?v=L4f87UPnW0o",
-          "id": "L4f87UPnW0o",
-          "duration": 9095,
-          "durationStr": "2:31:35",
-          "publishedAt": "2026-11-17T10:56:40+00:00",
-          "views": 915,
-          "likes": 19,
-          "isRedundant": false
-        }
       ]
     },
     {
