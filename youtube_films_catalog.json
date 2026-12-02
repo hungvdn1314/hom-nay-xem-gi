@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 7064,
+    "totalFilms": 7065,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-02T01:30:53.515209+00:00",
+    "lastUpdated": "2026-12-02T01:45:39.914269+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -180,7 +180,7 @@
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 101,
+      "filmCount": 102,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -244,6 +244,43 @@
     }
   ],
   "films": [
+    {
+      "id": "film_7067",
+      "title": "Full Phần 1 |【Đánh Tổ Đội Lại Đuổi Hỗ Trợ? Sau Khi Ta Rời Đội, Các Ngươi Khóc Lóc Hối Hận Làm Gì?!】",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 6647,
+      "totalDurationStr": "1 giờ 50 phút",
+      "totalViews": 13,
+      "totalLikes": 0,
+      "review": "🎬 【Đánh Tổ Đội Lại Đuổi Hỗ Trợ? Sau Khi Ta Rời Đội, Các Ngươi Khóc Lóc Hối Hận Làm Gì?!】 ⚔️🔥 Trong một thế giới nơi chiến đấu tổ đội đóng vai trò quan trọng, nhân vật chính đảm nhận vị trí hỗ trợ nhưng lại bị chính những đồng đội của mình xem thường và đuổi khỏi đội! Cho rằng một người làm nhiệm vụ hỗ trợ chẳng có giá trị, họ đâu ngờ rằng sức mạnh và...",
+      "genres": [
+        "Hoạt hình 3D Chọn Lọc"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/j-mtoFC-E0A/hqdefault.jpg",
+      "publishedAt": "2026-12-02T01:32:19+00:00",
+      "updatedAt": "2026-12-02T01:32:19+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full Phần 1 |【Đánh Tổ Đội Lại Đuổi Hỗ Trợ? Sau Khi Ta Rời Đội, Các Ngươi Khóc Lóc Hối Hận Làm Gì?!】",
+          "url": "https://www.youtube.com/watch?v=j-mtoFC-E0A",
+          "id": "j-mtoFC-E0A",
+          "duration": 6647,
+          "durationStr": "1:50:47",
+          "publishedAt": "2026-12-02T01:32:19+00:00",
+          "views": 13,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_26",
       "title": "Bị Nguyền Chết Tuổi 40, Ta Kết 3 Đan Vượt Tam Sắc Lôi Kiếp",
@@ -3905,7 +3942,7 @@
       "thumbnail": "https://i1.ytimg.com/vi/PuU2ZSelBJc/hqdefault.jpg",
       "publishedAt": "2026-12-01T01:45:18+00:00",
       "updatedAt": "2026-12-01T01:45:18+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
