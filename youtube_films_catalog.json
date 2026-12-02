@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 7100,
+    "totalFilms": 7101,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-02T14:45:34.991079+00:00",
+    "lastUpdated": "2026-12-02T15:01:05.114193+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -130,7 +130,7 @@
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 706
+      "filmCount": 707
     },
     {
       "id": "naophangtutien",
@@ -244,6 +244,44 @@
     }
   ],
   "films": [
+    {
+      "id": "film_7103",
+      "title": "8 GIỜ 40 | Quốc Vận Dị Giới: Săn Ma Thú, Thu Thập Thần Khí Và Mang Tài Nguyên Về Cứu Quốc Gia!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 0,
+      "totalDurationStr": "Đang cập nhật",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: ⚔️ **Lâm An** tham gia chiến trường sinh tồn quốc vận, nơi các quốc gia phải khai phá dị giới để mang tài nguyên về Lam Tinh. Không may, hắn bị đưa đến **Vĩnh Đông Tuyết Nguyên**, vùng đất băng giá đầy ma thú, khiến bản thân liên tục xếp cuối bảng sinh tồn. 🔥 Đúng lúc sắp chết...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Sinh tồn / Mạt thế"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/m4xT8zRme5E/hqdefault.jpg",
+      "publishedAt": "2026-12-02T15:00:37+00:00",
+      "updatedAt": "2026-12-02T15:00:37+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "8 GIỜ 40 | Quốc Vận Dị Giới: Săn Ma Thú, Thu Thập Thần Khí Và Mang Tài Nguyên Về Cứu Quốc Gia!",
+          "url": "https://www.youtube.com/watch?v=m4xT8zRme5E",
+          "id": "m4xT8zRme5E",
+          "duration": 0,
+          "durationStr": "",
+          "publishedAt": "2026-12-02T15:00:37+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_174",
       "title": "Quỷ Dị Xâm Lấn: Dị Văn Của Người Trực Ca",
@@ -3226,7 +3264,7 @@
       "thumbnail": "https://i2.ytimg.com/vi/qeb6hwqt5wQ/hqdefault.jpg",
       "publishedAt": "2026-11-30T09:51:15+00:00",
       "updatedAt": "2026-12-01T14:47:02+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
