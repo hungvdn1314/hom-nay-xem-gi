@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 7068,
+    "totalFilms": 7070,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-02T03:00:54.952704+00:00",
+    "lastUpdated": "2026-12-02T03:15:34.872782+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -106,7 +106,7 @@
       "id": "tieumuoingontinh",
       "name": "Tiểu Muội Ngôn Tình",
       "url": "https://www.youtube.com/@TieuMuoiNgonTinh",
-      "filmCount": 91
+      "filmCount": 92
     },
     {
       "id": "cibiisub",
@@ -180,7 +180,7 @@
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 103,
+      "filmCount": 104,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -245,6 +245,82 @@
   ],
   "films": [
     {
+      "id": "film_7072",
+      "title": "Full Phần 1 | Để Ngăn Ta Tự Sát, Toàn Bộ Nội Tạng Trong Cơ Thể Đều Thức Tỉnh Ý Thức Riêng?!",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 8703,
+      "totalDurationStr": "2 giờ 25 phút",
+      "totalViews": 10,
+      "totalLikes": 0,
+      "review": "🎬 【Để Ngăn Ta Tự Sát, Toàn Bộ Nội Tạng Trong Cơ Thể Đều Thức Tỉnh Ý Thức Riêng?! Đừng Cản Ta! Chỉ Cần Chết Thêm Một Lần Nữa, Ta Sẽ Trở Thành Luân Hồi Chi Chủ!】 ⚡😂 Nhân vật chính bất ngờ rơi vào một tình huống khó tin khi toàn bộ nội tạng trong cơ thể đều thức tỉnh ý thức riêng! Mỗi cơ quan đều có suy nghĩ độc lập và tìm mọi cách bảo vệ chủ nhân. Trớ trêu...",
+      "genres": [
+        "Hệ thống / Thức tỉnh",
+        "Xuyên không / Trọng sinh"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/q-Ym6BvLd48/hqdefault.jpg",
+      "publishedAt": "2026-12-02T03:05:50+00:00",
+      "updatedAt": "2026-12-02T03:05:50+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full Phần 1 | Để Ngăn Ta Tự Sát, Toàn Bộ Nội Tạng Trong Cơ Thể Đều Thức Tỉnh Ý Thức Riêng?!",
+          "url": "https://www.youtube.com/watch?v=q-Ym6BvLd48",
+          "id": "q-Ym6BvLd48",
+          "duration": 8703,
+          "durationStr": "2:25:03",
+          "publishedAt": "2026-12-02T03:05:50+00:00",
+          "views": 10,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_7071",
+      "title": "Full P5 01~201 | Tưởng Em Gái Ở Quê Nghèo Khó, Nào Ngờ Sau Lưng Cô Có 12 Anh Trai Quyền Lực",
+      "channelId": "tieumuoingontinh",
+      "channelName": "Tiểu Muội Ngôn Tình",
+      "channelUrl": "https://www.youtube.com/@TieuMuoiNgonTinh",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 8369,
+      "totalDurationStr": "2 giờ 19 phút",
+      "totalViews": 64,
+      "totalLikes": 6,
+      "review": "Thẩm Hi, thiên tài Trung y lớn lên ở Vân Thành, trở về Kinh Thành và liên tục vả mặt những kẻ khinh thường mình. Đằng sau cô là mười hai người anh trai quyền lực cùng tổng tài Khuyết Tư Lẫm hết mực cưng chiều, sẵn sàng san bằng mọi thế lực dám đụng tới cô. ❖ Thể loại: Phim Hoạt Hình 3D, Donghua Thuyết Minh, Tiên Tôn Trùng Sinh Đô Thị, Cơ Giáp Mạt Nhật,...",
+      "genres": [
+        "Đô thị / Ngôn tình",
+        "Tu tiên / Huyền huyễn"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/V06Mv24hXK8/hqdefault.jpg",
+      "publishedAt": "2026-12-02T03:02:20+00:00",
+      "updatedAt": "2026-12-02T03:02:20+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 5",
+          "title": "Full P5 01~201 | Tưởng Em Gái Ở Quê Nghèo Khó, Nào Ngờ Sau Lưng Cô Có 12 Anh Trai Quyền Lực",
+          "url": "https://www.youtube.com/watch?v=V06Mv24hXK8",
+          "id": "V06Mv24hXK8",
+          "duration": 8369,
+          "durationStr": "2:19:29",
+          "publishedAt": "2026-12-02T03:02:20+00:00",
+          "views": 64,
+          "likes": 6,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
       "id": "film_81",
       "title": "Xuyên Không Thành Thế Tử, Dùng Kiến Thức Hiện Đại Khiến Cả Vương Triều Chấn Động!",
       "channelId": "2ksub",
@@ -253,8 +329,8 @@
       "playlistUrl": null,
       "totalParts": 2,
       "partsStr": "2 phần",
-      "totalDurationSec": 119149,
-      "totalDurationStr": "33 giờ 05 phút",
+      "totalDurationSec": 126407,
+      "totalDurationStr": "35 giờ 06 phút",
       "totalViews": 22000,
       "totalLikes": 0,
       "review": "",
@@ -288,8 +364,8 @@
           "title": "SS4 | Xuyên Không Thành Thế Tử, Dùng Kiến Thức Hiện Đại Khiến Cả Vương Triều Chấn Động!",
           "url": "https://www.youtube.com/watch?v=Q-HLIfHV2zI",
           "id": "Q-HLIfHV2zI",
-          "duration": 0,
-          "durationStr": "",
+          "duration": 7258,
+          "durationStr": "2:00:58",
           "publishedAt": "2026-12-02T03:00:36+00:00",
           "views": 0,
           "likes": 0,
@@ -3842,7 +3918,7 @@
       "thumbnail": "https://i4.ytimg.com/vi/OtgS5rtdaGQ/hqdefault.jpg",
       "publishedAt": "2026-11-23T02:32:33+00:00",
       "updatedAt": "2026-12-01T03:12:05+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3959,7 +4035,7 @@
       "thumbnail": "https://i4.ytimg.com/vi/O2H7hXLaehE/hqdefault.jpg",
       "publishedAt": "2026-12-01T03:02:14+00:00",
       "updatedAt": "2026-12-01T03:02:14+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
