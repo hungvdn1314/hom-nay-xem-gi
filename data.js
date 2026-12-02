@@ -6,7 +6,7 @@ window.FILMS_DATA = {
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-02T05:15:41.896944+00:00",
+    "lastUpdated": "2026-12-02T05:30:38.475079+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -180,7 +180,7 @@ window.FILMS_DATA = {
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 106,
+      "filmCount": 107,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -244,6 +244,65 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_231",
+      "title": "Siêu Thị Vạn Giới: Tôi Bán Gạo Và Bột Mì Để Cứu Sống Cả Gia Tộc!",
+      "channelId": "vanmonggiao",
+      "channelName": "Vân Mộng Studio",
+      "channelUrl": "https://www.youtube.com/@vanmonggiao",
+      "playlistUrl": null,
+      "totalParts": 2,
+      "partsStr": "2 phần",
+      "totalDurationSec": 18017,
+      "totalDurationStr": "5 giờ 00 phút",
+      "totalViews": 41,
+      "totalLikes": 4,
+      "review": "🎬 【Siêu Thị Vạn Giới: Tôi Bán Gạo Và Bột Mì Để Cứu Sống Cả Gia Tộc!】 🛒 Đang gánh khoản nợ 200 nghìn tệ, cô chủ siêu thị Phúc Lai bất ngờ đón một vị khách xuyên không. Đó là Tô Tiểu Hà, cô bé tám tuổi đến từ ngôi làng đang mất mùa, cả nhà phải cầm cự bằng cháo loãng giữa mùa đông đến sớm. 🌾 Cuộc gặp kích hoạt Hệ Thống Siêu Thị Vị Diện, cho phép khách mang.",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/f01Noa_U3y0/hqdefault.jpg",
+      "publishedAt": "2026-11-20T03:40:22+00:00",
+      "updatedAt": "2026-12-02T05:15:09+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full Phần 1 |【Siêu Thị Vạn Giới: Tôi Bán Gạo Và Bột Mì Để Cứu Sống Cả Gia Tộc!】",
+          "url": "https://www.youtube.com/watch?v=f01Noa_U3y0",
+          "id": "f01Noa_U3y0",
+          "duration": 9659,
+          "durationStr": "2:40:59",
+          "publishedAt": "2026-11-20T03:40:22+00:00",
+          "views": 12,
+          "likes": 3,
+          "isRedundant": false,
+          "channelId": "vanmonggiao",
+          "channelName": "Vân Mộng Studio"
+        },
+        {
+          "index": 2,
+          "label": "Phần 2",
+          "title": "Full Phần 2 |【Siêu Thị Vạn Giới: Tôi Bán Gạo Và Bột Mì Để Cứu Sống Cả Gia Tộc!】",
+          "url": "https://www.youtube.com/watch?v=quVVV_HjoNU",
+          "id": "quVVV_HjoNU",
+          "duration": 8358,
+          "durationStr": "2:19:18",
+          "publishedAt": "2026-12-02T05:15:09+00:00",
+          "views": 29,
+          "likes": 1,
+          "isRedundant": false,
+          "channelId": "vananhstudio",
+          "channelName": "Vạn Ảnh Studio"
+        }
+      ],
+      "channelIds": [
+        "vanmonggiao",
+        "vananhstudio"
+      ]
+    },
     {
       "id": "film_7077",
       "title": "11 GIỜ 30 THỎA MÃN | Sáng Tạo Phó Bản Quỷ Dị, Từ Minh Hôn Đến Bệnh Viện Tâm Thần Cấp SSS!",
@@ -34884,49 +34943,6 @@ window.FILMS_DATA = {
           "likes": 4,
           "isRedundant": false
         }
-      ]
-    },
-    {
-      "id": "film_231",
-      "title": "Siêu Thị Vạn Giới: Tôi Bán Gạo Và Bột Mì Để Cứu Sống Cả Gia Tộc!",
-      "channelId": "vanmonggiao",
-      "channelName": "Vân Mộng Studio",
-      "channelUrl": "https://www.youtube.com/@vanmonggiao",
-      "playlistUrl": null,
-      "totalParts": 1,
-      "partsStr": "1 phần (Phần 1)",
-      "totalDurationSec": 9659,
-      "totalDurationStr": "2 giờ 40 phút",
-      "totalViews": 12,
-      "totalLikes": 3,
-      "review": "🎬 【Siêu Thị Vạn Giới: Tôi Bán Gạo Và Bột Mì Để Cứu Sống Cả Gia Tộc!】 🛒 Đang gánh khoản nợ 200 nghìn tệ, cô chủ siêu thị Phúc Lai bất ngờ đón một vị khách xuyên không. Đó là Tô Tiểu Hà, cô bé tám tuổi đến từ ngôi làng đang mất mùa, cả nhà phải cầm cự bằng cháo loãng giữa mùa đông đến sớm. 🌾 Cuộc gặp kích hoạt Hệ Thống Siêu Thị Vị Diện, cho phép khách mang.",
-      "genres": [
-        "Tu tiên / Huyền huyễn",
-        "Hệ thống / Thức tỉnh"
-      ],
-      "thumbnail": "https://i3.ytimg.com/vi/f01Noa_U3y0/hqdefault.jpg",
-      "publishedAt": "2026-11-20T03:40:22+00:00",
-      "updatedAt": "2026-11-20T03:40:22+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 1",
-          "title": "Full Phần 1 |【Siêu Thị Vạn Giới: Tôi Bán Gạo Và Bột Mì Để Cứu Sống Cả Gia Tộc!】",
-          "url": "https://www.youtube.com/watch?v=f01Noa_U3y0",
-          "id": "f01Noa_U3y0",
-          "duration": 9659,
-          "durationStr": "2:40:59",
-          "publishedAt": "2026-11-20T03:40:22+00:00",
-          "views": 12,
-          "likes": 3,
-          "isRedundant": false,
-          "channelId": "vanmonggiao",
-          "channelName": "Vân Mộng Studio"
-        }
-      ],
-      "channelIds": [
-        "vanmonggiao"
       ]
     },
     {
