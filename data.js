@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7088,
+    "totalFilms": 7090,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-02T10:45:41.424659+00:00",
+    "lastUpdated": "2026-12-02T11:00:48.808188+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -130,7 +130,7 @@ window.FILMS_DATA = {
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 700
+      "filmCount": 701
     },
     {
       "id": "naophangtutien",
@@ -154,7 +154,7 @@ window.FILMS_DATA = {
       "id": "daudauvietsub",
       "name": "Đậu Đậu Vietsub",
       "url": "https://www.youtube.com/@daudau.vietsub",
-      "filmCount": 368
+      "filmCount": 369
     },
     {
       "id": "godsub",
@@ -244,6 +244,82 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_7091",
+      "title": "31 GIỜ 30 THỎA MÃN | Xuyên Không Thành Phản Diện, Ta Dùng Mưu Kế Khuấy Đảo Cả Tu Tiên Giới!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 0,
+      "totalDurationStr": "Đang cập nhật",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: ⚔️ **Diệp Phong** xuyên không vào thế giới tu tiên, trở thành đệ tử mang tiếng xấu của **Vân Hải Tông**. Vừa bắt đầu đã bị hãm hại đến mất mạng, hắn may mắn sống lại và phải tìm mọi cách sinh tồn trong thế giới đầy âm mưu, tranh đấu. 🔥 Dưới sự chỉ dạy của sư phụ **Ngọc Long**,...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Đô thị / Ngôn tình"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/P0qxU_usYjQ/hqdefault.jpg",
+      "publishedAt": "2026-12-02T11:00:29+00:00",
+      "updatedAt": "2026-12-02T11:00:29+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "31 GIỜ 30 THỎA MÃN | Xuyên Không Thành Phản Diện, Ta Dùng Mưu Kế Khuấy Đảo Cả Tu Tiên Giới!",
+          "url": "https://www.youtube.com/watch?v=P0qxU_usYjQ",
+          "id": "P0qxU_usYjQ",
+          "duration": 0,
+          "durationStr": "",
+          "publishedAt": "2026-12-02T11:00:29+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_7092",
+      "title": "Tận Thế Sương Đen: Có Hệ Thống Vật Tư Vô Hạn  Và Dàn Dị Năng Hack Não | Đậu Đậu Vietsub",
+      "channelId": "daudauvietsub",
+      "channelName": "Đậu Đậu Vietsub",
+      "channelUrl": "https://www.youtube.com/@daudau.vietsub",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 0,
+      "totalDurationStr": "Đang cập nhật",
+      "totalViews": 24,
+      "totalLikes": 0,
+      "review": "Tận Thế Sương Đen: Có Hệ Thống Vật Tư Vô Hạn Và Dàn Dị Năng Hack Não | Đậu Đậu Vietsub 📋 TÓM TẮT : Sương đen gây tận thế, Thẩm Dạ sở hữu vật tư vô hạn, phá giới hạn dị năng, đón người thân, hợp tác phe phái rồi xây khu trú ẩn hùng mạnh ở Sơn Thành 📋 THÔNG ĐIỆP TÍCH CỰC * Dù bị người đời gắn mác hay rơi vào nghịch cảnh khắc nghiệt, giá trị của bạn vẫn do...",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Cao võ / Dị năng"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/Gh6lV3pQ8ic/hqdefault.jpg",
+      "publishedAt": "2026-12-02T11:00:28+00:00",
+      "updatedAt": "2026-12-02T11:00:28+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Tận Thế Sương Đen: Có Hệ Thống Vật Tư Vô Hạn  Và Dàn Dị Năng Hack Não | Đậu Đậu Vietsub",
+          "url": "https://www.youtube.com/watch?v=Gh6lV3pQ8ic",
+          "id": "Gh6lV3pQ8ic",
+          "duration": 0,
+          "durationStr": "",
+          "publishedAt": "2026-12-02T11:00:28+00:00",
+          "views": 24,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7090",
       "title": "[Full 1] Trọng Sinh Chỉ Muốn Nằm Im, Nào Ngờ Hoa Khôi Lạnh Lùng Đòi Lấy Thân Báo Đáp! | MyCherrySub",
@@ -3662,7 +3738,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i1.ytimg.com/vi/HEltQc2e7Aw/hqdefault.jpg",
       "publishedAt": "2026-12-01T11:00:36+00:00",
       "updatedAt": "2026-12-01T11:00:36+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3700,7 +3776,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i2.ytimg.com/vi/9cMhSoHBBko/hqdefault.jpg",
       "publishedAt": "2026-12-01T11:00:24+00:00",
       "updatedAt": "2026-12-01T11:00:24+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3738,7 +3814,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i2.ytimg.com/vi/qEdWkUQbYdk/hqdefault.jpg",
       "publishedAt": "2026-12-01T11:00:04+00:00",
       "updatedAt": "2026-12-01T11:00:04+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
