@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7066,
+    "totalFilms": 7068,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-02T02:45:39.561916+00:00",
+    "lastUpdated": "2026-12-02T03:00:54.952704+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -74,7 +74,7 @@ window.FILMS_DATA = {
       "id": "zzzphim",
       "name": "Zzzphim",
       "url": "https://www.youtube.com/@Zzzphim",
-      "filmCount": 344
+      "filmCount": 345
     },
     {
       "id": "gianhireview",
@@ -154,7 +154,7 @@ window.FILMS_DATA = {
       "id": "daudauvietsub",
       "name": "Đậu Đậu Vietsub",
       "url": "https://www.youtube.com/@daudau.vietsub",
-      "filmCount": 364
+      "filmCount": 365
     },
     {
       "id": "godsub",
@@ -244,6 +244,138 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_81",
+      "title": "Xuyên Không Thành Thế Tử, Dùng Kiến Thức Hiện Đại Khiến Cả Vương Triều Chấn Động!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 2,
+      "partsStr": "2 phần",
+      "totalDurationSec": 119149,
+      "totalDurationStr": "33 giờ 05 phút",
+      "totalViews": 22000,
+      "totalLikes": 0,
+      "review": "",
+      "genres": [
+        "Võ hiệp / Cổ trang",
+        "Xuyên không / Trọng sinh"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/LpgU2_91otM/hqdefault.jpg",
+      "publishedAt": "2026-11-22T00:00:00+00:00",
+      "updatedAt": "2026-12-02T03:00:36+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "33 GIỜ THỎA MÃN | Xuyên Không Thành Thế Tử, Dùng Kiến Thức Hiện Đại Khiến Cả Vương Triều Chấn Động!",
+          "url": "https://www.youtube.com/watch?v=LpgU2_91otM",
+          "id": "LpgU2_91otM",
+          "duration": 119149,
+          "durationStr": "33:05:49",
+          "publishedAt": "2026-11-22T00:00:00+00:00",
+          "views": 22000,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "2ksub",
+          "channelName": "2K Sub"
+        },
+        {
+          "index": 2,
+          "label": "Mùa 4",
+          "title": "SS4 | Xuyên Không Thành Thế Tử, Dùng Kiến Thức Hiện Đại Khiến Cả Vương Triều Chấn Động!",
+          "url": "https://www.youtube.com/watch?v=Q-HLIfHV2zI",
+          "id": "Q-HLIfHV2zI",
+          "duration": 0,
+          "durationStr": "",
+          "publishedAt": "2026-12-02T03:00:36+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "2ksub",
+          "channelName": "2K Sub"
+        }
+      ],
+      "channelIds": [
+        "2ksub"
+      ]
+    },
+    {
+      "id": "film_7070",
+      "title": "Full | Chuyển Sinh Thành Phạm Nhân Vòng Đen Tôi Cùng Thiên Tài Dược Lý Phá Nát Hắc Thạch Tháp",
+      "channelId": "daudauvietsub",
+      "channelName": "Đậu Đậu Vietsub",
+      "channelUrl": "https://www.youtube.com/@daudau.vietsub",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 24969,
+      "totalDurationStr": "6 giờ 56 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Full | Chuyển Sinh Thành Phạm Nhân Vòng Đen Tôi Cùng Thiên Tài Dược Lý Phá Nát Hắc Thạch Tháp 📋 TÓM TẮT : Dương Trì cùng nữ dược sĩ điên SilVi và Hắc Long thoát khỏi Hắc Thạch Tháp nhờ khế ước sinh tử, sổ sách vạch trần tham ô và công thức Vạn Lương Dược 📋 THÔNG ĐIỆP TÍCH CỰC * Dù bị người đời gắn mác hay rơi vào nghịch cảnh khắc nghiệt, giá trị của bạn...",
+      "genres": [
+        "Xuyên không / Trọng sinh"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/X-bcoOL88-c/hqdefault.jpg",
+      "publishedAt": "2026-12-02T03:00:06+00:00",
+      "updatedAt": "2026-12-02T03:00:06+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full | Chuyển Sinh Thành Phạm Nhân Vòng Đen Tôi Cùng Thiên Tài Dược Lý Phá Nát Hắc Thạch Tháp",
+          "url": "https://www.youtube.com/watch?v=X-bcoOL88-c",
+          "id": "X-bcoOL88-c",
+          "duration": 24969,
+          "durationStr": "6:56:09",
+          "publishedAt": "2026-12-02T03:00:06+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_7069",
+      "title": "Nhặt Được Sắt Vụn, Kích Hoạt Không Gian 100m², Bãi Rác Hóa Kho Báu Cứu Mạng Giữa Đại Hạn!",
+      "channelId": "zzzphim",
+      "channelName": "Zzzphim",
+      "channelUrl": "https://www.youtube.com/@Zzzphim",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 7794,
+      "totalDurationStr": "2 giờ 09 phút",
+      "totalViews": 12,
+      "totalLikes": 1,
+      "review": "Nhặt Được Sắt Vụn, Kích Hoạt Không Gian 100m², Bãi Rác Hóa Kho Báu Cứu Mạng Giữa Đại Hạn!",
+      "genres": [
+        "Hệ thống / Thức tỉnh"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/Jxx7IVfxQlo/hqdefault.jpg",
+      "publishedAt": "2026-12-02T02:52:57+00:00",
+      "updatedAt": "2026-12-02T02:52:57+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Nhặt Được Sắt Vụn, Kích Hoạt Không Gian 100m², Bãi Rác Hóa Kho Báu Cứu Mạng Giữa Đại Hạn!",
+          "url": "https://www.youtube.com/watch?v=Jxx7IVfxQlo",
+          "id": "Jxx7IVfxQlo",
+          "duration": 7794,
+          "durationStr": "2:09:54",
+          "publishedAt": "2026-12-02T02:52:57+00:00",
+          "views": 12,
+          "likes": 1,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7068",
       "title": "Full Phần 1 |【Tận Thế Giáng Lâm: Kẻ Thù Không Đội Trời Chung Bất Ngờ Tìm Đến Tận Cửa!】",
@@ -3865,7 +3997,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i.ytimg.com/vi/pRQ747IqhfU/hqdefault.jpg",
       "publishedAt": "2026-11-21T00:00:00+00:00",
       "updatedAt": "2026-12-01T03:00:34+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3923,7 +4055,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i1.ytimg.com/vi/h0_s80ZScxc/hqdefault.jpg",
       "publishedAt": "2026-12-01T03:00:18+00:00",
       "updatedAt": "2026-12-01T03:00:18+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3961,7 +4093,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i1.ytimg.com/vi/dEZDEHoRiUE/hqdefault.jpg",
       "publishedAt": "2026-12-01T03:00:08+00:00",
       "updatedAt": "2026-12-01T03:00:08+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -30258,49 +30390,6 @@ window.FILMS_DATA = {
       ],
       "channelIds": [
         "vananhstudio"
-      ]
-    },
-    {
-      "id": "film_81",
-      "title": "Xuyên Không Thành Thế Tử, Dùng Kiến Thức Hiện Đại Khiến Cả Vương Triều Chấn Động!",
-      "channelId": "2ksub",
-      "channelName": "2K Sub",
-      "channelUrl": "https://www.youtube.com/@2KSUB2000",
-      "playlistUrl": null,
-      "totalParts": 1,
-      "partsStr": "1 phần (Phần 1)",
-      "totalDurationSec": 119149,
-      "totalDurationStr": "33 giờ 05 phút",
-      "totalViews": 22000,
-      "totalLikes": 0,
-      "review": "",
-      "genres": [
-        "Võ hiệp / Cổ trang",
-        "Xuyên không / Trọng sinh"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/LpgU2_91otM/hqdefault.jpg",
-      "publishedAt": "2026-11-22T00:00:00+00:00",
-      "updatedAt": "2026-11-22T00:00:00+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 1",
-          "title": "33 GIỜ THỎA MÃN | Xuyên Không Thành Thế Tử, Dùng Kiến Thức Hiện Đại Khiến Cả Vương Triều Chấn Động!",
-          "url": "https://www.youtube.com/watch?v=LpgU2_91otM",
-          "id": "LpgU2_91otM",
-          "duration": 119149,
-          "durationStr": "33:05:49",
-          "publishedAt": "2026-11-22T00:00:00+00:00",
-          "views": 22000,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "2ksub",
-          "channelName": "2K Sub"
-        }
-      ],
-      "channelIds": [
-        "2ksub"
       ]
     },
     {
