@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7077,
+    "totalFilms": 7078,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-02T06:30:41.429528+00:00",
+    "lastUpdated": "2026-12-02T06:45:40.542694+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -32,7 +32,7 @@ window.FILMS_DATA = {
       "id": "melacreview",
       "name": "Mễ Lạc Review",
       "url": "https://www.youtube.com/@M%E1%BB%85L%E1%BA%A1cReview",
-      "filmCount": 162
+      "filmCount": 163
     },
     {
       "id": "thienanhstudio9",
@@ -244,6 +244,62 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_7080",
+      "title": "Mùa 1 | Chuyến Tàu Bí Ẩn: Dị Năng Giáng Thế",
+      "channelId": "melacreview",
+      "channelName": "Mễ Lạc Review",
+      "channelUrl": "https://www.youtube.com/@M%E1%BB%85L%E1%BA%A1cReview",
+      "playlistUrl": null,
+      "totalParts": 2,
+      "partsStr": "2 phần",
+      "totalDurationSec": 45569,
+      "totalDurationStr": "12 giờ 39 phút",
+      "totalViews": 75,
+      "totalLikes": 0,
+      "review": "Ủng hộ AD qua Tpbank 0396 0012 601 (NTL) or ghé shopee dưới cmt Mùa 1 | Chuyến Tàu Bí Ẩn: Dị Năng Giáng ThếChuyến tàu tử thần chở theo những người bị cuốn vào vô số thế giới thí luyện đầy rẫy hiểm nguy. Mỗi nhiệm vụ đều có thời gian đếm ngược, thất bại đồng nghĩa với việc bị quy tắc xóa sổ. Trần Dã điềm tĩnh, mưu trí cùng các đồng đội tìm cách sinh tồn...",
+      "genres": [
+        "Cao võ / Dị năng",
+        "Quỷ dị / Linh dị"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/mphd6XWamkI/hqdefault.jpg",
+      "publishedAt": "2026-12-02T06:39:26+00:00",
+      "updatedAt": "2026-12-02T06:39:29+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 1",
+          "title": "Mùa 1 | Chuyến Tàu Bí Ẩn: Dị Năng Giáng Thế",
+          "url": "https://www.youtube.com/watch?v=mphd6XWamkI",
+          "id": "mphd6XWamkI",
+          "duration": 29626,
+          "durationStr": "8:13:46",
+          "publishedAt": "2026-12-02T06:39:26+00:00",
+          "views": 40,
+          "likes": 0,
+          "isRedundant": false
+        },
+        {
+          "index": 2,
+          "label": "Mùa 3",
+          "title": "Mùa 3 | Chuyến Tàu Bí Ẩn: Dị Năng Giáng Thế",
+          "url": "https://www.youtube.com/watch?v=YWprHcJqd7A",
+          "id": "YWprHcJqd7A",
+          "duration": 15943,
+          "durationStr": "4:25:43",
+          "publishedAt": "2026-12-02T06:39:29+00:00",
+          "views": 35,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        }
+      ],
+      "channelIds": [
+        "melacreview"
+      ]
+    },
     {
       "id": "film_7079",
       "title": "5 GIỜ | Toàn Dân Chuyển Chức: Xạ Thủ Nghèo Nhận Thiên Phú Siêu Thần, Càn Quét Phó Bản Địa Ngục!",
