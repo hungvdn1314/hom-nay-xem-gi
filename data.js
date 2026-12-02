@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7072,
+    "totalFilms": 7073,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-02T04:00:48.974496+00:00",
+    "lastUpdated": "2026-12-02T04:15:44.246950+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -130,7 +130,7 @@ window.FILMS_DATA = {
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 693
+      "filmCount": 694
     },
     {
       "id": "naophangtutien",
@@ -244,6 +244,44 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_7075",
+      "title": "9 GIỜ 10 | Trọng Sinh Trước Tận Thế, Sở Hữu Không Gian Tích Trữ Và Báo Thù Kẻ Phản Bội!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 33034,
+      "totalDurationStr": "9 giờ 10 phút",
+      "totalViews": 188,
+      "totalLikes": 12,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: ⚔️ **Lâm Thư** từng bị người thân phản bội, lợi dụng không gian chứa vật tư và hãm hại trong tận thế. May mắn trọng sinh về trước thảm họa, cô quyết tâm thay đổi số phận, thu gom tiền bạc, mua lương thực và chuẩn bị nơi trú ẩn kiên cố. 🔥 Nhờ **không gian lưu trữ đặc biệt** cùng ký...",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Xuyên không / Trọng sinh"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/xYvIQMg2tKs/hqdefault.jpg",
+      "publishedAt": "2026-12-02T04:00:38+00:00",
+      "updatedAt": "2026-12-02T04:00:38+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "9 GIỜ 10 | Trọng Sinh Trước Tận Thế, Sở Hữu Không Gian Tích Trữ Và Báo Thù Kẻ Phản Bội!",
+          "url": "https://www.youtube.com/watch?v=xYvIQMg2tKs",
+          "id": "xYvIQMg2tKs",
+          "duration": 33034,
+          "durationStr": "9:10:34",
+          "publishedAt": "2026-12-02T04:00:38+00:00",
+          "views": 188,
+          "likes": 12,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7074",
       "title": "Trọng Sinh Trước Tận Thế 3 Ngày Tôi Vét Sạch Kho Đối Thủ Dắt Cả Nhà Tự Lập Căn Cứ | Đậu Đậu Vietsub",
@@ -3824,7 +3862,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i1.ytimg.com/vi/lcKPLrBmysU/hqdefault.jpg",
       "publishedAt": "2026-12-01T04:12:04+00:00",
       "updatedAt": "2026-12-01T04:12:04+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3968,7 +4006,7 @@ window.FILMS_DATA = {
       "totalLikes": 640,
       "publishedAt": "2026-08-31T00:00:00+00:00",
       "updatedAt": "2026-12-01T04:01:34+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "channelIds": [
         "melacreview"
       ]
