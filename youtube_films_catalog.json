@@ -6,7 +6,7 @@
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-02T01:45:39.914269+00:00",
+    "lastUpdated": "2026-12-02T02:00:53.760004+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -244,6 +244,64 @@
     }
   ],
   "films": [
+    {
+      "id": "film_2005",
+      "title": "Ẩn Tu Với Hệ Thống Điểm Danh, Một Ngày Ta Bước Thẳng Tới Đại Đế",
+      "channelId": "2ksub",
+      "channelIds": [
+        "2ksub"
+      ],
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 2,
+      "partsStr": "2 phần",
+      "totalDurationSec": 80543,
+      "totalDurationStr": "22 giờ 22 phút",
+      "totalViews": 111000,
+      "totalLikes": 1,
+      "review": "",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/o0rS_rICLHQ/hqdefault.jpg",
+      "publishedAt": "2026-10-10T00:00:00+00:00",
+      "updatedAt": "2026-12-02T02:00:19+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 1",
+          "title": "SS1-SS7 19 GIỜ | Ẩn Tu Với Hệ Thống Điểm Danh, Một Ngày Ta Bước Thẳng Tới Đại Đế | 2K Sub",
+          "url": "https://www.youtube.com/watch?v=o0rS_rICLHQ",
+          "id": "o0rS_rICLHQ",
+          "duration": 69059,
+          "durationStr": "19:10:59",
+          "publishedAt": "2026-10-10T00:00:00+00:00",
+          "views": 111000,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "2ksub",
+          "channelName": "2K Sub"
+        },
+        {
+          "index": 2,
+          "label": "Mùa 8",
+          "title": "SS8 | Ẩn Tu Với Hệ Thống Điểm Danh, Một Ngày Ta Bước Thẳng Tới Đại Đế | 2K Sub",
+          "url": "https://www.youtube.com/watch?v=znE2h4S3Z1M",
+          "id": "znE2h4S3Z1M",
+          "duration": 11484,
+          "durationStr": "3:11:24",
+          "publishedAt": "2026-12-02T02:00:19+00:00",
+          "views": 0,
+          "likes": 1,
+          "isRedundant": false,
+          "channelId": "2ksub",
+          "channelName": "2K Sub"
+        }
+      ]
+    },
     {
       "id": "film_7067",
       "title": "Full Phần 1 |【Đánh Tổ Đội Lại Đuổi Hỗ Trợ? Sau Khi Ta Rời Đội, Các Ngươi Khóc Lóc Hối Hận Làm Gì?!】",
@@ -142532,49 +142590,6 @@
           "isRedundant": false,
           "channelId": "naophangtutien",
           "channelName": "Não Phẳng Tu Tiên"
-        }
-      ]
-    },
-    {
-      "id": "film_2005",
-      "title": "Ẩn Tu Với Hệ Thống Điểm Danh, Một Ngày Ta Bước Thẳng Tới Đại Đế",
-      "channelId": "2ksub",
-      "channelIds": [
-        "2ksub"
-      ],
-      "channelName": "2K Sub",
-      "channelUrl": "https://www.youtube.com/@2KSUB2000",
-      "playlistUrl": null,
-      "totalParts": 1,
-      "partsStr": "1 phần (Phần 1)",
-      "totalDurationSec": 69059,
-      "totalDurationStr": "19 giờ 10 phút",
-      "totalViews": 111000,
-      "totalLikes": 0,
-      "review": "",
-      "genres": [
-        "Tu tiên / Huyền huyễn",
-        "Hệ thống / Thức tỉnh"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/o0rS_rICLHQ/hqdefault.jpg",
-      "publishedAt": "2026-10-10T00:00:00+00:00",
-      "updatedAt": "2026-10-10T00:00:00+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Mùa 1",
-          "title": "SS1-SS7 19 GIỜ | Ẩn Tu Với Hệ Thống Điểm Danh, Một Ngày Ta Bước Thẳng Tới Đại Đế | 2K Sub",
-          "url": "https://www.youtube.com/watch?v=o0rS_rICLHQ",
-          "id": "o0rS_rICLHQ",
-          "duration": 69059,
-          "durationStr": "19:10:59",
-          "publishedAt": "2026-10-10T00:00:00+00:00",
-          "views": 111000,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "2ksub",
-          "channelName": "2K Sub"
         }
       ]
     },
