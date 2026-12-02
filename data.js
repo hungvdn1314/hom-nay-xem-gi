@@ -6,7 +6,7 @@ window.FILMS_DATA = {
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-02T17:01:02.234584+00:00",
+    "lastUpdated": "2026-12-02T17:15:44.898419+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -244,6 +244,78 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_843",
+      "title": "Sơn Hải Tàng Khư, Vô Nhãn Khuy Thiên",
+      "channelId": "naophangtutien",
+      "channelIds": [
+        "naophangtutien"
+      ],
+      "channelName": "Não Phẳng Tu Tiên",
+      "channelUrl": "https://www.youtube.com/@nao-phang",
+      "playlistUrl": null,
+      "totalParts": 3,
+      "partsStr": "3 phần",
+      "totalDurationSec": 27279,
+      "totalDurationStr": "7 giờ 34 phút",
+      "totalViews": 61033,
+      "totalLikes": 7,
+      "review": "",
+      "genres": [
+        "Hoạt hình 3D Chọn Lọc"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/c4dcw5kaHfQ/hqdefault.jpg",
+      "publishedAt": "2026-09-24T00:00:00+00:00",
+      "updatedAt": "2026-12-02T17:00:46+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 6",
+          "title": "Phần 6: Sơn Hải Tàng Khư, Vô Nhãn Khuy Thiên",
+          "url": "https://www.youtube.com/watch?v=c4dcw5kaHfQ",
+          "id": "c4dcw5kaHfQ",
+          "duration": 8014,
+          "durationStr": "2:13:34",
+          "publishedAt": "2026-09-24T00:00:00+00:00",
+          "views": 42000,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "naophangtutien",
+          "channelName": "Não Phẳng Tu Tiên"
+        },
+        {
+          "index": 2,
+          "label": "Phần 9",
+          "title": "Phần 9: Sơn Hải Tàng Khư, Vô Nhãn Khuy Thiên",
+          "url": "https://www.youtube.com/watch?v=KCSW9nGqbJE",
+          "id": "KCSW9nGqbJE",
+          "duration": 9288,
+          "durationStr": "2:34:48",
+          "publishedAt": "2026-11-11T10:49:42.537089+00:00",
+          "views": 19000,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "naophangtutien",
+          "channelName": "Não Phẳng Tu Tiên"
+        },
+        {
+          "index": 3,
+          "label": "Phần 10",
+          "title": "Phần 10: Sơn Hải Tàng Khư, Vô Nhãn Khuy Thiên",
+          "url": "https://www.youtube.com/watch?v=0V8phfN9xgs",
+          "id": "0V8phfN9xgs",
+          "duration": 9977,
+          "durationStr": "2:46:17",
+          "publishedAt": "2026-12-02T17:00:46+00:00",
+          "views": 33,
+          "likes": 7,
+          "isRedundant": false,
+          "channelId": "naophangtutien",
+          "channelName": "Não Phẳng Tu Tiên"
+        }
+      ]
+    },
     {
       "id": "film_7104",
       "title": "Full Phần 1 | Sinh Tồn Quốc Vận: Bé Cá Chép May Mắn Ra Tay Cứu Vận Mệnh Hoa Hạ!",
@@ -67959,63 +68031,6 @@ window.FILMS_DATA = {
           "durationStr": "2:02:39",
           "publishedAt": "2026-11-11T10:49:42.537089+00:00",
           "views": 15000,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "naophangtutien",
-          "channelName": "Não Phẳng Tu Tiên"
-        }
-      ]
-    },
-    {
-      "id": "film_843",
-      "title": "Sơn Hải Tàng Khư, Vô Nhãn Khuy Thiên",
-      "channelId": "naophangtutien",
-      "channelIds": [
-        "naophangtutien"
-      ],
-      "channelName": "Não Phẳng Tu Tiên",
-      "channelUrl": "https://www.youtube.com/@nao-phang",
-      "playlistUrl": null,
-      "totalParts": 2,
-      "partsStr": "2 phần",
-      "totalDurationSec": 17302,
-      "totalDurationStr": "4 giờ 48 phút",
-      "totalViews": 61000,
-      "totalLikes": 0,
-      "review": "",
-      "genres": [
-        "Hoạt hình 3D Chọn Lọc"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/c4dcw5kaHfQ/hqdefault.jpg",
-      "publishedAt": "2026-09-24T00:00:00+00:00",
-      "updatedAt": "2026-11-11T10:49:42.537089+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 6",
-          "title": "Phần 6: Sơn Hải Tàng Khư, Vô Nhãn Khuy Thiên",
-          "url": "https://www.youtube.com/watch?v=c4dcw5kaHfQ",
-          "id": "c4dcw5kaHfQ",
-          "duration": 8014,
-          "durationStr": "2:13:34",
-          "publishedAt": "2026-09-24T00:00:00+00:00",
-          "views": 42000,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "naophangtutien",
-          "channelName": "Não Phẳng Tu Tiên"
-        },
-        {
-          "index": 2,
-          "label": "Phần 9",
-          "title": "Phần 9: Sơn Hải Tàng Khư, Vô Nhãn Khuy Thiên",
-          "url": "https://www.youtube.com/watch?v=KCSW9nGqbJE",
-          "id": "KCSW9nGqbJE",
-          "duration": 9288,
-          "durationStr": "2:34:48",
-          "publishedAt": "2026-11-11T10:49:42.537089+00:00",
-          "views": 19000,
           "likes": 0,
           "isRedundant": false,
           "channelId": "naophangtutien",
