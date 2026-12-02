@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 7086,
+    "totalFilms": 7088,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-02T10:30:38.633181+00:00",
+    "lastUpdated": "2026-12-02T10:45:41.424659+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -180,7 +180,7 @@
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 109,
+      "filmCount": 110,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -230,7 +230,7 @@
       "id": "mycherrysub2",
       "name": "Bản Tin Cherry",
       "url": "https://www.youtube.com/@MyCherrySub2",
-      "filmCount": 186,
+      "filmCount": 187,
       "groupId": "group_mycherrysub",
       "groupName": "Hệ Thống MyCherrySub"
     },
@@ -244,6 +244,82 @@
     }
   ],
   "films": [
+    {
+      "id": "film_7090",
+      "title": "[Full 1] Trọng Sinh Chỉ Muốn Nằm Im, Nào Ngờ Hoa Khôi Lạnh Lùng Đòi Lấy Thân Báo Đáp! | MyCherrySub",
+      "channelId": "mycherrysub2",
+      "channelName": "Bản Tin Cherry",
+      "channelUrl": "https://www.youtube.com/@MyCherrySub2",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 8318,
+      "totalDurationStr": "2 giờ 18 phút",
+      "totalViews": 64,
+      "totalLikes": 11,
+      "review": "📽Phim: [Full 1] Trọng Sinh Chỉ Muốn Nằm Im, Nào Ngờ Hoa Khôi Lạnh Lùng Đòi Lấy Thân Báo Đáp! | MyCherrySub Tóm tắt: Nam chính Tô Trạch – vốn là một nhà khoa học thiên tài ở kiếp trước – bất ngờ xuyên không quay trở lại mười năm trước, thời điểm còn là sinh viên đại học. Kiếp này, anh chỉ muốn sống an nhàn, \"nằm im\" hưởng thụ và dứt khoát từ bỏ mối tình...",
+      "genres": [
+        "Đô thị / Ngôn tình",
+        "Xuyên không / Trọng sinh"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/tH6Ntw88M4I/hqdefault.jpg",
+      "publishedAt": "2026-12-02T10:40:49+00:00",
+      "updatedAt": "2026-12-02T10:40:49+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "[Full 1] Trọng Sinh Chỉ Muốn Nằm Im, Nào Ngờ Hoa Khôi Lạnh Lùng Đòi Lấy Thân Báo Đáp! | MyCherrySub",
+          "url": "https://www.youtube.com/watch?v=tH6Ntw88M4I",
+          "id": "tH6Ntw88M4I",
+          "duration": 8318,
+          "durationStr": "2:18:38",
+          "publishedAt": "2026-12-02T10:40:49+00:00",
+          "views": 64,
+          "likes": 11,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_7089",
+      "title": "Mùa 1–3 | Toàn Dân Rút Thẻ: Ta Rút Trúng Thẻ Thân Phận Thần Linh, Trọng Sinh Nghịch Tập",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 18545,
+      "totalDurationStr": "5 giờ 09 phút",
+      "totalViews": 40,
+      "totalLikes": 4,
+      "review": "🎬 【Mùa 1–3 | Toàn Dân Rút Thẻ: Ta Rút Trúng Thẻ Thân Phận Thần Linh, Trọng Sinh Nghịch Tập Thay Đổi Vận Mệnh!】 🃏⚡ Trong thời đại toàn dân rút thẻ, mỗi tấm thẻ đều có thể quyết định thân phận, sức mạnh và vận mệnh của một người! Sau khi trọng sinh, nhân vật chính bất ngờ rút trúng Thẻ Thân Phận Thần Linh, mở ra cơ hội nghịch thiên cải mệnh. Mang theo ký...",
+      "genres": [
+        "Trò chơi / Phó bản",
+        "Đô thị / Ngôn tình"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/N5k2SvMRBlw/hqdefault.jpg",
+      "publishedAt": "2026-12-02T10:34:46+00:00",
+      "updatedAt": "2026-12-02T10:34:46+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 1-3",
+          "title": "Mùa 1–3 | Toàn Dân Rút Thẻ: Ta Rút Trúng Thẻ Thân Phận Thần Linh, Trọng Sinh Nghịch Tập",
+          "url": "https://www.youtube.com/watch?v=N5k2SvMRBlw",
+          "id": "N5k2SvMRBlw",
+          "duration": 18545,
+          "durationStr": "5:09:05",
+          "publishedAt": "2026-12-02T10:34:46+00:00",
+          "views": 40,
+          "likes": 4,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7088",
       "title": "Sinh Tồn Trên Tàu Điện Cùng 5 Mỹ Nữ Xinh Đẹp | Đậu Đậu Vietsub",
