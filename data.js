@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7083,
+    "totalFilms": 7085,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-02T09:45:32.495635+00:00",
+    "lastUpdated": "2026-12-02T10:00:45.917974+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -130,7 +130,7 @@ window.FILMS_DATA = {
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 699
+      "filmCount": 700
     },
     {
       "id": "naophangtutien",
@@ -180,7 +180,7 @@ window.FILMS_DATA = {
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 108,
+      "filmCount": 109,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -244,6 +244,81 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_7086",
+      "title": "15 GIỜ 20 THỎA MÃN | Tu Tiên Hài Hước: Đệ Tử Phế Nghịch Thiên, Dùng Khoa Học Cải Tạo Linh Căn!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 0,
+      "totalDurationStr": "Đang cập nhật",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: ⚔️ **Lạc Viễn** là đệ tử Thanh Sơn Tông nổi tiếng nghịch ngợm, chuyên gây ra những chuyện khiến tông chủ và trưởng lão đau đầu. Tuy nhiên, hắn lại có tư duy tu tiên khác thường, sử dụng kiến thức khoa học để nghiên cứu linh căn, cải tạo công pháp và tìm ra những phương pháp tu...",
+      "genres": [
+        "Tu tiên / Huyền huyễn"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/mqywGrx6leM/hqdefault.jpg",
+      "publishedAt": "2026-12-02T10:00:31+00:00",
+      "updatedAt": "2026-12-02T10:00:31+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "15 GIỜ 20 THỎA MÃN | Tu Tiên Hài Hước: Đệ Tử Phế Nghịch Thiên, Dùng Khoa Học Cải Tạo Linh Căn!",
+          "url": "https://www.youtube.com/watch?v=mqywGrx6leM",
+          "id": "mqywGrx6leM",
+          "duration": 0,
+          "durationStr": "",
+          "publishedAt": "2026-12-02T10:00:31+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_7087",
+      "title": "Full Phần 1 |【Toàn Dân Tranh Bá: Từ Tù Trưởng Bộ Lạc Nguyên Thủy Đến Bá Chủ Thống Ngự Tinh Hà!】",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 14290,
+      "totalDurationStr": "3 giờ 58 phút",
+      "totalViews": 28,
+      "totalLikes": 3,
+      "review": "🎬 【Toàn Dân Tranh Bá: Từ Tù Trưởng Bộ Lạc Nguyên Thủy Đến Bá Chủ Thống Ngự Tinh Hà!】 🏹🌍 Khi thời đại toàn dân tranh bá mở ra, nhân vật chính bắt đầu hành trình từ thân phận tù trưởng của một bộ lạc nguyên thủy nhỏ bé! Đối mặt với điều kiện sinh tồn khắc nghiệt, hắn phải từng bước thu thập tài nguyên, phát triển bộ lạc, xây dựng quân đội và mở rộng lãnh...",
+      "genres": [
+        "Trò chơi / Phó bản",
+        "Sinh tồn / Mạt thế"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/nyRJ6wESDHU/hqdefault.jpg",
+      "publishedAt": "2026-12-02T09:47:16+00:00",
+      "updatedAt": "2026-12-02T09:47:16+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full Phần 1 |【Toàn Dân Tranh Bá: Từ Tù Trưởng Bộ Lạc Nguyên Thủy Đến Bá Chủ Thống Ngự Tinh Hà!】",
+          "url": "https://www.youtube.com/watch?v=nyRJ6wESDHU",
+          "id": "nyRJ6wESDHU",
+          "duration": 14290,
+          "durationStr": "3:58:10",
+          "publishedAt": "2026-12-02T09:47:16+00:00",
+          "views": 28,
+          "likes": 3,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7085",
       "title": "Bé Gái 5 Tuổi Sở Hữu Thần Lực Cõng Mẹ Xông Vào Quân Doanh Tìm Cha",
@@ -3696,7 +3771,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i3.ytimg.com/vi/RDGnUU0Qpp8/hqdefault.jpg",
       "publishedAt": "2026-12-01T10:00:39+00:00",
       "updatedAt": "2026-12-01T10:00:39+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3734,7 +3809,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i4.ytimg.com/vi/SxerbpJdmGE/hqdefault.jpg",
       "publishedAt": "2026-12-01T10:00:21+00:00",
       "updatedAt": "2026-12-01T10:00:21+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3772,7 +3847,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i3.ytimg.com/vi/BIZNio1lS6k/hqdefault.jpg",
       "publishedAt": "2026-12-01T10:00:19+00:00",
       "updatedAt": "2026-12-01T10:00:19+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
