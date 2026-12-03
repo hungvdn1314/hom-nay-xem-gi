@@ -6,7 +6,7 @@ window.FILMS_DATA = {
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-03T03:30:39.187798+00:00",
+    "lastUpdated": "2026-12-03T03:45:53.301626+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -244,6 +244,95 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_21",
+      "title": "Shipper Thức Tỉnh Hệ Thống Nghề Nghiệp Ngẫu Nhiên Mỗi Tuần!",
+      "channelId": "vanmonggiao",
+      "channelName": "Vân Mộng Studio",
+      "channelUrl": "https://www.youtube.com/@vanmonggiao",
+      "playlistUrl": null,
+      "totalParts": 4,
+      "partsStr": "4 phần",
+      "totalDurationSec": 40797,
+      "totalDurationStr": "11 giờ 19 phút",
+      "review": "【Shipper Thức Tỉnh Hệ Thống Nghề Nghiệp Ngẫu Nhiên Mỗi Tuần!】 Từ một chàng trai làm nghề giao hàng bình thường, nam chính bất ngờ kích hoạt Hệ Thống Nghề Nghiệp Ngẫu Nhiên, sở hữu năng lực vô cùng đặc biệt: Mỗi tuần lại được trải nghiệm một nghề nghiệp hoàn toàn mới! Từ công việc shipper quen thuộc đến những ngành nghề đầy bất ngờ, hắn bắt đầu hành trình...",
+      "genres": [
+        "Đô thị / Ngôn tình",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/RfmSiLuQ4sk/hqdefault.jpg",
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Fulll Phần 1 | Shipper Thức Tỉnh Hệ Thống Nghề Nghiệp Ngẫu Nhiên Mỗi Tuần!",
+          "url": "https://www.youtube.com/watch?v=RfmSiLuQ4sk",
+          "id": "RfmSiLuQ4sk",
+          "duration": 9026,
+          "durationStr": "2:30:26",
+          "isRedundant": false,
+          "views": 207431,
+          "likes": 3940,
+          "publishedAt": "2026-10-26T00:00:00+00:00",
+          "channelId": "vanmonggiao",
+          "channelName": "Vân Mộng Studio"
+        },
+        {
+          "index": 2,
+          "label": "Phần 2",
+          "title": "Fulll Phần 2 | Shipper Thức Tỉnh Hệ Thống Nghề Nghiệp Ngẫu Nhiên Mỗi Tuần!",
+          "url": "https://www.youtube.com/watch?v=_X8w8-4XdxA",
+          "id": "_X8w8-4XdxA",
+          "duration": 11401,
+          "durationStr": "3:10:01",
+          "isRedundant": false,
+          "publishedAt": "2026-11-11T09:17:58+00:00",
+          "views": 37191,
+          "likes": 804,
+          "channelId": "vanmonggiao",
+          "channelName": "Vân Mộng Studio"
+        },
+        {
+          "index": 3,
+          "label": "Phần 3",
+          "title": "Full Phần 3 | Shipper Thức Tỉnh Hệ Thống Nghề Nghiệp Ngẫu Nhiên Mỗi Tuần!",
+          "url": "https://www.youtube.com/watch?v=O6Y8NMwduxo",
+          "id": "O6Y8NMwduxo",
+          "duration": 10014,
+          "durationStr": "2:46:54",
+          "publishedAt": "2026-11-24T03:15:39+00:00",
+          "views": 5,
+          "likes": 1,
+          "isRedundant": false,
+          "channelId": "vananhstudio",
+          "channelName": "Vạn Ảnh Studio"
+        },
+        {
+          "index": 4,
+          "label": "Phần 4",
+          "title": "Full Phần 4 | Shipper Thức Tỉnh Hệ Thống Nghề Nghiệp Ngẫu Nhiên Mỗi Tuần!",
+          "url": "https://www.youtube.com/watch?v=vHnpolCiTYE",
+          "id": "vHnpolCiTYE",
+          "duration": 10356,
+          "durationStr": "2:52:36",
+          "publishedAt": "2026-12-03T03:45:09+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "vananhstudio",
+          "channelName": "Vạn Ảnh Studio"
+        }
+      ],
+      "updatedAt": "2026-12-03T03:45:09+00:00",
+      "isRecent24h": true,
+      "publishedAt": "2026-11-11T09:17:58+00:00",
+      "totalViews": 244627,
+      "totalLikes": 4745,
+      "channelIds": [
+        "vanmonggiao",
+        "vananhstudio"
+      ]
+    },
     {
       "id": "film_7109",
       "title": "Thế Giới Thang Máy  Từ Tân Thủ Đến Kẻ Thống Trị Các Tầng Tháp  S+|  Đậu Đậu Vietsub",
@@ -3602,7 +3691,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i4.ytimg.com/vi/CPP3bK47sGE/hqdefault.jpg",
       "publishedAt": "2026-12-02T03:39:51+00:00",
       "updatedAt": "2026-12-02T03:39:51+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -27797,80 +27886,6 @@ window.FILMS_DATA = {
           "likes": 16,
           "isRedundant": false
         }
-      ]
-    },
-    {
-      "id": "film_21",
-      "title": "Shipper Thức Tỉnh Hệ Thống Nghề Nghiệp Ngẫu Nhiên Mỗi Tuần!",
-      "channelId": "vanmonggiao",
-      "channelName": "Vân Mộng Studio",
-      "channelUrl": "https://www.youtube.com/@vanmonggiao",
-      "playlistUrl": null,
-      "totalParts": 3,
-      "partsStr": "3 phần",
-      "totalDurationSec": 30441,
-      "totalDurationStr": "8 giờ 27 phút",
-      "review": "【Shipper Thức Tỉnh Hệ Thống Nghề Nghiệp Ngẫu Nhiên Mỗi Tuần!】 Từ một chàng trai làm nghề giao hàng bình thường, nam chính bất ngờ kích hoạt Hệ Thống Nghề Nghiệp Ngẫu Nhiên, sở hữu năng lực vô cùng đặc biệt: Mỗi tuần lại được trải nghiệm một nghề nghiệp hoàn toàn mới! Từ công việc shipper quen thuộc đến những ngành nghề đầy bất ngờ, hắn bắt đầu hành trình...",
-      "genres": [
-        "Đô thị / Ngôn tình",
-        "Hệ thống / Thức tỉnh"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/RfmSiLuQ4sk/hqdefault.jpg",
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 1",
-          "title": "Fulll Phần 1 | Shipper Thức Tỉnh Hệ Thống Nghề Nghiệp Ngẫu Nhiên Mỗi Tuần!",
-          "url": "https://www.youtube.com/watch?v=RfmSiLuQ4sk",
-          "id": "RfmSiLuQ4sk",
-          "duration": 9026,
-          "durationStr": "2:30:26",
-          "isRedundant": false,
-          "views": 207431,
-          "likes": 3940,
-          "publishedAt": "2026-10-26T00:00:00+00:00",
-          "channelId": "vanmonggiao",
-          "channelName": "Vân Mộng Studio"
-        },
-        {
-          "index": 2,
-          "label": "Phần 2",
-          "title": "Fulll Phần 2 | Shipper Thức Tỉnh Hệ Thống Nghề Nghiệp Ngẫu Nhiên Mỗi Tuần!",
-          "url": "https://www.youtube.com/watch?v=_X8w8-4XdxA",
-          "id": "_X8w8-4XdxA",
-          "duration": 11401,
-          "durationStr": "3:10:01",
-          "isRedundant": false,
-          "publishedAt": "2026-11-11T09:17:58+00:00",
-          "views": 37191,
-          "likes": 804,
-          "channelId": "vanmonggiao",
-          "channelName": "Vân Mộng Studio"
-        },
-        {
-          "index": 3,
-          "label": "Phần 3",
-          "title": "Full Phần 3 | Shipper Thức Tỉnh Hệ Thống Nghề Nghiệp Ngẫu Nhiên Mỗi Tuần!",
-          "url": "https://www.youtube.com/watch?v=O6Y8NMwduxo",
-          "id": "O6Y8NMwduxo",
-          "duration": 10014,
-          "durationStr": "2:46:54",
-          "publishedAt": "2026-11-24T03:15:39+00:00",
-          "views": 5,
-          "likes": 1,
-          "isRedundant": false,
-          "channelId": "vananhstudio",
-          "channelName": "Vạn Ảnh Studio"
-        }
-      ],
-      "updatedAt": "2026-11-24T03:15:39+00:00",
-      "isRecent24h": false,
-      "publishedAt": "2026-11-11T09:17:58+00:00",
-      "totalViews": 244627,
-      "totalLikes": 4745,
-      "channelIds": [
-        "vanmonggiao",
-        "vananhstudio"
       ]
     },
     {
