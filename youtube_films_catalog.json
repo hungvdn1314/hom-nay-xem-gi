@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 7121,
+    "totalFilms": 7122,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-03T08:45:35.640460+00:00",
+    "lastUpdated": "2026-12-03T09:01:00.993299+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -106,7 +106,7 @@
       "id": "tieumuoingontinh",
       "name": "Tiểu Muội Ngôn Tình",
       "url": "https://www.youtube.com/@TieuMuoiNgonTinh",
-      "filmCount": 92
+      "filmCount": 93
     },
     {
       "id": "cibiisub",
@@ -244,6 +244,44 @@
     }
   ],
   "films": [
+    {
+      "id": "film_7124",
+      "title": "Trưởng Nữ Tài Phiệt Lớn Lên Ở Đông Bắc Về Seoul, Cả Nhà Cưng Hết Mực!",
+      "channelId": "tieumuoingontinh",
+      "channelName": "Tiểu Muội Ngôn Tình",
+      "channelUrl": "https://www.youtube.com/@TieuMuoiNgonTinh",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 6320,
+      "totalDurationStr": "1 giờ 45 phút",
+      "totalViews": 35,
+      "totalLikes": 2,
+      "review": "Triệu Thanh, trưởng nữ thất lạc của tài phiệt họ Kim tại Hàn Quốc, lớn lên ở Đông Bắc hào sảng. Trở về Seoul nhận thân, bằng sự chân thành và cá tính mạnh mẽ, cô sưởi ấm cả gia đình, bảo vệ em gái khỏi bắt nạt học đường và chinh phục thiếu gia Thôi Hữu Lẫm. ❖ Thể loại: Phim Hoạt Hình 3D, Donghua Thuyết Minh, Tiên Tôn Trùng Sinh Đô Thị, Cơ Giáp Mạt Nhật,...",
+      "genres": [
+        "Đô thị / Ngôn tình",
+        "Tu tiên / Huyền huyễn"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/gVvite9K7c0/hqdefault.jpg",
+      "publishedAt": "2026-12-03T08:46:11+00:00",
+      "updatedAt": "2026-12-03T08:46:11+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Trưởng Nữ Tài Phiệt Lớn Lên Ở Đông Bắc Về Seoul, Cả Nhà Cưng Hết Mực!",
+          "url": "https://www.youtube.com/watch?v=gVvite9K7c0",
+          "id": "gVvite9K7c0",
+          "duration": 6320,
+          "durationStr": "1:45:20",
+          "publishedAt": "2026-12-03T08:46:11+00:00",
+          "views": 35,
+          "likes": 2,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7122",
       "title": "P1, Thiếu Niên Thức Tỉnh Kiếm Tiên, Sở Hữu Năng Lực Đọc Tiếng Lòng Vạn Vật, Sinh Tồn Giữa Mạt Thế",
@@ -3164,7 +3202,7 @@
       "thumbnail": "https://i3.ytimg.com/vi/R7uhfVajvWE/hqdefault.jpg",
       "publishedAt": "2026-12-02T09:00:21+00:00",
       "updatedAt": "2026-12-02T09:00:21+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
