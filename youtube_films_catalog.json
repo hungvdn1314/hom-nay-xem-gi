@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 7132,
+    "totalFilms": 7134,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-03T11:52:13.365851+00:00",
+    "lastUpdated": "2026-12-03T12:00:46.721156+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -154,7 +154,7 @@
       "id": "daudauvietsub",
       "name": "Đậu Đậu Vietsub",
       "url": "https://www.youtube.com/@daudau.vietsub",
-      "filmCount": 376
+      "filmCount": 377
     },
     {
       "id": "godsub",
@@ -180,7 +180,7 @@
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 123,
+      "filmCount": 124,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -244,6 +244,81 @@
     }
   ],
   "films": [
+    {
+      "id": "film_7135",
+      "title": "Khởi Đầu Bằng Goblin Phế Vật Và Xe Ba Bánh Ai Dè Biến Thành Trùm Cướp Tận Thế! | Đậu Đậu Vietsub",
+      "channelId": "daudauvietsub",
+      "channelName": "Đậu Đậu Vietsub",
+      "channelUrl": "https://www.youtube.com/@daudau.vietsub",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 10560,
+      "totalDurationStr": "2 giờ 56 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Khởi Đầu Bằng Goblin Phế Vật Và Xe Ba Bánh Ai Dè Biến Thành Trùm Cướp Tận Thế! | Đậu Đậu Vietsub 📋 TÓM TẮT : Trần Phàm khởi đầu với Goblin, xe ba bánh, dùng hệ thống gán thuộc tính độ xe, săn Boss, đi cướp, phát triển quân đoàn và phản công bang hội. 📋 THÔNG ĐIỆP TÍCH CỰC * Dù bị người đời gắn mác hay rơi vào nghịch cảnh khắc nghiệt, giá trị của bạn vẫn...",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Trò chơi / Phó bản"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/17PJDdu7vYc/hqdefault.jpg",
+      "publishedAt": "2026-12-03T12:00:28+00:00",
+      "updatedAt": "2026-12-03T12:00:28+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Khởi Đầu Bằng Goblin Phế Vật Và Xe Ba Bánh Ai Dè Biến Thành Trùm Cướp Tận Thế! | Đậu Đậu Vietsub",
+          "url": "https://www.youtube.com/watch?v=17PJDdu7vYc",
+          "id": "17PJDdu7vYc",
+          "duration": 10560,
+          "durationStr": "2:56:00",
+          "publishedAt": "2026-12-03T12:00:28+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_7136",
+      "title": "Full Phần 1 |【Trù Thần Kéo Dài Sinh Mệnh: Một Đĩa Cơm Chiên Giá 188 Đô La!】",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 7965,
+      "totalDurationStr": "2 giờ 12 phút",
+      "totalViews": 3,
+      "totalLikes": 1,
+      "review": "🎬 【Trù Thần Kéo Dài Sinh Mệnh: Một Đĩa Cơm Chiên Giá 188 Đô La!】 👨‍🍳🍚 Một đĩa cơm chiên tưởng chừng bình thường lại có giá lên tới 188 đô la, khiến thực khách không khỏi kinh ngạc! Thế nhưng, đằng sau mức giá đắt đỏ ấy lại ẩn chứa bí mật phi thường liên quan đến khả năng kéo dài sinh mệnh bằng mỹ thực. Với tài nghệ nấu nướng đặc biệt, nhân vật chính mở...",
+      "genres": [
+        "Hoạt hình 3D Chọn Lọc"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/T-yEtGfyS7c/hqdefault.jpg",
+      "publishedAt": "2026-12-03T11:56:57+00:00",
+      "updatedAt": "2026-12-03T11:56:57+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full Phần 1 |【Trù Thần Kéo Dài Sinh Mệnh: Một Đĩa Cơm Chiên Giá 188 Đô La!】",
+          "url": "https://www.youtube.com/watch?v=T-yEtGfyS7c",
+          "id": "T-yEtGfyS7c",
+          "duration": 7965,
+          "durationStr": "2:12:45",
+          "publishedAt": "2026-12-03T11:56:57+00:00",
+          "views": 3,
+          "likes": 1,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7134",
       "title": "Xuyên Không, Tiểu Khất Cái Mang Vật Tư Cứu Cả Nhóm, Nào Ngờ Đổi Đời Thành Gia Đình Giàu Có!",
@@ -3056,7 +3131,7 @@
       "thumbnail": "https://i3.ytimg.com/vi/2hSMue2QyDM/hqdefault.jpg",
       "publishedAt": "2026-11-11T04:00:07+00:00",
       "updatedAt": "2026-12-02T12:00:25+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3146,7 +3221,7 @@
       "thumbnail": "https://i4.ytimg.com/vi/oFbMysyWTdg/hqdefault.jpg",
       "publishedAt": "2026-12-02T12:00:10+00:00",
       "updatedAt": "2026-12-02T12:00:10+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3184,7 +3259,7 @@
       "thumbnail": "https://i4.ytimg.com/vi/7TLkfjL48M8/hqdefault.jpg",
       "publishedAt": "2026-12-02T12:00:06+00:00",
       "updatedAt": "2026-12-02T12:00:06+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
