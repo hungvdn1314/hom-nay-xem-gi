@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7118,
+    "totalFilms": 7119,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-03T07:45:31.901038+00:00",
+    "lastUpdated": "2026-12-03T08:00:46.590134+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -130,7 +130,7 @@ window.FILMS_DATA = {
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 710
+      "filmCount": 711
     },
     {
       "id": "naophangtutien",
@@ -244,6 +244,44 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_7121",
+      "title": "5GIỜ25 | Hệ Thống Sát Thần: Từ Võ Phu Vô Danh, Ta Triệu Hồi Đại Tuyết Long Kỵ Chinh Chiến Thiên Hạ!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 19544,
+      "totalDurationStr": "5 giờ 25 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: ⚔️ **Ninh Phàm** xuyên không đến Đại Chu, trở thành một võ phu nơi biên ải. Trong trận chiến với quân Bắc Mãng, hắn thức tỉnh **Hệ Thống Sát Thần**, có thể nhận điểm kinh nghiệm, tăng tu vi và lĩnh thưởng mỗi khi chém giết kẻ địch. 🔥 Từ một võ phu yếu ớt, Ninh Phàm liên tục đột...",
+      "genres": [
+        "Trò chơi / Phó bản",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/MvKO2aHyn5A/hqdefault.jpg",
+      "publishedAt": "2026-12-03T08:00:06+00:00",
+      "updatedAt": "2026-12-03T08:00:06+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "5GIỜ25 | Hệ Thống Sát Thần: Từ Võ Phu Vô Danh, Ta Triệu Hồi Đại Tuyết Long Kỵ Chinh Chiến Thiên Hạ!",
+          "url": "https://www.youtube.com/watch?v=MvKO2aHyn5A",
+          "id": "MvKO2aHyn5A",
+          "duration": 19544,
+          "durationStr": "5:25:44",
+          "publishedAt": "2026-12-03T08:00:06+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7120",
       "title": "Full Phần 1 | Livestream Cuộc Sống Hiện Đại Trăm Tỷ Cho Người Cổ Đại Xem!",
@@ -3126,7 +3164,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i3.ytimg.com/vi/26eUIazXm4o/hqdefault.jpg",
       "publishedAt": "2026-12-02T08:00:11+00:00",
       "updatedAt": "2026-12-02T08:00:11+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
