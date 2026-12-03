@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7110,
+    "totalFilms": 7111,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-03T04:30:42.072924+00:00",
+    "lastUpdated": "2026-12-03T04:45:42.951320+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -180,7 +180,7 @@ window.FILMS_DATA = {
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 117,
+      "filmCount": 118,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -244,6 +244,43 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_7113",
+      "title": "Full P1 | Bé Con Đông Bắc: Hai Đứa Khiến Ông Cậu U Sầu Và Cả Homestay Vắng Khách Trở Nên Náo Nhiệt",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 9084,
+      "totalDurationStr": "2 giờ 31 phút",
+      "totalViews": 11,
+      "totalLikes": 1,
+      "review": "🎬 【Bé Con Đông Bắc: Hai Đứa Khiến Ông Cậu U Sầu Và Cả Homestay Vắng Khách Trở Nên Náo Nhiệt!】 👧❄️ Hai đứa trẻ Đông Bắc đáng yêu, tinh nghịch bất ngờ xuất hiện, mang theo nguồn năng lượng tích cực đến bên ông cậu đang sống trong những ngày tháng u sầu. Từ một homestay vắng vẻ, thiếu sức sống, sự xuất hiện của hai nhóc con đã khiến mọi thứ dần thay đổi....",
+      "genres": [
+        "Hoạt hình 3D Chọn Lọc"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/lNiFrnEoA18/hqdefault.jpg",
+      "publishedAt": "2026-12-03T04:36:09+00:00",
+      "updatedAt": "2026-12-03T04:36:09+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full P1 | Bé Con Đông Bắc: Hai Đứa Khiến Ông Cậu U Sầu Và Cả Homestay Vắng Khách Trở Nên Náo Nhiệt",
+          "url": "https://www.youtube.com/watch?v=lNiFrnEoA18",
+          "id": "lNiFrnEoA18",
+          "duration": 9084,
+          "durationStr": "2:31:24",
+          "publishedAt": "2026-12-03T04:36:09+00:00",
+          "views": 11,
+          "likes": 1,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7112",
       "title": "Review Phim Quang Âm Chi Ngoại Tập 1-50 | Main Lạnh Lùng Sát Phạt Quyết Đoán Nhất Giới Tiên Hiệp",
