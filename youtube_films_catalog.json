@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 7114,
+    "totalFilms": 7115,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-03T05:45:49.186880+00:00",
+    "lastUpdated": "2026-12-03T06:00:47.402698+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -130,7 +130,7 @@
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 708
+      "filmCount": 709
     },
     {
       "id": "naophangtutien",
@@ -244,6 +244,44 @@
     }
   ],
   "films": [
+    {
+      "id": "film_7117",
+      "title": "3 GIỜ 35 | Hệ Thống Thôn Phệ: Từ Kẻ Sống Sót Đảo Hoang Đến Ngự Văn Sư Nhị Giai!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 12956,
+      "totalDurationStr": "3 giờ 35 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: ⚔️ Một chuyến du thuyền gặp sinh vật bí ẩn khiến nam chính cùng nhiều người sống sót trôi dạt đến vùng đất hoang vu của dị giới. Giữa nơi hung thú hoành hành, hắn phát hiện **thiên phú Thôn Phệ**, có khả năng hấp thụ năng lực từ những con hung thú bị tiêu diệt. 🔥 Nhờ liên tục săn...",
+      "genres": [
+        "Đô thị / Ngôn tình",
+        "Sinh tồn / Mạt thế"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/6VFi31W74ow/hqdefault.jpg",
+      "publishedAt": "2026-12-03T06:00:02+00:00",
+      "updatedAt": "2026-12-03T06:00:02+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "3 GIỜ 35 | Hệ Thống Thôn Phệ: Từ Kẻ Sống Sót Đảo Hoang Đến Ngự Văn Sư Nhị Giai!",
+          "url": "https://www.youtube.com/watch?v=6VFi31W74ow",
+          "id": "6VFi31W74ow",
+          "duration": 12956,
+          "durationStr": "3:35:56",
+          "publishedAt": "2026-12-03T06:00:02+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7116",
       "title": "Full Phần 1 | 【Xuyên Không Về Thập Niên 70: Tay Trắng Làm Giàu Nhờ Hệ Thống Mua Bán Pinduoduo!】",
@@ -3374,7 +3412,7 @@
       "thumbnail": "https://i2.ytimg.com/vi/qc_oKgPh_hc/hqdefault.jpg",
       "publishedAt": "2026-12-02T06:00:35+00:00",
       "updatedAt": "2026-12-02T06:00:35+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3412,7 +3450,7 @@
       "thumbnail": "https://i.ytimg.com/vi/eDImQoQAYPU/hqdefault.jpg",
       "publishedAt": "2026-11-06T00:00:00+00:00",
       "updatedAt": "2026-12-02T05:50:43+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
