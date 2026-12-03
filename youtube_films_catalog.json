@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 7136,
+    "totalFilms": 7137,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-03T12:45:41.434815+00:00",
+    "lastUpdated": "2026-12-03T13:00:59.356285+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -154,7 +154,7 @@
       "id": "daudauvietsub",
       "name": "Đậu Đậu Vietsub",
       "url": "https://www.youtube.com/@daudau.vietsub",
-      "filmCount": 377
+      "filmCount": 378
     },
     {
       "id": "godsub",
@@ -180,7 +180,7 @@
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 124,
+      "filmCount": 125,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -244,6 +244,103 @@
     }
   ],
   "films": [
+    {
+      "id": "film_7139",
+      "title": "Full | Xuyên Không Thành Vợ Chồng Ở Mạt Thế Cặp Bài Trùng Cà Khịa Sinh Tồn Giữa Bão Phóng Xạ",
+      "channelId": "daudauvietsub",
+      "channelName": "Đậu Đậu Vietsub",
+      "channelUrl": "https://www.youtube.com/@daudau.vietsub",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 0,
+      "totalDurationStr": "Đang cập nhật",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Full | Xuyên Không Thành Vợ Chồng Ở Mạt Thế Cặp Bài Trùng Cà Khịa Sinh Tồn Giữa Bão Phóng Xạ 📋 TÓM TẮT : Hạ Chi Nhạc và Bùi Cẩn xuyên không thành vợ chồng giữa mạt thế bức xạ, kiếm tín dụng sinh tồn, thức tỉnh dị năng và chống lại kẻ thù trước mùa đông khắc nghiệt 📋 THÔNG ĐIỆP TÍCH CỰC * Dù bị người đời gắn mác hay rơi vào nghịch cảnh khắc nghiệt, giá...",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Xuyên không / Trọng sinh"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/5YyU2eaaGNc/hqdefault.jpg",
+      "publishedAt": "2026-12-03T13:00:31+00:00",
+      "updatedAt": "2026-12-03T13:00:31+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full | Xuyên Không Thành Vợ Chồng Ở Mạt Thế Cặp Bài Trùng Cà Khịa Sinh Tồn Giữa Bão Phóng Xạ",
+          "url": "https://www.youtube.com/watch?v=5YyU2eaaGNc",
+          "id": "5YyU2eaaGNc",
+          "duration": 0,
+          "durationStr": "",
+          "publishedAt": "2026-12-03T13:00:31+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_938",
+      "title": "Bé Con Siêu Đáng Yêu: Tiểu Công Chúa Đại Tần Bất Ngờ Đến Nhà Tôi!",
+      "channelId": "hoathinhmonganh",
+      "channelName": "Mộng Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@HoatHinhMongAnh",
+      "playlistUrl": null,
+      "totalParts": 2,
+      "partsStr": "2 phần",
+      "totalDurationSec": 17887,
+      "totalDurationStr": "4 giờ 58 phút",
+      "review": "🎬 【Bé Con Siêu Đáng Yêu: Tiểu Công Chúa Đại Tần Bất Ngờ Đến Nhà Tôi!】 👑 Một ngày nọ, nam chính bất ngờ phát hiện một tiểu công chúa đáng yêu đến từ thời Đại Tần xuất hiện ngay trong nhà mình! 💖 Vốn quen sống trong hoàng cung cổ đại, cô bé không khỏi ngỡ ngàng trước những món đồ hiện đại như điện thoại, tivi và vô số điều kỳ lạ. 😂 Sự ngây thơ, tinh nghịch.",
+      "genres": [
+        "Võ hiệp / Cổ trang",
+        "Đô thị / Ngôn tình"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/Iz18XUsWEaM/hqdefault.jpg",
+      "publishedAt": "2026-11-10T10:41:25+00:00",
+      "updatedAt": "2026-12-03T12:58:39+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full Phần 1 |【Bé Con Siêu Đáng Yêu: Tiểu Công Chúa Đại Tần Bất Ngờ Đến Nhà Tôi!】",
+          "url": "https://www.youtube.com/watch?v=Iz18XUsWEaM",
+          "id": "Iz18XUsWEaM",
+          "duration": 9722,
+          "durationStr": "2:42:02",
+          "isRedundant": false,
+          "publishedAt": "2026-11-10T10:41:25+00:00",
+          "views": 2404,
+          "likes": 59,
+          "channelId": "hoathinhmonganh",
+          "channelName": "Mộng Ảnh Studio"
+        },
+        {
+          "index": 2,
+          "label": "Phần 2",
+          "title": "Full Phần 2 |【Bé Con Siêu Đáng Yêu: Tiểu Công Chúa Đại Tần Bất Ngờ Đến Nhà Tôi!】",
+          "url": "https://www.youtube.com/watch?v=YL8f3QYTHHY",
+          "id": "YL8f3QYTHHY",
+          "duration": 8165,
+          "durationStr": "2:16:05",
+          "publishedAt": "2026-12-03T12:58:39+00:00",
+          "views": 0,
+          "likes": 1,
+          "isRedundant": false,
+          "channelId": "vananhstudio",
+          "channelName": "Vạn Ảnh Studio"
+        }
+      ],
+      "totalViews": 2404,
+      "totalLikes": 60,
+      "channelIds": [
+        "hoathinhmonganh",
+        "vananhstudio"
+      ]
+    },
     {
       "id": "film_108",
       "title": "Mang Linh Căn Tầm Thường, Thiếu Niên Khổ Tu Tiên Đạo, Nghịch Thiên Cải Mệnh",
@@ -3475,7 +3572,7 @@
       "thumbnail": "https://i4.ytimg.com/vi/ofp4omZpdpM/hqdefault.jpg",
       "publishedAt": "2026-12-02T13:00:07+00:00",
       "updatedAt": "2026-12-02T13:00:07+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3513,7 +3610,7 @@
       "thumbnail": "https://i4.ytimg.com/vi/_B58V1frj1w/hqdefault.jpg",
       "publishedAt": "2026-12-02T13:00:03+00:00",
       "updatedAt": "2026-12-02T13:00:03+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -72299,49 +72396,6 @@
       "totalLikes": 256,
       "channelIds": [
         "thienanhstudio9"
-      ]
-    },
-    {
-      "id": "film_938",
-      "title": "Bé Con Siêu Đáng Yêu: Tiểu Công Chúa Đại Tần Bất Ngờ Đến Nhà Tôi!",
-      "channelId": "hoathinhmonganh",
-      "channelName": "Mộng Ảnh Studio",
-      "channelUrl": "https://www.youtube.com/@HoatHinhMongAnh",
-      "playlistUrl": null,
-      "totalParts": 1,
-      "partsStr": "1 phần (Phần 1)",
-      "totalDurationSec": 9722,
-      "totalDurationStr": "2 giờ 42 phút",
-      "review": "🎬 【Bé Con Siêu Đáng Yêu: Tiểu Công Chúa Đại Tần Bất Ngờ Đến Nhà Tôi!】 👑 Một ngày nọ, nam chính bất ngờ phát hiện một tiểu công chúa đáng yêu đến từ thời Đại Tần xuất hiện ngay trong nhà mình! 💖 Vốn quen sống trong hoàng cung cổ đại, cô bé không khỏi ngỡ ngàng trước những món đồ hiện đại như điện thoại, tivi và vô số điều kỳ lạ. 😂 Sự ngây thơ, tinh nghịch.",
-      "genres": [
-        "Võ hiệp / Cổ trang",
-        "Đô thị / Ngôn tình"
-      ],
-      "thumbnail": "https://i2.ytimg.com/vi/Iz18XUsWEaM/hqdefault.jpg",
-      "publishedAt": "2026-11-10T10:41:25+00:00",
-      "updatedAt": "2026-11-10T10:41:25+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 1",
-          "title": "Full Phần 1 |【Bé Con Siêu Đáng Yêu: Tiểu Công Chúa Đại Tần Bất Ngờ Đến Nhà Tôi!】",
-          "url": "https://www.youtube.com/watch?v=Iz18XUsWEaM",
-          "id": "Iz18XUsWEaM",
-          "duration": 9722,
-          "durationStr": "2:42:02",
-          "isRedundant": false,
-          "publishedAt": "2026-11-10T10:41:25+00:00",
-          "views": 2404,
-          "likes": 59,
-          "channelId": "hoathinhmonganh",
-          "channelName": "Mộng Ảnh Studio"
-        }
-      ],
-      "totalViews": 2404,
-      "totalLikes": 59,
-      "channelIds": [
-        "hoathinhmonganh"
       ]
     },
     {
