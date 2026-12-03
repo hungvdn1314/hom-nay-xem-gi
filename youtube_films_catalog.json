@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 7127,
+    "totalFilms": 7131,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-03T10:45:36.657751+00:00",
+    "lastUpdated": "2026-12-03T11:00:59.904760+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -106,7 +106,7 @@
       "id": "tieumuoingontinh",
       "name": "Tiểu Muội Ngôn Tình",
       "url": "https://www.youtube.com/@TieuMuoiNgonTinh",
-      "filmCount": 93
+      "filmCount": 94
     },
     {
       "id": "cibiisub",
@@ -130,7 +130,7 @@
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 713
+      "filmCount": 714
     },
     {
       "id": "naophangtutien",
@@ -154,7 +154,7 @@
       "id": "daudauvietsub",
       "name": "Đậu Đậu Vietsub",
       "url": "https://www.youtube.com/@daudau.vietsub",
-      "filmCount": 375
+      "filmCount": 376
     },
     {
       "id": "godsub",
@@ -180,7 +180,7 @@
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 122,
+      "filmCount": 123,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -244,6 +244,157 @@
     }
   ],
   "films": [
+    {
+      "id": "film_7131",
+      "title": "5 GIỜ | Quỷ Dị Giáng Lâm: Thức Tỉnh Hệ Thống Suy Diễn, Ta Biết Trước Mọi Cạm Bẫy!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 18699,
+      "totalDurationStr": "5 giờ 11 phút",
+      "totalViews": 0,
+      "totalLikes": 1,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: ⚔️ **Dương Tấn** sống trong thế giới bị quỷ dị xâm chiếm, nơi nhân loại phải chạy trốn trên con đường vô tận. Mỗi cửa ải có thể chứa vật tư hoặc quỷ vật chết chóc. Khi bị ép mở quan tài, hắn bất ngờ thức tỉnh **Hệ Thống Suy Diễn Vạn Vật**, có thể dự đoán tương lai và tìm cách...",
+      "genres": [
+        "Quỷ dị / Linh dị",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/DBwo8sjHWOI/hqdefault.jpg",
+      "publishedAt": "2026-12-03T11:00:12+00:00",
+      "updatedAt": "2026-12-03T11:00:12+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "5 GIỜ | Quỷ Dị Giáng Lâm: Thức Tỉnh Hệ Thống Suy Diễn, Ta Biết Trước Mọi Cạm Bẫy!",
+          "url": "https://www.youtube.com/watch?v=DBwo8sjHWOI",
+          "id": "DBwo8sjHWOI",
+          "duration": 18699,
+          "durationStr": "5:11:39",
+          "publishedAt": "2026-12-03T11:00:12+00:00",
+          "views": 0,
+          "likes": 1,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_7132",
+      "title": "Bị Phản Bội Ở Tận Thế Tôi Dùng Hệ Thống Tiến Hóa Vô Hạn Lật Ngược Càn Khôn | Đậu Đậu Vietsub",
+      "channelId": "daudauvietsub",
+      "channelName": "Đậu Đậu Vietsub",
+      "channelUrl": "https://www.youtube.com/@daudau.vietsub",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 3741,
+      "totalDurationStr": "1 giờ 02 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Bị Phản Bội Ở Tận Thế Tôi Dùng Hệ Thống Tiến Hóa Vô Hạn Lật Ngược Càn Khôn | Đậu Đậu Vietsub 📋 TÓM TẮT : Shipper Cố Thần bị phản bội ném vào hang thú, nhận hệ thống tiến hóa vô hạn, nâng cấp phương tiện từ xe đạp lên thần hạm và đánh bại ngoại tinh 📋 THÔNG ĐIỆP TÍCH CỰC * Dù bị người đời gắn mác hay rơi vào nghịch cảnh khắc nghiệt, giá trị của bạn vẫn do...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Sinh tồn / Mạt thế"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/K3oFZhyFz4I/hqdefault.jpg",
+      "publishedAt": "2026-12-03T11:00:10+00:00",
+      "updatedAt": "2026-12-03T11:00:10+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Bị Phản Bội Ở Tận Thế Tôi Dùng Hệ Thống Tiến Hóa Vô Hạn Lật Ngược Càn Khôn | Đậu Đậu Vietsub",
+          "url": "https://www.youtube.com/watch?v=K3oFZhyFz4I",
+          "id": "K3oFZhyFz4I",
+          "duration": 3741,
+          "durationStr": "1:02:21",
+          "publishedAt": "2026-12-03T11:00:10+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_7130",
+      "title": "Xuyên Về Năm 1971 Bị Ép Xuống Quê, Cô Gái Mở Hệ Thống Xông Pha Nhà Máy Đổi Đời!",
+      "channelId": "tieumuoingontinh",
+      "channelName": "Tiểu Muội Ngôn Tình",
+      "channelUrl": "https://www.youtube.com/@TieuMuoiNgonTinh",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 14168,
+      "totalDurationStr": "3 giờ 56 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Xuyên Về Năm 1971 Bị Ép Xuống Quê, Cô Gái Mở Hệ Thống Xông Pha Nhà Máy Đổi Đời! ❖ Thể loại: Phim Hoạt Hình 3D, Donghua Thuyết Minh, Tiên Tôn Trùng Sinh Đô Thị, Cơ Giáp Mạt Nhật, Phim Ngôn Tình Tổng Tài, Phim Ngắn Douyin, Hào Môn Thế Gia, Vườn Trường Ép Hôn, Tình Duyên Tiền Kiếp, Review Phim, Tóm Tắt Phim, Review Phim Trung, Phim Tình Cảm Hay....",
+      "genres": [
+        "Đô thị / Ngôn tình",
+        "Xuyên không / Trọng sinh"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/gD0P37oHvos/hqdefault.jpg",
+      "publishedAt": "2026-12-03T10:59:35+00:00",
+      "updatedAt": "2026-12-03T10:59:35+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Xuyên Về Năm 1971 Bị Ép Xuống Quê, Cô Gái Mở Hệ Thống Xông Pha Nhà Máy Đổi Đời!",
+          "url": "https://www.youtube.com/watch?v=gD0P37oHvos",
+          "id": "gD0P37oHvos",
+          "duration": 14168,
+          "durationStr": "3:56:08",
+          "publishedAt": "2026-12-03T10:59:35+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_7133",
+      "title": "Mang Theo Trạm Giao Nhận Hàng Xuyên Không: Muốn Món Gì Có Món Đó, Tha Hồ Lấy Hàng Chuyển Phát Nhanh",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 8087,
+      "totalDurationStr": "2 giờ 14 phút",
+      "totalViews": 40,
+      "totalLikes": 6,
+      "review": "🎬 【Mang Theo Trạm Giao Nhận Hàng Xuyên Không: Muốn Món Gì Có Món Đó, Tha Hồ Lấy Hàng Chuyển Phát Nhanh!】 📦✨ Bất ngờ xuyên không đến một thế giới xa lạ, nhân vật chính may mắn mang theo cả một trạm giao nhận hàng chuyển phát nhanh với vô số hàng hóa bên trong! Từ lương thực, đồ dùng sinh hoạt đến những vật phẩm hiện đại hữu ích, tất cả đều trở thành lợi...",
+      "genres": [
+        "Xuyên không / Trọng sinh"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/zAA-JzEEIEk/hqdefault.jpg",
+      "publishedAt": "2026-12-03T10:35:56+00:00",
+      "updatedAt": "2026-12-03T10:35:56+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Mang Theo Trạm Giao Nhận Hàng Xuyên Không: Muốn Món Gì Có Món Đó, Tha Hồ Lấy Hàng Chuyển Phát Nhanh",
+          "url": "https://www.youtube.com/watch?v=zAA-JzEEIEk",
+          "id": "zAA-JzEEIEk",
+          "duration": 8087,
+          "durationStr": "2:14:47",
+          "publishedAt": "2026-12-03T10:35:56+00:00",
+          "views": 40,
+          "likes": 6,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7128",
       "title": "8 GIỜ | Xuyên Không Thành Thần Đồng Nhà Nông, 13 Tuổi Đỗ Trạng Nguyên Khiến Hoàng Đế Kinh Ngạc!",
@@ -3127,7 +3278,7 @@
       "thumbnail": "https://i4.ytimg.com/vi/Gh6lV3pQ8ic/hqdefault.jpg",
       "publishedAt": "2026-12-02T11:00:28+00:00",
       "updatedAt": "2026-12-02T11:00:28+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
