@@ -6,7 +6,7 @@
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-03T18:01:00.224917+00:00",
+    "lastUpdated": "2026-12-03T18:15:37.394485+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -251,11 +251,11 @@
       "channelName": "Não Phẳng Tu Tiên",
       "channelUrl": "https://www.youtube.com/@nao-phang",
       "playlistUrl": null,
-      "totalParts": 3,
-      "partsStr": "3 phần",
-      "totalDurationSec": 32224,
-      "totalDurationStr": "8 giờ 57 phút",
-      "totalViews": 8,
+      "totalParts": 4,
+      "partsStr": "4 phần",
+      "totalDurationSec": 42502,
+      "totalDurationStr": "11 giờ 48 phút",
+      "totalViews": 12,
       "totalLikes": 0,
       "review": "Tên Phim: Trảm Thần Quan Thân Thể Mang Thần Tai 👉 “Video này chạy bằng cơm với niềm đam mê 🥲 Ai thương thì donate cho ad có động lực tiếp tục nha! Không có gì ngoài lòng biết ơn 🚀” Từ khoá: ✔ Phàm Nhân Bách Thế Thư ✔ Phim Hoạt Hình Trung Quốc ✔ Hoạt Hình 3D ✔ Hoạt Hình Xuyên Không ✔ Hoạt Hình Cổ Trang ✔ Hoạt Hình TQ ✔ HHTQ ✔ HH3D ✔ Hoạt Hình Hay Nhất ✔...",
       "genres": [
@@ -264,7 +264,7 @@
       ],
       "thumbnail": "https://i1.ytimg.com/vi/ddzOLZwMBJ4/hqdefault.jpg",
       "publishedAt": "2026-12-03T17:52:57+00:00",
-      "updatedAt": "2026-12-03T17:58:05+00:00",
+      "updatedAt": "2026-12-03T18:05:54+00:00",
       "isRecent24h": true,
       "parts": [
         {
@@ -309,10 +309,97 @@
           "views": 7,
           "likes": 0,
           "isRedundant": false
+        },
+        {
+          "index": 4,
+          "label": "Phần 3.2",
+          "title": "Phần 3-P2: Trảm Thần Quan Thân Thể Mang Thần Tai",
+          "url": "https://www.youtube.com/watch?v=dkkXXq66RMk",
+          "id": "dkkXXq66RMk",
+          "duration": 10278,
+          "durationStr": "2:51:18",
+          "publishedAt": "2026-12-03T18:05:54+00:00",
+          "views": 4,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "naophangtutien",
+          "channelName": "Não Phẳng Tu Tiên"
         }
       ],
       "channelIds": [
         "naophangtutien"
+      ]
+    },
+    {
+      "id": "film_1711",
+      "title": "Quyền Thập Tam: Nhất Quyền Định Càn Khôn",
+      "channelId": "melacreview",
+      "channelName": "Mễ Lạc Review",
+      "channelUrl": "https://www.youtube.com/@M%E1%BB%85L%E1%BA%A1cReview",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLfhZ1QgH26OI",
+      "totalParts": 3,
+      "partsStr": "3 phần",
+      "totalDurationSec": 45921,
+      "totalDurationStr": "12 giờ 45 phút",
+      "review": "Nhất Quyền Định Càn Khôn",
+      "genres": [
+        "Tu tiên / Huyền huyễn"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/XrvLBprUFzM/hqdefault.jpg",
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 1",
+          "title": "Mùa 1 | Quyền Thập Tam: Nhất Quyền Định Càn Khôn",
+          "url": "https://www.youtube.com/watch?v=XrvLBprUFzM",
+          "id": "XrvLBprUFzM",
+          "duration": 27587,
+          "durationStr": "7:39:47",
+          "isRedundant": false,
+          "views": 63855,
+          "likes": 575,
+          "publishedAt": "2026-10-18T00:00:00+00:00",
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        },
+        {
+          "index": 2,
+          "label": "Mùa 2",
+          "title": "Mùa 2 | Quyền Thập Tam: Nhất Quyền Định Càn Khôn",
+          "url": "https://www.youtube.com/watch?v=0az5k55EXgk",
+          "id": "0az5k55EXgk",
+          "duration": 9388,
+          "durationStr": "2:36:28",
+          "isRedundant": false,
+          "views": 33513,
+          "likes": 413,
+          "publishedAt": "2026-10-28T00:00:00+00:00",
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        },
+        {
+          "index": 3,
+          "label": "Mùa 3",
+          "title": "Mùa 3 | Quyền Thập Tam: Nhất Quyền Định Càn Khôn",
+          "url": "https://www.youtube.com/watch?v=u6sG7yW-5Yk",
+          "id": "u6sG7yW-5Yk",
+          "duration": 8946,
+          "durationStr": "2:29:06",
+          "publishedAt": "2026-12-03T18:05:20+00:00",
+          "views": 61,
+          "likes": 7,
+          "isRedundant": false,
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        }
+      ],
+      "totalViews": 97429,
+      "totalLikes": 995,
+      "publishedAt": "2026-10-18T00:00:00+00:00",
+      "updatedAt": "2026-12-03T18:05:20+00:00",
+      "isRecent24h": true,
+      "channelIds": [
+        "melacreview"
       ]
     },
     {
@@ -113286,63 +113373,6 @@
       "isRecent24h": false,
       "channelIds": [
         "thienanhstudio9"
-      ]
-    },
-    {
-      "id": "film_1711",
-      "title": "Quyền Thập Tam: Nhất Quyền Định Càn Khôn",
-      "channelId": "melacreview",
-      "channelName": "Mễ Lạc Review",
-      "channelUrl": "https://www.youtube.com/@M%E1%BB%85L%E1%BA%A1cReview",
-      "playlistUrl": "https://www.youtube.com/playlist?list=PLfhZ1QgH26OI",
-      "totalParts": 2,
-      "partsStr": "2 phần",
-      "totalDurationSec": 36975,
-      "totalDurationStr": "10 giờ 16 phút",
-      "review": "Nhất Quyền Định Càn Khôn",
-      "genres": [
-        "Tu tiên / Huyền huyễn"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/XrvLBprUFzM/hqdefault.jpg",
-      "parts": [
-        {
-          "index": 1,
-          "label": "Mùa 1",
-          "title": "Mùa 1 | Quyền Thập Tam: Nhất Quyền Định Càn Khôn",
-          "url": "https://www.youtube.com/watch?v=XrvLBprUFzM",
-          "id": "XrvLBprUFzM",
-          "duration": 27587,
-          "durationStr": "7:39:47",
-          "isRedundant": false,
-          "views": 63855,
-          "likes": 575,
-          "publishedAt": "2026-10-18T00:00:00+00:00",
-          "channelId": "melacreview",
-          "channelName": "Mễ Lạc Review"
-        },
-        {
-          "index": 2,
-          "label": "Mùa 2",
-          "title": "Mùa 2 | Quyền Thập Tam: Nhất Quyền Định Càn Khôn",
-          "url": "https://www.youtube.com/watch?v=0az5k55EXgk",
-          "id": "0az5k55EXgk",
-          "duration": 9388,
-          "durationStr": "2:36:28",
-          "isRedundant": false,
-          "views": 33513,
-          "likes": 413,
-          "publishedAt": "2026-10-28T00:00:00+00:00",
-          "channelId": "melacreview",
-          "channelName": "Mễ Lạc Review"
-        }
-      ],
-      "totalViews": 97368,
-      "totalLikes": 988,
-      "publishedAt": "2026-10-18T00:00:00+00:00",
-      "updatedAt": "2026-10-28T00:00:00+00:00",
-      "isRecent24h": false,
-      "channelIds": [
-        "melacreview"
       ]
     },
     {
