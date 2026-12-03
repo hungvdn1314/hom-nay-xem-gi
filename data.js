@@ -6,7 +6,7 @@ window.FILMS_DATA = {
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-03T19:15:40.208245+00:00",
+    "lastUpdated": "2026-12-03T19:30:55.338644+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -244,6 +244,93 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_1571",
+      "title": "Lựa Chọn Tận Thế: Bắt Đầu Thành Thần Từ Phân Tích Thần Minh",
+      "channelId": "melacreview",
+      "channelIds": [
+        "melacreview"
+      ],
+      "channelName": "Mễ Lạc Review",
+      "channelUrl": "https://www.youtube.com/@M%E1%BB%85L%E1%BA%A1cReview",
+      "playlistUrl": null,
+      "totalParts": 4,
+      "partsStr": "4 phần",
+      "totalDurationSec": 24255,
+      "totalDurationStr": "6 giờ 44 phút",
+      "totalViews": 58324,
+      "totalLikes": 277,
+      "review": "",
+      "genres": [
+        "Sinh tồn / Mạt thế"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/kTsDdN0EZtg/hqdefault.jpg",
+      "publishedAt": "2026-10-05T00:00:00+00:00",
+      "updatedAt": "2026-12-03T19:17:17+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 1",
+          "title": "Mùa 1 | Lựa Chọn Tận Thế: Bắt Đầu Thành Thần Từ Phân Tích Thần Minh",
+          "url": "https://www.youtube.com/watch?v=kTsDdN0EZtg",
+          "id": "kTsDdN0EZtg",
+          "duration": 7820,
+          "durationStr": "2:10:20",
+          "publishedAt": "2026-10-05T00:00:00+00:00",
+          "views": 36000,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        },
+        {
+          "index": 2,
+          "label": "Mùa 3",
+          "title": "Mùa 3 | Lựa Chọn Tận Thế: Bắt Đầu Thành Thần Từ Phân Tích Thần Minh",
+          "url": "https://www.youtube.com/watch?v=wKLlM1J9dcI",
+          "id": "wKLlM1J9dcI",
+          "duration": 7824,
+          "durationStr": "2:10:24",
+          "isRedundant": false,
+          "views": 22238,
+          "likes": 270,
+          "publishedAt": "2026-11-02T00:00:00+00:00",
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        },
+        {
+          "index": 3,
+          "label": "Mùa 4 - P1",
+          "title": "Mùa 4 - P1 (EP1-79) | Lựa Chọn Tận Thế: Bắt Đầu Thành Thần Từ Phân Tích Thần Minh",
+          "url": "https://www.youtube.com/watch?v=lqe5qPyCHvM",
+          "id": "lqe5qPyCHvM",
+          "duration": 5868,
+          "durationStr": "1:37:48",
+          "publishedAt": "2026-11-26T18:17:53+00:00",
+          "views": 64,
+          "likes": 6,
+          "isRedundant": false,
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        },
+        {
+          "index": 4,
+          "label": "Mùa 4 - P2",
+          "title": "Mùa 4 - P2 (EP80-124) | Lựa Chọn Tận Thế: Bắt Đầu Thành Thần Từ Phân Tích Thần Minh",
+          "url": "https://www.youtube.com/watch?v=9OzcF5FHVV4",
+          "id": "9OzcF5FHVV4",
+          "duration": 2743,
+          "durationStr": "45:43",
+          "publishedAt": "2026-12-03T19:17:17+00:00",
+          "views": 22,
+          "likes": 1,
+          "isRedundant": false,
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        }
+      ]
+    },
     {
       "id": "film_6872",
       "title": "Tiền Truyện | [Phần Phù Kiêu] - Tiểu sư muội được cả kiếm tông nhà ta sủng ái",
@@ -22200,78 +22287,6 @@ window.FILMS_DATA = {
       "isRecent24h": false,
       "channelIds": [
         "melacreview"
-      ]
-    },
-    {
-      "id": "film_1571",
-      "title": "Lựa Chọn Tận Thế: Bắt Đầu Thành Thần Từ Phân Tích Thần Minh",
-      "channelId": "melacreview",
-      "channelIds": [
-        "melacreview"
-      ],
-      "channelName": "Mễ Lạc Review",
-      "channelUrl": "https://www.youtube.com/@M%E1%BB%85L%E1%BA%A1cReview",
-      "playlistUrl": null,
-      "totalParts": 3,
-      "partsStr": "3 phần",
-      "totalDurationSec": 21512,
-      "totalDurationStr": "5 giờ 58 phút",
-      "totalViews": 58302,
-      "totalLikes": 276,
-      "review": "",
-      "genres": [
-        "Sinh tồn / Mạt thế"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/kTsDdN0EZtg/hqdefault.jpg",
-      "publishedAt": "2026-10-05T00:00:00+00:00",
-      "updatedAt": "2026-11-26T18:17:53+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Mùa 1",
-          "title": "Mùa 1 | Lựa Chọn Tận Thế: Bắt Đầu Thành Thần Từ Phân Tích Thần Minh",
-          "url": "https://www.youtube.com/watch?v=kTsDdN0EZtg",
-          "id": "kTsDdN0EZtg",
-          "duration": 7820,
-          "durationStr": "2:10:20",
-          "publishedAt": "2026-10-05T00:00:00+00:00",
-          "views": 36000,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "melacreview",
-          "channelName": "Mễ Lạc Review"
-        },
-        {
-          "index": 2,
-          "label": "Mùa 3",
-          "title": "Mùa 3 | Lựa Chọn Tận Thế: Bắt Đầu Thành Thần Từ Phân Tích Thần Minh",
-          "url": "https://www.youtube.com/watch?v=wKLlM1J9dcI",
-          "id": "wKLlM1J9dcI",
-          "duration": 7824,
-          "durationStr": "2:10:24",
-          "isRedundant": false,
-          "views": 22238,
-          "likes": 270,
-          "publishedAt": "2026-11-02T00:00:00+00:00",
-          "channelId": "melacreview",
-          "channelName": "Mễ Lạc Review"
-        },
-        {
-          "index": 3,
-          "label": "Mùa 4 - P1",
-          "title": "Mùa 4 - P1 (EP1-79) | Lựa Chọn Tận Thế: Bắt Đầu Thành Thần Từ Phân Tích Thần Minh",
-          "url": "https://www.youtube.com/watch?v=lqe5qPyCHvM",
-          "id": "lqe5qPyCHvM",
-          "duration": 5868,
-          "durationStr": "1:37:48",
-          "publishedAt": "2026-11-26T18:17:53+00:00",
-          "views": 64,
-          "likes": 6,
-          "isRedundant": false,
-          "channelId": "melacreview",
-          "channelName": "Mễ Lạc Review"
-        }
       ]
     },
     {
