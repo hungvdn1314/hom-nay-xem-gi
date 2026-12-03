@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 7104,
+    "totalFilms": 7105,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-03T00:45:46.854252+00:00",
+    "lastUpdated": "2026-12-03T01:00:56.046282+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -180,7 +180,7 @@
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 115,
+      "filmCount": 116,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -244,6 +244,99 @@
     }
   ],
   "films": [
+    {
+      "id": "film_6769",
+      "title": "16 GIỜ 20 THỎA MÃN | Phàm Nhân Tu Tiên: Nhặt Hồ Lô Thần Bí, Trồng Linh Dược Đột Phá Trúc Cơ!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 2,
+      "partsStr": "2 phần",
+      "totalDurationSec": 69927,
+      "totalDurationStr": "19 giờ 25 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: **PHÀM NHÂN TU TIÊN – NHẶT ĐƯỢC HỒ LÔ THẦN BÍ, TRỒNG CẢ NÚI LINH DƯỢC ĐỂ TU TIÊN! | 16H22** ⚔️ **Trương Nhị Cẩu** là một thiếu niên mồ côi nghèo khổ, bị thím bóc lột, thậm chí phải ăn cám lợn để sống qua ngày. Một lần tình cờ, hắn nhặt được chiếc **hồ lô vàng thần bí** dưới sông,...",
+      "genres": [
+        "Tu tiên / Huyền huyễn"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/6l-sTqUKQzY/hqdefault.jpg",
+      "publishedAt": "2026-11-26T09:00:10+00:00",
+      "updatedAt": "2026-12-03T01:00:10+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "16 GIỜ 20 THỎA MÃN | Phàm Nhân Tu Tiên: Nhặt Hồ Lô Thần Bí, Trồng Linh Dược Đột Phá Trúc Cơ!",
+          "url": "https://www.youtube.com/watch?v=6l-sTqUKQzY",
+          "id": "6l-sTqUKQzY",
+          "duration": 58927,
+          "durationStr": "16:22:07",
+          "publishedAt": "2026-11-26T09:00:10+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        },
+        {
+          "index": 2,
+          "label": "Mùa 2",
+          "title": "SS2 | Phàm Nhân Tu Tiên: Nhặt Hồ Lô Thần Bí, Trồng Linh Dược Đột Phá Trúc Cơ!",
+          "url": "https://www.youtube.com/watch?v=aZcAn9nDCqE",
+          "id": "aZcAn9nDCqE",
+          "duration": 11000,
+          "durationStr": "3:03:20",
+          "publishedAt": "2026-12-03T01:00:10+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "2ksub",
+          "channelName": "2K Sub"
+        }
+      ],
+      "channelIds": [
+        "2ksub"
+      ]
+    },
+    {
+      "id": "film_7107",
+      "title": "Làm Đầu Bếp Trong Nhà Máy Điện Tử: Thức Tỉnh Hệ Thống Trù Thần, Dùng Mỹ Thực Làm Chấn Động Thành Phố",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 15957,
+      "totalDurationStr": "4 giờ 25 phút",
+      "totalViews": 17,
+      "totalLikes": 1,
+      "review": "🎬 【Tôi Làm Đầu Bếp Trong Nhà Máy Điện Tử: Thức Tỉnh Hệ Thống Trù Thần, Dùng Mỹ Thực Làm Chấn Động Cả Thành Phố!】 👨‍🍳🍜 Vốn chỉ là một đầu bếp bình thường trong nhà máy điện tử, nhân vật chính bất ngờ thức tỉnh Hệ Thống Trù Thần, mở ra hành trình nghịch tập bằng tài nghệ nấu nướng! Từ những món ăn dân dã đến những tuyệt phẩm mỹ thực, mỗi món ăn qua bàn tay...",
+      "genres": [
+        "Hệ thống / Thức tỉnh",
+        "Đô thị / Ngôn tình"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/zASON-2fYd4/hqdefault.jpg",
+      "publishedAt": "2026-12-03T00:51:02+00:00",
+      "updatedAt": "2026-12-03T00:51:02+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Làm Đầu Bếp Trong Nhà Máy Điện Tử: Thức Tỉnh Hệ Thống Trù Thần, Dùng Mỹ Thực Làm Chấn Động Thành Phố",
+          "url": "https://www.youtube.com/watch?v=zASON-2fYd4",
+          "id": "zASON-2fYd4",
+          "duration": 15957,
+          "durationStr": "4:25:57",
+          "publishedAt": "2026-12-03T00:51:02+00:00",
+          "views": 17,
+          "likes": 1,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7106",
       "title": "Full Phần 1 | Cư Dân Mạng Chỉ Đùa Cho Vui, Nào Ngờ Streamer Lại Làm Thật!",
@@ -3266,7 +3359,7 @@
       "thumbnail": "https://i.ytimg.com/vi/8P-VpGtBPXM/hqdefault.jpg",
       "publishedAt": "2026-10-29T00:00:00+00:00",
       "updatedAt": "2026-12-02T01:00:22+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -21134,43 +21227,6 @@
           "duration": 11800,
           "durationStr": "3:16:40",
           "publishedAt": "2026-11-26T09:00:19+00:00",
-          "views": 0,
-          "likes": 0,
-          "isRedundant": false
-        }
-      ]
-    },
-    {
-      "id": "film_6769",
-      "title": "16 GIỜ 20 THỎA MÃN | Phàm Nhân Tu Tiên: Nhặt Hồ Lô Thần Bí, Trồng Linh Dược Đột Phá Trúc Cơ!",
-      "channelId": "2ksub",
-      "channelName": "2K Sub",
-      "channelUrl": "https://www.youtube.com/@2KSUB2000",
-      "playlistUrl": null,
-      "totalParts": 1,
-      "partsStr": "1 phần (Phần 1)",
-      "totalDurationSec": 58927,
-      "totalDurationStr": "16 giờ 22 phút",
-      "totalViews": 0,
-      "totalLikes": 0,
-      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: **PHÀM NHÂN TU TIÊN – NHẶT ĐƯỢC HỒ LÔ THẦN BÍ, TRỒNG CẢ NÚI LINH DƯỢC ĐỂ TU TIÊN! | 16H22** ⚔️ **Trương Nhị Cẩu** là một thiếu niên mồ côi nghèo khổ, bị thím bóc lột, thậm chí phải ăn cám lợn để sống qua ngày. Một lần tình cờ, hắn nhặt được chiếc **hồ lô vàng thần bí** dưới sông,...",
-      "genres": [
-        "Tu tiên / Huyền huyễn"
-      ],
-      "thumbnail": "https://i3.ytimg.com/vi/6l-sTqUKQzY/hqdefault.jpg",
-      "publishedAt": "2026-11-26T09:00:10+00:00",
-      "updatedAt": "2026-11-26T09:00:10+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 1",
-          "title": "16 GIỜ 20 THỎA MÃN | Phàm Nhân Tu Tiên: Nhặt Hồ Lô Thần Bí, Trồng Linh Dược Đột Phá Trúc Cơ!",
-          "url": "https://www.youtube.com/watch?v=6l-sTqUKQzY",
-          "id": "6l-sTqUKQzY",
-          "duration": 58927,
-          "durationStr": "16:22:07",
-          "publishedAt": "2026-11-26T09:00:10+00:00",
           "views": 0,
           "likes": 0,
           "isRedundant": false
