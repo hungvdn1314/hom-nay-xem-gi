@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 7107,
+    "totalFilms": 7108,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-03T03:45:53.301626+00:00",
+    "lastUpdated": "2026-12-03T04:00:58.432141+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -154,7 +154,7 @@
       "id": "daudauvietsub",
       "name": "Đậu Đậu Vietsub",
       "url": "https://www.youtube.com/@daudau.vietsub",
-      "filmCount": 372
+      "filmCount": 373
     },
     {
       "id": "godsub",
@@ -244,6 +244,100 @@
     }
   ],
   "films": [
+    {
+      "id": "film_7091",
+      "title": "31 GIỜ 30 THỎA MÃN | Xuyên Không Thành Phản Diện, Ta Dùng Mưu Kế Khuấy Đảo Cả Tu Tiên Giới!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 2,
+      "partsStr": "2 phần",
+      "totalDurationSec": 113968,
+      "totalDurationStr": "31 giờ 39 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: ⚔️ **Diệp Phong** xuyên không vào thế giới tu tiên, trở thành đệ tử mang tiếng xấu của **Vân Hải Tông**. Vừa bắt đầu đã bị hãm hại đến mất mạng, hắn may mắn sống lại và phải tìm mọi cách sinh tồn trong thế giới đầy âm mưu, tranh đấu. 🔥 Dưới sự chỉ dạy của sư phụ **Ngọc Long**,...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Đô thị / Ngôn tình"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/P0qxU_usYjQ/hqdefault.jpg",
+      "publishedAt": "2026-12-02T11:00:29+00:00",
+      "updatedAt": "2026-12-03T04:00:24+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "31 GIỜ 30 THỎA MÃN | Xuyên Không Thành Phản Diện, Ta Dùng Mưu Kế Khuấy Đảo Cả Tu Tiên Giới!",
+          "url": "https://www.youtube.com/watch?v=P0qxU_usYjQ",
+          "id": "P0qxU_usYjQ",
+          "duration": 113968,
+          "durationStr": "31:39:28",
+          "publishedAt": "2026-12-02T11:00:29+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        },
+        {
+          "index": 2,
+          "label": "Mùa 3",
+          "title": "SS3 PART 2 | Xuyên Không Thành Phản Diện, Ta Dùng Mưu Kế Khuấy Đảo Cả Tu Tiên Giới!",
+          "url": "https://www.youtube.com/watch?v=bZsjUw7q4KE",
+          "id": "bZsjUw7q4KE",
+          "duration": 0,
+          "durationStr": "",
+          "publishedAt": "2026-12-03T04:00:24+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "2ksub",
+          "channelName": "2K Sub"
+        }
+      ],
+      "channelIds": [
+        "2ksub"
+      ]
+    },
+    {
+      "id": "film_7110",
+      "title": "Ngự Quỷ Sinh Tồn Đánh Đổi Tuổi Thọ Để Bảo Toàn Mạng Sống Ở Thế Giới Linh Dị | Đậu Đậu Vietsub",
+      "channelId": "daudauvietsub",
+      "channelName": "Đậu Đậu Vietsub",
+      "channelUrl": "https://www.youtube.com/@daudau.vietsub",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 10144,
+      "totalDurationStr": "2 giờ 49 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Ngự Quỷ Sinh Tồn Đánh Đổi Tuổi Thọ Để Bảo Toàn Mạng Sống Ở Thế Giới Linh Dị | Đậu Đậu Vietsub 📋 TÓM TẮT : Lâm Uyên vô tình cuốn vào rạp chiếu phim linh dị, lấy quỷ trị quỷ, gia nhập Dị Điều Cục, chống âm mưu Thiên Khải Hội và tìm cách giữ mạng cứu mẹ 📋 THÔNG ĐIỆP TÍCH CỰC * Dù bị người đời gắn mác hay rơi vào nghịch cảnh khắc nghiệt, giá trị của bạn vẫn...",
+      "genres": [
+        "Quỷ dị / Linh dị",
+        "Sinh tồn / Mạt thế"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/TOlAM-E-Iic/hqdefault.jpg",
+      "publishedAt": "2026-12-03T04:00:17+00:00",
+      "updatedAt": "2026-12-03T04:00:17+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Ngự Quỷ Sinh Tồn Đánh Đổi Tuổi Thọ Để Bảo Toàn Mạng Sống Ở Thế Giới Linh Dị | Đậu Đậu Vietsub",
+          "url": "https://www.youtube.com/watch?v=TOlAM-E-Iic",
+          "id": "TOlAM-E-Iic",
+          "duration": 10144,
+          "durationStr": "2:49:04",
+          "publishedAt": "2026-12-03T04:00:17+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_21",
       "title": "Shipper Thức Tỉnh Hệ Thống Nghề Nghiệp Ngẫu Nhiên Mỗi Tuần!",
@@ -2296,44 +2390,6 @@
       ]
     },
     {
-      "id": "film_7091",
-      "title": "31 GIỜ 30 THỎA MÃN | Xuyên Không Thành Phản Diện, Ta Dùng Mưu Kế Khuấy Đảo Cả Tu Tiên Giới!",
-      "channelId": "2ksub",
-      "channelName": "2K Sub",
-      "channelUrl": "https://www.youtube.com/@2KSUB2000",
-      "playlistUrl": null,
-      "totalParts": 1,
-      "partsStr": "1 phần (Phần 1)",
-      "totalDurationSec": 113968,
-      "totalDurationStr": "31 giờ 39 phút",
-      "totalViews": 0,
-      "totalLikes": 0,
-      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: ⚔️ **Diệp Phong** xuyên không vào thế giới tu tiên, trở thành đệ tử mang tiếng xấu của **Vân Hải Tông**. Vừa bắt đầu đã bị hãm hại đến mất mạng, hắn may mắn sống lại và phải tìm mọi cách sinh tồn trong thế giới đầy âm mưu, tranh đấu. 🔥 Dưới sự chỉ dạy của sư phụ **Ngọc Long**,...",
-      "genres": [
-        "Tu tiên / Huyền huyễn",
-        "Đô thị / Ngôn tình"
-      ],
-      "thumbnail": "https://i1.ytimg.com/vi/P0qxU_usYjQ/hqdefault.jpg",
-      "publishedAt": "2026-12-02T11:00:29+00:00",
-      "updatedAt": "2026-12-02T11:00:29+00:00",
-      "isRecent24h": true,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 1",
-          "title": "31 GIỜ 30 THỎA MÃN | Xuyên Không Thành Phản Diện, Ta Dùng Mưu Kế Khuấy Đảo Cả Tu Tiên Giới!",
-          "url": "https://www.youtube.com/watch?v=P0qxU_usYjQ",
-          "id": "P0qxU_usYjQ",
-          "duration": 113968,
-          "durationStr": "31:39:28",
-          "publishedAt": "2026-12-02T11:00:29+00:00",
-          "views": 0,
-          "likes": 0,
-          "isRedundant": false
-        }
-      ]
-    },
-    {
       "id": "film_7092",
       "title": "Tận Thế Sương Đen: Có Hệ Thống Vật Tư Vô Hạn  Và Dàn Dị Năng Hack Não | Đậu Đậu Vietsub",
       "channelId": "daudauvietsub",
@@ -3616,7 +3672,7 @@
       "thumbnail": "https://i1.ytimg.com/vi/xYvIQMg2tKs/hqdefault.jpg",
       "publishedAt": "2026-12-02T04:00:38+00:00",
       "updatedAt": "2026-12-02T04:00:38+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3654,7 +3710,7 @@
       "thumbnail": "https://i1.ytimg.com/vi/tALu6Blo86E/hqdefault.jpg",
       "publishedAt": "2026-12-02T04:00:12+00:00",
       "updatedAt": "2026-12-02T04:00:12+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
