@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7141,
+    "totalFilms": 7142,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-03T18:30:49.184383+00:00",
+    "lastUpdated": "2026-12-03T18:45:49.018545+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -136,7 +136,7 @@ window.FILMS_DATA = {
       "id": "naophangtutien",
       "name": "Não Phẳng Tu Tiên",
       "url": "https://www.youtube.com/@nao-phang",
-      "filmCount": 100
+      "filmCount": 101
     },
     {
       "id": "hoatrenmay3d",
@@ -244,6 +244,62 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_7144",
+      "title": "Phần 2: Kẻ Bị Ruồng Bỏ Vấn Thiên, Viết Nên Đời Ma Thần",
+      "channelId": "naophangtutien",
+      "channelName": "Não Phẳng Tu Tiên",
+      "channelUrl": "https://www.youtube.com/@nao-phang",
+      "playlistUrl": null,
+      "totalParts": 2,
+      "partsStr": "2 phần",
+      "totalDurationSec": 49981,
+      "totalDurationStr": "13 giờ 53 phút",
+      "totalViews": 21,
+      "totalLikes": 0,
+      "review": "Tên Phim: Kẻ Bị Ruồng Bỏ Vấn Thiên, Viết Nên Đời Ma Thần 👉 “Video này chạy bằng cơm với niềm đam mê 🥲 Ai thương thì donate cho ad có động lực tiếp tục nha! Không có gì ngoài lòng biết ơn 🚀” Từ khoá: ✔ Phàm Nhân Bách Thế Thư ✔ Phim Hoạt Hình Trung Quốc ✔ Hoạt Hình 3D ✔ Hoạt Hình Xuyên Không ✔ Hoạt Hình Cổ Trang ✔ Hoạt Hình TQ ✔ HHTQ ✔ HH3D ✔ Hoạt Hình Hay...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Võ hiệp / Cổ trang"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/kjfvEsWSR80/hqdefault.jpg",
+      "publishedAt": "2026-12-03T18:27:38+00:00",
+      "updatedAt": "2026-12-03T18:28:51+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Phần 1:  Kẻ Bị Ruồng Bỏ Vấn Thiên, Viết Nên Đời Ma Thần",
+          "url": "https://www.youtube.com/watch?v=5aAn1hX2uXU",
+          "id": "5aAn1hX2uXU",
+          "duration": 23972,
+          "durationStr": "6:39:32",
+          "publishedAt": "2026-12-03T18:28:51+00:00",
+          "views": 13,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "naophangtutien",
+          "channelName": "Não Phẳng Tu Tiên"
+        },
+        {
+          "index": 2,
+          "label": "Phần 2",
+          "title": "Phần 2: Kẻ Bị Ruồng Bỏ Vấn Thiên, Viết Nên Đời Ma Thần",
+          "url": "https://www.youtube.com/watch?v=kjfvEsWSR80",
+          "id": "kjfvEsWSR80",
+          "duration": 26009,
+          "durationStr": "7:13:29",
+          "publishedAt": "2026-12-03T18:27:38+00:00",
+          "views": 8,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ],
+      "channelIds": [
+        "naophangtutien"
+      ]
+    },
     {
       "id": "film_7143",
       "title": "Phần 2- 1: Trảm Thần Quan Thân Thể Mang Thần Tai",
