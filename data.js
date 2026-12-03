@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7106,
+    "totalFilms": 7107,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-03T03:00:45.088526+00:00",
+    "lastUpdated": "2026-12-03T03:15:38.328643+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -154,7 +154,7 @@ window.FILMS_DATA = {
       "id": "daudauvietsub",
       "name": "Đậu Đậu Vietsub",
       "url": "https://www.youtube.com/@daudau.vietsub",
-      "filmCount": 371
+      "filmCount": 372
     },
     {
       "id": "godsub",
@@ -244,6 +244,115 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_7109",
+      "title": "Thế Giới Thang Máy  Từ Tân Thủ Đến Kẻ Thống Trị Các Tầng Tháp  S+|  Đậu Đậu Vietsub",
+      "channelId": "daudauvietsub",
+      "channelName": "Đậu Đậu Vietsub",
+      "channelUrl": "https://www.youtube.com/@daudau.vietsub",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 9848,
+      "totalDurationStr": "2 giờ 44 phút",
+      "totalViews": 18,
+      "totalLikes": 2,
+      "review": "Thế Giới Thang Máy Từ Tân Thủ Đến Kẻ Thống Trị Các Tầng Tháp S+| Đậu Đậu Vietsub 📋 TÓM TẮT : Lý Tiến vượt qua các tầng nguy hiểm, tích lũy tài nguyên, rèn vũ khí, vượt âm mưu và thăng lên Quan sát viên S+ trong thế giới thang máy 📋 THÔNG ĐIỆP TÍCH CỰC * Dù bị người đời gắn mác hay rơi vào nghịch cảnh khắc nghiệt, giá trị của bạn vẫn do chính bạn định...",
+      "genres": [
+        "Hoạt hình 3D Chọn Lọc"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/ts8E_YBaNdE/hqdefault.jpg",
+      "publishedAt": "2026-12-03T03:00:31+00:00",
+      "updatedAt": "2026-12-03T03:00:31+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Thế Giới Thang Máy  Từ Tân Thủ Đến Kẻ Thống Trị Các Tầng Tháp  S+|  Đậu Đậu Vietsub",
+          "url": "https://www.youtube.com/watch?v=ts8E_YBaNdE",
+          "id": "ts8E_YBaNdE",
+          "duration": 9848,
+          "durationStr": "2:44:08",
+          "publishedAt": "2026-12-03T03:00:31+00:00",
+          "views": 18,
+          "likes": 2,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_618",
+      "title": "Hồng Mông Không Gian: Phế Linh Căn Nuốt Vạn Vật, Luyện Thần Long Huyết Mạch",
+      "channelId": "2ksub",
+      "channelIds": [
+        "2ksub"
+      ],
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 3,
+      "partsStr": "3 phần",
+      "totalDurationSec": 98675,
+      "totalDurationStr": "27 giờ 24 phút",
+      "totalViews": 293125,
+      "totalLikes": 13,
+      "review": "",
+      "genres": [
+        "Tu tiên / Huyền huyễn"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/t4Ts4HTjBfI/hqdefault.jpg",
+      "publishedAt": "2026-10-19T00:00:00+00:00",
+      "updatedAt": "2026-12-03T03:00:22+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "22 GIỜ THỎA MÃN | Hồng Mông Không Gian: Phế Linh Căn Nuốt Vạn Vật, Luyện Thần Long Huyết Mạch",
+          "url": "https://www.youtube.com/watch?v=t4Ts4HTjBfI",
+          "id": "t4Ts4HTjBfI",
+          "duration": 79961,
+          "durationStr": "22:12:41",
+          "publishedAt": "2026-10-19T00:00:00+00:00",
+          "views": 278000,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "2ksub",
+          "channelName": "2K Sub"
+        },
+        {
+          "index": 2,
+          "label": "Mùa 9",
+          "title": "SS9 | Hồng Mông Không Gian: Phế Linh Căn Nuốt Vạn Vật, Luyện Thần Long Huyết Mạch",
+          "url": "https://www.youtube.com/watch?v=GVfhAqAnuIo",
+          "id": "GVfhAqAnuIo",
+          "duration": 9212,
+          "durationStr": "2:33:32",
+          "publishedAt": "2026-11-13T00:00:00+00:00",
+          "views": 15000,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "2ksub",
+          "channelName": "2K Sub"
+        },
+        {
+          "index": 3,
+          "label": "Mùa 10",
+          "title": "SS10 | Hồng Mông Không Gian: Phế Linh Căn Nuốt Vạn Vật, Luyện Thần Long Huyết Mạch",
+          "url": "https://www.youtube.com/watch?v=WJCpBeXQ6ig",
+          "id": "WJCpBeXQ6ig",
+          "duration": 9502,
+          "durationStr": "2:38:22",
+          "publishedAt": "2026-12-03T03:00:22+00:00",
+          "views": 125,
+          "likes": 13,
+          "isRedundant": false,
+          "channelId": "2ksub",
+          "channelName": "2K Sub"
+        }
+      ]
+    },
     {
       "id": "film_7108",
       "title": "Mùa 1 | Võ Phu Bám Đất, Ai Dạy Hắn Luyện Kiếm Ngự Không Thế Này",
@@ -3531,7 +3640,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i2.ytimg.com/vi/q-Ym6BvLd48/hqdefault.jpg",
       "publishedAt": "2026-12-02T03:05:50+00:00",
       "updatedAt": "2026-12-02T03:05:50+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3569,7 +3678,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i3.ytimg.com/vi/V06Mv24hXK8/hqdefault.jpg",
       "publishedAt": "2026-12-02T03:02:20+00:00",
       "updatedAt": "2026-12-02T03:02:20+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -62928,63 +63037,6 @@ window.FILMS_DATA = {
       ],
       "channelIds": [
         "kasvietsub"
-      ]
-    },
-    {
-      "id": "film_618",
-      "title": "Hồng Mông Không Gian: Phế Linh Căn Nuốt Vạn Vật, Luyện Thần Long Huyết Mạch",
-      "channelId": "2ksub",
-      "channelIds": [
-        "2ksub"
-      ],
-      "channelName": "2K Sub",
-      "channelUrl": "https://www.youtube.com/@2KSUB2000",
-      "playlistUrl": null,
-      "totalParts": 2,
-      "partsStr": "2 phần",
-      "totalDurationSec": 89173,
-      "totalDurationStr": "24 giờ 46 phút",
-      "totalViews": 293000,
-      "totalLikes": 0,
-      "review": "",
-      "genres": [
-        "Tu tiên / Huyền huyễn"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/t4Ts4HTjBfI/hqdefault.jpg",
-      "publishedAt": "2026-10-19T00:00:00+00:00",
-      "updatedAt": "2026-11-13T00:00:00+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 1",
-          "title": "22 GIỜ THỎA MÃN | Hồng Mông Không Gian: Phế Linh Căn Nuốt Vạn Vật, Luyện Thần Long Huyết Mạch",
-          "url": "https://www.youtube.com/watch?v=t4Ts4HTjBfI",
-          "id": "t4Ts4HTjBfI",
-          "duration": 79961,
-          "durationStr": "22:12:41",
-          "publishedAt": "2026-10-19T00:00:00+00:00",
-          "views": 278000,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "2ksub",
-          "channelName": "2K Sub"
-        },
-        {
-          "index": 2,
-          "label": "Mùa 9",
-          "title": "SS9 | Hồng Mông Không Gian: Phế Linh Căn Nuốt Vạn Vật, Luyện Thần Long Huyết Mạch",
-          "url": "https://www.youtube.com/watch?v=GVfhAqAnuIo",
-          "id": "GVfhAqAnuIo",
-          "duration": 9212,
-          "durationStr": "2:33:32",
-          "publishedAt": "2026-11-13T00:00:00+00:00",
-          "views": 15000,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "2ksub",
-          "channelName": "2K Sub"
-        }
       ]
     },
     {
