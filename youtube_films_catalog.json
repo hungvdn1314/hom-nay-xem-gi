@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 7103,
+    "totalFilms": 7104,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-02T23:45:41.961340+00:00",
+    "lastUpdated": "2026-12-03T00:00:55.798755+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -172,7 +172,7 @@
       "id": "nhatanhstudio",
       "name": "Nhật Ảnh Studio",
       "url": "https://www.youtube.com/@StudioCitraMentari",
-      "filmCount": 37,
+      "filmCount": 38,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -244,6 +244,43 @@
     }
   ],
   "films": [
+    {
+      "id": "film_7106",
+      "title": "Full Phần 1 | Cư Dân Mạng Chỉ Đùa Cho Vui, Nào Ngờ Streamer Lại Làm Thật!",
+      "channelId": "nhatanhstudio",
+      "channelName": "Nhật Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@StudioCitraMentari",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 8849,
+      "totalDurationStr": "2 giờ 27 phút",
+      "totalViews": 1,
+      "totalLikes": 0,
+      "review": "🎬 【Cư Dân Mạng Chỉ Đùa Cho Vui, Nào Ngờ Streamer Lại Làm Thật!】 📱🤣 Trong thế giới livestream đầy cạnh tranh, nhân vật chính lại sở hữu phong cách phát sóng chẳng giống bất kỳ ai! Mỗi khi cư dân mạng đưa ra những yêu cầu oái oăm hay những thử thách tưởng chừng chỉ để trêu đùa, anh lại nghiêm túc biến chúng thành hiện thực. Những màn hành động ngoài sức...",
+      "genres": [
+        "Hoạt hình 3D Chọn Lọc"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/9lPoRwJY-68/hqdefault.jpg",
+      "publishedAt": "2026-12-02T23:58:18+00:00",
+      "updatedAt": "2026-12-02T23:58:18+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full Phần 1 | Cư Dân Mạng Chỉ Đùa Cho Vui, Nào Ngờ Streamer Lại Làm Thật!",
+          "url": "https://www.youtube.com/watch?v=9lPoRwJY-68",
+          "id": "9lPoRwJY-68",
+          "duration": 8849,
+          "durationStr": "2:27:29",
+          "publishedAt": "2026-12-02T23:58:18+00:00",
+          "views": 1,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7105",
       "title": "Full Phần 1 |【Streamer Đừng Tấu Hài Nữa, Cư Dân Mạng Cười Đến Phát Điên Rồi!】",
