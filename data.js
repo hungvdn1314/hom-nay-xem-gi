@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7122,
+    "totalFilms": 7124,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-03T09:01:00.993299+00:00",
+    "lastUpdated": "2026-12-03T09:15:36.837076+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -130,7 +130,7 @@ window.FILMS_DATA = {
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 711
+      "filmCount": 712
     },
     {
       "id": "naophangtutien",
@@ -180,7 +180,7 @@ window.FILMS_DATA = {
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 121,
+      "filmCount": 122,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -244,6 +244,82 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_7126",
+      "title": "Full Phần 1 | Trọng Sinh Thành Chuột Hamster Nhỏ: Kích Hoạt Hệ Thống Thông Báo",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 8743,
+      "totalDurationStr": "2 giờ 25 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "🎬 【Trọng Sinh Thành Chuột Hamster Nhỏ: Kích Hoạt Hệ Thống Thông Báo, Vạn Yêu Đều Cầu Xin Tôi Đừng Tiến Hóa Nữa!】 🐹⚡ Bất ngờ trọng sinh thành một chú chuột Hamster nhỏ bé, nhân vật chính tưởng rằng mình sẽ phải sống trong cảnh yếu đuối giữa thế giới yêu thú đầy nguy hiểm. Nào ngờ, hắn lại kích hoạt được Hệ Thống Thông Báo, mở ra con đường tiến hóa vượt xa...",
+      "genres": [
+        "Hệ thống / Thức tỉnh",
+        "Xuyên không / Trọng sinh"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/2RLOcO9akrA/hqdefault.jpg",
+      "publishedAt": "2026-12-03T09:14:32+00:00",
+      "updatedAt": "2026-12-03T09:14:32+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full Phần 1 | Trọng Sinh Thành Chuột Hamster Nhỏ: Kích Hoạt Hệ Thống Thông Báo",
+          "url": "https://www.youtube.com/watch?v=2RLOcO9akrA",
+          "id": "2RLOcO9akrA",
+          "duration": 8743,
+          "durationStr": "2:25:43",
+          "publishedAt": "2026-12-03T09:14:32+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_7125",
+      "title": "15 GIỜ 30 THỎA MÃN | Xuyên Không Vào Game Sinh Tồn, Nữ Chính Dẫn Đội Phế Vật Quét Sạch Đối Thủ!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 55686,
+      "totalDurationStr": "15 giờ 28 phút",
+      "totalViews": 249,
+      "totalLikes": 10,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: ⚔️ **Tùy Thất** xuyên không vào thế giới sinh tồn liên tinh, trở thành một nhân vật mang tiếng xấu. Để vượt qua thử thách sinh tồn 21 ngày, cô tập hợp một nhóm đồng đội bị mọi người coi thường, tạo thành **đội Phong Đào**. 🔥 Tưởng chừng toàn người yếu kém, nhưng các thành viên lại...",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Trò chơi / Phó bản"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/mQdpg1FYCKE/hqdefault.jpg",
+      "publishedAt": "2026-12-03T09:00:09+00:00",
+      "updatedAt": "2026-12-03T09:00:09+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "15 GIỜ 30 THỎA MÃN | Xuyên Không Vào Game Sinh Tồn, Nữ Chính Dẫn Đội Phế Vật Quét Sạch Đối Thủ!",
+          "url": "https://www.youtube.com/watch?v=mQdpg1FYCKE",
+          "id": "mQdpg1FYCKE",
+          "duration": 55686,
+          "durationStr": "15:28:06",
+          "publishedAt": "2026-12-03T09:00:09+00:00",
+          "views": 249,
+          "likes": 10,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7124",
       "title": "Trưởng Nữ Tài Phiệt Lớn Lên Ở Đông Bắc Về Seoul, Cả Nhà Cưng Hết Mực!",
