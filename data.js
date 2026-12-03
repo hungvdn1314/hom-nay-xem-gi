@@ -6,7 +6,7 @@ window.FILMS_DATA = {
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-03T18:45:49.018545+00:00",
+    "lastUpdated": "2026-12-03T19:01:17.048978+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -244,6 +244,62 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_6872",
+      "title": "Tiền Truyện | [Phần Phù Kiêu] - Tiểu sư muội được cả kiếm tông nhà ta sủng ái",
+      "channelId": "melacreview",
+      "channelName": "Mễ Lạc Review",
+      "channelUrl": "https://www.youtube.com/@M%E1%BB%85L%E1%BA%A1cReview",
+      "playlistUrl": null,
+      "totalParts": 2,
+      "partsStr": "2 phần",
+      "totalDurationSec": 19009,
+      "totalDurationStr": "5 giờ 16 phút",
+      "totalViews": 21,
+      "totalLikes": 1,
+      "review": "Ủng hộ AD qua Tpbank 0396 0012 601 (NTL) or ghé shopee dưới cmt Tiền Truyện | [Phần Phù Kiêu] - Tiểu sư muội được cả kiếm tông nhà ta sủng ái(Nội dung giải trí hư cấu hỗ trợ bởi AI • Phù hợp khán giả từ 16 tuổi)Bộ phim kể về hành trình dở khóc dở cười của Phù Tần, vị tiểu công chúa ba tuổi mang nửa dòng máu Ma tộc. Do Ma giới lâm vào cảnh nợ nần nghèo...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Đô thị / Ngôn tình"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/pX_Ma-gJrBc/hqdefault.jpg",
+      "publishedAt": "2026-11-28T08:54:46+00:00",
+      "updatedAt": "2026-12-03T18:47:26+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Tiền Truyện | [Phần Phù Kiêu] - Tiểu sư muội được cả kiếm tông nhà ta sủng ái",
+          "url": "https://www.youtube.com/watch?v=pX_Ma-gJrBc",
+          "id": "pX_Ma-gJrBc",
+          "duration": 9609,
+          "durationStr": "2:40:09",
+          "publishedAt": "2026-11-28T08:54:46+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        },
+        {
+          "index": 2,
+          "label": "Mùa 2",
+          "title": "Mùa 2 | [Phần Phù Kiêu] - Tiểu sư muội được cả kiếm tông nhà ta sủng ái",
+          "url": "https://www.youtube.com/watch?v=3485ShX_FPU",
+          "id": "3485ShX_FPU",
+          "duration": 9400,
+          "durationStr": "2:36:40",
+          "publishedAt": "2026-12-03T18:47:26+00:00",
+          "views": 21,
+          "likes": 1,
+          "isRedundant": false,
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        }
+      ],
+      "channelIds": [
+        "melacreview"
+      ]
+    },
     {
       "id": "film_7144",
       "title": "Phần 2: Kẻ Bị Ruồng Bỏ Vấn Thiên, Viết Nên Đời Ma Thần",
@@ -16695,44 +16751,6 @@ window.FILMS_DATA = {
           "durationStr": "4:54:43",
           "publishedAt": "2026-11-28T09:36:42+00:00",
           "views": 4,
-          "likes": 0,
-          "isRedundant": false
-        }
-      ]
-    },
-    {
-      "id": "film_6872",
-      "title": "Tiền Truyện | [Phần Phù Kiêu] - Tiểu sư muội được cả kiếm tông nhà ta sủng ái",
-      "channelId": "melacreview",
-      "channelName": "Mễ Lạc Review",
-      "channelUrl": "https://www.youtube.com/@M%E1%BB%85L%E1%BA%A1cReview",
-      "playlistUrl": null,
-      "totalParts": 1,
-      "partsStr": "1 phần (Phần 1)",
-      "totalDurationSec": 9609,
-      "totalDurationStr": "2 giờ 40 phút",
-      "totalViews": 0,
-      "totalLikes": 0,
-      "review": "Ủng hộ AD qua Tpbank 0396 0012 601 (NTL) or ghé shopee dưới cmt Tiền Truyện | [Phần Phù Kiêu] - Tiểu sư muội được cả kiếm tông nhà ta sủng ái(Nội dung giải trí hư cấu hỗ trợ bởi AI • Phù hợp khán giả từ 16 tuổi)Bộ phim kể về hành trình dở khóc dở cười của Phù Tần, vị tiểu công chúa ba tuổi mang nửa dòng máu Ma tộc. Do Ma giới lâm vào cảnh nợ nần nghèo...",
-      "genres": [
-        "Tu tiên / Huyền huyễn",
-        "Đô thị / Ngôn tình"
-      ],
-      "thumbnail": "https://i1.ytimg.com/vi/pX_Ma-gJrBc/hqdefault.jpg",
-      "publishedAt": "2026-11-28T08:54:46+00:00",
-      "updatedAt": "2026-11-28T08:54:46+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 1",
-          "title": "Tiền Truyện | [Phần Phù Kiêu] - Tiểu sư muội được cả kiếm tông nhà ta sủng ái",
-          "url": "https://www.youtube.com/watch?v=pX_Ma-gJrBc",
-          "id": "pX_Ma-gJrBc",
-          "duration": 9609,
-          "durationStr": "2:40:09",
-          "publishedAt": "2026-11-28T08:54:46+00:00",
-          "views": 0,
           "likes": 0,
           "isRedundant": false
         }
