@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7111,
+    "totalFilms": 7113,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-03T04:45:42.951320+00:00",
+    "lastUpdated": "2026-12-03T05:00:50.273690+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -130,7 +130,7 @@ window.FILMS_DATA = {
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 707
+      "filmCount": 708
     },
     {
       "id": "naophangtutien",
@@ -154,7 +154,7 @@ window.FILMS_DATA = {
       "id": "daudauvietsub",
       "name": "Đậu Đậu Vietsub",
       "url": "https://www.youtube.com/@daudau.vietsub",
-      "filmCount": 373
+      "filmCount": 374
     },
     {
       "id": "godsub",
@@ -244,6 +244,82 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_7115",
+      "title": "Tận Thế Giáng Xuống Tôi Sở Hữu Thiên Phú SSS Cường Hóa 100% Thành Công | Đậu Đậu Vietsub",
+      "channelId": "daudauvietsub",
+      "channelName": "Đậu Đậu Vietsub",
+      "channelUrl": "https://www.youtube.com/@daudau.vietsub",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 9643,
+      "totalDurationStr": "2 giờ 40 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Tận Thế Giáng Xuống Tôi Sở Hữu Thiên Phú SSS Cường Hóa 100% Thành Công | Đậu Đậu Vietsub 📋 TÓM TẮT : Trong trò chơi tận thế, pháp sư Lý Tiếu sở hữu thiên phú SSS cường hóa 100%, diệt sếp cũ, vạch trần Phái Tế Tự và đưa khu 4399 lên Top 1. 📋 THÔNG ĐIỆP TÍCH CỰC * Dù bị người đời gắn mác hay rơi vào nghịch cảnh khắc nghiệt, giá trị của bạn vẫn do chính bạn...",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/lhMGsnEKwjE/hqdefault.jpg",
+      "publishedAt": "2026-12-03T05:00:23+00:00",
+      "updatedAt": "2026-12-03T05:00:23+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Tận Thế Giáng Xuống Tôi Sở Hữu Thiên Phú SSS Cường Hóa 100% Thành Công | Đậu Đậu Vietsub",
+          "url": "https://www.youtube.com/watch?v=lhMGsnEKwjE",
+          "id": "lhMGsnEKwjE",
+          "duration": 9643,
+          "durationStr": "2:40:43",
+          "publishedAt": "2026-12-03T05:00:23+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_7114",
+      "title": "7 GIỜ 40 | Toàn Dân Chuyển Chức: Sở Hữu Thiên Phú Thần Cấp, Ta Nuôi Quân Đoàn Triệu Hồi Bá Đạo!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 27831,
+      "totalDurationStr": "7 giờ 43 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: ⚔️ **Trịnh Vũ** xuyên không đến thế giới toàn dân chuyển chức, nơi Triệu Hồi Sư bị xem là nghề yếu kém, tốn tiền và khó tăng cấp. Không ngờ hắn lại thức tỉnh **thiên phú Cường Hóa Phù Văn Thần Cấp**, mở ra con đường trở thành Triệu Hồi Sư bá đạo. 🔥 Nhờ những phù văn đặc biệt,...",
+      "genres": [
+        "Trò chơi / Phó bản",
+        "Đô thị / Ngôn tình"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/iAkiVKBGLOc/hqdefault.jpg",
+      "publishedAt": "2026-12-03T05:00:22+00:00",
+      "updatedAt": "2026-12-03T05:00:22+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "7 GIỜ 40 | Toàn Dân Chuyển Chức: Sở Hữu Thiên Phú Thần Cấp, Ta Nuôi Quân Đoàn Triệu Hồi Bá Đạo!",
+          "url": "https://www.youtube.com/watch?v=iAkiVKBGLOc",
+          "id": "iAkiVKBGLOc",
+          "duration": 27831,
+          "durationStr": "7:43:51",
+          "publishedAt": "2026-12-03T05:00:22+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7113",
       "title": "Full P1 | Bé Con Đông Bắc: Hai Đứa Khiến Ông Cậu U Sầu Và Cả Homestay Vắng Khách Trở Nên Náo Nhiệt",
@@ -3670,7 +3746,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i3.ytimg.com/vi/26gTifNfyvE/hqdefault.jpg",
       "publishedAt": "2026-12-02T05:00:06+00:00",
       "updatedAt": "2026-12-02T05:00:06+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3708,7 +3784,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i2.ytimg.com/vi/5OZKOXaYY5s/hqdefault.jpg",
       "publishedAt": "2026-12-02T05:00:03+00:00",
       "updatedAt": "2026-12-02T05:00:03+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
