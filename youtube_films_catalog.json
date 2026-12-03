@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 7119,
+    "totalFilms": 7121,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-03T08:15:50.142924+00:00",
+    "lastUpdated": "2026-12-03T08:30:49.655030+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -68,7 +68,7 @@
       "id": "hh3dtrungquoc",
       "name": "Anime 3D Trung Quốc",
       "url": "https://www.youtube.com/@HH3dTrungQuocAI",
-      "filmCount": 353
+      "filmCount": 354
     },
     {
       "id": "zzzphim",
@@ -180,7 +180,7 @@
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 120,
+      "filmCount": 121,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -244,6 +244,82 @@
     }
   ],
   "films": [
+    {
+      "id": "film_7122",
+      "title": "P1, Thiếu Niên Thức Tỉnh Kiếm Tiên, Sở Hữu Năng Lực Đọc Tiếng Lòng Vạn Vật, Sinh Tồn Giữa Mạt Thế",
+      "channelId": "hh3dtrungquoc",
+      "channelName": "Anime 3D Trung Quốc",
+      "channelUrl": "https://www.youtube.com/@HH3dTrungQuocAI",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 8406,
+      "totalDurationStr": "2 giờ 20 phút",
+      "totalViews": 75,
+      "totalLikes": 10,
+      "review": "[ Full ] P1, Thiếu Niên Thức Tỉnh Kiếm Tiên, Sở Hữu Năng Lực Đọc Tiếng Lòng Vạn Vật, Sinh Tồn Giữa Mạt Thế Cập nhật Anime, Hoạt Hình Trung Quốc Hay Và Hấp Dẫn Hằng Ngày ! Video được dịch và thuyết minh bởi Anime 3D Trung Quốc",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Tu tiên / Huyền huyễn"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/zHqTey62tw0/hqdefault.jpg",
+      "publishedAt": "2026-12-03T08:17:56+00:00",
+      "updatedAt": "2026-12-03T08:17:56+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "P1, Thiếu Niên Thức Tỉnh Kiếm Tiên, Sở Hữu Năng Lực Đọc Tiếng Lòng Vạn Vật, Sinh Tồn Giữa Mạt Thế",
+          "url": "https://www.youtube.com/watch?v=zHqTey62tw0",
+          "id": "zHqTey62tw0",
+          "duration": 8406,
+          "durationStr": "2:20:06",
+          "publishedAt": "2026-12-03T08:17:56+00:00",
+          "views": 75,
+          "likes": 10,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_7123",
+      "title": "Full END | Xuyên Không Thành Nhân Vật Qua Đường: Tôi Dựa Vào Nghề Tay Trái Max Cấp Để Nghịch Tập",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 9176,
+      "totalDurationStr": "2 giờ 32 phút",
+      "totalViews": 39,
+      "totalLikes": 4,
+      "review": "🎬 【Xuyên Không Thành Nhân Vật Qua Đường Trong Thế Giới Tinh Tế: Tôi Dựa Vào Nghề Tay Trái Max Cấp Để Nghịch Tập Vô Địch!】 🌌🚀 Bất ngờ xuyên không đến thế giới tinh tế với nền văn minh và công nghệ phát triển vượt bậc, nhân vật chính lại trở thành một nhân vật qua đường chẳng mấy ai quan tâm! Không cam chịu số phận tầm thường, nhân vật chính quyết định tận...",
+      "genres": [
+        "Đô thị / Ngôn tình",
+        "Xuyên không / Trọng sinh"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/3AUkC3-F_nM/hqdefault.jpg",
+      "publishedAt": "2026-12-03T08:17:24+00:00",
+      "updatedAt": "2026-12-03T08:17:24+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full END | Xuyên Không Thành Nhân Vật Qua Đường: Tôi Dựa Vào Nghề Tay Trái Max Cấp Để Nghịch Tập",
+          "url": "https://www.youtube.com/watch?v=3AUkC3-F_nM",
+          "id": "3AUkC3-F_nM",
+          "duration": 9176,
+          "durationStr": "2:32:56",
+          "publishedAt": "2026-12-03T08:17:24+00:00",
+          "views": 39,
+          "likes": 4,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7121",
       "title": "5GIỜ25 | Hệ Thống Sát Thần: Từ Võ Phu Vô Danh, Ta Triệu Hồi Đại Tuyết Long Kỵ Chinh Chiến Thiên Hạ!",
