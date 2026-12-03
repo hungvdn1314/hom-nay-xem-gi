@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7134,
+    "totalFilms": 7135,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-03T12:00:46.721156+00:00",
+    "lastUpdated": "2026-12-03T12:15:39.000765+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -130,7 +130,7 @@ window.FILMS_DATA = {
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 714
+      "filmCount": 715
     },
     {
       "id": "naophangtutien",
@@ -278,6 +278,44 @@ window.FILMS_DATA = {
           "publishedAt": "2026-12-03T12:00:28+00:00",
           "views": 0,
           "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_7137",
+      "title": "11 GIỜ 10 THỎA MÃN | Tưởng Đang Chơi Game, Ta Lại Thành Quốc Vương Khiến Thần Linh Dè Chừng!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 40580,
+      "totalDurationStr": "11 giờ 16 phút",
+      "totalViews": 498,
+      "totalLikes": 34,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: ⚔️ **Tiêu Ảnh** là chuyên gia trải nghiệm game, gặp tai nạn rồi tỉnh dậy ở một thế giới kỳ lạ. Tưởng mình đang chơi game nhập vai, hắn nhận thân phận **Quốc Vương Á Mật Tư**, nhưng trớ trêu thay lại chẳng có lãnh thổ ra hồn. 🔥 Thay vì tập trung tu luyện ma pháp, Á Mật Tư dùng kiến...",
+      "genres": [
+        "Trò chơi / Phó bản",
+        "Tu tiên / Huyền huyễn"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/4UrfP2E_I7I/hqdefault.jpg",
+      "publishedAt": "2026-12-03T12:00:12+00:00",
+      "updatedAt": "2026-12-03T12:00:12+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "11 GIỜ 10 THỎA MÃN | Tưởng Đang Chơi Game, Ta Lại Thành Quốc Vương Khiến Thần Linh Dè Chừng!",
+          "url": "https://www.youtube.com/watch?v=4UrfP2E_I7I",
+          "id": "4UrfP2E_I7I",
+          "duration": 40580,
+          "durationStr": "11:16:20",
+          "publishedAt": "2026-12-03T12:00:12+00:00",
+          "views": 498,
+          "likes": 34,
           "isRedundant": false
         }
       ]
