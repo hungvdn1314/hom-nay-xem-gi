@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 7138,
+    "totalFilms": 7139,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-03T15:00:58.439606+00:00",
+    "lastUpdated": "2026-12-03T15:15:37.642246+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -180,7 +180,7 @@
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 126,
+      "filmCount": 127,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -244,6 +244,44 @@
     }
   ],
   "films": [
+    {
+      "id": "film_7141",
+      "title": "Full Phần 1 | Người Đồng Hành Đến Từ Thế Giới Bí Ẩn: Bé Con Yếu Đuối Bất Ngờ Thức Tỉnh Thiên Phú",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 8172,
+      "totalDurationStr": "2 giờ 16 phút",
+      "totalViews": 17,
+      "totalLikes": 2,
+      "review": "🎬 【Người Đồng Hành Đến Từ Thế Giới Bí Ẩn: Bé Con Yếu Đuối Bất Ngờ Thức Tỉnh Thiên Phú, Được Các Đại Lão Dị Tộc Cưng Chiều!】 👧✨ Tưởng chừng chỉ là một bé con yếu đuối, không có khả năng tự bảo vệ mình, nào ngờ bé lại bất ngờ thức tỉnh thiên phú đặc biệt, mở ra mối liên kết với những tồn tại đến từ thế giới bí ẩn! Điều kỳ diệu hơn cả là những vị đại lão dị...",
+      "genres": [
+        "Hệ thống / Thức tỉnh",
+        "Tu tiên / Huyền huyễn"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/rJE-9HyXAjY/hqdefault.jpg",
+      "publishedAt": "2026-12-03T15:03:03+00:00",
+      "updatedAt": "2026-12-03T15:03:03+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full Phần 1 | Người Đồng Hành Đến Từ Thế Giới Bí Ẩn: Bé Con Yếu Đuối Bất Ngờ Thức Tỉnh Thiên Phú",
+          "url": "https://www.youtube.com/watch?v=rJE-9HyXAjY",
+          "id": "rJE-9HyXAjY",
+          "duration": 8172,
+          "durationStr": "2:16:12",
+          "publishedAt": "2026-12-03T15:03:03+00:00",
+          "views": 17,
+          "likes": 2,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7140",
       "title": "Lãnh Chúa Bá Đạo: Binh Lính Của Ta Đều Mang Huyết Mạch Cự Long, Sức Mạnh Nghịch Thiên Như Bật Hack",
