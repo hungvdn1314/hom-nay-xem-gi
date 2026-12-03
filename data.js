@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7137,
+    "totalFilms": 7138,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-03T14:00:54.606120+00:00",
+    "lastUpdated": "2026-12-03T14:15:43.073530+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -180,7 +180,7 @@ window.FILMS_DATA = {
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 125,
+      "filmCount": 126,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -244,6 +244,44 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_7140",
+      "title": "Lãnh Chúa Bá Đạo: Binh Lính Của Ta Đều Mang Huyết Mạch Cự Long, Sức Mạnh Nghịch Thiên Như Bật Hack",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 8614,
+      "totalDurationStr": "2 giờ 23 phút",
+      "totalViews": 19,
+      "totalLikes": 2,
+      "review": "🎬 【Lãnh Chúa Bá Đạo: Toàn Bộ Binh Lính Của Ta Đều Mang Huyết Mạch Cự Long, Sức Mạnh Nghịch Thiên Như Bật Hack!】 🐉⚔️ Trong thế giới lãnh chúa tranh bá, nơi sức mạnh quân đội quyết định sự hưng vong của mỗi lãnh địa, nhân vật chính lại sở hữu một lợi thế nghịch thiên: toàn bộ binh lính đều mang huyết mạch Cự Long! Với đội quân có tiềm năng chiến đấu vượt...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Trò chơi / Phó bản"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/xOKUXb-axF8/hqdefault.jpg",
+      "publishedAt": "2026-12-03T14:07:33+00:00",
+      "updatedAt": "2026-12-03T14:07:33+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Lãnh Chúa Bá Đạo: Binh Lính Của Ta Đều Mang Huyết Mạch Cự Long, Sức Mạnh Nghịch Thiên Như Bật Hack",
+          "url": "https://www.youtube.com/watch?v=xOKUXb-axF8",
+          "id": "xOKUXb-axF8",
+          "duration": 8614,
+          "durationStr": "2:23:34",
+          "publishedAt": "2026-12-03T14:07:33+00:00",
+          "views": 19,
+          "likes": 2,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_2505",
       "title": "Ngạo Cốt Cũng Hóa Nhu Tình",
