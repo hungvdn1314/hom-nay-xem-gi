@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7105,
+    "totalFilms": 7106,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-03T02:15:51.040336+00:00",
+    "lastUpdated": "2026-12-03T02:30:44.905664+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -32,7 +32,7 @@ window.FILMS_DATA = {
       "id": "melacreview",
       "name": "Mễ Lạc Review",
       "url": "https://www.youtube.com/@M%E1%BB%85L%E1%BA%A1cReview",
-      "filmCount": 163
+      "filmCount": 164
     },
     {
       "id": "thienanhstudio9",
@@ -244,6 +244,43 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_7108",
+      "title": "Mùa 1 | Võ Phu Bám Đất, Ai Dạy Hắn Luyện Kiếm Ngự Không Thế Này",
+      "channelId": "melacreview",
+      "channelName": "Mễ Lạc Review",
+      "channelUrl": "https://www.youtube.com/@M%E1%BB%85L%E1%BA%A1cReview",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 32672,
+      "totalDurationStr": "9 giờ 04 phút",
+      "totalViews": 126,
+      "totalLikes": 12,
+      "review": "Ủng hộ AD qua Tpbank 0396 0012 601 (NTL) or ghé shopee dưới cmt Mùa 1 | Võ Phu Bám Đất, Ai Dạy Hắn Luyện Kiếm Ngự Không Thế Này Võ phu Tần Quan vâng lệnh sư phụ xuống núi ở rể nhà họ Nam, cơ duyên xảo hợp cứu được Nam Nhu đang trúng hàn độc, hai người dần nảy sinh tình cảm. Hắn bề ngoài tưởng chừng không có linh lực, thực chất lại sở hữu thực lực cường...",
+      "genres": [
+        "Đô thị / Ngôn tình"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/jLq7uRimZ2k/hqdefault.jpg",
+      "publishedAt": "2026-12-03T02:17:21+00:00",
+      "updatedAt": "2026-12-03T02:17:21+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 1",
+          "title": "Mùa 1 | Võ Phu Bám Đất, Ai Dạy Hắn Luyện Kiếm Ngự Không Thế Này",
+          "url": "https://www.youtube.com/watch?v=jLq7uRimZ2k",
+          "id": "jLq7uRimZ2k",
+          "duration": 32672,
+          "durationStr": "9:04:32",
+          "publishedAt": "2026-12-03T02:17:21+00:00",
+          "views": 126,
+          "likes": 12,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_26",
       "title": "Bị Nguyền Chết Tuổi 40, Ta Kết 3 Đan Vượt Tam Sắc Lôi Kiếp",
@@ -3701,7 +3738,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i2.ytimg.com/vi/I2I4NTfuCGk/hqdefault.jpg",
       "publishedAt": "2026-12-02T02:18:29+00:00",
       "updatedAt": "2026-12-02T02:18:29+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
