@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 7113,
+    "totalFilms": 7114,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-03T05:30:39.326405+00:00",
+    "lastUpdated": "2026-12-03T05:45:49.186880+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -180,7 +180,7 @@
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 118,
+      "filmCount": 119,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -244,6 +244,44 @@
     }
   ],
   "films": [
+    {
+      "id": "film_7116",
+      "title": "Full Phần 1 | 【Xuyên Không Về Thập Niên 70: Tay Trắng Làm Giàu Nhờ Hệ Thống Mua Bán Pinduoduo!】",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 8727,
+      "totalDurationStr": "2 giờ 25 phút",
+      "totalViews": 17,
+      "totalLikes": 3,
+      "review": "🎬 【Xuyên Không Về Thập Niên 70: Tay Trắng Làm Giàu Nhờ Hệ Thống Mua Bán Pinduoduo!】 🛒💰 Bất ngờ xuyên không trở về thập niên 70, thời đại mà lương thực khan hiếm, vật tư thiếu thốn và cuộc sống còn nhiều khó khăn, nhân vật chính lại may mắn sở hữu Hệ Thống Mua Bán Pinduoduo! Với lợi thế mua bán hàng hóa từ thời hiện đại, nhân vật chính từng bước nắm bắt...",
+      "genres": [
+        "Xuyên không / Trọng sinh",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/CNCLRn4s3FQ/hqdefault.jpg",
+      "publishedAt": "2026-12-03T05:32:47+00:00",
+      "updatedAt": "2026-12-03T05:32:47+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full Phần 1 | 【Xuyên Không Về Thập Niên 70: Tay Trắng Làm Giàu Nhờ Hệ Thống Mua Bán Pinduoduo!】",
+          "url": "https://www.youtube.com/watch?v=CNCLRn4s3FQ",
+          "id": "CNCLRn4s3FQ",
+          "duration": 8727,
+          "durationStr": "2:25:27",
+          "publishedAt": "2026-12-03T05:32:47+00:00",
+          "views": 17,
+          "likes": 3,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7115",
       "title": "Tận Thế Giáng Xuống Tôi Sở Hữu Thiên Phú SSS Cường Hóa 100% Thành Công | Đậu Đậu Vietsub",
