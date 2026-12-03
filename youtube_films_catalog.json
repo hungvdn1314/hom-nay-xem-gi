@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 7124,
+    "totalFilms": 7125,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-03T09:15:36.837076+00:00",
+    "lastUpdated": "2026-12-03T09:30:52.395286+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -92,7 +92,7 @@
       "id": "mycherrysub",
       "name": "MyCherrySub",
       "url": "https://www.youtube.com/@MyCherrySub",
-      "filmCount": 511,
+      "filmCount": 512,
       "groupId": "group_mycherrysub",
       "groupName": "Hệ Thống MyCherrySub"
     },
@@ -244,6 +244,43 @@
     }
   ],
   "films": [
+    {
+      "id": "film_7127",
+      "title": "[Full] Từ Bỏ Thanh Mai Trà Xanh Tôi Quay Người Kết Hôn Với Thiên Kim Đại Tiểu Thư! | MyCherrySub",
+      "channelId": "mycherrysub",
+      "channelName": "MyCherrySub",
+      "channelUrl": "https://www.youtube.com/@MyCherrySub",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 8810,
+      "totalDurationStr": "2 giờ 26 phút",
+      "totalViews": 53,
+      "totalLikes": 6,
+      "review": "📽Phim: [Full] Từ Bỏ Thanh Mai Trà Xanh Tôi Quay Người Kết Hôn Với Thiên Kim Đại Tiểu Thư! | MyCherrySub Tóm tắt: Suốt bốn năm thanh xuân, Thẩm Thanh Hiên dốc cạn tâm sức, thậm chí chấp nhận học lại một năm chỉ để kèm cặp Sở Vân Thư thi đỗ đại học, đổi lấy lời hứa hẹn làm bạn gái của cô. Thế nhưng, ngay khi cầm giấy báo trúng tuyển trên tay, Sở Vân Thư...",
+      "genres": [
+        "Đô thị / Ngôn tình"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/Q-3gWHoFUbM/hqdefault.jpg",
+      "publishedAt": "2026-12-03T09:21:08+00:00",
+      "updatedAt": "2026-12-03T09:21:08+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "[Full] Từ Bỏ Thanh Mai Trà Xanh Tôi Quay Người Kết Hôn Với Thiên Kim Đại Tiểu Thư! | MyCherrySub",
+          "url": "https://www.youtube.com/watch?v=Q-3gWHoFUbM",
+          "id": "Q-3gWHoFUbM",
+          "duration": 8810,
+          "durationStr": "2:26:50",
+          "publishedAt": "2026-12-03T09:21:08+00:00",
+          "views": 53,
+          "likes": 6,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7126",
       "title": "Full Phần 1 | Trọng Sinh Thành Chuột Hamster Nhỏ: Kích Hoạt Hệ Thống Thông Báo",
