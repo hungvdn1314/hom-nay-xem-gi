@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7126,
+    "totalFilms": 7127,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-03T10:00:57.772203+00:00",
+    "lastUpdated": "2026-12-03T10:15:39.035970+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -154,7 +154,7 @@ window.FILMS_DATA = {
       "id": "daudauvietsub",
       "name": "Đậu Đậu Vietsub",
       "url": "https://www.youtube.com/@daudau.vietsub",
-      "filmCount": 374
+      "filmCount": 375
     },
     {
       "id": "godsub",
@@ -278,6 +278,44 @@ window.FILMS_DATA = {
           "publishedAt": "2026-12-03T10:00:17+00:00",
           "views": 0,
           "likes": 1,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_7129",
+      "title": "Sinh Tồn Nơi Thôn Bản Rút Trúng Thiên Phú Cấp S Tôi Làm Thôn Trưởng Săn Quỷ | Đậu Đậu Vietsub",
+      "channelId": "daudauvietsub",
+      "channelName": "Đậu Đậu Vietsub",
+      "channelUrl": "https://www.youtube.com/@daudau.vietsub",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 9958,
+      "totalDurationStr": "2 giờ 45 phút",
+      "totalViews": 60,
+      "totalLikes": 7,
+      "review": "Sinh Tồn Nơi Thôn Bản Rút Trúng Thiên Phú Cấp S Tôi Làm Thôn Trưởng Săn Quỷ | Đậu Đậu Vietsub 📋 TÓM TẮT : Xuyên không vào thế giới Vĩnh Dạ, Lâm Diệp có thiên phú cấp S, làm thôn trưởng, lập trật tự, diệt hai quỷ mặt cười và phát hiện âm mưu nguyền rủa ngầm 📋 THÔNG ĐIỆP TÍCH CỰC * Dù bị người đời gắn mác hay rơi vào nghịch cảnh khắc nghiệt, giá trị của...",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Xuyên không / Trọng sinh"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/1UT9kmBwUQg/hqdefault.jpg",
+      "publishedAt": "2026-12-03T10:00:00+00:00",
+      "updatedAt": "2026-12-03T10:00:00+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Sinh Tồn Nơi Thôn Bản Rút Trúng Thiên Phú Cấp S Tôi Làm Thôn Trưởng Săn Quỷ | Đậu Đậu Vietsub",
+          "url": "https://www.youtube.com/watch?v=1UT9kmBwUQg",
+          "id": "1UT9kmBwUQg",
+          "duration": 9958,
+          "durationStr": "2:45:58",
+          "publishedAt": "2026-12-03T10:00:00+00:00",
+          "views": 60,
+          "likes": 7,
           "isRedundant": false
         }
       ]
