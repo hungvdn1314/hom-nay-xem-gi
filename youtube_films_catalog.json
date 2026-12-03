@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 7117,
+    "totalFilms": 7118,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-03T07:01:09.123235+00:00",
+    "lastUpdated": "2026-12-03T07:15:30.763194+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -180,7 +180,7 @@
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 119,
+      "filmCount": 120,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -244,6 +244,43 @@
     }
   ],
   "films": [
+    {
+      "id": "film_7120",
+      "title": "Full Phần 1 | Livestream Cuộc Sống Hiện Đại Trăm Tỷ Cho Người Cổ Đại Xem!",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 10955,
+      "totalDurationStr": "3 giờ 02 phút",
+      "totalViews": 16,
+      "totalLikes": 0,
+      "review": "🎬 【Livestream Cuộc Sống Hiện Đại Trăm Tỷ Cho Người Cổ Đại Xem!】 📱💰 Khi cuộc sống hiện đại xa hoa trị giá hàng trăm tỷ bất ngờ được phát sóng trực tiếp cho người cổ đại xem, một cuộc giao thoa giữa hai thời đại chính thức bắt đầu! Từ những tiện nghi sinh hoạt, phương tiện giao thông đến công nghệ tiên tiến và những món ăn phong phú, tất cả đều trở thành...",
+      "genres": [
+        "Võ hiệp / Cổ trang"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/Exky-gaO8J0/hqdefault.jpg",
+      "publishedAt": "2026-12-03T07:07:09+00:00",
+      "updatedAt": "2026-12-03T07:07:09+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full Phần 1 | Livestream Cuộc Sống Hiện Đại Trăm Tỷ Cho Người Cổ Đại Xem!",
+          "url": "https://www.youtube.com/watch?v=Exky-gaO8J0",
+          "id": "Exky-gaO8J0",
+          "duration": 10955,
+          "durationStr": "3:02:35",
+          "publishedAt": "2026-12-03T07:07:09+00:00",
+          "views": 16,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7118",
       "title": "7 GIỜ 50 | Mạt Thế Dị Năng: Trọng Sinh Trước 3 Tháng, Ta Thức Tỉnh Lôi Đình Xưng Bá!",
