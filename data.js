@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7139,
+    "totalFilms": 7140,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-03T16:01:13.430557+00:00",
+    "lastUpdated": "2026-12-03T16:15:36.342358+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -92,7 +92,7 @@ window.FILMS_DATA = {
       "id": "mycherrysub",
       "name": "MyCherrySub",
       "url": "https://www.youtube.com/@MyCherrySub",
-      "filmCount": 512,
+      "filmCount": 513,
       "groupId": "group_mycherrysub",
       "groupName": "Hệ Thống MyCherrySub"
     },
@@ -244,6 +244,44 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_7142",
+      "title": "[Full] Tải Nhầm Game Trợ Cấp Nghìn Tỷ Tôi Bỗng Mở Khóa Hệ Thống Giàu Nhất Thế Giới! | MyCherrySub",
+      "channelId": "mycherrysub",
+      "channelName": "MyCherrySub",
+      "channelUrl": "https://www.youtube.com/@MyCherrySub",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 10738,
+      "totalDurationStr": "2 giờ 58 phút",
+      "totalViews": 47,
+      "totalLikes": 3,
+      "review": "📽Phim: [Full] Tải Nhầm Game Trợ Cấp Nghìn Tỷ Tôi Bỗng Mở Khóa Hệ Thống Giàu Nhất Thế Giới! | MyCherrySub Tóm tắt: Từ một tân sinh viên nghèo rớt mồng tơi với vỏn vẹn 6 hào trong tài khoản, cuộc đời Diệp Thần bất ngờ bước sang trang mới sau khi tải một tựa game quảng cáo \"trợ cấp nghìn tỷ\". Cứ ngỡ chỉ là trò lừa đảo câu nạp, nào ngờ mọi vật phẩm giá rẻ...",
+      "genres": [
+        "Trò chơi / Phó bản",
+        "Đô thị / Ngôn tình"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/su39ObGl0ms/hqdefault.jpg",
+      "publishedAt": "2026-12-03T16:07:57+00:00",
+      "updatedAt": "2026-12-03T16:07:57+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "[Full] Tải Nhầm Game Trợ Cấp Nghìn Tỷ Tôi Bỗng Mở Khóa Hệ Thống Giàu Nhất Thế Giới! | MyCherrySub",
+          "url": "https://www.youtube.com/watch?v=su39ObGl0ms",
+          "id": "su39ObGl0ms",
+          "duration": 10738,
+          "durationStr": "2:58:58",
+          "publishedAt": "2026-12-03T16:07:57+00:00",
+          "views": 47,
+          "likes": 3,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7141",
       "title": "Full Phần 1 | Người Đồng Hành Đến Từ Thế Giới Bí Ẩn: Bé Con Yếu Đuối Bất Ngờ Thức Tỉnh Thiên Phú",
