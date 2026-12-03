@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7125,
+    "totalFilms": 7126,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-03T09:45:32.557442+00:00",
+    "lastUpdated": "2026-12-03T10:00:57.772203+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -130,7 +130,7 @@ window.FILMS_DATA = {
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 712
+      "filmCount": 713
     },
     {
       "id": "naophangtutien",
@@ -244,6 +244,44 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_7128",
+      "title": "8 GIỜ | Xuyên Không Thành Thần Đồng Nhà Nông, 13 Tuổi Đỗ Trạng Nguyên Khiến Hoàng Đế Kinh Ngạc!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 29247,
+      "totalDurationStr": "8 giờ 07 phút",
+      "totalViews": 0,
+      "totalLikes": 1,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: ⚔️ **Lâm Vân** vốn là một tiến sĩ ở thời hiện đại, bất ngờ xuyên không thành đứa trẻ ốm yếu trong gia đình nông dân nghèo. Chứng kiến cha mẹ chịu khổ, hắn quyết tâm vận dụng kiến thức kiếp trước để kiếm tiền, giúp cả nhà thoát nghèo và thay đổi số phận. 🔥 Nhờ trí tuệ vượt trội,...",
+      "genres": [
+        "Võ hiệp / Cổ trang",
+        "Xuyên không / Trọng sinh"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/V_drxo2XTBQ/hqdefault.jpg",
+      "publishedAt": "2026-12-03T10:00:17+00:00",
+      "updatedAt": "2026-12-03T10:00:17+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "8 GIỜ | Xuyên Không Thành Thần Đồng Nhà Nông, 13 Tuổi Đỗ Trạng Nguyên Khiến Hoàng Đế Kinh Ngạc!",
+          "url": "https://www.youtube.com/watch?v=V_drxo2XTBQ",
+          "id": "V_drxo2XTBQ",
+          "duration": 29247,
+          "durationStr": "8:07:27",
+          "publishedAt": "2026-12-03T10:00:17+00:00",
+          "views": 0,
+          "likes": 1,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7127",
       "title": "[Full] Từ Bỏ Thanh Mai Trà Xanh Tôi Quay Người Kết Hôn Với Thiên Kim Đại Tiểu Thư! | MyCherrySub",
@@ -3165,7 +3203,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i2.ytimg.com/vi/enfUzJLi_pU/hqdefault.jpg",
       "publishedAt": "2026-12-02T10:00:36+00:00",
       "updatedAt": "2026-12-02T10:00:36+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3202,7 +3240,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i2.ytimg.com/vi/mqywGrx6leM/hqdefault.jpg",
       "publishedAt": "2026-12-02T10:00:31+00:00",
       "updatedAt": "2026-12-02T10:00:31+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3240,7 +3278,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i3.ytimg.com/vi/nyRJ6wESDHU/hqdefault.jpg",
       "publishedAt": "2026-12-02T09:47:16+00:00",
       "updatedAt": "2026-12-02T09:47:16+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
