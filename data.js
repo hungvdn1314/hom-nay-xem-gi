@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7115,
+    "totalFilms": 7117,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-03T06:45:51.116409+00:00",
+    "lastUpdated": "2026-12-03T07:01:09.123235+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -130,7 +130,7 @@ window.FILMS_DATA = {
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 709
+      "filmCount": 710
     },
     {
       "id": "naophangtutien",
@@ -230,7 +230,7 @@ window.FILMS_DATA = {
       "id": "mycherrysub2",
       "name": "Bản Tin Cherry",
       "url": "https://www.youtube.com/@MyCherrySub2",
-      "filmCount": 187,
+      "filmCount": 188,
       "groupId": "group_mycherrysub",
       "groupName": "Hệ Thống MyCherrySub"
     },
@@ -244,6 +244,81 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_7118",
+      "title": "7 GIỜ 50 | Mạt Thế Dị Năng: Trọng Sinh Trước 3 Tháng, Ta Thức Tỉnh Lôi Đình Xưng Bá!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 28186,
+      "totalDurationStr": "7 giờ 49 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: ⚔️ **Tiêu Nghị** bị Triệu Phong và Lâm Thanh Tuyết phản bội sát hại sau 10 năm sinh tồn trong mạt thế. May mắn trọng sinh về ba tháng trước thảm họa, hắn quyết tâm thay đổi số phận, bán tài sản, thu gom vật tư và chuẩn bị căn cứ sinh tồn kiên cố. 🔥 Nhờ sở hữu **không gian vô...",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Cao võ / Dị năng"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/8gfKPzVkCy4/hqdefault.jpg",
+      "publishedAt": "2026-12-03T07:00:31+00:00",
+      "updatedAt": "2026-12-03T07:00:31+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "7 GIỜ 50 | Mạt Thế Dị Năng: Trọng Sinh Trước 3 Tháng, Ta Thức Tỉnh Lôi Đình Xưng Bá!",
+          "url": "https://www.youtube.com/watch?v=8gfKPzVkCy4",
+          "id": "8gfKPzVkCy4",
+          "duration": 28186,
+          "durationStr": "7:49:46",
+          "publishedAt": "2026-12-03T07:00:31+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_7119",
+      "title": "[Full 1] Đi Gặp Người Yêu 3 Năm Trên Mạng Ai Ngờ Lại Là Cô Bạn Lớp Trưởng Cùng Bàn! | MyCherrySub",
+      "channelId": "mycherrysub2",
+      "channelName": "Bản Tin Cherry",
+      "channelUrl": "https://www.youtube.com/@MyCherrySub2",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 9281,
+      "totalDurationStr": "2 giờ 34 phút",
+      "totalViews": 34,
+      "totalLikes": 4,
+      "review": "📽Phim: [Full 1] Đi Gặp Người Yêu 3 Năm Trên Mạng Ai Ngờ Lại Là Cô Bạn Lớp Trưởng Cùng Bàn! | MyCherrySub Tóm tắt: Trong suốt 3 năm cấp ba, Trần Diểu và Giang Thu Thủy là đôi bạn cùng bàn nhưng lại như nước với lửa: một người là nam sinh suốt ngày chơi game nhưng điểm thi vẫn luôn vượt mặt đối phương, một người là cô lớp trưởng \"mặt lạnh như băng\" luôn...",
+      "genres": [
+        "Trò chơi / Phó bản"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/wVon-i72qlk/hqdefault.jpg",
+      "publishedAt": "2026-12-03T06:55:05+00:00",
+      "updatedAt": "2026-12-03T06:55:05+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "[Full 1] Đi Gặp Người Yêu 3 Năm Trên Mạng Ai Ngờ Lại Là Cô Bạn Lớp Trưởng Cùng Bàn! | MyCherrySub",
+          "url": "https://www.youtube.com/watch?v=wVon-i72qlk",
+          "id": "wVon-i72qlk",
+          "duration": 9281,
+          "durationStr": "2:34:41",
+          "publishedAt": "2026-12-03T06:55:05+00:00",
+          "views": 34,
+          "likes": 4,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7117",
       "title": "3 GIỜ 35 | Hệ Thống Thôn Phệ: Từ Kẻ Sống Sót Đảo Hoang Đến Ngự Văn Sư Nhị Giai!",
@@ -3319,7 +3394,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i1.ytimg.com/vi/lqFVgx-Rd2s/hqdefault.jpg",
       "publishedAt": "2026-12-02T07:00:17+00:00",
       "updatedAt": "2026-12-02T07:00:17+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
