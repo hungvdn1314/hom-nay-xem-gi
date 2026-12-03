@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7131,
+    "totalFilms": 7132,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-03T11:15:38.104174+00:00",
+    "lastUpdated": "2026-12-03T11:30:52.861026+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -74,7 +74,7 @@ window.FILMS_DATA = {
       "id": "zzzphim",
       "name": "Zzzphim",
       "url": "https://www.youtube.com/@Zzzphim",
-      "filmCount": 348
+      "filmCount": 349
     },
     {
       "id": "gianhireview",
@@ -244,6 +244,44 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_7134",
+      "title": "Xuyên Không, Tiểu Khất Cái Mang Vật Tư Cứu Cả Nhóm, Nào Ngờ Đổi Đời Thành Gia Đình Giàu Có!",
+      "channelId": "zzzphim",
+      "channelName": "Zzzphim",
+      "channelUrl": "https://www.youtube.com/@Zzzphim",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 41382,
+      "totalDurationStr": "11 giờ 29 phút",
+      "totalViews": 74,
+      "totalLikes": 10,
+      "review": "Xuyên Không, Tiểu Khất Cái Mang Vật Tư Cứu Cả Nhóm, Nào Ngờ Đổi Đời Thành Gia Đình Giàu Có!",
+      "genres": [
+        "Đô thị / Ngôn tình",
+        "Xuyên không / Trọng sinh"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/sZ3xpdwFtnI/hqdefault.jpg",
+      "publishedAt": "2026-12-03T11:11:51+00:00",
+      "updatedAt": "2026-12-03T11:11:51+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Xuyên Không, Tiểu Khất Cái Mang Vật Tư Cứu Cả Nhóm, Nào Ngờ Đổi Đời Thành Gia Đình Giàu Có!",
+          "url": "https://www.youtube.com/watch?v=sZ3xpdwFtnI",
+          "id": "sZ3xpdwFtnI",
+          "duration": 41382,
+          "durationStr": "11:29:42",
+          "publishedAt": "2026-12-03T11:11:51+00:00",
+          "views": 74,
+          "likes": 10,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7131",
       "title": "5 GIỜ | Quỷ Dị Giáng Lâm: Thức Tỉnh Hệ Thống Suy Diễn, Ta Biết Trước Mọi Cạm Bẫy!",
