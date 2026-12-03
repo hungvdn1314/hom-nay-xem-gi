@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 7108,
+    "totalFilms": 7110,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-03T04:00:58.432141+00:00",
+    "lastUpdated": "2026-12-03T04:15:53.662708+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -74,7 +74,7 @@
       "id": "zzzphim",
       "name": "Zzzphim",
       "url": "https://www.youtube.com/@Zzzphim",
-      "filmCount": 347
+      "filmCount": 348
     },
     {
       "id": "gianhireview",
@@ -142,7 +142,7 @@
       "id": "hoatrenmay3d",
       "name": "Hoa Trên Mây",
       "url": "https://www.youtube.com/@hoatrenmay3D",
-      "filmCount": 25
+      "filmCount": 26
     },
     {
       "id": "hhanime",
@@ -245,6 +245,81 @@
   ],
   "films": [
     {
+      "id": "film_7112",
+      "title": "Review Phim Quang Âm Chi Ngoại Tập 1-50 | Main Lạnh Lùng Sát Phạt Quyết Đoán Nhất Giới Tiên Hiệp",
+      "channelId": "hoatrenmay3d",
+      "channelName": "Hoa Trên Mây",
+      "channelUrl": "https://www.youtube.com/@hoatrenmay3D",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 13611,
+      "totalDurationStr": "3 giờ 46 phút",
+      "totalViews": 5,
+      "totalLikes": 3,
+      "review": "Quang Âm Chi Ngoại Tập 1-50 | Main Lạnh Lùng Sát Phạt Quyết Đoán Nhất Giới Tiên Hiệp — Tuyển tập hoạt hình 3D đặc sắc từ kênh Hoa Trên Mây.",
+      "genres": [
+        "Hoạt hình 3D Chọn Lọc"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/HSabBLTau0Y/hqdefault.jpg",
+      "publishedAt": "2026-12-03T04:08:51+00:00",
+      "updatedAt": "2026-12-03T04:08:51+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Tập 1-50",
+          "title": "Review Phim Quang Âm Chi Ngoại Tập 1-50 | Main Lạnh Lùng Sát Phạt Quyết Đoán Nhất Giới Tiên Hiệp",
+          "url": "https://www.youtube.com/watch?v=HSabBLTau0Y",
+          "id": "HSabBLTau0Y",
+          "duration": 13611,
+          "durationStr": "3:46:51",
+          "publishedAt": "2026-12-03T04:08:51+00:00",
+          "views": 5,
+          "likes": 3,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_7111",
+      "title": "Bị Chê Là Mọt Sách Văn, Nào Ngờ Mỗi Ngày Thức Tỉnh Một Thiên Phú SSS, Một Đấm Phá Nát Kỷ Lục Võ Đạo!",
+      "channelId": "zzzphim",
+      "channelName": "Zzzphim",
+      "channelUrl": "https://www.youtube.com/@Zzzphim",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 5998,
+      "totalDurationStr": "1 giờ 39 phút",
+      "totalViews": 14,
+      "totalLikes": 3,
+      "review": "Bị Chê Là Mọt Sách Văn, Nào Ngờ Mỗi Ngày Thức Tỉnh Một Thiên Phú SSS, Một Đấm Phá Nát Kỷ Lục Võ Đạo!",
+      "genres": [
+        "Cao võ / Dị năng",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/naothoUl2iw/hqdefault.jpg",
+      "publishedAt": "2026-12-03T04:06:28+00:00",
+      "updatedAt": "2026-12-03T04:06:28+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Bị Chê Là Mọt Sách Văn, Nào Ngờ Mỗi Ngày Thức Tỉnh Một Thiên Phú SSS, Một Đấm Phá Nát Kỷ Lục Võ Đạo!",
+          "url": "https://www.youtube.com/watch?v=naothoUl2iw",
+          "id": "naothoUl2iw",
+          "duration": 5998,
+          "durationStr": "1:39:58",
+          "publishedAt": "2026-12-03T04:06:28+00:00",
+          "views": 14,
+          "likes": 3,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
       "id": "film_7091",
       "title": "31 GIỜ 30 THỎA MÃN | Xuyên Không Thành Phản Diện, Ta Dùng Mưu Kế Khuấy Đảo Cả Tu Tiên Giới!",
       "channelId": "2ksub",
@@ -253,8 +328,8 @@
       "playlistUrl": null,
       "totalParts": 2,
       "partsStr": "2 phần",
-      "totalDurationSec": 113968,
-      "totalDurationStr": "31 giờ 39 phút",
+      "totalDurationSec": 121048,
+      "totalDurationStr": "33 giờ 37 phút",
       "totalViews": 0,
       "totalLikes": 0,
       "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: ⚔️ **Diệp Phong** xuyên không vào thế giới tu tiên, trở thành đệ tử mang tiếng xấu của **Vân Hải Tông**. Vừa bắt đầu đã bị hãm hại đến mất mạng, hắn may mắn sống lại và phải tìm mọi cách sinh tồn trong thế giới đầy âm mưu, tranh đấu. 🔥 Dưới sự chỉ dạy của sư phụ **Ngọc Long**,...",
@@ -286,8 +361,8 @@
           "title": "SS3 PART 2 | Xuyên Không Thành Phản Diện, Ta Dùng Mưu Kế Khuấy Đảo Cả Tu Tiên Giới!",
           "url": "https://www.youtube.com/watch?v=bZsjUw7q4KE",
           "id": "bZsjUw7q4KE",
-          "duration": 0,
-          "durationStr": "",
+          "duration": 7080,
+          "durationStr": "1:58:00",
           "publishedAt": "2026-12-03T04:00:24+00:00",
           "views": 0,
           "likes": 0,
