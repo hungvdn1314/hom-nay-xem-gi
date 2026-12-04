@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 7162,
+    "totalFilms": 7163,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-04T09:30:41.344887+00:00",
+    "lastUpdated": "2026-12-04T09:45:34.966664+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -136,7 +136,7 @@
       "id": "naophangtutien",
       "name": "Não Phẳng Tu Tiên",
       "url": "https://www.youtube.com/@nao-phang",
-      "filmCount": 101
+      "filmCount": 102
     },
     {
       "id": "hoatrenmay3d",
@@ -244,6 +244,44 @@
     }
   ],
   "films": [
+    {
+      "id": "film_7165",
+      "title": "Phần 2: Rời Tông Làm Tán Tu, Ngươi Khóc Làm Cái Gì Chứ?",
+      "channelId": "naophangtutien",
+      "channelName": "Não Phẳng Tu Tiên",
+      "channelUrl": "https://www.youtube.com/@nao-phang",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 7516,
+      "totalDurationStr": "2 giờ 05 phút",
+      "totalViews": 12,
+      "totalLikes": 1,
+      "review": "Tên Phim: Rời Tông Làm Tán Tu, Ngươi Khóc Làm Cái Gì Chứ? 👉 “Video này chạy bằng cơm với niềm đam mê 🥲 Ai thương thì donate cho ad có động lực tiếp tục nha! Không có gì ngoài lòng biết ơn 🚀” Từ khoá: ✔ Phàm Nhân Bách Thế Thư ✔ Phim Hoạt Hình Trung Quốc ✔ Hoạt Hình 3D ✔ Hoạt Hình Xuyên Không ✔ Hoạt Hình Cổ Trang ✔ Hoạt Hình TQ ✔ HHTQ ✔ HH3D ✔ Hoạt Hình...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Võ hiệp / Cổ trang"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/IhaveK72BSQ/hqdefault.jpg",
+      "publishedAt": "2026-12-04T09:37:04+00:00",
+      "updatedAt": "2026-12-04T09:37:04+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 2",
+          "title": "Phần 2: Rời Tông Làm Tán Tu, Ngươi Khóc Làm Cái Gì Chứ?",
+          "url": "https://www.youtube.com/watch?v=IhaveK72BSQ",
+          "id": "IhaveK72BSQ",
+          "duration": 7516,
+          "durationStr": "2:05:16",
+          "publishedAt": "2026-12-04T09:37:04+00:00",
+          "views": 12,
+          "likes": 1,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7164",
       "title": "Full Phần 1-2 |【Hệ Thống Thần Tình Yêu: Dù Đã 75 Tuổi, Ta Vẫn Phong Lưu Như Thời Trai Trẻ!】",
