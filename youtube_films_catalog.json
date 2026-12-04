@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 7170,
+    "totalFilms": 7171,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-04T11:30:39.867693+00:00",
+    "lastUpdated": "2026-12-04T11:45:37.024193+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -74,7 +74,7 @@
       "id": "zzzphim",
       "name": "Zzzphim",
       "url": "https://www.youtube.com/@Zzzphim",
-      "filmCount": 351
+      "filmCount": 352
     },
     {
       "id": "gianhireview",
@@ -244,6 +244,44 @@
     }
   ],
   "films": [
+    {
+      "id": "film_7173",
+      "title": "Tổng Tài Tưởng Tuyển Trợ Lý Luật, Nào Ngờ Cô Là Huyền Học Đại Sư Phá Cục Cứu Mạng!",
+      "channelId": "zzzphim",
+      "channelName": "Zzzphim",
+      "channelUrl": "https://www.youtube.com/@Zzzphim",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 45934,
+      "totalDurationStr": "12 giờ 45 phút",
+      "totalViews": 14,
+      "totalLikes": 2,
+      "review": "Tổng Tài Tưởng Tuyển Trợ Lý Luật, Nào Ngờ Cô Là Huyền Học Đại Sư Phá Cục Cứu Mạng!",
+      "genres": [
+        "Quỷ dị / Linh dị",
+        "Đô thị / Ngôn tình"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/_J1sqFokdSk/hqdefault.jpg",
+      "publishedAt": "2026-12-04T11:36:14+00:00",
+      "updatedAt": "2026-12-04T11:36:14+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Tổng Tài Tưởng Tuyển Trợ Lý Luật, Nào Ngờ Cô Là Huyền Học Đại Sư Phá Cục Cứu Mạng!",
+          "url": "https://www.youtube.com/watch?v=_J1sqFokdSk",
+          "id": "_J1sqFokdSk",
+          "duration": 45934,
+          "durationStr": "12:45:34",
+          "publishedAt": "2026-12-04T11:36:14+00:00",
+          "views": 14,
+          "likes": 2,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7172",
       "title": "Nữ Đế Xuyên Thành Thiên Kim TamThan, 3 Mỹ Nam Kiếp Trước Đuổi Theo Sủng Tận Trời!",
