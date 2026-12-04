@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7153,
+    "totalFilms": 7154,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-04T05:15:35.815724+00:00",
+    "lastUpdated": "2026-12-04T05:30:36.968222+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -180,7 +180,7 @@ window.FILMS_DATA = {
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 132,
+      "filmCount": 133,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -244,6 +244,44 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_7156",
+      "title": "P1 | 【Xuyên Không Sang Dị Giới Làm Pháo Hôi: Ta Trở Tay Tung Tuyệt Chiêu, Nghịch Thiên Cải Mệnh!】",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 7531,
+      "totalDurationStr": "2 giờ 05 phút",
+      "totalViews": 5,
+      "totalLikes": 0,
+      "review": "🎬 【Xuyên Không Sang Dị Giới Làm Pháo Hôi: Ta Trở Tay Tung Tuyệt Chiêu, Nghịch Thiên Cải Mệnh!】 ⚡🌌 Bất ngờ xuyên không sang dị giới, nhân vật chính lại rơi vào thân phận pháo hôi với vận mệnh đầy bi thảm! Không cam tâm trở thành bàn đạp cho người khác, hắn quyết định tự mình phá vỡ số phận đã được an bài. Bằng những tuyệt chiêu bất ngờ cùng khả năng ứng...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Đô thị / Ngôn tình"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/edzpnDkHuZ8/hqdefault.jpg",
+      "publishedAt": "2026-12-04T05:24:19+00:00",
+      "updatedAt": "2026-12-04T05:24:19+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "P1 | 【Xuyên Không Sang Dị Giới Làm Pháo Hôi: Ta Trở Tay Tung Tuyệt Chiêu, Nghịch Thiên Cải Mệnh!】",
+          "url": "https://www.youtube.com/watch?v=edzpnDkHuZ8",
+          "id": "edzpnDkHuZ8",
+          "duration": 7531,
+          "durationStr": "2:05:31",
+          "publishedAt": "2026-12-04T05:24:19+00:00",
+          "views": 5,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7155",
       "title": "Kẻ Giữ Ngọc Trong Đêm Đại Họa | Đậu Đậu Vietsub",
