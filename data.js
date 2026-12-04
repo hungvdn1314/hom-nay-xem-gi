@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7148,
+    "totalFilms": 7150,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-04T03:45:32.402488+00:00",
+    "lastUpdated": "2026-12-04T04:00:48.082808+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -130,7 +130,7 @@ window.FILMS_DATA = {
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 715
+      "filmCount": 716
     },
     {
       "id": "naophangtutien",
@@ -154,7 +154,7 @@ window.FILMS_DATA = {
       "id": "daudauvietsub",
       "name": "Đậu Đậu Vietsub",
       "url": "https://www.youtube.com/@daudau.vietsub",
-      "filmCount": 379
+      "filmCount": 380
     },
     {
       "id": "godsub",
@@ -244,6 +244,82 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_7151",
+      "title": "5 GIỜ | Xuyên Không Hồng Hoang: Ta Chỉ Muốn Nằm Thẳng, Hệ Thống Lại Ép Thu Đồ Đệ!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 0,
+      "totalDurationStr": "Đang cập nhật",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: ⚔️ **Trần Thanh Huyền** xuyên không đến thế giới Hồng Hoang suốt một vạn năm, trở thành đệ tử của **Thông Thiên Giáo Chủ**. Vốn chỉ muốn nằm thẳng hưởng thụ cuộc sống, hắn bất ngờ kích hoạt hệ thống, bị ép phải thu đồ đệ trong vòng một năm. 🔥 Sau khi nhận **Dương Tiễn** làm đệ tử,...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/3IHrYQb0Ta8/hqdefault.jpg",
+      "publishedAt": "2026-12-04T04:00:31+00:00",
+      "updatedAt": "2026-12-04T04:00:31+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "5 GIỜ | Xuyên Không Hồng Hoang: Ta Chỉ Muốn Nằm Thẳng, Hệ Thống Lại Ép Thu Đồ Đệ!",
+          "url": "https://www.youtube.com/watch?v=3IHrYQb0Ta8",
+          "id": "3IHrYQb0Ta8",
+          "duration": 0,
+          "durationStr": "",
+          "publishedAt": "2026-12-04T04:00:31+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_7152",
+      "title": "Tưởng Vô Dụng Ở Mạt Thế Hóa Ra Cô Là Vật Thí Nghiệm Khắc Chế Virus | Đậu Đậu Vietsub",
+      "channelId": "daudauvietsub",
+      "channelName": "Đậu Đậu Vietsub",
+      "channelUrl": "https://www.youtube.com/@daudau.vietsub",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 8735,
+      "totalDurationStr": "2 giờ 25 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Tưởng Vô Dụng Ở Mạt Thế Hóa Ra Cô Là Vật Thí Nghiệm Khắc Chế Virus | Đậu Đậu Vietsub 📋 TÓM TẮT : Ôn Dạng xuyên mạt thế mất trí nhớ, cùng Thương Thanh Diễn sinh tồn, lộ thân phận vật thí nghiệm có máu giải độc zombie và dị năng thực vật 📋 THÔNG ĐIỆP TÍCH CỰC * Dù bị người đời gắn mác hay rơi vào nghịch cảnh khắc nghiệt, giá trị của bạn vẫn do chính bạn...",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Cao võ / Dị năng"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/7v4-hJ8jU5s/hqdefault.jpg",
+      "publishedAt": "2026-12-04T04:00:11+00:00",
+      "updatedAt": "2026-12-04T04:00:11+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Tưởng Vô Dụng Ở Mạt Thế Hóa Ra Cô Là Vật Thí Nghiệm Khắc Chế Virus | Đậu Đậu Vietsub",
+          "url": "https://www.youtube.com/watch?v=7v4-hJ8jU5s",
+          "id": "7v4-hJ8jU5s",
+          "duration": 8735,
+          "durationStr": "2:25:35",
+          "publishedAt": "2026-12-04T04:00:11+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_891",
       "title": "Sơn Hải Hiển Thánh",
@@ -3529,7 +3605,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i1.ytimg.com/vi/TOlAM-E-Iic/hqdefault.jpg",
       "publishedAt": "2026-12-03T04:00:17+00:00",
       "updatedAt": "2026-12-03T04:00:17+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
