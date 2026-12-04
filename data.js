@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7155,
+    "totalFilms": 7156,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-04T06:30:42.873937+00:00",
+    "lastUpdated": "2026-12-04T06:45:36.533610+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -180,7 +180,7 @@ window.FILMS_DATA = {
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 133,
+      "filmCount": 134,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -244,6 +244,43 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_7158",
+      "title": "Full Phần 1 | 【Câu Cá Được Hoàn Tiền: Tôi Dựa Vào Câu Cá Ngoài Tự Nhiên Để Kiếm Hàng Chục Triệu Tệ!】",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 8076,
+      "totalDurationStr": "2 giờ 14 phút",
+      "totalViews": 23,
+      "totalLikes": 2,
+      "review": "🎬 【Câu Cá Được Hoàn Tiền: Tôi Dựa Vào Câu Cá Ngoài Tự Nhiên Để Kiếm Hàng Chục Triệu Tệ!】 🎣💰 Tưởng chừng câu cá chỉ là một thú vui giải trí, nào ngờ nhân vật chính lại có được cơ hội làm giàu nhờ khả năng câu cá được hoàn tiền! Mỗi lần buông cần không chỉ mang đến niềm vui chinh phục những con cá lớn mà còn mở ra cơ hội kiếm tiền đầy bất ngờ. Từ những...",
+      "genres": [
+        "Hoạt hình 3D Chọn Lọc"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/wY5NefB5BJo/hqdefault.jpg",
+      "publishedAt": "2026-12-04T06:32:11+00:00",
+      "updatedAt": "2026-12-04T06:32:11+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full Phần 1 | 【Câu Cá Được Hoàn Tiền: Tôi Dựa Vào Câu Cá Ngoài Tự Nhiên Để Kiếm Hàng Chục Triệu Tệ!】",
+          "url": "https://www.youtube.com/watch?v=wY5NefB5BJo",
+          "id": "wY5NefB5BJo",
+          "duration": 8076,
+          "durationStr": "2:14:36",
+          "publishedAt": "2026-12-04T06:32:11+00:00",
+          "views": 23,
+          "likes": 2,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7157",
       "title": "7 GIỜ 47 | Xuyên Không Hồn Giới: Thức Tỉnh Vạn Vật Tu Phục, Ta Biến Đồ Hỏng Thành Thần Khí!",
