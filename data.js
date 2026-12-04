@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7144,
+    "totalFilms": 7145,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-04T02:40:13.078755+00:00",
+    "lastUpdated": "2026-12-04T02:45:36.986846+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -74,7 +74,7 @@ window.FILMS_DATA = {
       "id": "zzzphim",
       "name": "Zzzphim",
       "url": "https://www.youtube.com/@Zzzphim",
-      "filmCount": 349
+      "filmCount": 350
     },
     {
       "id": "gianhireview",
@@ -244,6 +244,116 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_1084",
+      "title": "Mặc Nhiễm Giang Hồ – Thiên Hạ Quy Tâm",
+      "channelId": "naophangtutien",
+      "channelName": "Não Phẳng Tu Tiên",
+      "channelUrl": "https://www.youtube.com/@nao-phang",
+      "playlistUrl": null,
+      "totalParts": 3,
+      "partsStr": "3 phần",
+      "totalDurationSec": 40265,
+      "totalDurationStr": "11 giờ 11 phút",
+      "totalViews": 13101,
+      "totalLikes": 1,
+      "review": "",
+      "genres": [
+        "Võ hiệp / Cổ trang"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/4ZBH9HJWTeY/hqdefault.jpg",
+      "publishedAt": "2026-11-06T00:00:00+00:00",
+      "updatedAt": "2026-12-04T02:37:53+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Phần 1: Mặc Nhiễm Giang Hồ – Thiên Hạ Quy Tâm",
+          "url": "https://www.youtube.com/watch?v=zSOTmI_PT5A",
+          "id": "zSOTmI_PT5A",
+          "duration": 21469,
+          "durationStr": "5:57:49",
+          "publishedAt": "2026-11-06T00:00:00+00:00",
+          "views": 8000,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "naophangtutien",
+          "channelName": "Não Phẳng Tu Tiên"
+        },
+        {
+          "index": 2,
+          "label": "Phần 2",
+          "title": "Phần 2: Mặc Nhiễm Giang Hồ – Thiên Hạ Quy Tâm",
+          "url": "https://www.youtube.com/watch?v=4ZBH9HJWTeY",
+          "id": "4ZBH9HJWTeY",
+          "duration": 11941,
+          "durationStr": "3:19:01",
+          "publishedAt": "2026-11-07T00:00:00+00:00",
+          "views": 5100,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "naophangtutien",
+          "channelName": "Não Phẳng Tu Tiên"
+        },
+        {
+          "index": 3,
+          "label": "Phần 3",
+          "title": "Phần 3: Mặc Nhiễm Giang Hồ – Thiên Hạ Quy Tâm",
+          "url": "https://www.youtube.com/watch?v=i9xsDKN_Afk",
+          "id": "i9xsDKN_Afk",
+          "duration": 6855,
+          "durationStr": "1:54:15",
+          "publishedAt": "2026-12-04T02:37:53+00:00",
+          "views": 1,
+          "likes": 1,
+          "isRedundant": false,
+          "channelId": "naophangtutien",
+          "channelName": "Não Phẳng Tu Tiên"
+        }
+      ],
+      "channelIds": [
+        "naophangtutien"
+      ]
+    },
+    {
+      "id": "film_7147",
+      "title": "Xuyên Không Thành Cậu Bé Nhà Nghèo, 10 Tuổi Đỗ Song Thủ Án Đầu, Mở Hàng Rong Giúp Cả Nhà Đổi Đời!",
+      "channelId": "zzzphim",
+      "channelName": "Zzzphim",
+      "channelUrl": "https://www.youtube.com/@Zzzphim",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 6388,
+      "totalDurationStr": "1 giờ 46 phút",
+      "totalViews": 9,
+      "totalLikes": 0,
+      "review": "Xuyên Không Thành Cậu Bé Nhà Nghèo, 10 Tuổi Đỗ Song Thủ Án Đầu, Mở Hàng Rong Giúp Cả Nhà Đổi Đời!",
+      "genres": [
+        "Đô thị / Ngôn tình",
+        "Xuyên không / Trọng sinh"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/IHA8VVZHhEk/hqdefault.jpg",
+      "publishedAt": "2026-12-04T02:36:54+00:00",
+      "updatedAt": "2026-12-04T02:36:54+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Xuyên Không Thành Cậu Bé Nhà Nghèo, 10 Tuổi Đỗ Song Thủ Án Đầu, Mở Hàng Rong Giúp Cả Nhà Đổi Đời!",
+          "url": "https://www.youtube.com/watch?v=IHA8VVZHhEk",
+          "id": "IHA8VVZHhEk",
+          "duration": 6388,
+          "durationStr": "1:46:28",
+          "publishedAt": "2026-12-04T02:36:54+00:00",
+          "views": 9,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7146",
       "title": "【Mùa 1–2】Xuyên Không Về Thời Xưa: Cuộc Sống Điền Viên Mới Của Tôi Nơi Thôn Quê!",
@@ -83845,63 +83955,6 @@ window.FILMS_DATA = {
           "channelId": "naophangtutien",
           "channelName": "Não Phẳng Tu Tiên"
         }
-      ]
-    },
-    {
-      "id": "film_1084",
-      "title": "Mặc Nhiễm Giang Hồ – Thiên Hạ Quy Tâm",
-      "channelId": "naophangtutien",
-      "channelName": "Não Phẳng Tu Tiên",
-      "channelUrl": "https://www.youtube.com/@nao-phang",
-      "playlistUrl": null,
-      "totalParts": 2,
-      "partsStr": "2 phần",
-      "totalDurationSec": 33410,
-      "totalDurationStr": "9 giờ 16 phút",
-      "totalViews": 13100,
-      "totalLikes": 0,
-      "review": "",
-      "genres": [
-        "Võ hiệp / Cổ trang"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/4ZBH9HJWTeY/hqdefault.jpg",
-      "publishedAt": "2026-11-06T00:00:00+00:00",
-      "updatedAt": "2026-11-07T00:00:00+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 1",
-          "title": "Phần 1: Mặc Nhiễm Giang Hồ – Thiên Hạ Quy Tâm",
-          "url": "https://www.youtube.com/watch?v=zSOTmI_PT5A",
-          "id": "zSOTmI_PT5A",
-          "duration": 21469,
-          "durationStr": "5:57:49",
-          "publishedAt": "2026-11-06T00:00:00+00:00",
-          "views": 8000,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "naophangtutien",
-          "channelName": "Não Phẳng Tu Tiên"
-        },
-        {
-          "index": 2,
-          "label": "Phần 2",
-          "title": "Phần 2: Mặc Nhiễm Giang Hồ – Thiên Hạ Quy Tâm",
-          "url": "https://www.youtube.com/watch?v=4ZBH9HJWTeY",
-          "id": "4ZBH9HJWTeY",
-          "duration": 11941,
-          "durationStr": "3:19:01",
-          "publishedAt": "2026-11-07T00:00:00+00:00",
-          "views": 5100,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "naophangtutien",
-          "channelName": "Não Phẳng Tu Tiên"
-        }
-      ],
-      "channelIds": [
-        "naophangtutien"
       ]
     },
     {
