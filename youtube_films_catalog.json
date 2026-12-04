@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 7163,
+    "totalFilms": 7164,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-04T09:45:34.966664+00:00",
+    "lastUpdated": "2026-12-04T10:00:45.287735+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -92,7 +92,7 @@
       "id": "mycherrysub",
       "name": "MyCherrySub",
       "url": "https://www.youtube.com/@MyCherrySub",
-      "filmCount": 513,
+      "filmCount": 514,
       "groupId": "group_mycherrysub",
       "groupName": "Hệ Thống MyCherrySub"
     },
@@ -244,6 +244,43 @@
     }
   ],
   "films": [
+    {
+      "id": "film_7166",
+      "title": "[Full] Đi Phỏng Vấn Lạc Vào Tu La Tràng, 3 Cô Người Yêu Cũ Lại Là Cốt Cán Của Công Ty! | MyCherrySub",
+      "channelId": "mycherrysub",
+      "channelName": "MyCherrySub",
+      "channelUrl": "https://www.youtube.com/@MyCherrySub",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 4738,
+      "totalDurationStr": "1 giờ 18 phút",
+      "totalViews": 43,
+      "totalLikes": 8,
+      "review": "📽Phim: [Full] Đi Phỏng Vấn Lạc Vào Tu La Tràng, 3 Cô Người Yêu Cũ Lại Là Cốt Cán Của Công Ty! | MyCherrySub Tóm tắt: Từng là tổng giám đốc sở hữu khối tài sản hàng trăm triệu đi lên từ hai bàn tay trắng, cuộc đời Diệp Thiên Tường bỗng chốc rơi xuống vực thẳm khi bị anh em thân thiết đâm sau lưng, công ty phá sản và mang trên mình khoản nợ khổng lồ. Để...",
+      "genres": [
+        "Đô thị / Ngôn tình"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/cuSBysahudY/hqdefault.jpg",
+      "publishedAt": "2026-12-04T09:51:52+00:00",
+      "updatedAt": "2026-12-04T09:51:52+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "[Full] Đi Phỏng Vấn Lạc Vào Tu La Tràng, 3 Cô Người Yêu Cũ Lại Là Cốt Cán Của Công Ty! | MyCherrySub",
+          "url": "https://www.youtube.com/watch?v=cuSBysahudY",
+          "id": "cuSBysahudY",
+          "duration": 4738,
+          "durationStr": "1:18:58",
+          "publishedAt": "2026-12-04T09:51:52+00:00",
+          "views": 43,
+          "likes": 8,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7165",
       "title": "Phần 2: Rời Tông Làm Tán Tu, Ngươi Khóc Làm Cái Gì Chứ?",
@@ -3878,7 +3915,7 @@
       "thumbnail": "https://i3.ytimg.com/vi/V_drxo2XTBQ/hqdefault.jpg",
       "publishedAt": "2026-12-03T10:00:17+00:00",
       "updatedAt": "2026-12-03T10:00:17+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3916,7 +3953,7 @@
       "thumbnail": "https://i2.ytimg.com/vi/1UT9kmBwUQg/hqdefault.jpg",
       "publishedAt": "2026-12-03T10:00:00+00:00",
       "updatedAt": "2026-12-03T10:00:00+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
