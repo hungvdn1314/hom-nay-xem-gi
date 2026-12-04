@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7156,
+    "totalFilms": 7157,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-04T06:45:36.533610+00:00",
+    "lastUpdated": "2026-12-04T07:00:44.403119+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -130,7 +130,7 @@ window.FILMS_DATA = {
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 718
+      "filmCount": 719
     },
     {
       "id": "naophangtutien",
@@ -244,6 +244,44 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_7159",
+      "title": "6 GIỜ  | Tiểu Sư Muội Mang Khí Vận Nghịch Thiên, Được Cả Tông Môn Cưng Chiều!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 23351,
+      "totalDurationStr": "6 giờ 29 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: ⚔️ Giữa thế giới Tiên – Ma đầy tranh đấu, **Phù Tiêu**, con trai Ma Tôn, sinh ra đã mang thân phận đặc biệt và được phụ vương hết mực yêu thương. Thế nhưng, cuộc sống bình yên nhanh chóng bị phá vỡ bởi những âm mưu tranh quyền và sự đối đầu giữa chính đạo với Ma Giới. 🔥 Khi những...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Đô thị / Ngôn tình"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/c3FjxEZniMI/hqdefault.jpg",
+      "publishedAt": "2026-12-04T07:00:17+00:00",
+      "updatedAt": "2026-12-04T07:00:17+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "6 GIỜ  | Tiểu Sư Muội Mang Khí Vận Nghịch Thiên, Được Cả Tông Môn Cưng Chiều!",
+          "url": "https://www.youtube.com/watch?v=c3FjxEZniMI",
+          "id": "c3FjxEZniMI",
+          "duration": 23351,
+          "durationStr": "6:29:11",
+          "publishedAt": "2026-12-04T07:00:17+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7158",
       "title": "Full Phần 1 | 【Câu Cá Được Hoàn Tiền: Tôi Dựa Vào Câu Cá Ngoài Tự Nhiên Để Kiếm Hàng Chục Triệu Tệ!】",
@@ -3654,7 +3692,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i1.ytimg.com/vi/8gfKPzVkCy4/hqdefault.jpg",
       "publishedAt": "2026-12-03T07:00:31+00:00",
       "updatedAt": "2026-12-03T07:00:31+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3691,7 +3729,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i4.ytimg.com/vi/wVon-i72qlk/hqdefault.jpg",
       "publishedAt": "2026-12-03T06:55:05+00:00",
       "updatedAt": "2026-12-03T06:55:05+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
