@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7157,
+    "totalFilms": 7158,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-04T07:30:44.234438+00:00",
+    "lastUpdated": "2026-12-04T07:45:40.300366+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -230,7 +230,7 @@ window.FILMS_DATA = {
       "id": "mycherrysub2",
       "name": "Bản Tin Cherry",
       "url": "https://www.youtube.com/@MyCherrySub2",
-      "filmCount": 189,
+      "filmCount": 190,
       "groupId": "group_mycherrysub",
       "groupName": "Hệ Thống MyCherrySub"
     },
@@ -244,6 +244,43 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_7160",
+      "title": "[Full] Bị Bạn Gái 3 Năm Đòi Chia Tay Tôi Vừa Vào Đại Học Đã Bị Hoa Khôi Hào Môn Bám Lấy| MyCherrySub",
+      "channelId": "mycherrysub2",
+      "channelName": "Bản Tin Cherry",
+      "channelUrl": "https://www.youtube.com/@MyCherrySub2",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 4129,
+      "totalDurationStr": "1 giờ 08 phút",
+      "totalViews": 82,
+      "totalLikes": 15,
+      "review": "📽Phim: [Full] Bị Bạn Gái 3 Năm Đòi Chia Tay Tôi Vừa Vào Đại Học Đã Bị Hoa Khôi Hào Môn Bám Lấy! | MyCherrySub Tóm tắt: Nam chính Trần Nam vừa trải qua cú sốc chia tay mối tình 3 năm với Ninh Nhược Hàm chỉ vì cô không chấp nhận yêu xa. Ngay trước thềm khai giảng đại học, do bạn của cậu sơ ý quên rút chìa khóa phòng 602, một cô gái xinh đẹp say rượu ở...",
+      "genres": [
+        "Đô thị / Ngôn tình"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/Xd-U16v3Pfw/hqdefault.jpg",
+      "publishedAt": "2026-12-04T07:33:58+00:00",
+      "updatedAt": "2026-12-04T07:33:58+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "[Full] Bị Bạn Gái 3 Năm Đòi Chia Tay Tôi Vừa Vào Đại Học Đã Bị Hoa Khôi Hào Môn Bám Lấy| MyCherrySub",
+          "url": "https://www.youtube.com/watch?v=Xd-U16v3Pfw",
+          "id": "Xd-U16v3Pfw",
+          "duration": 4129,
+          "durationStr": "1:08:49",
+          "publishedAt": "2026-12-04T07:33:58+00:00",
+          "views": 82,
+          "likes": 15,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_74",
       "title": "Không Có Chút Tu Vi, Ta Tưởng Mình Là Phế Vật Cho Đến Khi Lão Tổ Gọi Ta Tiền Bối",
