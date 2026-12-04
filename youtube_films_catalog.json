@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 7167,
+    "totalFilms": 7169,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-04T10:45:45.910677+00:00",
+    "lastUpdated": "2026-12-04T11:00:54.893776+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -130,7 +130,7 @@
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 722
+      "filmCount": 723
     },
     {
       "id": "naophangtutien",
@@ -154,7 +154,7 @@
       "id": "daudauvietsub",
       "name": "Đậu Đậu Vietsub",
       "url": "https://www.youtube.com/@daudau.vietsub",
-      "filmCount": 382
+      "filmCount": 383
     },
     {
       "id": "godsub",
@@ -244,6 +244,82 @@
     }
   ],
   "films": [
+    {
+      "id": "film_7171",
+      "title": "Full | Tận Thế: Thức Tỉnh Dị Năng Cường Hóa Cấp SS Biến Bình Chữa Cháy Thành Thần Khí Dọn Bản Đồ",
+      "channelId": "daudauvietsub",
+      "channelName": "Đậu Đậu Vietsub",
+      "channelUrl": "https://www.youtube.com/@daudau.vietsub",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 0,
+      "totalDurationStr": "Đang cập nhật",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Full | Tận Thế: Thức Tỉnh Dị Năng Cường Hóa Cấp SS Biến Bình Chữa Cháy Thành Thần Khí Dọn Bản Đồ 📋 TÓM TẮT : Trọng sinh về ngày mạt thế bùng nổ, Diệp Viễn giành tinh hạch Thần cấp, thức tỉnh dị năng Cường Hóa bá đạo, lập Tiểu đội Tinh Viêm quét sạch quái vật và lên bậc 2 📋 THÔNG ĐIỆP TÍCH CỰC * Dù bị người đời gắn mác hay rơi vào nghịch cảnh khắc nghiệt,...",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/udP6r1JrRx8/hqdefault.jpg",
+      "publishedAt": "2026-12-04T11:00:35+00:00",
+      "updatedAt": "2026-12-04T11:00:35+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full | Tận Thế: Thức Tỉnh Dị Năng Cường Hóa Cấp SS Biến Bình Chữa Cháy Thành Thần Khí Dọn Bản Đồ",
+          "url": "https://www.youtube.com/watch?v=udP6r1JrRx8",
+          "id": "udP6r1JrRx8",
+          "duration": 0,
+          "durationStr": "",
+          "publishedAt": "2026-12-04T11:00:35+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_7170",
+      "title": "8 GIỜ THỎA MÃN | Biến Phế Thổ Thành Game Online, Triệu Hồi Game Thủ Xây Cả Đế Chế!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 28878,
+      "totalDurationStr": "8 giờ 01 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: ⚔️ Tại hành tinh **UX-829**, nền văn minh đã sụp đổ sau thảm họa hạt nhân, để lại vùng phế thổ đầy bức xạ và sinh vật biến dị. Để khai thác tài nguyên với chi phí thấp, một hệ thống liên kết ý thức người chơi từ Lam Tinh, ngụy trang toàn bộ quá trình thành trò chơi thực tế ảo mang...",
+      "genres": [
+        "Trò chơi / Phó bản",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/fkFEzToJQRc/hqdefault.jpg",
+      "publishedAt": "2026-12-04T11:00:26+00:00",
+      "updatedAt": "2026-12-04T11:00:26+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "8 GIỜ THỎA MÃN | Biến Phế Thổ Thành Game Online, Triệu Hồi Game Thủ Xây Cả Đế Chế!",
+          "url": "https://www.youtube.com/watch?v=fkFEzToJQRc",
+          "id": "fkFEzToJQRc",
+          "duration": 28878,
+          "durationStr": "8:01:18",
+          "publishedAt": "2026-12-04T11:00:26+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7169",
       "title": "Full Phần 1 | 【Quán Ăn Nhỏ Vùng Vịnh: Tôi Dựa Vào Hệ Thống Trù Thần Khiến Cả Phố Người Hoa Mê Mẩn!】",
@@ -3878,7 +3954,7 @@
       "thumbnail": "https://i1.ytimg.com/vi/DBwo8sjHWOI/hqdefault.jpg",
       "publishedAt": "2026-12-03T11:00:12+00:00",
       "updatedAt": "2026-12-03T11:00:12+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3916,7 +3992,7 @@
       "thumbnail": "https://i4.ytimg.com/vi/K3oFZhyFz4I/hqdefault.jpg",
       "publishedAt": "2026-12-03T11:00:10+00:00",
       "updatedAt": "2026-12-03T11:00:10+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3954,7 +4030,7 @@
       "thumbnail": "https://i4.ytimg.com/vi/gD0P37oHvos/hqdefault.jpg",
       "publishedAt": "2026-12-03T10:59:35+00:00",
       "updatedAt": "2026-12-03T10:59:35+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
