@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7180,
+    "totalFilms": 7181,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-04T14:45:47.514145+00:00",
+    "lastUpdated": "2026-12-04T15:00:49.504001+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -130,7 +130,7 @@ window.FILMS_DATA = {
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 726
+      "filmCount": 727
     },
     {
       "id": "naophangtutien",
@@ -244,6 +244,44 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_7183",
+      "title": "6 GIỜ 40 | Hóa Thân Mèo Đen, Ta Thôn Phệ Dị Thường Tiến Hóa Thành Dạ Vương Cấp S!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 24059,
+      "totalDurationStr": "6 giờ 40 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: 🐈‍⬛ Một thanh niên bất ngờ biến thành **mèo đen**, bị **Cục 749** bắt giữ vì sở hữu chỉ số dị thường vượt mức an toàn. Khi đứng trước nguy cơ bị giải phẫu để nghiên cứu, hắn thức tỉnh **Hệ Thống Lựa Chọn Vận Mệnh**, quyết định phản kháng và tự nắm giữ số phận. 🔥 Nhờ năng lực **Vạn...",
+      "genres": [
+        "Ngự thú / Tiến hóa",
+        "Cao võ / Dị năng"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/vVszoCYEVNE/hqdefault.jpg",
+      "publishedAt": "2026-12-04T15:00:22+00:00",
+      "updatedAt": "2026-12-04T15:00:22+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "6 GIỜ 40 | Hóa Thân Mèo Đen, Ta Thôn Phệ Dị Thường Tiến Hóa Thành Dạ Vương Cấp S!",
+          "url": "https://www.youtube.com/watch?v=vVszoCYEVNE",
+          "id": "vVszoCYEVNE",
+          "duration": 24059,
+          "durationStr": "6:40:59",
+          "publishedAt": "2026-12-04T15:00:22+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7181",
       "title": "7 GIỜ 40  | Thức Tỉnh Đôi Mắt Nhìn Thấu, Từ Nhà Gỗ Rách Đến Bá Chủ Ngự Thú!",
