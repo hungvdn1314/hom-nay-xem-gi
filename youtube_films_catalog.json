@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 7171,
+    "totalFilms": 7174,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-04T11:45:37.024193+00:00",
+    "lastUpdated": "2026-12-04T12:00:58.664030+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -130,7 +130,7 @@
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 723
+      "filmCount": 724
     },
     {
       "id": "naophangtutien",
@@ -154,7 +154,7 @@
       "id": "daudauvietsub",
       "name": "Đậu Đậu Vietsub",
       "url": "https://www.youtube.com/@daudau.vietsub",
-      "filmCount": 383
+      "filmCount": 384
     },
     {
       "id": "godsub",
@@ -180,7 +180,7 @@
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 136,
+      "filmCount": 137,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -244,6 +244,119 @@
     }
   ],
   "films": [
+    {
+      "id": "film_7175",
+      "title": "Full | Thức Tỉnh Thiên Phú SS Mỗi Giây Một Lính 7 Ngày Xây Thành Đặc Cấp Quét Sạch Liên Minh 40 Nước",
+      "channelId": "daudauvietsub",
+      "channelName": "Đậu Đậu Vietsub",
+      "channelUrl": "https://www.youtube.com/@daudau.vietsub",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 0,
+      "totalDurationStr": "Đang cập nhật",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Full | Thức Tỉnh Thiên Phú SS Mỗi Giây Một Lính 7 Ngày Xây Thành Đặc Cấp Quét Sạch Liên Minh 40 Nước 📋 TÓM TẮT : Dương Minh có thiên phú SSS triệu hồi lính mỗi giây, lập Long Quốc Thành lên đặc cấp sau 7 ngày, phản công liên minh 40 nước để cứu nguy 📋 THÔNG ĐIỆP TÍCH CỰC * Dù bị người đời gắn mác hay rơi vào nghịch cảnh khắc nghiệt, giá trị của bạn vẫn...",
+      "genres": [
+        "Hệ thống / Thức tỉnh",
+        "Trò chơi / Phó bản"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/xtZLdadLPuI/hqdefault.jpg",
+      "publishedAt": "2026-12-04T12:00:39+00:00",
+      "updatedAt": "2026-12-04T12:00:39+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full | Thức Tỉnh Thiên Phú SS Mỗi Giây Một Lính 7 Ngày Xây Thành Đặc Cấp Quét Sạch Liên Minh 40 Nước",
+          "url": "https://www.youtube.com/watch?v=xtZLdadLPuI",
+          "id": "xtZLdadLPuI",
+          "duration": 0,
+          "durationStr": "",
+          "publishedAt": "2026-12-04T12:00:39+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_7174",
+      "title": "7 GIỜ THỎA MÃN | Thức Tỉnh Thú Ngữ, Ta Biến Chim Chó Mèo Thành Mạng Lưới Trinh Thám!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 0,
+      "totalDurationStr": "Đang cập nhật",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: ⚔️ **Thẩm Lệ** xuyên sách trở thành thiên kim thật của nhà họ Thẩm nhưng lại bị cả gia đình ruồng bỏ, trong khi thiên kim giả **Thẩm Nhu** được hết mực cưng chiều. Tưởng chừng cuộc đời đầy bất hạnh, cô bất ngờ phát hiện bản thân có thể **nghe hiểu và giao tiếp với mọi loài động...",
+      "genres": [
+        "Đô thị / Ngôn tình",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/zliAJEAfWCg/hqdefault.jpg",
+      "publishedAt": "2026-12-04T12:00:32+00:00",
+      "updatedAt": "2026-12-04T12:00:32+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "7 GIỜ THỎA MÃN | Thức Tỉnh Thú Ngữ, Ta Biến Chim Chó Mèo Thành Mạng Lưới Trinh Thám!",
+          "url": "https://www.youtube.com/watch?v=zliAJEAfWCg",
+          "id": "zliAJEAfWCg",
+          "duration": 0,
+          "durationStr": "",
+          "publishedAt": "2026-12-04T12:00:32+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_7176",
+      "title": "Full Phần 1 |【Ta Là Tiết Trú, Một Quỷ Dị Khiến Cả Nhân Loại, Tà Thần Và Vạn Quỷ Phải Khiếp Sợ!】",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 8763,
+      "totalDurationStr": "2 giờ 26 phút",
+      "totalViews": 32,
+      "totalLikes": 5,
+      "review": "🎬 【Ta Là Tiết Trú, Một Quỷ Dị Khiến Cả Nhân Loại, Tà Thần Và Vạn Quỷ Phải Khiếp Sợ!】 👻🔥 Giữa thế giới quỷ dị đầy rẫy những tồn tại kinh hoàng, Tiết Trú lại là một ngoại lệ khiến cả nhân loại lẫn vạn quỷ phải khiếp sợ! Trong khi con người tìm mọi cách chống lại quỷ dị, ngay cả những tà thần hùng mạnh cũng phải dè chừng trước sự tồn tại của hắn. Với thân...",
+      "genres": [
+        "Quỷ dị / Linh dị"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/Q7AJUmZPYqI/hqdefault.jpg",
+      "publishedAt": "2026-12-04T11:51:00+00:00",
+      "updatedAt": "2026-12-04T11:51:00+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full Phần 1 |【Ta Là Tiết Trú, Một Quỷ Dị Khiến Cả Nhân Loại, Tà Thần Và Vạn Quỷ Phải Khiếp Sợ!】",
+          "url": "https://www.youtube.com/watch?v=Q7AJUmZPYqI",
+          "id": "Q7AJUmZPYqI",
+          "duration": 8763,
+          "durationStr": "2:26:03",
+          "publishedAt": "2026-12-04T11:51:00+00:00",
+          "views": 32,
+          "likes": 5,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7173",
       "title": "Tổng Tài Tưởng Tuyển Trợ Lý Luật, Nào Ngờ Cô Là Huyền Học Đại Sư Phá Cục Cứu Mạng!",
@@ -3879,7 +3992,7 @@
       "thumbnail": "https://i2.ytimg.com/vi/17PJDdu7vYc/hqdefault.jpg",
       "publishedAt": "2026-12-03T12:00:28+00:00",
       "updatedAt": "2026-12-03T12:00:28+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3917,7 +4030,7 @@
       "thumbnail": "https://i1.ytimg.com/vi/4UrfP2E_I7I/hqdefault.jpg",
       "publishedAt": "2026-12-03T12:00:12+00:00",
       "updatedAt": "2026-12-03T12:00:12+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3954,7 +4067,7 @@
       "thumbnail": "https://i1.ytimg.com/vi/T-yEtGfyS7c/hqdefault.jpg",
       "publishedAt": "2026-12-03T11:56:57+00:00",
       "updatedAt": "2026-12-03T11:56:57+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
