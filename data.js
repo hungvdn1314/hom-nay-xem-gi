@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7154,
+    "totalFilms": 7155,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-04T06:00:46.668905+00:00",
+    "lastUpdated": "2026-12-04T06:15:30.912035+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -130,7 +130,7 @@ window.FILMS_DATA = {
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 717
+      "filmCount": 718
     },
     {
       "id": "naophangtutien",
@@ -244,6 +244,44 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_7157",
+      "title": "7 GIỜ 47 | Xuyên Không Hồn Giới: Thức Tỉnh Vạn Vật Tu Phục, Ta Biến Đồ Hỏng Thành Thần Khí!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 28044,
+      "totalDurationStr": "7 giờ 47 phút",
+      "totalViews": 142,
+      "totalLikes": 7,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: ⚔️ **Mạc Tiểu Hi** sống trong Hồn Giới, nơi quỷ vật hoành hành khắp nơi. Sau khi tiêu diệt Quỷ Hạt, cô thức tỉnh **Vạn Vật Tu Phục**, một bản mệnh hồn thuật đặc biệt có thể tiêu hao hồn lực để sửa chữa đồ vật hư hỏng, biến phế liệu thành bảo vật quý hiếm. 🔥 Nhờ săn quỷ thu thập...",
+      "genres": [
+        "Hệ thống / Thức tỉnh",
+        "Xuyên không / Trọng sinh"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/RO5UAuujgro/hqdefault.jpg",
+      "publishedAt": "2026-12-04T06:00:39+00:00",
+      "updatedAt": "2026-12-04T06:00:39+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "7 GIỜ 47 | Xuyên Không Hồn Giới: Thức Tỉnh Vạn Vật Tu Phục, Ta Biến Đồ Hỏng Thành Thần Khí!",
+          "url": "https://www.youtube.com/watch?v=RO5UAuujgro",
+          "id": "RO5UAuujgro",
+          "duration": 28044,
+          "durationStr": "7:47:24",
+          "publishedAt": "2026-12-04T06:00:39+00:00",
+          "views": 142,
+          "likes": 7,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7156",
       "title": "P1 | 【Xuyên Không Sang Dị Giới Làm Pháo Hôi: Ta Trở Tay Tung Tuyệt Chiêu, Nghịch Thiên Cải Mệnh!】",
