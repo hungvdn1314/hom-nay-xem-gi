@@ -6,7 +6,7 @@
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-04T18:00:51.319630+00:00",
+    "lastUpdated": "2026-12-04T18:15:36.185716+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -244,6 +244,108 @@
     }
   ],
   "films": [
+    {
+      "id": "film_30",
+      "title": "Nghịch Giang Hồ: Lấy Chúng Sinh Làm Bàn Cờ",
+      "channelId": "melacreview",
+      "channelName": "Mễ Lạc Review",
+      "channelUrl": "https://www.youtube.com/@M%E1%BB%85L%E1%BA%A1cReview",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLGbkQ6menlP8",
+      "totalParts": 5,
+      "partsStr": "5 phần",
+      "totalDurationSec": 41038,
+      "totalDurationStr": "11 giờ 23 phút",
+      "review": "Lấy Chúng Sinh Làm Bàn Cờ",
+      "genres": [
+        "Võ hiệp / Cổ trang"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/mGvpdp5T4Y4/hqdefault.jpg",
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 2",
+          "title": "Mùa 2 | Nghịch Giang Hồ: Lấy Chúng Sinh Làm Bàn Cờ",
+          "url": "https://www.youtube.com/watch?v=mGvpdp5T4Y4",
+          "id": "mGvpdp5T4Y4",
+          "duration": 8250,
+          "durationStr": "2:17:30",
+          "isRedundant": false,
+          "views": 101252,
+          "likes": 578,
+          "publishedAt": "2026-09-13T00:00:00+00:00",
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        },
+        {
+          "index": 2,
+          "label": "Mùa 11",
+          "title": "Mùa 11 | Nghịch Giang Hồ: Lấy Chúng Sinh Làm Bàn Cờ",
+          "url": "https://www.youtube.com/watch?v=5j8E_6An5Yk",
+          "id": "5j8E_6An5Yk",
+          "duration": 7750,
+          "durationStr": "2:09:10",
+          "isRedundant": false,
+          "views": 19143,
+          "likes": 203,
+          "publishedAt": "2026-11-06T00:00:00+00:00",
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        },
+        {
+          "index": 3,
+          "label": "Mùa 12",
+          "title": "Mùa 12 | Nghịch Giang Hồ: Lấy Chúng Sinh Làm Bàn Cờ",
+          "url": "https://www.youtube.com/watch?v=xMqfIE8kGKE",
+          "id": "xMqfIE8kGKE",
+          "duration": 8202,
+          "durationStr": "2:16:42",
+          "publishedAt": "2026-11-13T23:01:03+00:00",
+          "isRedundant": false,
+          "views": 14647,
+          "likes": 190,
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        },
+        {
+          "index": 4,
+          "label": "Mùa 13",
+          "title": "Mùa 13 | Nghịch Giang Hồ: Lấy Chúng Sinh Làm Bàn Cờ",
+          "url": "https://www.youtube.com/watch?v=qgmx3-7C0j4",
+          "id": "qgmx3-7C0j4",
+          "duration": 8500,
+          "durationStr": "2:21:40",
+          "publishedAt": "2026-11-23T18:39:51+00:00",
+          "views": 29,
+          "likes": 1,
+          "isRedundant": false,
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        },
+        {
+          "index": 5,
+          "label": "Mùa 14",
+          "title": "Mùa 14 | Nghịch Giang Hồ: Lấy Chúng Sinh Làm Bàn Cờ",
+          "url": "https://www.youtube.com/watch?v=wZW_JJJSlj4",
+          "id": "wZW_JJJSlj4",
+          "duration": 8336,
+          "durationStr": "2:18:56",
+          "publishedAt": "2026-12-04T18:05:07+00:00",
+          "views": 62,
+          "likes": 6,
+          "isRedundant": false,
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        }
+      ],
+      "updatedAt": "2026-12-04T18:05:07+00:00",
+      "isRecent24h": true,
+      "publishedAt": "2026-11-13T23:01:03+00:00",
+      "totalViews": 135133,
+      "totalLikes": 978,
+      "channelIds": [
+        "melacreview"
+      ]
+    },
     {
       "id": "film_7183",
       "title": "6 GIỜ 40 | Hóa Thân Mèo Đen, Ta Thôn Phệ Dị Thường Tiến Hóa Thành Dạ Vương Cấp S!",
@@ -3508,7 +3610,7 @@
       "thumbnail": "https://i1.ytimg.com/vi/ddzOLZwMBJ4/hqdefault.jpg",
       "publishedAt": "2026-12-03T17:52:57+00:00",
       "updatedAt": "2026-12-03T18:05:54+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3640,7 +3742,7 @@
       "totalLikes": 995,
       "publishedAt": "2026-10-18T00:00:00+00:00",
       "updatedAt": "2026-12-03T18:05:20+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "channelIds": [
         "melacreview"
       ]
@@ -32133,93 +32235,6 @@
           "likes": 22,
           "isRedundant": false
         }
-      ]
-    },
-    {
-      "id": "film_30",
-      "title": "Nghịch Giang Hồ: Lấy Chúng Sinh Làm Bàn Cờ",
-      "channelId": "melacreview",
-      "channelName": "Mễ Lạc Review",
-      "channelUrl": "https://www.youtube.com/@M%E1%BB%85L%E1%BA%A1cReview",
-      "playlistUrl": "https://www.youtube.com/playlist?list=PLGbkQ6menlP8",
-      "totalParts": 4,
-      "partsStr": "4 phần",
-      "totalDurationSec": 32702,
-      "totalDurationStr": "9 giờ 05 phút",
-      "review": "Lấy Chúng Sinh Làm Bàn Cờ",
-      "genres": [
-        "Võ hiệp / Cổ trang"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/mGvpdp5T4Y4/hqdefault.jpg",
-      "parts": [
-        {
-          "index": 1,
-          "label": "Mùa 2",
-          "title": "Mùa 2 | Nghịch Giang Hồ: Lấy Chúng Sinh Làm Bàn Cờ",
-          "url": "https://www.youtube.com/watch?v=mGvpdp5T4Y4",
-          "id": "mGvpdp5T4Y4",
-          "duration": 8250,
-          "durationStr": "2:17:30",
-          "isRedundant": false,
-          "views": 101252,
-          "likes": 578,
-          "publishedAt": "2026-09-13T00:00:00+00:00",
-          "channelId": "melacreview",
-          "channelName": "Mễ Lạc Review"
-        },
-        {
-          "index": 2,
-          "label": "Mùa 11",
-          "title": "Mùa 11 | Nghịch Giang Hồ: Lấy Chúng Sinh Làm Bàn Cờ",
-          "url": "https://www.youtube.com/watch?v=5j8E_6An5Yk",
-          "id": "5j8E_6An5Yk",
-          "duration": 7750,
-          "durationStr": "2:09:10",
-          "isRedundant": false,
-          "views": 19143,
-          "likes": 203,
-          "publishedAt": "2026-11-06T00:00:00+00:00",
-          "channelId": "melacreview",
-          "channelName": "Mễ Lạc Review"
-        },
-        {
-          "index": 3,
-          "label": "Mùa 12",
-          "title": "Mùa 12 | Nghịch Giang Hồ: Lấy Chúng Sinh Làm Bàn Cờ",
-          "url": "https://www.youtube.com/watch?v=xMqfIE8kGKE",
-          "id": "xMqfIE8kGKE",
-          "duration": 8202,
-          "durationStr": "2:16:42",
-          "publishedAt": "2026-11-13T23:01:03+00:00",
-          "isRedundant": false,
-          "views": 14647,
-          "likes": 190,
-          "channelId": "melacreview",
-          "channelName": "Mễ Lạc Review"
-        },
-        {
-          "index": 4,
-          "label": "Mùa 13",
-          "title": "Mùa 13 | Nghịch Giang Hồ: Lấy Chúng Sinh Làm Bàn Cờ",
-          "url": "https://www.youtube.com/watch?v=qgmx3-7C0j4",
-          "id": "qgmx3-7C0j4",
-          "duration": 8500,
-          "durationStr": "2:21:40",
-          "publishedAt": "2026-11-23T18:39:51+00:00",
-          "views": 29,
-          "likes": 1,
-          "isRedundant": false,
-          "channelId": "melacreview",
-          "channelName": "Mễ Lạc Review"
-        }
-      ],
-      "updatedAt": "2026-11-23T18:39:51+00:00",
-      "isRecent24h": false,
-      "publishedAt": "2026-11-13T23:01:03+00:00",
-      "totalViews": 135071,
-      "totalLikes": 972,
-      "channelIds": [
-        "melacreview"
       ]
     },
     {
