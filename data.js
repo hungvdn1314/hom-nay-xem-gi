@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7151,
+    "totalFilms": 7153,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-04T04:45:31.082907+00:00",
+    "lastUpdated": "2026-12-04T05:01:53.134126+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -130,7 +130,7 @@ window.FILMS_DATA = {
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 716
+      "filmCount": 717
     },
     {
       "id": "naophangtutien",
@@ -154,7 +154,7 @@ window.FILMS_DATA = {
       "id": "daudauvietsub",
       "name": "Đậu Đậu Vietsub",
       "url": "https://www.youtube.com/@daudau.vietsub",
-      "filmCount": 380
+      "filmCount": 381
     },
     {
       "id": "godsub",
@@ -244,6 +244,81 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_7155",
+      "title": "Kẻ Giữ Ngọc Trong Đêm Đại Họa | Đậu Đậu Vietsub",
+      "channelId": "daudauvietsub",
+      "channelName": "Đậu Đậu Vietsub",
+      "channelUrl": "https://www.youtube.com/@daudau.vietsub",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 9185,
+      "totalDurationStr": "2 giờ 33 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Kẻ Giữ Ngọc Trong Đêm Đại Họa | Đậu Đậu Vietsub 📋 TÓM TẮT : Hoàng Tiểu Tiên cùng đồng đội điều tra dị hình và vảy đen, cứu cha mẹ sau 13 năm bị phong ấn, phong ấn Hắc Linh Vương và tiếp tục tìm vết nứt 📋 THÔNG ĐIỆP TÍCH CỰC * Dù bị người đời gắn mác hay rơi vào nghịch cảnh khắc nghiệt, giá trị của bạn vẫn do chính bạn định nghĩa. Giữ vững bản lĩnh, tinh...",
+      "genres": [
+        "Hoạt hình 3D Chọn Lọc"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/OeFHI30wIZ4/hqdefault.jpg",
+      "publishedAt": "2026-12-04T05:00:14+00:00",
+      "updatedAt": "2026-12-04T05:00:14+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Kẻ Giữ Ngọc Trong Đêm Đại Họa | Đậu Đậu Vietsub",
+          "url": "https://www.youtube.com/watch?v=OeFHI30wIZ4",
+          "id": "OeFHI30wIZ4",
+          "duration": 9185,
+          "durationStr": "2:33:05",
+          "publishedAt": "2026-12-04T05:00:14+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_7154",
+      "title": "12 GIỜ 30 THỎA MÃN | Xuyên Không Thành Cóc Yêu, Suýt Bị Luyện Đan Lại Có Thân Phận Nghịch Thiên!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 44767,
+      "totalDurationStr": "12 giờ 26 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: ⚔️ **Mạc Phàm** xuyên không đến thế giới tu tiên, trớ trêu thay lại biến thành một con cóc yêu, suýt bị tiên nhân đem luyện thành đan dược. Sau khi thoát chết, hắn quyết tâm tu luyện, tìm kiếm cơ duyên và bắt đầu hành trình khuấy đảo yêu giới. 🔥 Cùng những người bạn như **Gà Ca và...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Xuyên không / Trọng sinh"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/09crvnfFP0M/hqdefault.jpg",
+      "publishedAt": "2026-12-04T05:00:10+00:00",
+      "updatedAt": "2026-12-04T05:00:10+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "12 GIỜ 30 THỎA MÃN | Xuyên Không Thành Cóc Yêu, Suýt Bị Luyện Đan Lại Có Thân Phận Nghịch Thiên!",
+          "url": "https://www.youtube.com/watch?v=09crvnfFP0M",
+          "id": "09crvnfFP0M",
+          "duration": 44767,
+          "durationStr": "12:26:07",
+          "publishedAt": "2026-12-04T05:00:10+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7153",
       "title": "Full Phần 1  |【Sinh Tồn Trên Đường Cao Tốc: Tên Diễn Viên Kia Chắc Chắn Đang Bật Hack!】",
@@ -3617,7 +3692,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i1.ytimg.com/vi/lhMGsnEKwjE/hqdefault.jpg",
       "publishedAt": "2026-12-03T05:00:23+00:00",
       "updatedAt": "2026-12-03T05:00:23+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3655,7 +3730,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i2.ytimg.com/vi/iAkiVKBGLOc/hqdefault.jpg",
       "publishedAt": "2026-12-03T05:00:22+00:00",
       "updatedAt": "2026-12-03T05:00:22+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
