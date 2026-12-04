@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7142,
+    "totalFilms": 7143,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-03T23:45:48.777534+00:00",
+    "lastUpdated": "2026-12-04T00:01:06.443786+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -180,7 +180,7 @@ window.FILMS_DATA = {
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 127,
+      "filmCount": 128,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -244,6 +244,44 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_7145",
+      "title": "【Mùa 1】Sinh Tồn Kinh Dị: Tôi Thức Tỉnh Chuỗi Năng Lực Triệu Hồi!",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 15043,
+      "totalDurationStr": "4 giờ 10 phút",
+      "totalViews": 6,
+      "totalLikes": 0,
+      "review": "🎬 【Mùa 1】Sinh Tồn Kinh Dị: Tôi Thức Tỉnh Chuỗi Năng Lực Triệu Hồi! 👻⚡ Bước vào thế giới sinh tồn kinh dị đầy rẫy hiểm nguy, nơi những tồn tại quỷ dị luôn rình rập, nhân vật chính bất ngờ thức tỉnh Chuỗi Năng Lực Triệu Hồi vô cùng đặc biệt! Trong khi những người chơi khác phải chật vật tìm cách sống sót, hắn lại có cơ hội triệu hồi những sức mạnh bí ẩn để...",
+      "genres": [
+        "Quỷ dị / Linh dị",
+        "Trò chơi / Phó bản"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/W9vSp8HYaQE/hqdefault.jpg",
+      "publishedAt": "2026-12-03T23:52:30+00:00",
+      "updatedAt": "2026-12-03T23:52:30+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 1",
+          "title": "【Mùa 1】Sinh Tồn Kinh Dị: Tôi Thức Tỉnh Chuỗi Năng Lực Triệu Hồi!",
+          "url": "https://www.youtube.com/watch?v=W9vSp8HYaQE",
+          "id": "W9vSp8HYaQE",
+          "duration": 15043,
+          "durationStr": "4:10:43",
+          "publishedAt": "2026-12-03T23:52:30+00:00",
+          "views": 6,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_1571",
       "title": "Lựa Chọn Tận Thế: Bắt Đầu Thành Thần Từ Phân Tích Thần Minh",
@@ -3187,7 +3225,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i2.ytimg.com/vi/9lPoRwJY-68/hqdefault.jpg",
       "publishedAt": "2026-12-02T23:58:18+00:00",
       "updatedAt": "2026-12-02T23:58:18+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
