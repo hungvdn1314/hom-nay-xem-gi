@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7166,
+    "totalFilms": 7167,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-04T10:15:37.501123+00:00",
+    "lastUpdated": "2026-12-04T10:30:41.708501+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -180,7 +180,7 @@ window.FILMS_DATA = {
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 135,
+      "filmCount": 136,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -244,6 +244,44 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_7169",
+      "title": "Full Phần 1 | 【Quán Ăn Nhỏ Vùng Vịnh: Tôi Dựa Vào Hệ Thống Trù Thần Khiến Cả Phố Người Hoa Mê Mẩn!】",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 10715,
+      "totalDurationStr": "2 giờ 58 phút",
+      "totalViews": 17,
+      "totalLikes": 1,
+      "review": "🎬 【Quán Ăn Nhỏ Vùng Vịnh: Tôi Dựa Vào Hệ Thống Trù Thần Khiến Cả Phố Người Hoa Mê Mẩn!】 👨‍🍳🍜 Từ một quán ăn nhỏ bình dị nơi vùng vịnh, nhân vật chính bất ngờ sở hữu Hệ Thống Trù Thần, mở ra hành trình chinh phục thực khách bằng những món ăn tuyệt hảo! Với hương vị hấp dẫn cùng tài nghệ nấu nướng ngày càng điêu luyện, những món ăn tưởng chừng quen thuộc...",
+      "genres": [
+        "Võ hiệp / Cổ trang",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/Q2ySLaGNTio/hqdefault.jpg",
+      "publishedAt": "2026-12-04T10:18:54+00:00",
+      "updatedAt": "2026-12-04T10:18:54+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full Phần 1 | 【Quán Ăn Nhỏ Vùng Vịnh: Tôi Dựa Vào Hệ Thống Trù Thần Khiến Cả Phố Người Hoa Mê Mẩn!】",
+          "url": "https://www.youtube.com/watch?v=Q2ySLaGNTio",
+          "id": "Q2ySLaGNTio",
+          "duration": 10715,
+          "durationStr": "2:58:35",
+          "publishedAt": "2026-12-04T10:18:54+00:00",
+          "views": 17,
+          "likes": 1,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7168",
       "title": "Mùa 1+2  | Cưới Nhầm Quỷ Tân Nương Trong Mạt Thế Dùng Hệ Thống Suy Diễn Lật Kèo Cả Thành Phố Quỷ Dị",
