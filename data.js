@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7158,
+    "totalFilms": 7159,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-04T08:00:46.313748+00:00",
+    "lastUpdated": "2026-12-04T08:15:30.777029+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -130,7 +130,7 @@ window.FILMS_DATA = {
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 719
+      "filmCount": 720
     },
     {
       "id": "naophangtutien",
@@ -244,6 +244,43 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_7161",
+      "title": "10 GIỜ THỎA MÃN | Niên Đại 80: Thợ Săn Cưới Nữ Thanh Niên Trí Thức, Cùng Nhau Làm Giàu!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 36487,
+      "totalDurationStr": "10 giờ 08 phút",
+      "totalViews": 150,
+      "totalLikes": 11,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: ⚔️ **Khương Liệt** là một thợ săn khỏe mạnh, giỏi săn bắn nhưng cuộc hôn nhân kéo dài ba năm với **Lâm Phượng Kiều** lại đầy cay đắng. Dù hết lòng chăm sóc vợ, hắn vẫn bị ghét bỏ, thậm chí bị dùng kéo làm bị thương. Cuối cùng, Khương Liệt quyết định ly hôn, bắt đầu cuộc sống mới....",
+      "genres": [
+        "Đô thị / Ngôn tình"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/p605S92aggY/hqdefault.jpg",
+      "publishedAt": "2026-12-04T08:00:37+00:00",
+      "updatedAt": "2026-12-04T08:00:37+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "10 GIỜ THỎA MÃN | Niên Đại 80: Thợ Săn Cưới Nữ Thanh Niên Trí Thức, Cùng Nhau Làm Giàu!",
+          "url": "https://www.youtube.com/watch?v=p605S92aggY",
+          "id": "p605S92aggY",
+          "duration": 36487,
+          "durationStr": "10:08:07",
+          "publishedAt": "2026-12-04T08:00:37+00:00",
+          "views": 150,
+          "likes": 11,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7160",
       "title": "[Full] Bị Bạn Gái 3 Năm Đòi Chia Tay Tôi Vừa Vào Đại Học Đã Bị Hoa Khôi Hào Môn Bám Lấy| MyCherrySub",
