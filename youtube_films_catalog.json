@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 7147,
+    "totalFilms": 7148,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-04T03:00:56.368516+00:00",
+    "lastUpdated": "2026-12-04T03:15:35.658587+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -180,7 +180,7 @@
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 130,
+      "filmCount": 131,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -245,6 +245,43 @@
   ],
   "films": [
     {
+      "id": "film_7150",
+      "title": "P1 | Thần Minh Danh Sách: Ta Một Gậy Đập Tan Mọi Âm Mưu Nơi Vực Thẳm! Ta Chính Là Tề Thiên Đại Thánh",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 11818,
+      "totalDurationStr": "3 giờ 16 phút",
+      "totalViews": 3,
+      "totalLikes": 0,
+      "review": "🎬 【Thần Minh Danh Sách: Ta Một Gậy Đập Tan Mọi Âm Mưu Nơi Vực Thẳm! Ta Chính Là Tề Thiên Đại Thánh!】 🐒🔥 Giữa thế giới thần minh đầy rẫy những âm mưu và hiểm nguy đến từ vực thẳm, một tồn tại mang danh Tề Thiên Đại Thánh xuất hiện với khí thế ngạo nghễ, bất khuất! Trước những thế lực hùng mạnh và những toan tính thâm sâu, hắn không hề khuất phục. Với sức...",
+      "genres": [
+        "Hoạt hình 3D Chọn Lọc"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/f-yMjS0RExo/hqdefault.jpg",
+      "publishedAt": "2026-12-04T03:12:46+00:00",
+      "updatedAt": "2026-12-04T03:12:46+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "P1 | Thần Minh Danh Sách: Ta Một Gậy Đập Tan Mọi Âm Mưu Nơi Vực Thẳm! Ta Chính Là Tề Thiên Đại Thánh",
+          "url": "https://www.youtube.com/watch?v=f-yMjS0RExo",
+          "id": "f-yMjS0RExo",
+          "duration": 11818,
+          "durationStr": "3:16:58",
+          "publishedAt": "2026-12-04T03:12:46+00:00",
+          "views": 3,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
       "id": "film_7149",
       "title": "Full | Thức Tỉnh Thiên Phú Thôn Phệ Ở Dị Giới: Săn Quái Hấp Thụ Tinh Hạch Sinh Tồn Trên Đảo Hoang",
       "channelId": "daudauvietsub",
@@ -253,8 +290,8 @@
       "playlistUrl": null,
       "totalParts": 1,
       "partsStr": "1 phần (Phần 1)",
-      "totalDurationSec": 0,
-      "totalDurationStr": "Đang cập nhật",
+      "totalDurationSec": 12963,
+      "totalDurationStr": "3 giờ 36 phút",
       "totalViews": 0,
       "totalLikes": 0,
       "review": "Full | Thức Tỉnh Thiên Phú Thôn Phệ Ở Dị Giới: Săn Quái Hấp Thụ Tinh Hạch Sinh Tồn Trên Đảo Hoang 📋 TÓM TẮT : Đắm Tàu, Thức Tỉnh Thiên Phú Thôn Phệ & Cuộc Chiến Sinh Tồn Trên Đảo Hoang 📋 THÔNG ĐIỆP TÍCH CỰC * Dù bị người đời gắn mác hay rơi vào nghịch cảnh khắc nghiệt, giá trị của bạn vẫn do chính bạn định nghĩa. Giữ vững bản lĩnh, tinh thần đồng đội và...",
@@ -273,8 +310,8 @@
           "title": "Full | Thức Tỉnh Thiên Phú Thôn Phệ Ở Dị Giới: Săn Quái Hấp Thụ Tinh Hạch Sinh Tồn Trên Đảo Hoang",
           "url": "https://www.youtube.com/watch?v=dV6pYLWByHI",
           "id": "dV6pYLWByHI",
-          "duration": 0,
-          "durationStr": "",
+          "duration": 12963,
+          "durationStr": "3:36:03",
           "publishedAt": "2026-12-04T03:00:37+00:00",
           "views": 0,
           "likes": 0,
