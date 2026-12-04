@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7150,
+    "totalFilms": 7151,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-04T04:15:36.111841+00:00",
+    "lastUpdated": "2026-12-04T04:30:55.079758+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -180,7 +180,7 @@ window.FILMS_DATA = {
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 131,
+      "filmCount": 132,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -245,6 +245,44 @@ window.FILMS_DATA = {
   ],
   "films": [
     {
+      "id": "film_7153",
+      "title": "Full Phần 1  |【Sinh Tồn Trên Đường Cao Tốc: Tên Diễn Viên Kia Chắc Chắn Đang Bật Hack!】",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 9846,
+      "totalDurationStr": "2 giờ 44 phút",
+      "totalViews": 42,
+      "totalLikes": 3,
+      "review": "🎬 【Sinh Tồn Trên Đường Cao Tốc: Tên Diễn Viên Kia Chắc Chắn Đang Bật Hack!】 🚗⚡ Khi cuộc chiến sinh tồn trên đường cao tốc bắt đầu, mỗi người đều phải tìm kiếm vật tư, đối mặt với hiểm nguy và tìm mọi cách để sống sót. Thế nhưng, một diễn viên lại có những màn thể hiện vượt xa sức tưởng tượng của mọi người! Trong khi những người chơi khác đang chật vật...",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/4TeqC-_IGLU/hqdefault.jpg",
+      "publishedAt": "2026-12-04T04:18:02+00:00",
+      "updatedAt": "2026-12-04T04:18:02+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full Phần 1  |【Sinh Tồn Trên Đường Cao Tốc: Tên Diễn Viên Kia Chắc Chắn Đang Bật Hack!】",
+          "url": "https://www.youtube.com/watch?v=4TeqC-_IGLU",
+          "id": "4TeqC-_IGLU",
+          "duration": 9846,
+          "durationStr": "2:44:06",
+          "publishedAt": "2026-12-04T04:18:02+00:00",
+          "views": 42,
+          "likes": 3,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
       "id": "film_189",
       "title": "Tiên Nhãn",
       "channelId": "melacreview",
@@ -253,8 +291,8 @@ window.FILMS_DATA = {
       "playlistUrl": "https://www.youtube.com/playlist?list=PLNMcGsyvP2DM",
       "totalParts": 9,
       "partsStr": "9 phần",
-      "totalDurationSec": 119997,
-      "totalDurationStr": "33 giờ 19 phút",
+      "totalDurationSec": 124627,
+      "totalDurationStr": "34 giờ 37 phút",
       "review": "Tiên Nhãn.",
       "genres": [
         "Hoạt hình 3D Chọn Lọc"
@@ -387,8 +425,8 @@ window.FILMS_DATA = {
           "title": "Mùa 7 - P4(EP189 - 238) | Tiên Nhãn",
           "url": "https://www.youtube.com/watch?v=yzLInBv765s",
           "id": "yzLInBv765s",
-          "duration": 0,
-          "durationStr": "",
+          "duration": 4630,
+          "durationStr": "1:17:10",
           "publishedAt": "2026-12-04T04:15:16+00:00",
           "views": 0,
           "likes": 0,
