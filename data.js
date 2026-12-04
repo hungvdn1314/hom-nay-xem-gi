@@ -6,7 +6,7 @@ window.FILMS_DATA = {
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-04T03:15:35.658587+00:00",
+    "lastUpdated": "2026-12-04T03:30:55.291768+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -244,6 +244,108 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_891",
+      "title": "Sơn Hải Hiển Thánh",
+      "channelId": "melacreview",
+      "channelName": "Mễ Lạc Review",
+      "channelUrl": "https://www.youtube.com/@M%E1%BB%85L%E1%BA%A1cReview",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLLYnkpafAiU4",
+      "totalParts": 5,
+      "partsStr": "5 phần",
+      "totalDurationSec": 50227,
+      "totalDurationStr": "13 giờ 57 phút",
+      "review": "Sơn Hải Hiển Thánh",
+      "genres": [
+        "Hoạt hình 3D Chọn Lọc"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/DX037KxTYfs/hqdefault.jpg",
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 1+2",
+          "title": "Mùa 1 + Mùa 2 | Sơn Hải Hiển Thánh",
+          "url": "https://www.youtube.com/watch?v=DX037KxTYfs",
+          "id": "DX037KxTYfs",
+          "duration": 16738,
+          "durationStr": "4:38:58",
+          "isRedundant": false,
+          "views": 29591,
+          "likes": 136,
+          "publishedAt": "2026-07-04T00:00:00+00:00",
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        },
+        {
+          "index": 2,
+          "label": "Mùa 3",
+          "title": "Mùa 3 | Sơn Hải Hiển Thánh.",
+          "url": "https://www.youtube.com/watch?v=gadesufc5qI",
+          "id": "gadesufc5qI",
+          "duration": 7328,
+          "durationStr": "2:02:08",
+          "isRedundant": false,
+          "views": 11561,
+          "likes": 50,
+          "publishedAt": "2026-07-12T00:00:00+00:00",
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        },
+        {
+          "index": 3,
+          "label": "Mùa 4",
+          "title": "Mùa 4 | Sơn Hải Hiển Thánh.",
+          "url": "https://www.youtube.com/watch?v=SIQXw2LkX4c",
+          "id": "SIQXw2LkX4c",
+          "duration": 8976,
+          "durationStr": "2:29:36",
+          "isRedundant": false,
+          "views": 20930,
+          "likes": 93,
+          "publishedAt": "2026-07-20T00:00:00+00:00",
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        },
+        {
+          "index": 4,
+          "label": "Mùa 8",
+          "title": "Mùa 8 | Sơn Hải Hiển Thánh",
+          "url": "https://www.youtube.com/watch?v=I8i1Jbpj6gE",
+          "id": "I8i1Jbpj6gE",
+          "duration": 7599,
+          "durationStr": "2:06:39",
+          "isRedundant": false,
+          "publishedAt": "2026-11-10T14:26:16+00:00",
+          "views": 14416,
+          "likes": 190,
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        },
+        {
+          "index": 5,
+          "label": "Mùa 9",
+          "title": "Mùa 9 | Sơn Hải Hiển Thánh",
+          "url": "https://www.youtube.com/watch?v=hWHgtcEzJDc",
+          "id": "hWHgtcEzJDc",
+          "duration": 9586,
+          "durationStr": "2:39:46",
+          "publishedAt": "2026-12-04T03:19:39+00:00",
+          "views": 52,
+          "likes": 5,
+          "isRedundant": false,
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        }
+      ],
+      "totalViews": 76550,
+      "totalLikes": 474,
+      "publishedAt": "2026-07-04T00:00:00+00:00",
+      "updatedAt": "2026-12-04T03:19:39+00:00",
+      "isRecent24h": true,
+      "channelIds": [
+        "melacreview"
+      ]
+    },
     {
       "id": "film_7150",
       "title": "P1 | Thần Minh Danh Sách: Ta Một Gậy Đập Tan Mọi Âm Mưu Nơi Vực Thẳm! Ta Chính Là Tề Thiên Đại Thánh",
@@ -72718,93 +72820,6 @@ window.FILMS_DATA = {
       "totalLikes": 7342,
       "channelIds": [
         "tieuho_review"
-      ]
-    },
-    {
-      "id": "film_891",
-      "title": "Sơn Hải Hiển Thánh",
-      "channelId": "melacreview",
-      "channelName": "Mễ Lạc Review",
-      "channelUrl": "https://www.youtube.com/@M%E1%BB%85L%E1%BA%A1cReview",
-      "playlistUrl": "https://www.youtube.com/playlist?list=PLLYnkpafAiU4",
-      "totalParts": 4,
-      "partsStr": "4 phần",
-      "totalDurationSec": 40641,
-      "totalDurationStr": "11 giờ 17 phút",
-      "review": "Sơn Hải Hiển Thánh",
-      "genres": [
-        "Hoạt hình 3D Chọn Lọc"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/DX037KxTYfs/hqdefault.jpg",
-      "parts": [
-        {
-          "index": 1,
-          "label": "Mùa 1+2",
-          "title": "Mùa 1 + Mùa 2 | Sơn Hải Hiển Thánh",
-          "url": "https://www.youtube.com/watch?v=DX037KxTYfs",
-          "id": "DX037KxTYfs",
-          "duration": 16738,
-          "durationStr": "4:38:58",
-          "isRedundant": false,
-          "views": 29591,
-          "likes": 136,
-          "publishedAt": "2026-07-04T00:00:00+00:00",
-          "channelId": "melacreview",
-          "channelName": "Mễ Lạc Review"
-        },
-        {
-          "index": 2,
-          "label": "Mùa 3",
-          "title": "Mùa 3 | Sơn Hải Hiển Thánh.",
-          "url": "https://www.youtube.com/watch?v=gadesufc5qI",
-          "id": "gadesufc5qI",
-          "duration": 7328,
-          "durationStr": "2:02:08",
-          "isRedundant": false,
-          "views": 11561,
-          "likes": 50,
-          "publishedAt": "2026-07-12T00:00:00+00:00",
-          "channelId": "melacreview",
-          "channelName": "Mễ Lạc Review"
-        },
-        {
-          "index": 3,
-          "label": "Mùa 4",
-          "title": "Mùa 4 | Sơn Hải Hiển Thánh.",
-          "url": "https://www.youtube.com/watch?v=SIQXw2LkX4c",
-          "id": "SIQXw2LkX4c",
-          "duration": 8976,
-          "durationStr": "2:29:36",
-          "isRedundant": false,
-          "views": 20930,
-          "likes": 93,
-          "publishedAt": "2026-07-20T00:00:00+00:00",
-          "channelId": "melacreview",
-          "channelName": "Mễ Lạc Review"
-        },
-        {
-          "index": 4,
-          "label": "Mùa 8",
-          "title": "Mùa 8 | Sơn Hải Hiển Thánh",
-          "url": "https://www.youtube.com/watch?v=I8i1Jbpj6gE",
-          "id": "I8i1Jbpj6gE",
-          "duration": 7599,
-          "durationStr": "2:06:39",
-          "isRedundant": false,
-          "publishedAt": "2026-11-10T14:26:16+00:00",
-          "views": 14416,
-          "likes": 190,
-          "channelId": "melacreview",
-          "channelName": "Mễ Lạc Review"
-        }
-      ],
-      "totalViews": 76498,
-      "totalLikes": 469,
-      "publishedAt": "2026-07-04T00:00:00+00:00",
-      "updatedAt": "2026-11-10T14:26:16+00:00",
-      "isRecent24h": false,
-      "channelIds": [
-        "melacreview"
       ]
     },
     {
