@@ -6,7 +6,7 @@
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-04T08:15:30.777029+00:00",
+    "lastUpdated": "2026-12-04T08:30:51.524382+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -244,6 +244,63 @@
     }
   ],
   "films": [
+    {
+      "id": "film_1085",
+      "title": "Phần 1: Phàm Nhân Tiên Lộ: Ta Sở Hữu Không Gian Thần Bí",
+      "channelId": "naophangtutien",
+      "channelName": "Não Phẳng Tu Tiên",
+      "channelUrl": "https://www.youtube.com/@nao-phang",
+      "playlistUrl": null,
+      "totalParts": 2,
+      "partsStr": "2 phần",
+      "totalDurationSec": 11551,
+      "totalDurationStr": "3 giờ 12 phút",
+      "totalViews": 67036,
+      "totalLikes": 1,
+      "review": "",
+      "genres": [
+        "Tu tiên / Huyền huyễn"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/4MeEuB7khg0/hqdefault.jpg",
+      "publishedAt": "2026-11-05T00:00:00+00:00",
+      "updatedAt": "2026-12-04T08:18:16+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Phần 1: Phàm Nhân Tiên Lộ: Ta Sở Hữu Không Gian Thần Bí",
+          "url": "https://www.youtube.com/watch?v=4MeEuB7khg0",
+          "id": "4MeEuB7khg0",
+          "duration": 5417,
+          "durationStr": "1:30:17",
+          "publishedAt": "2026-11-05T00:00:00+00:00",
+          "views": 67000,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "naophangtutien",
+          "channelName": "Não Phẳng Tu Tiên"
+        },
+        {
+          "index": 2,
+          "label": "Phần 2",
+          "title": "Phần 2: Phàm Nhân Tiên Lộ: Ta Sở Hữu Không Gian Thần Bí",
+          "url": "https://www.youtube.com/watch?v=vo-58cSrGMs",
+          "id": "vo-58cSrGMs",
+          "duration": 6134,
+          "durationStr": "1:42:14",
+          "publishedAt": "2026-12-04T08:18:16+00:00",
+          "views": 36,
+          "likes": 1,
+          "isRedundant": false,
+          "channelId": "naophangtutien",
+          "channelName": "Não Phẳng Tu Tiên"
+        }
+      ],
+      "channelIds": [
+        "naophangtutien"
+      ]
+    },
     {
       "id": "film_7161",
       "title": "10 GIỜ THỎA MÃN | Niên Đại 80: Thợ Săn Cưới Nữ Thanh Niên Trí Thức, Cùng Nhau Làm Giàu!",
@@ -3897,7 +3954,7 @@
       "thumbnail": "https://i3.ytimg.com/vi/zHqTey62tw0/hqdefault.jpg",
       "publishedAt": "2026-12-03T08:17:56+00:00",
       "updatedAt": "2026-12-03T08:17:56+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3935,7 +3992,7 @@
       "thumbnail": "https://i4.ytimg.com/vi/3AUkC3-F_nM/hqdefault.jpg",
       "publishedAt": "2026-12-03T08:17:24+00:00",
       "updatedAt": "2026-12-03T08:17:24+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -91067,48 +91124,6 @@
           "channelId": "2ksub",
           "channelName": "2K Sub"
         }
-      ]
-    },
-    {
-      "id": "film_1085",
-      "title": "Phần 1: Phàm Nhân Tiên Lộ: Ta Sở Hữu Không Gian Thần Bí",
-      "channelId": "naophangtutien",
-      "channelName": "Não Phẳng Tu Tiên",
-      "channelUrl": "https://www.youtube.com/@nao-phang",
-      "playlistUrl": null,
-      "totalParts": 1,
-      "partsStr": "1 phần (Phần 1)",
-      "totalDurationSec": 5417,
-      "totalDurationStr": "1 giờ 30 phút",
-      "totalViews": 67000,
-      "totalLikes": 0,
-      "review": "",
-      "genres": [
-        "Tu tiên / Huyền huyễn"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/4MeEuB7khg0/hqdefault.jpg",
-      "publishedAt": "2026-11-05T00:00:00+00:00",
-      "updatedAt": "2026-11-05T00:00:00+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 1",
-          "title": "Phần 1: Phàm Nhân Tiên Lộ: Ta Sở Hữu Không Gian Thần Bí",
-          "url": "https://www.youtube.com/watch?v=4MeEuB7khg0",
-          "id": "4MeEuB7khg0",
-          "duration": 5417,
-          "durationStr": "1:30:17",
-          "publishedAt": "2026-11-05T00:00:00+00:00",
-          "views": 67000,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "naophangtutien",
-          "channelName": "Não Phẳng Tu Tiên"
-        }
-      ],
-      "channelIds": [
-        "naophangtutien"
       ]
     },
     {
