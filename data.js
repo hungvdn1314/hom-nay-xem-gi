@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7181,
+    "totalFilms": 7182,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-04T21:31:04.697159+00:00",
+    "lastUpdated": "2026-12-04T21:46:40.552012+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -32,7 +32,7 @@ window.FILMS_DATA = {
       "id": "melacreview",
       "name": "Mễ Lạc Review",
       "url": "https://www.youtube.com/@M%E1%BB%85L%E1%BA%A1cReview",
-      "filmCount": 164
+      "filmCount": 165
     },
     {
       "id": "thienanhstudio9",
@@ -244,6 +244,44 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_7184",
+      "title": "Mùa 3 | Xưởng Đen Phế Thổ: Bắt Đầu Từ Chế Tạo Đạn Cấp Một",
+      "channelId": "melacreview",
+      "channelName": "Mễ Lạc Review",
+      "channelUrl": "https://www.youtube.com/@M%E1%BB%85L%E1%BA%A1cReview",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 9373,
+      "totalDurationStr": "2 giờ 36 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Ủng hộ AD qua Tpbank 0396 0012 601 (NTL) or ghé shopee dưới cmt Mùa 3 | Xưởng Đen Phế Thổ: Bắt Đầu Từ Chế Tạo Đạn Cấp Một Tô Mặc bất ngờ xuyên không đến khu dân du mục tầng đáy của \"Thương Khư Phương Chu\" — một siêu kiến trúc phế thổ trôi nổi trên Hắc Hải, trong tay không một xu dính túi và suýt chút nữa bị trục xuất. Hắn thức tỉnh thiên phú \"Chuyên Chú...",
+      "genres": [
+        "Hệ thống / Thức tỉnh",
+        "Xuyên không / Trọng sinh"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/6oCA9ThJbc4/hqdefault.jpg",
+      "publishedAt": "2026-12-04T21:42:27+00:00",
+      "updatedAt": "2026-12-04T21:42:27+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 3",
+          "title": "Mùa 3 | Xưởng Đen Phế Thổ: Bắt Đầu Từ Chế Tạo Đạn Cấp Một",
+          "url": "https://www.youtube.com/watch?v=6oCA9ThJbc4",
+          "id": "6oCA9ThJbc4",
+          "duration": 9373,
+          "durationStr": "2:36:13",
+          "publishedAt": "2026-12-04T21:42:27+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_430",
       "title": "Nàng Đến Từ Màn Đêm",
