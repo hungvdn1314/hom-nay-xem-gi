@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 7161,
+    "totalFilms": 7162,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-04T09:15:43.833958+00:00",
+    "lastUpdated": "2026-12-04T09:30:41.344887+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -180,7 +180,7 @@
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 134,
+      "filmCount": 135,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -244,6 +244,43 @@
     }
   ],
   "films": [
+    {
+      "id": "film_7164",
+      "title": "Full Phần 1-2 |【Hệ Thống Thần Tình Yêu: Dù Đã 75 Tuổi, Ta Vẫn Phong Lưu Như Thời Trai Trẻ!】",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 15881,
+      "totalDurationStr": "4 giờ 24 phút",
+      "totalViews": 19,
+      "totalLikes": 1,
+      "review": "🎬 【Hệ Thống Thần Tình Yêu: Dù Đã 75 Tuổi, Ta Vẫn Phong Lưu Như Thời Trai Trẻ!】 👴💕 Tưởng chừng ở tuổi 75 chỉ còn những tháng ngày an hưởng tuổi già, nào ngờ nhân vật chính lại bất ngờ sở hữu Hệ Thống Thần Tình Yêu, mở ra một chương mới đầy thú vị trong cuộc đời! Tuổi tác không còn là rào cản khi ông quyết tâm tìm lại phong độ thời trai trẻ, tận hưởng cuộc...",
+      "genres": [
+        "Hệ thống / Thức tỉnh"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/Es5lzKiQMm4/hqdefault.jpg",
+      "publishedAt": "2026-12-04T09:10:33+00:00",
+      "updatedAt": "2026-12-04T09:10:33+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1-2",
+          "title": "Full Phần 1-2 |【Hệ Thống Thần Tình Yêu: Dù Đã 75 Tuổi, Ta Vẫn Phong Lưu Như Thời Trai Trẻ!】",
+          "url": "https://www.youtube.com/watch?v=Es5lzKiQMm4",
+          "id": "Es5lzKiQMm4",
+          "duration": 15881,
+          "durationStr": "4:24:41",
+          "publishedAt": "2026-12-04T09:10:33+00:00",
+          "views": 19,
+          "likes": 1,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7163",
       "title": "14 GIỜ THỎA MÃN | Sinh Tồn Cáp Treo: Mỗi Lần Lên Cấp Được Chọn 1 Trong 3 Thiên Phú!",
@@ -3878,7 +3915,7 @@
       "thumbnail": "https://i2.ytimg.com/vi/Q-3gWHoFUbM/hqdefault.jpg",
       "publishedAt": "2026-12-03T09:21:08+00:00",
       "updatedAt": "2026-12-03T09:21:08+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
