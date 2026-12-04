@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 7174,
+    "totalFilms": 7175,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-04T12:30:58.737644+00:00",
+    "lastUpdated": "2026-12-04T12:45:34.393442+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -68,7 +68,7 @@
       "id": "hh3dtrungquoc",
       "name": "Anime 3D Trung Quốc",
       "url": "https://www.youtube.com/@HH3dTrungQuocAI",
-      "filmCount": 354
+      "filmCount": 355
     },
     {
       "id": "zzzphim",
@@ -244,6 +244,44 @@
     }
   ],
   "films": [
+    {
+      "id": "film_7177",
+      "title": "P1, Thiếu Niên Thức Tỉnh Dị Năng Cấp F, Bất Ngờ Nhận Đc Trái Cực Hàn, Nghịch Thiên Hóa Thân Băg Thần",
+      "channelId": "hh3dtrungquoc",
+      "channelName": "Anime 3D Trung Quốc",
+      "channelUrl": "https://www.youtube.com/@HH3dTrungQuocAI",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 16531,
+      "totalDurationStr": "4 giờ 35 phút",
+      "totalViews": 150,
+      "totalLikes": 12,
+      "review": "[ Full ] P1, Thiếu Niên Thức Tỉnh Dị Năng Cấp F, Bất Ngờ Nhận Được Trái Cực Hàn, Nghịch Thiên Hóa Thân Băng Thần Cập nhật Anime, Hoạt Hình Trung Quốc Hay Và Hấp Dẫn Hằng Ngày ! Video được dịch và thuyết minh bởi Anime 3D Trung Quốc",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Sinh tồn / Mạt thế"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/cyfTZiAT3dY/hqdefault.jpg",
+      "publishedAt": "2026-12-04T12:26:05+00:00",
+      "updatedAt": "2026-12-04T12:26:05+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "P1, Thiếu Niên Thức Tỉnh Dị Năng Cấp F, Bất Ngờ Nhận Đc Trái Cực Hàn, Nghịch Thiên Hóa Thân Băg Thần",
+          "url": "https://www.youtube.com/watch?v=cyfTZiAT3dY",
+          "id": "cyfTZiAT3dY",
+          "duration": 16531,
+          "durationStr": "4:35:31",
+          "publishedAt": "2026-12-04T12:26:05+00:00",
+          "views": 150,
+          "likes": 12,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7175",
       "title": "Full | Thức Tỉnh Thiên Phú SS Mỗi Giây Một Lính 7 Ngày Xây Thành Đặc Cấp Quét Sạch Liên Minh 40 Nước",
