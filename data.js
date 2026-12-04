@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7169,
+    "totalFilms": 7170,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-04T11:00:54.893776+00:00",
+    "lastUpdated": "2026-12-04T11:15:40.236558+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -106,7 +106,7 @@ window.FILMS_DATA = {
       "id": "tieumuoingontinh",
       "name": "Tiểu Muội Ngôn Tình",
       "url": "https://www.youtube.com/@TieuMuoiNgonTinh",
-      "filmCount": 95
+      "filmCount": 96
     },
     {
       "id": "cibiisub",
@@ -245,6 +245,44 @@ window.FILMS_DATA = {
   ],
   "films": [
     {
+      "id": "film_7172",
+      "title": "Nữ Đế Xuyên Thành Thiên Kim TamThan, 3 Mỹ Nam Kiếp Trước Đuổi Theo Sủng Tận Trời!",
+      "channelId": "tieumuoingontinh",
+      "channelName": "Tiểu Muội Ngôn Tình",
+      "channelUrl": "https://www.youtube.com/@TieuMuoiNgonTinh",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 12939,
+      "totalDurationStr": "3 giờ 35 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Nữ Đế Xuyên Thành Thiên Kim TamThan, 3 Mỹ Nam Kiếp Trước Đuổi Theo Sủng Tận Trời! ❖ Thể loại: Phim Hoạt Hình 3D, Donghua Thuyết Minh, Tiên Tôn Trùng Sinh Đô Thị, Cơ Giáp Mạt Nhật, Phim Ngôn Tình Tổng Tài, Phim Ngắn Douyin, Hào Môn Thế Gia, Vườn Trường Ép Hôn, Tình Duyên Tiền Kiếp, Review Phim, Tóm Tắt Phim, Review Phim Trung, Phim Tình Cảm Hay....",
+      "genres": [
+        "Đô thị / Ngôn tình",
+        "Tu tiên / Huyền huyễn"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/7wcSq9vl28U/hqdefault.jpg",
+      "publishedAt": "2026-12-04T11:15:18+00:00",
+      "updatedAt": "2026-12-04T11:15:18+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Nữ Đế Xuyên Thành Thiên Kim TamThan, 3 Mỹ Nam Kiếp Trước Đuổi Theo Sủng Tận Trời!",
+          "url": "https://www.youtube.com/watch?v=7wcSq9vl28U",
+          "id": "7wcSq9vl28U",
+          "duration": 12939,
+          "durationStr": "3:35:39",
+          "publishedAt": "2026-12-04T11:15:18+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
       "id": "film_7171",
       "title": "Full | Tận Thế: Thức Tỉnh Dị Năng Cường Hóa Cấp SS Biến Bình Chữa Cháy Thành Thần Khí Dọn Bản Đồ",
       "channelId": "daudauvietsub",
@@ -253,8 +291,8 @@ window.FILMS_DATA = {
       "playlistUrl": null,
       "totalParts": 1,
       "partsStr": "1 phần (Phần 1)",
-      "totalDurationSec": 0,
-      "totalDurationStr": "Đang cập nhật",
+      "totalDurationSec": 10408,
+      "totalDurationStr": "2 giờ 53 phút",
       "totalViews": 0,
       "totalLikes": 0,
       "review": "Full | Tận Thế: Thức Tỉnh Dị Năng Cường Hóa Cấp SS Biến Bình Chữa Cháy Thành Thần Khí Dọn Bản Đồ 📋 TÓM TẮT : Trọng sinh về ngày mạt thế bùng nổ, Diệp Viễn giành tinh hạch Thần cấp, thức tỉnh dị năng Cường Hóa bá đạo, lập Tiểu đội Tinh Viêm quét sạch quái vật và lên bậc 2 📋 THÔNG ĐIỆP TÍCH CỰC * Dù bị người đời gắn mác hay rơi vào nghịch cảnh khắc nghiệt,...",
@@ -273,8 +311,8 @@ window.FILMS_DATA = {
           "title": "Full | Tận Thế: Thức Tỉnh Dị Năng Cường Hóa Cấp SS Biến Bình Chữa Cháy Thành Thần Khí Dọn Bản Đồ",
           "url": "https://www.youtube.com/watch?v=udP6r1JrRx8",
           "id": "udP6r1JrRx8",
-          "duration": 0,
-          "durationStr": "",
+          "duration": 10408,
+          "durationStr": "2:53:28",
           "publishedAt": "2026-12-04T11:00:35+00:00",
           "views": 0,
           "likes": 0,
@@ -3916,7 +3954,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i4.ytimg.com/vi/sZ3xpdwFtnI/hqdefault.jpg",
       "publishedAt": "2026-12-03T11:11:51+00:00",
       "updatedAt": "2026-12-03T11:11:51+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
