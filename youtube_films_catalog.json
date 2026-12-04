@@ -6,7 +6,7 @@
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-04T00:45:42.667866+00:00",
+    "lastUpdated": "2026-12-04T01:01:13.231769+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -180,7 +180,7 @@
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 128,
+      "filmCount": 129,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -244,6 +244,64 @@
     }
   ],
   "films": [
+    {
+      "id": "film_1412",
+      "title": "Bé Con Liên Tinh Trở Thành Đoàn Sủng Giữa Một Đám Đại Ác Nhân!",
+      "channelId": "thienanhstudio9",
+      "channelName": "Thiên Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@thienanhstudio9",
+      "playlistUrl": null,
+      "totalParts": 2,
+      "partsStr": "2 phần",
+      "totalDurationSec": 46952,
+      "totalDurationStr": "13 giờ 02 phút",
+      "review": "Bé Con Liên Tinh Trở Thành Đoàn Sủng Giữa Một Đám Đại Ác Nhân!",
+      "genres": [
+        "Đô thị / Ngôn tình"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/RFgCJBiGqbY/hqdefault.jpg",
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1-2",
+          "title": "Full Phần 1-2 |【Bé Con Liên Tinh Trở Thành Đoàn Sủng Giữa Một Đám Đại Ác Nhân!】",
+          "url": "https://www.youtube.com/watch?v=RFgCJBiGqbY",
+          "id": "RFgCJBiGqbY",
+          "duration": 22714,
+          "durationStr": "6:18:34",
+          "isRedundant": false,
+          "views": 87635,
+          "likes": 1191,
+          "publishedAt": "2026-11-03T00:00:00+00:00",
+          "channelId": "thienanhstudio9",
+          "channelName": "Thiên Ảnh Studio"
+        },
+        {
+          "index": 2,
+          "label": "Phần 2-3",
+          "title": "Full Phần 2-3 |【Bé Con Liên Tinh Trở Thành Đoàn Sủng Giữa Một Đám Đại Ác Nhân!】",
+          "url": "https://www.youtube.com/watch?v=DArsbAb8UxE",
+          "id": "DArsbAb8UxE",
+          "duration": 24238,
+          "durationStr": "6:43:58",
+          "publishedAt": "2026-12-04T00:54:40+00:00",
+          "views": 5,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "vananhstudio",
+          "channelName": "Vạn Ảnh Studio"
+        }
+      ],
+      "totalViews": 87640,
+      "totalLikes": 1191,
+      "publishedAt": "2026-11-03T00:00:00+00:00",
+      "updatedAt": "2026-12-04T00:54:40+00:00",
+      "isRecent24h": true,
+      "channelIds": [
+        "thienanhstudio9",
+        "vananhstudio"
+      ]
+    },
     {
       "id": "film_26",
       "title": "Bị Nguyền Chết Tuổi 40, Ta Kết 3 Đan Vượt Tam Sắc Lôi Kiếp",
@@ -3147,7 +3205,7 @@
       "thumbnail": "https://i3.ytimg.com/vi/6l-sTqUKQzY/hqdefault.jpg",
       "publishedAt": "2026-11-26T09:00:10+00:00",
       "updatedAt": "2026-12-03T01:00:10+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3203,7 +3261,7 @@
       "thumbnail": "https://i3.ytimg.com/vi/zASON-2fYd4/hqdefault.jpg",
       "publishedAt": "2026-12-03T00:51:02+00:00",
       "updatedAt": "2026-12-03T00:51:02+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -98128,48 +98186,6 @@
       ],
       "totalViews": 68442,
       "totalLikes": 1095,
-      "publishedAt": "2026-11-03T00:00:00+00:00",
-      "updatedAt": "2026-11-03T00:00:00+00:00",
-      "isRecent24h": false,
-      "channelIds": [
-        "thienanhstudio9"
-      ]
-    },
-    {
-      "id": "film_1412",
-      "title": "Bé Con Liên Tinh Trở Thành Đoàn Sủng Giữa Một Đám Đại Ác Nhân!",
-      "channelId": "thienanhstudio9",
-      "channelName": "Thiên Ảnh Studio",
-      "channelUrl": "https://www.youtube.com/@thienanhstudio9",
-      "playlistUrl": null,
-      "totalParts": 1,
-      "partsStr": "1 phần (Phần 1)",
-      "totalDurationSec": 22714,
-      "totalDurationStr": "6 giờ 18 phút",
-      "review": "Bé Con Liên Tinh Trở Thành Đoàn Sủng Giữa Một Đám Đại Ác Nhân!",
-      "genres": [
-        "Đô thị / Ngôn tình"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/RFgCJBiGqbY/hqdefault.jpg",
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 1-2",
-          "title": "Full Phần 1-2 |【Bé Con Liên Tinh Trở Thành Đoàn Sủng Giữa Một Đám Đại Ác Nhân!】",
-          "url": "https://www.youtube.com/watch?v=RFgCJBiGqbY",
-          "id": "RFgCJBiGqbY",
-          "duration": 22714,
-          "durationStr": "6:18:34",
-          "isRedundant": false,
-          "views": 87635,
-          "likes": 1191,
-          "publishedAt": "2026-11-03T00:00:00+00:00",
-          "channelId": "thienanhstudio9",
-          "channelName": "Thiên Ảnh Studio"
-        }
-      ],
-      "totalViews": 87635,
-      "totalLikes": 1191,
       "publishedAt": "2026-11-03T00:00:00+00:00",
       "updatedAt": "2026-11-03T00:00:00+00:00",
       "isRecent24h": false,
