@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 7178,
+    "totalFilms": 7180,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-04T13:45:38.921993+00:00",
+    "lastUpdated": "2026-12-04T14:00:54.865798+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -130,7 +130,7 @@
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 725
+      "filmCount": 726
     },
     {
       "id": "naophangtutien",
@@ -180,7 +180,7 @@
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 138,
+      "filmCount": 139,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -244,6 +244,139 @@
     }
   ],
   "films": [
+    {
+      "id": "film_7181",
+      "title": "7 GIỜ 40  | Thức Tỉnh Đôi Mắt Nhìn Thấu, Từ Nhà Gỗ Rách Đến Bá Chủ Ngự Thú!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 27624,
+      "totalDurationStr": "7 giờ 40 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: ⚔️ **Lâm Phong** cùng hàng tỷ người bất ngờ bị dịch chuyển đến thế giới sinh tồn Ngự Thú. Mỗi người chỉ được cấp một căn nhà gỗ cũ nát và phải lựa chọn thú cưng từ **1.000 quả trứng bí ẩn**. Trong khi người khác chỉ biết dựa vào may mắn, Lâm Phong lại sở hữu năng lực nhìn thấy...",
+      "genres": [
+        "Ngự thú / Tiến hóa",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/9koNSMnwebs/hqdefault.jpg",
+      "publishedAt": "2026-12-04T14:00:17+00:00",
+      "updatedAt": "2026-12-04T14:00:17+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "7 GIỜ 40  | Thức Tỉnh Đôi Mắt Nhìn Thấu, Từ Nhà Gỗ Rách Đến Bá Chủ Ngự Thú!",
+          "url": "https://www.youtube.com/watch?v=9koNSMnwebs",
+          "id": "9koNSMnwebs",
+          "duration": 27624,
+          "durationStr": "7:40:24",
+          "publishedAt": "2026-12-04T14:00:17+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_7182",
+      "title": "【Mùa 3-4】Xuyên Không 5 Năm, Ta Sở Hữu Thần Công Đế Phẩm, Thần Binh Và Chân Long Phượng Hoàng",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 27169,
+      "totalDurationStr": "7 giờ 32 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "🎬 【Mùa 1–2】Xuyên Không 5 Năm, Ta Sở Hữu Thần Công Đế Phẩm, Thần Binh Và Chân Long Phượng Hoàngå 🐉🔥 Sau 5 năm xuyên không đến thế giới huyền huyễn, nhân vật chính đã sở hữu những cơ duyên khiến vô số cường giả phải ao ước: Thần Công Đế Phẩm, thần binh tuyệt thế cùng Chân Long và Phượng Hoàng! Trong một thế giới lấy thực lực làm tôn, những bảo vật và thần...",
+      "genres": [
+        "Cao võ / Dị năng",
+        "Tu tiên / Huyền huyễn"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/5o0osiKdfEU/hqdefault.jpg",
+      "publishedAt": "2026-12-04T13:55:57+00:00",
+      "updatedAt": "2026-12-04T13:55:57+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 3-4",
+          "title": "【Mùa 3-4】Xuyên Không 5 Năm, Ta Sở Hữu Thần Công Đế Phẩm, Thần Binh Và Chân Long Phượng Hoàng",
+          "url": "https://www.youtube.com/watch?v=5o0osiKdfEU",
+          "id": "5o0osiKdfEU",
+          "duration": 27169,
+          "durationStr": "7:32:49",
+          "publishedAt": "2026-12-04T13:55:57+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_342",
+      "title": "Vượt Qua Khoản Cách Để Ôm Lấy Em",
+      "channelId": "akatsukireview",
+      "channelIds": [
+        "akatsukireview"
+      ],
+      "channelName": "Akatsuki Review",
+      "channelUrl": "https://www.youtube.com/@Akatsuki-KT",
+      "playlistUrl": null,
+      "totalParts": 2,
+      "partsStr": "2 phần",
+      "totalDurationSec": 4446,
+      "totalDurationStr": "1 giờ 14 phút",
+      "totalViews": 884,
+      "totalLikes": 1,
+      "review": "",
+      "genres": [
+        "Hoạt hình 3D Chọn Lọc"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/Capqu8DI-go/hqdefault.jpg",
+      "publishedAt": "2026-11-17T00:00:00+00:00",
+      "updatedAt": "2026-12-04T13:46:55+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Tập 1-12",
+          "title": "Tập 1-12 | Vượt Qua Khoản Cách Để Ôm Lấy Em | Akatsuki Review",
+          "url": "https://www.youtube.com/watch?v=Capqu8DI-go",
+          "id": "Capqu8DI-go",
+          "duration": 2174,
+          "durationStr": "36:14",
+          "publishedAt": "2026-11-17T00:00:00+00:00",
+          "views": 871,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "akatsukireview",
+          "channelName": "Akatsuki Review"
+        },
+        {
+          "index": 2,
+          "label": "Tập 13-23",
+          "title": "Tập 13-23 | Vượt Qua Khoản Cách Để Ôm Lấy Em | Akatsuki Review",
+          "url": "https://www.youtube.com/watch?v=eYwi1wkdYrM",
+          "id": "eYwi1wkdYrM",
+          "duration": 2272,
+          "durationStr": "37:52",
+          "publishedAt": "2026-12-04T13:46:55+00:00",
+          "views": 13,
+          "likes": 1,
+          "isRedundant": false,
+          "channelId": "akatsukireview",
+          "channelName": "Akatsuki Review"
+        }
+      ]
+    },
     {
       "id": "film_7179",
       "title": "Nữ Minh Tinh Trọng Sinh Có Hệ Thống Sao Chép Từ Bị Hãm Hại Đến Thống Lĩnh Mạt Thế | Đậu Đậu Vietsub",
@@ -52253,48 +52386,6 @@
           "durationStr": "4:13:41",
           "publishedAt": "2026-11-17T00:00:00+00:00",
           "views": 19000,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "akatsukireview",
-          "channelName": "Akatsuki Review"
-        }
-      ]
-    },
-    {
-      "id": "film_342",
-      "title": "Vượt Qua Khoản Cách Để Ôm Lấy Em",
-      "channelId": "akatsukireview",
-      "channelIds": [
-        "akatsukireview"
-      ],
-      "channelName": "Akatsuki Review",
-      "channelUrl": "https://www.youtube.com/@Akatsuki-KT",
-      "playlistUrl": null,
-      "totalParts": 1,
-      "partsStr": "1 phần (Phần 1)",
-      "totalDurationSec": 2174,
-      "totalDurationStr": "36 phút 14 giây",
-      "totalViews": 871,
-      "totalLikes": 0,
-      "review": "",
-      "genres": [
-        "Hoạt hình 3D Chọn Lọc"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/Capqu8DI-go/hqdefault.jpg",
-      "publishedAt": "2026-11-17T00:00:00+00:00",
-      "updatedAt": "2026-11-17T00:00:00+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Tập 1-12",
-          "title": "Tập 1-12 | Vượt Qua Khoản Cách Để Ôm Lấy Em | Akatsuki Review",
-          "url": "https://www.youtube.com/watch?v=Capqu8DI-go",
-          "id": "Capqu8DI-go",
-          "duration": 2174,
-          "durationStr": "36:14",
-          "publishedAt": "2026-11-17T00:00:00+00:00",
-          "views": 871,
           "likes": 0,
           "isRedundant": false,
           "channelId": "akatsukireview",
