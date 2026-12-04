@@ -6,7 +6,7 @@
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-04T03:30:55.291768+00:00",
+    "lastUpdated": "2026-12-04T03:45:32.402488+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -3626,7 +3626,7 @@
         }
       ],
       "updatedAt": "2026-12-03T03:45:09+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "publishedAt": "2026-11-11T09:17:58+00:00",
       "totalViews": 244627,
       "totalLikes": 4745,
