@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7175,
+    "totalFilms": 7178,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-04T12:45:34.393442+00:00",
+    "lastUpdated": "2026-12-04T13:00:52.398706+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -130,7 +130,7 @@ window.FILMS_DATA = {
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 724
+      "filmCount": 725
     },
     {
       "id": "naophangtutien",
@@ -154,7 +154,7 @@ window.FILMS_DATA = {
       "id": "daudauvietsub",
       "name": "Đậu Đậu Vietsub",
       "url": "https://www.youtube.com/@daudau.vietsub",
-      "filmCount": 384
+      "filmCount": 385
     },
     {
       "id": "godsub",
@@ -180,7 +180,7 @@ window.FILMS_DATA = {
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 137,
+      "filmCount": 138,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -244,6 +244,119 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_7179",
+      "title": "Nữ Minh Tinh Trọng Sinh Có Hệ Thống Sao Chép Từ Bị Hãm Hại Đến Thống Lĩnh Mạt Thế | Đậu Đậu Vietsub",
+      "channelId": "daudauvietsub",
+      "channelName": "Đậu Đậu Vietsub",
+      "channelUrl": "https://www.youtube.com/@daudau.vietsub",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 0,
+      "totalDurationStr": "Đang cập nhật",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Nữ Minh Tinh Trọng Sinh Có Hệ Thống Sao Chép Từ Bị Hãm Hại Đến Thống Lĩnh Mạt Thế | Đậu Đậu Vietsub 📋 TÓM TẮT : Kiều Lượng trọng sinh trước tận thế, dùng năng lực sao chép vạn vật và dị năng để tích trữ, vượt mưa lũ sinh tồn, trả thù kẻ phản bội. 📋 THÔNG ĐIỆP TÍCH CỰC * Dù bị người đời gắn mác hay rơi vào nghịch cảnh khắc nghiệt, giá trị của bạn vẫn do...",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Đô thị / Ngôn tình"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/JdMK6Le7TJ4/hqdefault.jpg",
+      "publishedAt": "2026-12-04T13:00:34+00:00",
+      "updatedAt": "2026-12-04T13:00:34+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Nữ Minh Tinh Trọng Sinh Có Hệ Thống Sao Chép Từ Bị Hãm Hại Đến Thống Lĩnh Mạt Thế | Đậu Đậu Vietsub",
+          "url": "https://www.youtube.com/watch?v=JdMK6Le7TJ4",
+          "id": "JdMK6Le7TJ4",
+          "duration": 0,
+          "durationStr": "",
+          "publishedAt": "2026-12-04T13:00:34+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_7178",
+      "title": "7 GIỜ 30  | Trọng Sinh Thành Hắc Long, Càng Ăn Càng Tiến Hóa, Nuốt Vạn Vật Thành Bá Chủ!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 0,
+      "totalDurationStr": "Đang cập nhật",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: 🐉 **Lâm Thắng** bất ngờ trọng sinh đến thế giới dị giới, biến thành một con **Hắc Long tên Tát Long**. Từ một con rồng non yếu ớt, hắn thức tỉnh thiên phú **Yến Tiệc**, cho phép tiêu thụ thức ăn để tăng sinh mệnh, phát triển cơ thể và mở khóa những năng lực đặc biệt. 🔥 Nhờ thiên...",
+      "genres": [
+        "Ngự thú / Tiến hóa",
+        "Xuyên không / Trọng sinh"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/ei1FtA_8zuo/hqdefault.jpg",
+      "publishedAt": "2026-12-04T13:00:33+00:00",
+      "updatedAt": "2026-12-04T13:00:33+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "7 GIỜ 30  | Trọng Sinh Thành Hắc Long, Càng Ăn Càng Tiến Hóa, Nuốt Vạn Vật Thành Bá Chủ!",
+          "url": "https://www.youtube.com/watch?v=ei1FtA_8zuo",
+          "id": "ei1FtA_8zuo",
+          "duration": 0,
+          "durationStr": "",
+          "publishedAt": "2026-12-04T13:00:33+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_7180",
+      "title": "【Mùa 1–2】Chuỗi Quyền Lực: Con Đường Thức Tỉnh Sức Mạnh Và Tranh Đoạt Quyền Năng!",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 17695,
+      "totalDurationStr": "4 giờ 54 phút",
+      "totalViews": 13,
+      "totalLikes": 0,
+      "review": "🎬 【Mùa 1–2】Chuỗi Quyền Lực: Con Đường Thức Tỉnh Sức Mạnh Và Tranh Đoạt Quyền Năng! ⚡🔮 Trong một thế giới nơi sức mạnh và quyền năng quyết định địa vị của mỗi người, nhân vật chính bước lên con đường thức tỉnh đầy bí ẩn mang tên Chuỗi Quyền Lực! Mỗi bước tiến trên con đường này đều mở ra những khả năng mới, đồng thời kéo theo những thử thách và hiểm nguy...",
+      "genres": [
+        "Hệ thống / Thức tỉnh"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/qZw3iP5n-aU/hqdefault.jpg",
+      "publishedAt": "2026-12-04T12:53:41+00:00",
+      "updatedAt": "2026-12-04T12:53:41+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 1-2",
+          "title": "【Mùa 1–2】Chuỗi Quyền Lực: Con Đường Thức Tỉnh Sức Mạnh Và Tranh Đoạt Quyền Năng!",
+          "url": "https://www.youtube.com/watch?v=qZw3iP5n-aU",
+          "id": "qZw3iP5n-aU",
+          "duration": 17695,
+          "durationStr": "4:54:55",
+          "publishedAt": "2026-12-04T12:53:41+00:00",
+          "views": 13,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7177",
       "title": "P1, Thiếu Niên Thức Tỉnh Dị Năng Cấp F, Bất Ngờ Nhận Đc Trái Cực Hàn, Nghịch Thiên Hóa Thân Băg Thần",
@@ -3553,7 +3666,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i2.ytimg.com/vi/5YyU2eaaGNc/hqdefault.jpg",
       "publishedAt": "2026-12-03T13:00:31+00:00",
       "updatedAt": "2026-12-03T13:00:31+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3589,7 +3702,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i2.ytimg.com/vi/Iz18XUsWEaM/hqdefault.jpg",
       "publishedAt": "2026-11-10T10:41:25+00:00",
       "updatedAt": "2026-12-03T12:58:39+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
