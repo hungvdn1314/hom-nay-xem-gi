@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 7145,
+    "totalFilms": 7147,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-04T02:45:36.986846+00:00",
+    "lastUpdated": "2026-12-04T03:00:56.368516+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -106,7 +106,7 @@
       "id": "tieumuoingontinh",
       "name": "Tiểu Muội Ngôn Tình",
       "url": "https://www.youtube.com/@TieuMuoiNgonTinh",
-      "filmCount": 94
+      "filmCount": 95
     },
     {
       "id": "cibiisub",
@@ -154,7 +154,7 @@
       "id": "daudauvietsub",
       "name": "Đậu Đậu Vietsub",
       "url": "https://www.youtube.com/@daudau.vietsub",
-      "filmCount": 378
+      "filmCount": 379
     },
     {
       "id": "godsub",
@@ -244,6 +244,347 @@
     }
   ],
   "films": [
+    {
+      "id": "film_7149",
+      "title": "Full | Thức Tỉnh Thiên Phú Thôn Phệ Ở Dị Giới: Săn Quái Hấp Thụ Tinh Hạch Sinh Tồn Trên Đảo Hoang",
+      "channelId": "daudauvietsub",
+      "channelName": "Đậu Đậu Vietsub",
+      "channelUrl": "https://www.youtube.com/@daudau.vietsub",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 0,
+      "totalDurationStr": "Đang cập nhật",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Full | Thức Tỉnh Thiên Phú Thôn Phệ Ở Dị Giới: Săn Quái Hấp Thụ Tinh Hạch Sinh Tồn Trên Đảo Hoang 📋 TÓM TẮT : Đắm Tàu, Thức Tỉnh Thiên Phú Thôn Phệ & Cuộc Chiến Sinh Tồn Trên Đảo Hoang 📋 THÔNG ĐIỆP TÍCH CỰC * Dù bị người đời gắn mác hay rơi vào nghịch cảnh khắc nghiệt, giá trị của bạn vẫn do chính bạn định nghĩa. Giữ vững bản lĩnh, tinh thần đồng đội và...",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Ngự thú / Tiến hóa"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/dV6pYLWByHI/hqdefault.jpg",
+      "publishedAt": "2026-12-04T03:00:37+00:00",
+      "updatedAt": "2026-12-04T03:00:37+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full | Thức Tỉnh Thiên Phú Thôn Phệ Ở Dị Giới: Săn Quái Hấp Thụ Tinh Hạch Sinh Tồn Trên Đảo Hoang",
+          "url": "https://www.youtube.com/watch?v=dV6pYLWByHI",
+          "id": "dV6pYLWByHI",
+          "duration": 0,
+          "durationStr": "",
+          "publishedAt": "2026-12-04T03:00:37+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_390",
+      "title": "Cao Võ: Thức Tỉnh Trảm Long Kiếm SSS, Ta Một Bước Thành Thiên Tài!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 3,
+      "partsStr": "3 phần",
+      "totalDurationSec": 64110,
+      "totalDurationStr": "17 giờ 48 phút",
+      "totalViews": 64000,
+      "totalLikes": 0,
+      "review": "",
+      "genres": [
+        "Cao võ / Dị năng",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/0URFYq4oKSc/hqdefault.jpg",
+      "publishedAt": "2026-11-16T00:00:00+00:00",
+      "updatedAt": "2026-12-04T03:00:02+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "10 GIỜ 30 THỎA MÃN | Cao Võ: Thức Tỉnh Trảm Long Kiếm SSS, Ta Một Bước Thành Thiên Tài!",
+          "url": "https://www.youtube.com/watch?v=0URFYq4oKSc",
+          "id": "0URFYq4oKSc",
+          "duration": 37591,
+          "durationStr": "10:26:31",
+          "publishedAt": "2026-11-16T00:00:00+00:00",
+          "views": 64000,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "2ksub",
+          "channelName": "2K Sub"
+        },
+        {
+          "index": 2,
+          "label": "Mùa 3",
+          "title": "SS3 | Cao Võ: Thức Tỉnh Trảm Long Kiếm SSS, Ta Một Bước Thành Thiên Tài!",
+          "url": "https://www.youtube.com/watch?v=q1QQwqs7mBM",
+          "id": "q1QQwqs7mBM",
+          "duration": 13100,
+          "durationStr": "3:38:20",
+          "publishedAt": "2026-11-27T02:00:31+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "2ksub",
+          "channelName": "2K Sub"
+        },
+        {
+          "index": 3,
+          "label": "Mùa 4",
+          "title": "SS4 | Cao Võ: Thức Tỉnh Trảm Long Kiếm SSS, Ta Một Bước Thành Thiên Tài!",
+          "url": "https://www.youtube.com/watch?v=obrVJf-ZaCs",
+          "id": "obrVJf-ZaCs",
+          "duration": 13419,
+          "durationStr": "3:43:39",
+          "publishedAt": "2026-12-04T03:00:02+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "2ksub",
+          "channelName": "2K Sub"
+        }
+      ],
+      "channelIds": [
+        "2ksub"
+      ]
+    },
+    {
+      "id": "film_7148",
+      "title": "Đại Lão Huyền Môn Xuyên Thành Thiên Kim Cá Mặn, Bắt Ma Cứu Cả Nhà Hào Môn",
+      "channelId": "tieumuoingontinh",
+      "channelName": "Tiểu Muội Ngôn Tình",
+      "channelUrl": "https://www.youtube.com/@TieuMuoiNgonTinh",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 10450,
+      "totalDurationStr": "2 giờ 54 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Đại Lão Huyền Môn Xuyên Thành Thiên Kim Cá Mặn, Bắt Ma Cứu Cả Nhà Hào Môn! ❖ Thể loại: Phim Hoạt Hình 3D, Donghua Thuyết Minh, Tiên Tôn Trùng Sinh Đô Thị, Cơ Giáp Mạt Nhật, Phim Ngôn Tình Tổng Tài, Phim Ngắn Douyin, Hào Môn Thế Gia, Vườn Trường Ép Hôn, Tình Duyên Tiền Kiếp, Review Phim, Tóm Tắt Phim, Review Phim Trung, Phim Tình Cảm Hay....",
+      "genres": [
+        "Đô thị / Ngôn tình",
+        "Tu tiên / Huyền huyễn"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/fE-ITUCtKuE/hqdefault.jpg",
+      "publishedAt": "2026-12-04T02:59:45+00:00",
+      "updatedAt": "2026-12-04T02:59:45+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Đại Lão Huyền Môn Xuyên Thành Thiên Kim Cá Mặn, Bắt Ma Cứu Cả Nhà Hào Môn",
+          "url": "https://www.youtube.com/watch?v=fE-ITUCtKuE",
+          "id": "fE-ITUCtKuE",
+          "duration": 10450,
+          "durationStr": "2:54:10",
+          "publishedAt": "2026-12-04T02:59:45+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_760",
+      "title": "Bạo Tiếu Tu Tiên: Pháp Bảo Của Sư Thúc Có Chút Kỳ Quái",
+      "channelId": "melacreview",
+      "channelName": "Mễ Lạc Review",
+      "channelUrl": "https://www.youtube.com/@M%E1%BB%85L%E1%BA%A1cReview",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLfzn8JbYO0VE",
+      "totalParts": 11,
+      "partsStr": "11 phần",
+      "totalDurationSec": 102044,
+      "totalDurationStr": "28 giờ 20 phút",
+      "review": "Pháp Bảo Của Sư Thúc Có Chút Kỳ Quái",
+      "genres": [
+        "Tu tiên / Huyền huyễn"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/-xa41q_K3rU/hqdefault.jpg",
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Phần 1 (96 tập) | Bạo Tiếu Tu Tiên: Pháp Bảo Của Sư Thúc Có Chút Kỳ Quái",
+          "url": "https://www.youtube.com/watch?v=-xa41q_K3rU",
+          "id": "-xa41q_K3rU",
+          "duration": 6485,
+          "durationStr": "1:48:05",
+          "isRedundant": false,
+          "views": 25186,
+          "likes": 206,
+          "publishedAt": "2026-06-16T00:00:00+00:00",
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        },
+        {
+          "index": 2,
+          "label": "Mùa 2",
+          "title": "Mùa 2 (121 tập) | Bạo Tiếu Tu Tiên: Pháp Bảo Của Sư Thúc Có Chút Kỳ Quái",
+          "url": "https://www.youtube.com/watch?v=WWi0weLvhkM",
+          "id": "WWi0weLvhkM",
+          "duration": 7903,
+          "durationStr": "2:11:43",
+          "isRedundant": false,
+          "views": 10290,
+          "likes": 106,
+          "publishedAt": "2026-07-03T00:00:00+00:00",
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        },
+        {
+          "index": 3,
+          "label": "Mùa 3",
+          "title": "Mùa 3 | Bạo Tiếu Tu Tiên: Pháp Bảo Của Sư Thúc Có Chút Kỳ Quái",
+          "url": "https://www.youtube.com/watch?v=EIWcFp9d8h8",
+          "id": "EIWcFp9d8h8",
+          "duration": 6684,
+          "durationStr": "1:51:24",
+          "isRedundant": false,
+          "views": 13977,
+          "likes": 133,
+          "publishedAt": "2026-07-17T00:00:00+00:00",
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        },
+        {
+          "index": 4,
+          "label": "Mùa 4",
+          "title": "Mùa 4 | Bạo Tiếu Tu Tiên: Pháp Bảo Của Sư Thúc Có Chút Kỳ Quái",
+          "url": "https://www.youtube.com/watch?v=1brJFaU9EJo",
+          "id": "1brJFaU9EJo",
+          "duration": 7108,
+          "durationStr": "1:58:28",
+          "isRedundant": false,
+          "views": 14899,
+          "likes": 161,
+          "publishedAt": "2026-07-31T00:00:00+00:00",
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        },
+        {
+          "index": 5,
+          "label": "Mùa 5",
+          "title": "Mùa 5 | Bạo Tiếu Tu Tiên: Pháp Bảo Của Sư Thúc Có Chút Kỳ Quái",
+          "url": "https://www.youtube.com/watch?v=s12nOp3qvtU",
+          "id": "s12nOp3qvtU",
+          "duration": 9578,
+          "durationStr": "2:39:38",
+          "isRedundant": false,
+          "views": 15223,
+          "likes": 147,
+          "publishedAt": "2026-08-17T00:00:00+00:00",
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        },
+        {
+          "index": 6,
+          "label": "Mùa 6",
+          "title": "Mùa 6 | Bạo Tiếu Tu Tiên: Pháp Bảo Của Sư Thúc Có Chút Kỳ Quái",
+          "url": "https://www.youtube.com/watch?v=uaIwuoaglt0",
+          "id": "uaIwuoaglt0",
+          "duration": 8272,
+          "durationStr": "2:17:52",
+          "isRedundant": false,
+          "views": 21053,
+          "likes": 156,
+          "publishedAt": "2026-09-01T00:00:00+00:00",
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        },
+        {
+          "index": 7,
+          "label": "Mùa 7",
+          "title": "Mùa 7 | Bạo Tiếu Tu Tiên: Pháp Bảo Của Sư Thúc Có Chút Kỳ Quái",
+          "url": "https://www.youtube.com/watch?v=JIo7iZGlcG0",
+          "id": "JIo7iZGlcG0",
+          "duration": 9854,
+          "durationStr": "2:44:14",
+          "isRedundant": false,
+          "views": 34755,
+          "likes": 207,
+          "publishedAt": "2026-09-13T00:00:00+00:00",
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        },
+        {
+          "index": 8,
+          "label": "Mùa 8",
+          "title": "Mùa 8 | Bạo Tiếu Tu Tiên: Pháp Bảo Của Sư Thúc Có Chút Kỳ Quái",
+          "url": "https://www.youtube.com/watch?v=xzeFAhhJXGA",
+          "id": "xzeFAhhJXGA",
+          "duration": 11247,
+          "durationStr": "3:07:27",
+          "isRedundant": false,
+          "views": 33001,
+          "likes": 288,
+          "publishedAt": "2026-10-05T00:00:00+00:00",
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        },
+        {
+          "index": 9,
+          "label": "Mùa 9",
+          "title": "Mùa 9 | Bạo Tiếu Tu Tiên: Pháp Bảo Của Sư Thúc Có Chút Kỳ Quái",
+          "url": "https://www.youtube.com/watch?v=gnvJEaERi4w",
+          "id": "gnvJEaERi4w",
+          "duration": 10750,
+          "durationStr": "2:59:10",
+          "isRedundant": false,
+          "views": 33972,
+          "likes": 253,
+          "publishedAt": "2026-10-17T00:00:00+00:00",
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        },
+        {
+          "index": 10,
+          "label": "Mùa 10",
+          "title": "Mùa 10 | Bạo Tiếu Tu Tiên: Pháp Bảo Của Sư Thúc Có Chút Kỳ Quái",
+          "url": "https://www.youtube.com/watch?v=DzF-d5KhVTU",
+          "id": "DzF-d5KhVTU",
+          "duration": 15637,
+          "durationStr": "4:20:37",
+          "publishedAt": "2026-11-12T14:33:34+00:00",
+          "isRedundant": false,
+          "views": 18794,
+          "likes": 201,
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        },
+        {
+          "index": 11,
+          "label": "Mùa 11",
+          "title": "Mùa 11 | Bạo Tiếu Tu Tiên: Pháp Bảo Của Sư Thúc Có Chút Kỳ Quái",
+          "url": "https://www.youtube.com/watch?v=nSbkzOb9xNk",
+          "id": "nSbkzOb9xNk",
+          "duration": 8526,
+          "durationStr": "2:22:06",
+          "publishedAt": "2026-12-04T02:50:10+00:00",
+          "views": 56,
+          "likes": 4,
+          "isRedundant": false,
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        }
+      ],
+      "updatedAt": "2026-12-04T02:50:10+00:00",
+      "isRecent24h": true,
+      "publishedAt": "2026-11-12T14:33:34+00:00",
+      "totalViews": 221206,
+      "totalLikes": 1862,
+      "channelIds": [
+        "melacreview"
+      ]
+    },
     {
       "id": "film_1084",
       "title": "Mặc Nhiễm Giang Hồ – Thiên Hạ Quy Tâm",
@@ -3175,7 +3516,7 @@
       "thumbnail": "https://i1.ytimg.com/vi/ts8E_YBaNdE/hqdefault.jpg",
       "publishedAt": "2026-12-03T03:00:31+00:00",
       "updatedAt": "2026-12-03T03:00:31+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3215,7 +3556,7 @@
       "thumbnail": "https://i.ytimg.com/vi/t4Ts4HTjBfI/hqdefault.jpg",
       "publishedAt": "2026-10-19T00:00:00+00:00",
       "updatedAt": "2026-12-03T03:00:22+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -21703,64 +22044,6 @@
           "likes": 0,
           "isRedundant": false
         }
-      ]
-    },
-    {
-      "id": "film_390",
-      "title": "Cao Võ: Thức Tỉnh Trảm Long Kiếm SSS, Ta Một Bước Thành Thiên Tài!",
-      "channelId": "2ksub",
-      "channelName": "2K Sub",
-      "channelUrl": "https://www.youtube.com/@2KSUB2000",
-      "playlistUrl": null,
-      "totalParts": 2,
-      "partsStr": "2 phần",
-      "totalDurationSec": 50691,
-      "totalDurationStr": "14 giờ 04 phút",
-      "totalViews": 64000,
-      "totalLikes": 0,
-      "review": "",
-      "genres": [
-        "Cao võ / Dị năng",
-        "Hệ thống / Thức tỉnh"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/0URFYq4oKSc/hqdefault.jpg",
-      "publishedAt": "2026-11-16T00:00:00+00:00",
-      "updatedAt": "2026-11-27T02:00:31+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 1",
-          "title": "10 GIỜ 30 THỎA MÃN | Cao Võ: Thức Tỉnh Trảm Long Kiếm SSS, Ta Một Bước Thành Thiên Tài!",
-          "url": "https://www.youtube.com/watch?v=0URFYq4oKSc",
-          "id": "0URFYq4oKSc",
-          "duration": 37591,
-          "durationStr": "10:26:31",
-          "publishedAt": "2026-11-16T00:00:00+00:00",
-          "views": 64000,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "2ksub",
-          "channelName": "2K Sub"
-        },
-        {
-          "index": 2,
-          "label": "Mùa 3",
-          "title": "SS3 | Cao Võ: Thức Tỉnh Trảm Long Kiếm SSS, Ta Một Bước Thành Thiên Tài!",
-          "url": "https://www.youtube.com/watch?v=q1QQwqs7mBM",
-          "id": "q1QQwqs7mBM",
-          "duration": 13100,
-          "durationStr": "3:38:20",
-          "publishedAt": "2026-11-27T02:00:31+00:00",
-          "views": 0,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "2ksub",
-          "channelName": "2K Sub"
-        }
-      ],
-      "channelIds": [
-        "2ksub"
       ]
     },
     {
@@ -66675,183 +66958,6 @@
       "totalLikes": 74,
       "channelIds": [
         "hoathinhmonganh"
-      ]
-    },
-    {
-      "id": "film_760",
-      "title": "Bạo Tiếu Tu Tiên: Pháp Bảo Của Sư Thúc Có Chút Kỳ Quái",
-      "channelId": "melacreview",
-      "channelName": "Mễ Lạc Review",
-      "channelUrl": "https://www.youtube.com/@M%E1%BB%85L%E1%BA%A1cReview",
-      "playlistUrl": "https://www.youtube.com/playlist?list=PLfzn8JbYO0VE",
-      "totalParts": 10,
-      "partsStr": "10 phần",
-      "totalDurationSec": 93518,
-      "totalDurationStr": "25 giờ 58 phút",
-      "review": "Pháp Bảo Của Sư Thúc Có Chút Kỳ Quái",
-      "genres": [
-        "Tu tiên / Huyền huyễn"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/-xa41q_K3rU/hqdefault.jpg",
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 1",
-          "title": "Phần 1 (96 tập) | Bạo Tiếu Tu Tiên: Pháp Bảo Của Sư Thúc Có Chút Kỳ Quái",
-          "url": "https://www.youtube.com/watch?v=-xa41q_K3rU",
-          "id": "-xa41q_K3rU",
-          "duration": 6485,
-          "durationStr": "1:48:05",
-          "isRedundant": false,
-          "views": 25186,
-          "likes": 206,
-          "publishedAt": "2026-06-16T00:00:00+00:00",
-          "channelId": "melacreview",
-          "channelName": "Mễ Lạc Review"
-        },
-        {
-          "index": 2,
-          "label": "Mùa 2",
-          "title": "Mùa 2 (121 tập) | Bạo Tiếu Tu Tiên: Pháp Bảo Của Sư Thúc Có Chút Kỳ Quái",
-          "url": "https://www.youtube.com/watch?v=WWi0weLvhkM",
-          "id": "WWi0weLvhkM",
-          "duration": 7903,
-          "durationStr": "2:11:43",
-          "isRedundant": false,
-          "views": 10290,
-          "likes": 106,
-          "publishedAt": "2026-07-03T00:00:00+00:00",
-          "channelId": "melacreview",
-          "channelName": "Mễ Lạc Review"
-        },
-        {
-          "index": 3,
-          "label": "Mùa 3",
-          "title": "Mùa 3 | Bạo Tiếu Tu Tiên: Pháp Bảo Của Sư Thúc Có Chút Kỳ Quái",
-          "url": "https://www.youtube.com/watch?v=EIWcFp9d8h8",
-          "id": "EIWcFp9d8h8",
-          "duration": 6684,
-          "durationStr": "1:51:24",
-          "isRedundant": false,
-          "views": 13977,
-          "likes": 133,
-          "publishedAt": "2026-07-17T00:00:00+00:00",
-          "channelId": "melacreview",
-          "channelName": "Mễ Lạc Review"
-        },
-        {
-          "index": 4,
-          "label": "Mùa 4",
-          "title": "Mùa 4 | Bạo Tiếu Tu Tiên: Pháp Bảo Của Sư Thúc Có Chút Kỳ Quái",
-          "url": "https://www.youtube.com/watch?v=1brJFaU9EJo",
-          "id": "1brJFaU9EJo",
-          "duration": 7108,
-          "durationStr": "1:58:28",
-          "isRedundant": false,
-          "views": 14899,
-          "likes": 161,
-          "publishedAt": "2026-07-31T00:00:00+00:00",
-          "channelId": "melacreview",
-          "channelName": "Mễ Lạc Review"
-        },
-        {
-          "index": 5,
-          "label": "Mùa 5",
-          "title": "Mùa 5 | Bạo Tiếu Tu Tiên: Pháp Bảo Của Sư Thúc Có Chút Kỳ Quái",
-          "url": "https://www.youtube.com/watch?v=s12nOp3qvtU",
-          "id": "s12nOp3qvtU",
-          "duration": 9578,
-          "durationStr": "2:39:38",
-          "isRedundant": false,
-          "views": 15223,
-          "likes": 147,
-          "publishedAt": "2026-08-17T00:00:00+00:00",
-          "channelId": "melacreview",
-          "channelName": "Mễ Lạc Review"
-        },
-        {
-          "index": 6,
-          "label": "Mùa 6",
-          "title": "Mùa 6 | Bạo Tiếu Tu Tiên: Pháp Bảo Của Sư Thúc Có Chút Kỳ Quái",
-          "url": "https://www.youtube.com/watch?v=uaIwuoaglt0",
-          "id": "uaIwuoaglt0",
-          "duration": 8272,
-          "durationStr": "2:17:52",
-          "isRedundant": false,
-          "views": 21053,
-          "likes": 156,
-          "publishedAt": "2026-09-01T00:00:00+00:00",
-          "channelId": "melacreview",
-          "channelName": "Mễ Lạc Review"
-        },
-        {
-          "index": 7,
-          "label": "Mùa 7",
-          "title": "Mùa 7 | Bạo Tiếu Tu Tiên: Pháp Bảo Của Sư Thúc Có Chút Kỳ Quái",
-          "url": "https://www.youtube.com/watch?v=JIo7iZGlcG0",
-          "id": "JIo7iZGlcG0",
-          "duration": 9854,
-          "durationStr": "2:44:14",
-          "isRedundant": false,
-          "views": 34755,
-          "likes": 207,
-          "publishedAt": "2026-09-13T00:00:00+00:00",
-          "channelId": "melacreview",
-          "channelName": "Mễ Lạc Review"
-        },
-        {
-          "index": 8,
-          "label": "Mùa 8",
-          "title": "Mùa 8 | Bạo Tiếu Tu Tiên: Pháp Bảo Của Sư Thúc Có Chút Kỳ Quái",
-          "url": "https://www.youtube.com/watch?v=xzeFAhhJXGA",
-          "id": "xzeFAhhJXGA",
-          "duration": 11247,
-          "durationStr": "3:07:27",
-          "isRedundant": false,
-          "views": 33001,
-          "likes": 288,
-          "publishedAt": "2026-10-05T00:00:00+00:00",
-          "channelId": "melacreview",
-          "channelName": "Mễ Lạc Review"
-        },
-        {
-          "index": 9,
-          "label": "Mùa 9",
-          "title": "Mùa 9 | Bạo Tiếu Tu Tiên: Pháp Bảo Của Sư Thúc Có Chút Kỳ Quái",
-          "url": "https://www.youtube.com/watch?v=gnvJEaERi4w",
-          "id": "gnvJEaERi4w",
-          "duration": 10750,
-          "durationStr": "2:59:10",
-          "isRedundant": false,
-          "views": 33972,
-          "likes": 253,
-          "publishedAt": "2026-10-17T00:00:00+00:00",
-          "channelId": "melacreview",
-          "channelName": "Mễ Lạc Review"
-        },
-        {
-          "index": 10,
-          "label": "Mùa 10",
-          "title": "Mùa 10 | Bạo Tiếu Tu Tiên: Pháp Bảo Của Sư Thúc Có Chút Kỳ Quái",
-          "url": "https://www.youtube.com/watch?v=DzF-d5KhVTU",
-          "id": "DzF-d5KhVTU",
-          "duration": 15637,
-          "durationStr": "4:20:37",
-          "publishedAt": "2026-11-12T14:33:34+00:00",
-          "isRedundant": false,
-          "views": 18794,
-          "likes": 201,
-          "channelId": "melacreview",
-          "channelName": "Mễ Lạc Review"
-        }
-      ],
-      "updatedAt": "2026-11-12T14:33:34+00:00",
-      "isRecent24h": false,
-      "publishedAt": "2026-11-12T14:33:34+00:00",
-      "totalViews": 221150,
-      "totalLikes": 1858,
-      "channelIds": [
-        "melacreview"
       ]
     },
     {
