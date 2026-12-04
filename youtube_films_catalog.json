@@ -6,7 +6,7 @@
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-04T22:45:38.237420+00:00",
+    "lastUpdated": "2026-12-04T23:01:09.713859+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -244,6 +244,62 @@
     }
   ],
   "films": [
+    {
+      "id": "film_6945",
+      "title": "Ngoại Truyện | Thiên Kim Giả Dắt Theo Nhóc Con Làm Giàu!",
+      "channelId": "melacreview",
+      "channelName": "Mễ Lạc Review",
+      "channelUrl": "https://www.youtube.com/@M%E1%BB%85L%E1%BA%A1cReview",
+      "playlistUrl": null,
+      "totalParts": 2,
+      "partsStr": "2 phần",
+      "totalDurationSec": 26603,
+      "totalDurationStr": "7 giờ 23 phút",
+      "totalViews": 81,
+      "totalLikes": 9,
+      "review": "Ủng hộ AD qua Tpbank 0396 0012 601 (NTL) or ghé shopee dưới cmt Ngoại Truyện | Thiên Kim Giả Dắt Theo Nhóc Con Làm Giàu! Kỳ Diệu vô tình xuyên vào một cuốn tiểu thuyết, trở thành thiên kim giả năm xưa bị nhà họ Tống bế nhầm. Khi thiên kim thật được tìm về, việc đầu tiên cô ta làm chính là đuổi cổ kẻ \"chim tu hú chiếm tổ chim khách\" như Kỳ Diệu đi. Nhớ...",
+      "genres": [
+        "Đô thị / Ngôn tình",
+        "Xuyên không / Trọng sinh"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/Utq-_g-zKZE/hqdefault.jpg",
+      "publishedAt": "2026-11-29T12:17:48+00:00",
+      "updatedAt": "2026-12-04T22:41:45+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Ngoại Truyện | Thiên Kim Giả Dắt Theo Nhóc Con Làm Giàu!",
+          "url": "https://www.youtube.com/watch?v=Utq-_g-zKZE",
+          "id": "Utq-_g-zKZE",
+          "duration": 19725,
+          "durationStr": "5:28:45",
+          "publishedAt": "2026-11-29T12:17:48+00:00",
+          "views": 56,
+          "likes": 4,
+          "isRedundant": false
+        },
+        {
+          "index": 2,
+          "label": "Phần 2",
+          "title": "Ngoại Truyện | Vạn Yêu Đồ Lục Truyện: Vân Châu Dị Khách",
+          "url": "https://www.youtube.com/watch?v=4oSWhto8ZGU",
+          "id": "4oSWhto8ZGU",
+          "duration": 6878,
+          "durationStr": "1:54:38",
+          "publishedAt": "2026-12-04T22:41:45+00:00",
+          "views": 25,
+          "likes": 5,
+          "isRedundant": false,
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        }
+      ],
+      "channelIds": [
+        "melacreview"
+      ]
+    },
     {
       "id": "film_7184",
       "title": "Mùa 3 | Xưởng Đen Phế Thổ: Bắt Đầu Từ Chế Tạo Đạn Cấp Một",
@@ -15532,44 +15588,6 @@
           "isRedundant": false,
           "channelId": "zzzphim",
           "channelName": "Zzzphim"
-        }
-      ]
-    },
-    {
-      "id": "film_6945",
-      "title": "Ngoại Truyện | Thiên Kim Giả Dắt Theo Nhóc Con Làm Giàu!",
-      "channelId": "melacreview",
-      "channelName": "Mễ Lạc Review",
-      "channelUrl": "https://www.youtube.com/@M%E1%BB%85L%E1%BA%A1cReview",
-      "playlistUrl": null,
-      "totalParts": 1,
-      "partsStr": "1 phần (Phần 1)",
-      "totalDurationSec": 19725,
-      "totalDurationStr": "5 giờ 28 phút",
-      "totalViews": 56,
-      "totalLikes": 4,
-      "review": "Ủng hộ AD qua Tpbank 0396 0012 601 (NTL) or ghé shopee dưới cmt Ngoại Truyện | Thiên Kim Giả Dắt Theo Nhóc Con Làm Giàu! Kỳ Diệu vô tình xuyên vào một cuốn tiểu thuyết, trở thành thiên kim giả năm xưa bị nhà họ Tống bế nhầm. Khi thiên kim thật được tìm về, việc đầu tiên cô ta làm chính là đuổi cổ kẻ \"chim tu hú chiếm tổ chim khách\" như Kỳ Diệu đi. Nhớ...",
-      "genres": [
-        "Đô thị / Ngôn tình",
-        "Xuyên không / Trọng sinh"
-      ],
-      "thumbnail": "https://i2.ytimg.com/vi/Utq-_g-zKZE/hqdefault.jpg",
-      "publishedAt": "2026-11-29T12:17:48+00:00",
-      "updatedAt": "2026-11-29T12:17:48+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 1",
-          "title": "Ngoại Truyện | Thiên Kim Giả Dắt Theo Nhóc Con Làm Giàu!",
-          "url": "https://www.youtube.com/watch?v=Utq-_g-zKZE",
-          "id": "Utq-_g-zKZE",
-          "duration": 19725,
-          "durationStr": "5:28:45",
-          "publishedAt": "2026-11-29T12:17:48+00:00",
-          "views": 56,
-          "likes": 4,
-          "isRedundant": false
         }
       ]
     },
