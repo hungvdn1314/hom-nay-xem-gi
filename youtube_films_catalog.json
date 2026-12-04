@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 7164,
+    "totalFilms": 7166,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-04T10:00:45.287735+00:00",
+    "lastUpdated": "2026-12-04T10:15:37.501123+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -130,7 +130,7 @@
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 721
+      "filmCount": 722
     },
     {
       "id": "naophangtutien",
@@ -154,7 +154,7 @@
       "id": "daudauvietsub",
       "name": "Đậu Đậu Vietsub",
       "url": "https://www.youtube.com/@daudau.vietsub",
-      "filmCount": 381
+      "filmCount": 382
     },
     {
       "id": "godsub",
@@ -244,6 +244,82 @@
     }
   ],
   "films": [
+    {
+      "id": "film_7168",
+      "title": "Mùa 1+2  | Cưới Nhầm Quỷ Tân Nương Trong Mạt Thế Dùng Hệ Thống Suy Diễn Lật Kèo Cả Thành Phố Quỷ Dị",
+      "channelId": "daudauvietsub",
+      "channelName": "Đậu Đậu Vietsub",
+      "channelUrl": "https://www.youtube.com/@daudau.vietsub",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 18785,
+      "totalDurationStr": "5 giờ 13 phút",
+      "totalViews": 64,
+      "totalLikes": 4,
+      "review": "Mùa 1+2 | Cưới Nhầm Quỷ Tân Nương Trong Mạt Thế Dùng Hệ Thống Suy Diễn Lật Kèo Cả Thành Phố Quỷ Dị 📋 TÓM TẮT : Giữa mạt thế quỷ dị, Dương Tiến dùng hệ thống suy diễn sinh tồn, vượt quan tài, nhận Tu La Tâm hồi sinh sau khi bị móc tim, rồi cùng đồng đội tiếp tục hành trình 📋 THÔNG ĐIỆP TÍCH CỰC * Dù bị người đời gắn mác hay rơi vào nghịch cảnh khắc...",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Quỷ dị / Linh dị"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/llU72DxaTzk/hqdefault.jpg",
+      "publishedAt": "2026-12-04T10:00:28+00:00",
+      "updatedAt": "2026-12-04T10:00:28+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 1+2",
+          "title": "Mùa 1+2  | Cưới Nhầm Quỷ Tân Nương Trong Mạt Thế Dùng Hệ Thống Suy Diễn Lật Kèo Cả Thành Phố Quỷ Dị",
+          "url": "https://www.youtube.com/watch?v=llU72DxaTzk",
+          "id": "llU72DxaTzk",
+          "duration": 18785,
+          "durationStr": "5:13:05",
+          "publishedAt": "2026-12-04T10:00:28+00:00",
+          "views": 64,
+          "likes": 4,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_7167",
+      "title": "12 GIỜ THỎA MÃN | Toàn Dân Đánh Quái: Không Cần Kỹ Năng, Ta Tự Tay Rèn Ra Thần Khí!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 43530,
+      "totalDurationStr": "12 giờ 05 phút",
+      "totalViews": 321,
+      "totalLikes": 16,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: ⚔️ **Lục Thiết Trầm** bước vào thế giới võng du **Cổ Thần Kỷ Nguyên**, nơi người chơi săn quái, tăng cấp và thu thập trang bị. Trong khi người khác phải học kỹ năng rèn của hệ thống, hắn lại vận dụng tay nghề được ông nội truyền dạy để tự chế tạo vũ khí, khiến tất cả kinh ngạc. 🔥...",
+      "genres": [
+        "Trò chơi / Phó bản",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/Y9hcJ0NxGJ8/hqdefault.jpg",
+      "publishedAt": "2026-12-04T10:00:21+00:00",
+      "updatedAt": "2026-12-04T10:00:21+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "12 GIỜ THỎA MÃN | Toàn Dân Đánh Quái: Không Cần Kỹ Năng, Ta Tự Tay Rèn Ra Thần Khí!",
+          "url": "https://www.youtube.com/watch?v=Y9hcJ0NxGJ8",
+          "id": "Y9hcJ0NxGJ8",
+          "duration": 43530,
+          "durationStr": "12:05:30",
+          "publishedAt": "2026-12-04T10:00:21+00:00",
+          "views": 321,
+          "likes": 16,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7166",
       "title": "[Full] Đi Phỏng Vấn Lạc Vào Tu La Tràng, 3 Cô Người Yêu Cũ Lại Là Cốt Cán Của Công Ty! | MyCherrySub",
