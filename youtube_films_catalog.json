@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 7159,
+    "totalFilms": 7161,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-04T08:45:40.869239+00:00",
+    "lastUpdated": "2026-12-04T09:01:02.123480+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -74,7 +74,7 @@
       "id": "zzzphim",
       "name": "Zzzphim",
       "url": "https://www.youtube.com/@Zzzphim",
-      "filmCount": 350
+      "filmCount": 351
     },
     {
       "id": "gianhireview",
@@ -130,7 +130,7 @@
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 720
+      "filmCount": 721
     },
     {
       "id": "naophangtutien",
@@ -244,6 +244,82 @@
     }
   ],
   "films": [
+    {
+      "id": "film_7163",
+      "title": "14 GIỜ THỎA MÃN | Sinh Tồn Cáp Treo: Mỗi Lần Lên Cấp Được Chọn 1 Trong 3 Thiên Phú!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 51367,
+      "totalDurationStr": "14 giờ 16 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: ⚔️ **Tô Mộc** cùng 10 tỷ người trên toàn cầu bất ngờ bị dịch chuyển vào trò chơi sinh tồn cáp treo **Lãm Tinh**. Mỗi người chỉ có một chiếc cáp treo nhỏ bé, phải xuống mặt đất tìm vật tư, săn quái và nâng cấp phương tiện để sống sót. Đặc biệt, ban đêm quỷ vật xuất hiện khiến hành...",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Trò chơi / Phó bản"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/q-BDWimjGOc/hqdefault.jpg",
+      "publishedAt": "2026-12-04T09:00:23+00:00",
+      "updatedAt": "2026-12-04T09:00:23+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "14 GIỜ THỎA MÃN | Sinh Tồn Cáp Treo: Mỗi Lần Lên Cấp Được Chọn 1 Trong 3 Thiên Phú!",
+          "url": "https://www.youtube.com/watch?v=q-BDWimjGOc",
+          "id": "q-BDWimjGOc",
+          "duration": 51367,
+          "durationStr": "14:16:07",
+          "publishedAt": "2026-12-04T09:00:23+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_7162",
+      "title": "Tướng Quân Ở Rể Dẫn Bạch Nguyệt Quang Về Nhà Đòi Hủy Hôn, Nàng Lạnh Lùng Thu Hồi Gia Sản Báo Thù",
+      "channelId": "zzzphim",
+      "channelName": "Zzzphim",
+      "channelUrl": "https://www.youtube.com/@Zzzphim",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 5262,
+      "totalDurationStr": "1 giờ 27 phút",
+      "totalViews": 22,
+      "totalLikes": 0,
+      "review": "Tướng Quân Ở Rể Dẫn Bạch Nguyệt Quang Về Nhà Đòi Hủy Hôn, Nàng Lạnh Lùng Thu Hồi Gia Sản Báo Thù",
+      "genres": [
+        "Đô thị / Ngôn tình",
+        "Võ hiệp / Cổ trang"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/Zo-_fUfvg8o/hqdefault.jpg",
+      "publishedAt": "2026-12-04T08:52:11+00:00",
+      "updatedAt": "2026-12-04T08:52:11+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Tướng Quân Ở Rể Dẫn Bạch Nguyệt Quang Về Nhà Đòi Hủy Hôn, Nàng Lạnh Lùng Thu Hồi Gia Sản Báo Thù",
+          "url": "https://www.youtube.com/watch?v=Zo-_fUfvg8o",
+          "id": "Zo-_fUfvg8o",
+          "duration": 5262,
+          "durationStr": "1:27:42",
+          "publishedAt": "2026-12-04T08:52:11+00:00",
+          "views": 22,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_1085",
       "title": "Phần 1: Phàm Nhân Tiên Lộ: Ta Sở Hữu Không Gian Thần Bí",
@@ -3878,7 +3954,7 @@
       "thumbnail": "https://i2.ytimg.com/vi/mQdpg1FYCKE/hqdefault.jpg",
       "publishedAt": "2026-12-03T09:00:09+00:00",
       "updatedAt": "2026-12-03T09:00:09+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3916,7 +3992,7 @@
       "thumbnail": "https://i4.ytimg.com/vi/gVvite9K7c0/hqdefault.jpg",
       "publishedAt": "2026-12-03T08:46:11+00:00",
       "updatedAt": "2026-12-03T08:46:11+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
