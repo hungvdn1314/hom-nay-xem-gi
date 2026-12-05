@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 7211,
+    "totalFilms": 7213,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-05T13:00:58.322470+00:00",
+    "lastUpdated": "2026-12-05T13:15:45.331647+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -154,7 +154,7 @@
       "id": "daudauvietsub",
       "name": "Đậu Đậu Vietsub",
       "url": "https://www.youtube.com/@daudau.vietsub",
-      "filmCount": 391
+      "filmCount": 392
     },
     {
       "id": "godsub",
@@ -180,7 +180,7 @@
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 148,
+      "filmCount": 149,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -245,6 +245,81 @@
   ],
   "films": [
     {
+      "id": "film_7215",
+      "title": "P1 | Bảo Bối Nhỏ Được Nhặt Về Từ Nhà Tù Vực Thẳm, Khiến Ba Quái Vật Cấp EX Tranh Nhau Cưng Chiều!",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 9367,
+      "totalDurationStr": "2 giờ 36 phút",
+      "totalViews": 2,
+      "totalLikes": 1,
+      "review": "🎬 【Bé Con Liên Tinh: Bảo Bối Nhỏ Được Nhặt Về Từ Nhà Tù Vực Thẳm, Khiến Ba Quái Vật Cấp EX Tranh Nhau Cưng Chiều!】 👧🌌 Giữa nhà tù Vực Thẳm đáng sợ, một bé con nhỏ nhắn, đáng yêu bất ngờ được nhặt về và trở thành bảo bối trong lòng ba quái vật cấp EX! Những tồn tại hùng mạnh khiến cả thế giới liên tinh phải khiếp sợ, khi đứng trước bé con lại trở nên dịu...",
+      "genres": [
+        "Đô thị / Ngôn tình"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/ZRdOJmyCAFw/hqdefault.jpg",
+      "publishedAt": "2026-12-05T13:09:31+00:00",
+      "updatedAt": "2026-12-05T13:09:31+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "P1 | Bảo Bối Nhỏ Được Nhặt Về Từ Nhà Tù Vực Thẳm, Khiến Ba Quái Vật Cấp EX Tranh Nhau Cưng Chiều!",
+          "url": "https://www.youtube.com/watch?v=ZRdOJmyCAFw",
+          "id": "ZRdOJmyCAFw",
+          "duration": 9367,
+          "durationStr": "2:36:07",
+          "publishedAt": "2026-12-05T13:09:31+00:00",
+          "views": 2,
+          "likes": 1,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_7214",
+      "title": "Hệ Thống Căn Cứ Mạt Thế: Từ Phòng Trọ Cũ Tới Pháo Đài Bất Khả Xâm Phạm | Đậu Đậu Vietsub",
+      "channelId": "daudauvietsub",
+      "channelName": "Đậu Đậu Vietsub",
+      "channelUrl": "https://www.youtube.com/@daudau.vietsub",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 10419,
+      "totalDurationStr": "2 giờ 53 phút",
+      "totalViews": 50,
+      "totalLikes": 2,
+      "review": "Hệ Thống Căn Cứ Mạt Thế: Từ Phòng Trọ Cũ Tới Pháo Đài Bất Khả Xâm Phạm | Đậu Đậu Vietsub 📋 TÓM TẮT : Bị phản bội kiếp trước, Từ Phúc trùng sinh trước tận thế mười ngày, đòi di sản, dự trữ, cùng người già nâng cấp Căn cứ Hạnh Phúc chống zombie 📋 THÔNG ĐIỆP TÍCH CỰC * Dù bị người đời gắn mác hay rơi vào nghịch cảnh khắc nghiệt, giá trị của bạn vẫn do chính...",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/rlDV6WmXyec/hqdefault.jpg",
+      "publishedAt": "2026-12-05T13:00:39+00:00",
+      "updatedAt": "2026-12-05T13:00:39+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Hệ Thống Căn Cứ Mạt Thế: Từ Phòng Trọ Cũ Tới Pháo Đài Bất Khả Xâm Phạm | Đậu Đậu Vietsub",
+          "url": "https://www.youtube.com/watch?v=rlDV6WmXyec",
+          "id": "rlDV6WmXyec",
+          "duration": 10419,
+          "durationStr": "2:53:39",
+          "publishedAt": "2026-12-05T13:00:39+00:00",
+          "views": 50,
+          "likes": 2,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
       "id": "film_7213",
       "title": "9 GIỜ THỎA MÃN | Hệ Thống 003 Bắt Hồ Tiên Làm Nhiệm Vụ, Ta Xuyên Không Tẩy Trắng Ác Nữ!",
       "channelId": "2ksub",
@@ -253,8 +328,8 @@
       "playlistUrl": null,
       "totalParts": 1,
       "partsStr": "1 phần (Phần 1)",
-      "totalDurationSec": 0,
-      "totalDurationStr": "Đang cập nhật",
+      "totalDurationSec": 32258,
+      "totalDurationStr": "8 giờ 57 phút",
       "totalViews": 0,
       "totalLikes": 0,
       "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: 🦊 Một Hồ Tiên tu luyện vạn năm bất ngờ bị Hệ Thống 003 nhận nhầm thành phàm nhân và ký khế ước. Nhân cơ hội tu luyện trong hồng trần, nàng chấp nhận xuyên qua các tiểu thế giới, thực hiện nhiệm vụ thay đổi số phận những nhân vật mang tiếng ác nữ. 🔥 Tại mỗi thế giới, nàng nhập vai...",
@@ -273,8 +348,8 @@
           "title": "9 GIỜ THỎA MÃN | Hệ Thống 003 Bắt Hồ Tiên Làm Nhiệm Vụ, Ta Xuyên Không Tẩy Trắng Ác Nữ!",
           "url": "https://www.youtube.com/watch?v=uIZi70rb_S8",
           "id": "uIZi70rb_S8",
-          "duration": 0,
-          "durationStr": "",
+          "duration": 32258,
+          "durationStr": "8:57:38",
           "publishedAt": "2026-12-05T13:00:39+00:00",
           "views": 0,
           "likes": 0,
