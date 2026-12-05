@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 7214,
+    "totalFilms": 7215,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-05T13:57:15.673315+00:00",
+    "lastUpdated": "2026-12-05T14:01:03.829810+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -130,7 +130,7 @@
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 735
+      "filmCount": 736
     },
     {
       "id": "naophangtutien",
@@ -244,6 +244,44 @@
     }
   ],
   "films": [
+    {
+      "id": "film_7217",
+      "title": "18 GIỜ 30 THỎA MÃN | Mạt Thế: Thức Tỉnh Thiên Phú SSS, Ta Nâng Cấp Xe Thành Pháo Đài Bất Bại!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 0,
+      "totalDurationStr": "Đang cập nhật",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: ⚔️ Lục Hạo bị cuốn vào trò chơi sinh tồn trên đường cao tốc, nơi thiên tai, quái vật và những kẻ cướp bóc luôn rình rập. May mắn, hắn thức tỉnh Hợp Thành Vô Hạn cùng thiên phú Cộng Sinh Phương Tiện cấp SSS, có thể nâng cấp phương tiện và nhận thêm năng lực siêu phàm. 🔥 Từ một...",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/iSu6kMPo-9Q/hqdefault.jpg",
+      "publishedAt": "2026-12-05T14:00:27+00:00",
+      "updatedAt": "2026-12-05T14:00:27+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "18 GIỜ 30 THỎA MÃN | Mạt Thế: Thức Tỉnh Thiên Phú SSS, Ta Nâng Cấp Xe Thành Pháo Đài Bất Bại!",
+          "url": "https://www.youtube.com/watch?v=iSu6kMPo-9Q",
+          "id": "iSu6kMPo-9Q",
+          "duration": 0,
+          "durationStr": "",
+          "publishedAt": "2026-12-05T14:00:27+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7216",
       "title": "[Full] Bố Mẹ Hào Môn Nghe Nhầm Tiếng Hệ Thống Thành Của Tôi Liền Cưng Chiều Hết Mực! | MyCherrySub",
@@ -3243,7 +3281,7 @@
       "thumbnail": "https://i2.ytimg.com/vi/9koNSMnwebs/hqdefault.jpg",
       "publishedAt": "2026-12-04T14:00:17+00:00",
       "updatedAt": "2026-12-04T14:00:17+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
