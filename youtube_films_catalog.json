@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 7202,
+    "totalFilms": 7204,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-05T10:31:04.317402+00:00",
+    "lastUpdated": "2026-12-05T10:45:36.722379+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -74,7 +74,7 @@
       "id": "zzzphim",
       "name": "Zzzphim",
       "url": "https://www.youtube.com/@Zzzphim",
-      "filmCount": 354
+      "filmCount": 355
     },
     {
       "id": "gianhireview",
@@ -180,7 +180,7 @@
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 147,
+      "filmCount": 148,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -244,6 +244,80 @@
     }
   ],
   "films": [
+    {
+      "id": "film_7206",
+      "title": "Thanh Âm Khói Lửa Nhân Gian: Xuyên Không Thành MC, Tôi Dùng Âm Nhạc Chữa Lành Hàng Triệu Trái Tim",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 9392,
+      "totalDurationStr": "2 giờ 36 phút",
+      "totalViews": 40,
+      "totalLikes": 8,
+      "review": "🎬 【Thanh Âm Giữa Khói Lửa Nhân Gian: Xuyên Không Thành MC, Tôi Dùng Âm Nhạc Chữa Lành Hàng Triệu Trái Tim!】 🎙️🎶 Bất ngờ xuyên không trở thành một MC, nhân vật chính mở ra hành trình chạm đến trái tim khán giả bằng sức mạnh của âm nhạc! Giữa cuộc sống bộn bề với những lo toan, áp lực và nỗi buồn, từng giai điệu cất lên như lời an ủi dành cho những tâm hồn...",
+      "genres": [
+        "Xuyên không / Trọng sinh"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/xfQ4agDBnVY/hqdefault.jpg",
+      "publishedAt": "2026-12-05T10:37:46+00:00",
+      "updatedAt": "2026-12-05T10:37:46+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Thanh Âm Khói Lửa Nhân Gian: Xuyên Không Thành MC, Tôi Dùng Âm Nhạc Chữa Lành Hàng Triệu Trái Tim",
+          "url": "https://www.youtube.com/watch?v=xfQ4agDBnVY",
+          "id": "xfQ4agDBnVY",
+          "duration": 9392,
+          "durationStr": "2:36:32",
+          "publishedAt": "2026-12-05T10:37:46+00:00",
+          "views": 40,
+          "likes": 8,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_7205",
+      "title": "Xuyên Không Dị Giới, Cô Gái Cất Tiếng Hát Chấn Động Tam Giới",
+      "channelId": "zzzphim",
+      "channelName": "Zzzphim",
+      "channelUrl": "https://www.youtube.com/@Zzzphim",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 7872,
+      "totalDurationStr": "2 giờ 11 phút",
+      "totalViews": 12,
+      "totalLikes": 1,
+      "review": "Xuyên Không Dị Giới, Cô Gái Cất Tiếng Hát Chấn Động Tam Giới",
+      "genres": [
+        "Xuyên không / Trọng sinh"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/hjIi9A8EuF8/hqdefault.jpg",
+      "publishedAt": "2026-12-05T10:35:27+00:00",
+      "updatedAt": "2026-12-05T10:35:27+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Xuyên Không Dị Giới, Cô Gái Cất Tiếng Hát Chấn Động Tam Giới",
+          "url": "https://www.youtube.com/watch?v=hjIi9A8EuF8",
+          "id": "hjIi9A8EuF8",
+          "duration": 7872,
+          "durationStr": "2:11:12",
+          "publishedAt": "2026-12-05T10:35:27+00:00",
+          "views": 12,
+          "likes": 1,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7204",
       "title": "Full | Sinh Tồn Đường Bộ: Có Thiên Phú SSS Thần Tài Tôi Bạo Kích Tài Nguyên Đến Giàu Nứt Đố Đổ Vách!",
