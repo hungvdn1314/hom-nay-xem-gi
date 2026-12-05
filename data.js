@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7216,
+    "totalFilms": 7217,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-05T22:15:44.945363+00:00",
+    "lastUpdated": "2026-12-05T22:30:48.468389+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -180,7 +180,7 @@ window.FILMS_DATA = {
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 150,
+      "filmCount": 151,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -244,6 +244,44 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_7219",
+      "title": "Full Phần 1 |【Hệ Thống Mặc Cả: Từ 8 Tệ Nghịch Tập Thành Đại Gia, Càng Trả Giá Càng Giàu!】",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 8755,
+      "totalDurationStr": "2 giờ 25 phút",
+      "totalViews": 3,
+      "totalLikes": 0,
+      "review": "🎬 【Hệ Thống Mặc Cả: Từ 8 Tệ Nghịch Tập Thành Đại Gia, Càng Trả Giá Càng Giàu!】 💰🛒 Khởi đầu chỉ với 8 tệ trong tay, nhân vật chính bất ngờ sở hữu Hệ Thống Mặc Cả vô cùng thần kỳ, mở ra con đường làm giàu chẳng giống ai! Trong khi người khác phải vất vả kiếm tiền, anh lại có thể tận dụng khả năng trả giá để mang về những lợi ích ngoài sức tưởng tượng. Từ...",
+      "genres": [
+        "Đô thị / Ngôn tình",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/xld2iIhkR6Y/hqdefault.jpg",
+      "publishedAt": "2026-12-05T22:22:26+00:00",
+      "updatedAt": "2026-12-05T22:22:26+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full Phần 1 |【Hệ Thống Mặc Cả: Từ 8 Tệ Nghịch Tập Thành Đại Gia, Càng Trả Giá Càng Giàu!】",
+          "url": "https://www.youtube.com/watch?v=xld2iIhkR6Y",
+          "id": "xld2iIhkR6Y",
+          "duration": 8755,
+          "durationStr": "2:25:55",
+          "publishedAt": "2026-12-05T22:22:26+00:00",
+          "views": 3,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_439",
       "title": "Chúc Cửu Âm",
