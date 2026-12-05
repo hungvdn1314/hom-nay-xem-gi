@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 7215,
+    "totalFilms": 7216,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-05T14:01:03.829810+00:00",
+    "lastUpdated": "2026-12-05T14:15:41.423864+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -180,7 +180,7 @@
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 149,
+      "filmCount": 150,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -245,6 +245,44 @@
   ],
   "films": [
     {
+      "id": "film_7218",
+      "title": "Full Phần 1 |【Đóng Sai Thân Phận Là Chết: Tôi Vô Hạn Chuyển Sinh Trong Trò Chơi Kinh Dị!】",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 8401,
+      "totalDurationStr": "2 giờ 20 phút",
+      "totalViews": 0,
+      "totalLikes": 1,
+      "review": "🎬 【Đóng Sai Thân Phận Là Chết: Tôi Vô Hạn Chuyển Sinh Trong Trò Chơi Kinh Dị!】 👻🎭 Bước vào thế giới trò chơi kinh dị đầy rẫy những quy tắc chết chóc, nhân vật chính phải đối mặt với một thử thách đặc biệt: chỉ cần đóng sai thân phận, cái chết sẽ lập tức giáng xuống! Tuy nhiên, nhờ khả năng vô hạn chuyển sinh, nhân vật chính có cơ hội trải nghiệm nhiều...",
+      "genres": [
+        "Quỷ dị / Linh dị",
+        "Trò chơi / Phó bản"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/3tcp6VToXxo/hqdefault.jpg",
+      "publishedAt": "2026-12-05T14:12:57+00:00",
+      "updatedAt": "2026-12-05T14:12:57+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full Phần 1 |【Đóng Sai Thân Phận Là Chết: Tôi Vô Hạn Chuyển Sinh Trong Trò Chơi Kinh Dị!】",
+          "url": "https://www.youtube.com/watch?v=3tcp6VToXxo",
+          "id": "3tcp6VToXxo",
+          "duration": 8401,
+          "durationStr": "2:20:01",
+          "publishedAt": "2026-12-05T14:12:57+00:00",
+          "views": 0,
+          "likes": 1,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
       "id": "film_7217",
       "title": "18 GIỜ 30 THỎA MÃN | Mạt Thế: Thức Tỉnh Thiên Phú SSS, Ta Nâng Cấp Xe Thành Pháo Đài Bất Bại!",
       "channelId": "2ksub",
@@ -253,8 +291,8 @@
       "playlistUrl": null,
       "totalParts": 1,
       "partsStr": "1 phần (Phần 1)",
-      "totalDurationSec": 0,
-      "totalDurationStr": "Đang cập nhật",
+      "totalDurationSec": 66823,
+      "totalDurationStr": "18 giờ 33 phút",
       "totalViews": 0,
       "totalLikes": 0,
       "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: ⚔️ Lục Hạo bị cuốn vào trò chơi sinh tồn trên đường cao tốc, nơi thiên tai, quái vật và những kẻ cướp bóc luôn rình rập. May mắn, hắn thức tỉnh Hợp Thành Vô Hạn cùng thiên phú Cộng Sinh Phương Tiện cấp SSS, có thể nâng cấp phương tiện và nhận thêm năng lực siêu phàm. 🔥 Từ một...",
@@ -273,8 +311,8 @@
           "title": "18 GIỜ 30 THỎA MÃN | Mạt Thế: Thức Tỉnh Thiên Phú SSS, Ta Nâng Cấp Xe Thành Pháo Đài Bất Bại!",
           "url": "https://www.youtube.com/watch?v=iSu6kMPo-9Q",
           "id": "iSu6kMPo-9Q",
-          "duration": 0,
-          "durationStr": "",
+          "duration": 66823,
+          "durationStr": "18:33:43",
           "publishedAt": "2026-12-05T14:00:27+00:00",
           "views": 0,
           "likes": 0,
