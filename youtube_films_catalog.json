@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 7189,
+    "totalFilms": 7191,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-05T04:00:48.569990+00:00",
+    "lastUpdated": "2026-12-05T04:15:41.784344+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -154,7 +154,7 @@
       "id": "daudauvietsub",
       "name": "Đậu Đậu Vietsub",
       "url": "https://www.youtube.com/@daudau.vietsub",
-      "filmCount": 386
+      "filmCount": 387
     },
     {
       "id": "godsub",
@@ -180,7 +180,7 @@
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 142,
+      "filmCount": 143,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -244,6 +244,139 @@
     }
   ],
   "films": [
+    {
+      "id": "film_7193",
+      "title": "Full Phần 1 | Xuyên Không Thành Nhạc Sĩ Vô Danh, Tôi Dùng Thần Khúc Làm Chấn Động Giới Âm Nhạc!",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 8724,
+      "totalDurationStr": "2 giờ 25 phút",
+      "totalViews": 19,
+      "totalLikes": 7,
+      "review": "🎬 【Bài Hát Hit Quá Nhiều, Chỉ Sợ Bạn Nghe Không Hết: Xuyên Không Thành Nhạc Sĩ Vô Danh, Tôi Dùng Thần Khúc Làm Chấn Động Giới Âm Nhạc!】 🎵🎤 Bất ngờ xuyên không trở thành một nhạc sĩ vô danh, nhân vật chính quyết tâm thay đổi vận mệnh bằng tài năng âm nhạc của mình! Sở hữu kho tàng những ca khúc kinh điển, anh từng bước khẳng định tên tuổi bằng những giai...",
+      "genres": [
+        "Xuyên không / Trọng sinh"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/4wNPZykXSww/hqdefault.jpg",
+      "publishedAt": "2026-12-05T04:08:10+00:00",
+      "updatedAt": "2026-12-05T04:08:10+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full Phần 1 | Xuyên Không Thành Nhạc Sĩ Vô Danh, Tôi Dùng Thần Khúc Làm Chấn Động Giới Âm Nhạc!",
+          "url": "https://www.youtube.com/watch?v=4wNPZykXSww",
+          "id": "4wNPZykXSww",
+          "duration": 8724,
+          "durationStr": "2:25:24",
+          "publishedAt": "2026-12-05T04:08:10+00:00",
+          "views": 19,
+          "likes": 7,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_262",
+      "title": "Lục Hoàng Tử Bị Đày 10 Năm, Trở Về Với Hắc Bạch Lâu Khiến Cả Hoàng Triều Khiếp Sợ!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 2,
+      "partsStr": "2 phần",
+      "totalDurationSec": 51373,
+      "totalDurationStr": "14 giờ 16 phút",
+      "totalViews": 128169,
+      "totalLikes": 11,
+      "review": "",
+      "genres": [
+        "Võ hiệp / Cổ trang",
+        "Xuyên không / Trọng sinh"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/_W0NhuczaFw/hqdefault.jpg",
+      "publishedAt": "2026-11-18T00:00:00+00:00",
+      "updatedAt": "2026-12-05T04:00:13+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "11GIỜ THỎA MÃN | Lục Hoàng Tử Bị Đày 10 Năm, Trở Về Với Hắc Bạch Lâu Khiến Cả Hoàng Triều Khiếp Sợ!",
+          "url": "https://www.youtube.com/watch?v=_W0NhuczaFw",
+          "id": "_W0NhuczaFw",
+          "duration": 40564,
+          "durationStr": "11:16:04",
+          "publishedAt": "2026-11-18T00:00:00+00:00",
+          "views": 128000,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "2ksub",
+          "channelName": "2K Sub"
+        },
+        {
+          "index": 2,
+          "label": "Mùa 5",
+          "title": "SS5 | Lục Hoàng Tử Bị Đày 10 Năm, Trở Về Với Hắc Bạch Lâu Khiến Cả Hoàng Triều Khiếp Sợ!",
+          "url": "https://www.youtube.com/watch?v=dwbszh-wAZ4",
+          "id": "dwbszh-wAZ4",
+          "duration": 10809,
+          "durationStr": "3:00:09",
+          "publishedAt": "2026-12-05T04:00:13+00:00",
+          "views": 169,
+          "likes": 11,
+          "isRedundant": false,
+          "channelId": "2ksub",
+          "channelName": "2K Sub"
+        }
+      ],
+      "channelIds": [
+        "2ksub"
+      ]
+    },
+    {
+      "id": "film_7192",
+      "title": "Full | Tận Thế Sương Độc: Nam Sinh Tầng 28 Trở Thành Chúa Tể Ngự Thú Với Đàn Quái Vật Biến Dị",
+      "channelId": "daudauvietsub",
+      "channelName": "Đậu Đậu Vietsub",
+      "channelUrl": "https://www.youtube.com/@daudau.vietsub",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 13122,
+      "totalDurationStr": "3 giờ 38 phút",
+      "totalViews": 54,
+      "totalLikes": 4,
+      "review": "Full | Tận Thế Sương Độc: Nam Sinh Tầng 28 Trở Thành Chúa Tể Ngự Thú Với Đàn Quái Vật Biến Dị 📋 TÓM TẮT : Giữa tận thế sương độc, Bạch Dã sở hữu hệ thống chiết xuất từ khóa, ngự thú biến dị, lập căn cứ cùng đồng đội săn tài nguyên sinh tồn 📋 THÔNG ĐIỆP TÍCH CỰC * Dù bị người đời gắn mác hay rơi vào nghịch cảnh khắc nghiệt, giá trị của bạn vẫn do chính...",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Ngự thú / Tiến hóa"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/toEDructq58/hqdefault.jpg",
+      "publishedAt": "2026-12-05T04:00:10+00:00",
+      "updatedAt": "2026-12-05T04:00:10+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full | Tận Thế Sương Độc: Nam Sinh Tầng 28 Trở Thành Chúa Tể Ngự Thú Với Đàn Quái Vật Biến Dị",
+          "url": "https://www.youtube.com/watch?v=toEDructq58",
+          "id": "toEDructq58",
+          "duration": 13122,
+          "durationStr": "3:38:42",
+          "publishedAt": "2026-12-05T04:00:10+00:00",
+          "views": 54,
+          "likes": 4,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7191",
       "title": "[Full 1] Bị Bạn Gái Chê Nghèo Đá Tôi Kích Hoạt Hệ Thống Trở Thành Ông Trùm Thành Phố! | MyCherrySub",
@@ -3002,7 +3135,7 @@
       "totalLikes": 1199,
       "publishedAt": "2026-10-16T00:00:00+00:00",
       "updatedAt": "2026-12-04T04:15:16+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "channelIds": [
         "melacreview"
       ]
@@ -48611,49 +48744,6 @@
           "durationStr": "9:22:02",
           "publishedAt": "2026-11-18T00:00:00+00:00",
           "views": 10000,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "2ksub",
-          "channelName": "2K Sub"
-        }
-      ],
-      "channelIds": [
-        "2ksub"
-      ]
-    },
-    {
-      "id": "film_262",
-      "title": "Lục Hoàng Tử Bị Đày 10 Năm, Trở Về Với Hắc Bạch Lâu Khiến Cả Hoàng Triều Khiếp Sợ!",
-      "channelId": "2ksub",
-      "channelName": "2K Sub",
-      "channelUrl": "https://www.youtube.com/@2KSUB2000",
-      "playlistUrl": null,
-      "totalParts": 1,
-      "partsStr": "1 phần (Phần 1)",
-      "totalDurationSec": 40564,
-      "totalDurationStr": "11 giờ 16 phút",
-      "totalViews": 128000,
-      "totalLikes": 0,
-      "review": "",
-      "genres": [
-        "Võ hiệp / Cổ trang",
-        "Xuyên không / Trọng sinh"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/_W0NhuczaFw/hqdefault.jpg",
-      "publishedAt": "2026-11-18T00:00:00+00:00",
-      "updatedAt": "2026-11-18T00:00:00+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 1",
-          "title": "11GIỜ THỎA MÃN | Lục Hoàng Tử Bị Đày 10 Năm, Trở Về Với Hắc Bạch Lâu Khiến Cả Hoàng Triều Khiếp Sợ!",
-          "url": "https://www.youtube.com/watch?v=_W0NhuczaFw",
-          "id": "_W0NhuczaFw",
-          "duration": 40564,
-          "durationStr": "11:16:04",
-          "publishedAt": "2026-11-18T00:00:00+00:00",
-          "views": 128000,
           "likes": 0,
           "isRedundant": false,
           "channelId": "2ksub",
