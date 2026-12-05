@@ -6,7 +6,7 @@ window.FILMS_DATA = {
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-05T10:01:02.159632+00:00",
+    "lastUpdated": "2026-12-05T10:15:31.999579+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -253,8 +253,8 @@ window.FILMS_DATA = {
       "playlistUrl": null,
       "totalParts": 1,
       "partsStr": "1 phần (Phần 1)",
-      "totalDurationSec": 0,
-      "totalDurationStr": "Đang cập nhật",
+      "totalDurationSec": 8972,
+      "totalDurationStr": "2 giờ 29 phút",
       "totalViews": 0,
       "totalLikes": 0,
       "review": "Full | Sinh Tồn Đường Bộ: Có Thiên Phú SSS Thần Tài Tôi Bạo Kích Tài Nguyên Đến Giàu Nứt Đố Đổ Vách! 📋 TÓM TẮT : Lâm Dã xuyên không vào trò chơi sinh tồn đường bộ với thiên phú SSS Thần Tài, bạo kích tài nguyên, nâng cấp xe, lập đội diệt quái, hạ băng nhóm rồi gộp kênh 800 nghìn người 📋 THÔNG ĐIỆP TÍCH CỰC * Dù bị người đời gắn mác hay rơi vào nghịch...",
@@ -273,8 +273,8 @@ window.FILMS_DATA = {
           "title": "Full | Sinh Tồn Đường Bộ: Có Thiên Phú SSS Thần Tài Tôi Bạo Kích Tài Nguyên Đến Giàu Nứt Đố Đổ Vách!",
           "url": "https://www.youtube.com/watch?v=Lc2QAQm5VYs",
           "id": "Lc2QAQm5VYs",
-          "duration": 0,
-          "durationStr": "",
+          "duration": 8972,
+          "durationStr": "2:29:32",
           "publishedAt": "2026-12-05T10:00:38+00:00",
           "views": 0,
           "likes": 0,
@@ -317,6 +317,79 @@ window.FILMS_DATA = {
           "likes": 2,
           "isRedundant": false
         }
+      ]
+    },
+    {
+      "id": "film_675",
+      "title": "Phần 1, Thức Tỉnh Dung Hợp Vô Hạn SSS, Tôi Làm Trùm Mạt Thế, Lập Tổ Đội Toàn Gái Xinh",
+      "channelId": "hh3dtrungquoc",
+      "channelName": "Anime 3D Trung Quốc",
+      "channelUrl": "https://www.youtube.com/@HH3dTrungQuocAI",
+      "playlistUrl": null,
+      "totalParts": 3,
+      "partsStr": "3 phần",
+      "totalDurationSec": 53466,
+      "totalDurationStr": "14 giờ 51 phút",
+      "totalViews": 9695,
+      "totalLikes": 245,
+      "review": "",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/4O5BGYEj24o/hqdefault.jpg",
+      "publishedAt": "2026-11-12T00:00:00+00:00",
+      "updatedAt": "2026-12-05T09:55:34+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Phần 1, Thức Tỉnh Dung Hợp Vô Hạn SSS, Tôi Làm Trùm Mạt Thế, Lập Tổ Đội Toàn Gái Xinh",
+          "url": "https://www.youtube.com/watch?v=4O5BGYEj24o",
+          "id": "4O5BGYEj24o",
+          "duration": 14912,
+          "durationStr": "4:08:32",
+          "publishedAt": "2026-11-12T00:00:00+00:00",
+          "views": 9553,
+          "likes": 222,
+          "isRedundant": false,
+          "channelId": "hh3dtrungquoc",
+          "channelName": "Anime 3D Trung Quốc"
+        },
+        {
+          "index": 2,
+          "label": "Phần 2",
+          "title": "Phần 2, Thức Tỉnh Dung Hợp Vô Hạn SSS, Tôi Làm Trùm Mạt Thế, Lập Tổ Đội Toàn Gái Xinh",
+          "url": "https://www.youtube.com/watch?v=R2ogvJ6MO80",
+          "id": "R2ogvJ6MO80",
+          "duration": 20496,
+          "durationStr": "5:41:36",
+          "publishedAt": "2026-11-28T10:09:12+00:00",
+          "views": 35,
+          "likes": 7,
+          "isRedundant": false,
+          "channelId": "hh3dtrungquoc",
+          "channelName": "Anime 3D Trung Quốc"
+        },
+        {
+          "index": 3,
+          "label": "Phần 3",
+          "title": "Phần 3, Thức Tỉnh Dung Hợp Vô Hạn SSS, Tôi Làm Trùm Mạt Thế, Lập Tổ Đội Toàn Gái Xinh",
+          "url": "https://www.youtube.com/watch?v=HBQpoRKzCkU",
+          "id": "HBQpoRKzCkU",
+          "duration": 18058,
+          "durationStr": "5:00:58",
+          "publishedAt": "2026-12-05T09:55:34+00:00",
+          "views": 107,
+          "likes": 16,
+          "isRedundant": false,
+          "channelId": "hh3dtrungquoc",
+          "channelName": "Anime 3D Trung Quốc"
+        }
+      ],
+      "channelIds": [
+        "hh3dtrungquoc"
       ]
     },
     {
@@ -20641,64 +20714,6 @@ window.FILMS_DATA = {
           "likes": 18,
           "isRedundant": false
         }
-      ]
-    },
-    {
-      "id": "film_675",
-      "title": "Phần 1, Thức Tỉnh Dung Hợp Vô Hạn SSS, Tôi Làm Trùm Mạt Thế, Lập Tổ Đội Toàn Gái Xinh",
-      "channelId": "hh3dtrungquoc",
-      "channelName": "Anime 3D Trung Quốc",
-      "channelUrl": "https://www.youtube.com/@HH3dTrungQuocAI",
-      "playlistUrl": null,
-      "totalParts": 2,
-      "partsStr": "2 phần",
-      "totalDurationSec": 35408,
-      "totalDurationStr": "9 giờ 50 phút",
-      "totalViews": 9588,
-      "totalLikes": 229,
-      "review": "",
-      "genres": [
-        "Sinh tồn / Mạt thế",
-        "Hệ thống / Thức tỉnh"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/4O5BGYEj24o/hqdefault.jpg",
-      "publishedAt": "2026-11-12T00:00:00+00:00",
-      "updatedAt": "2026-11-28T10:09:12+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 1",
-          "title": "Phần 1, Thức Tỉnh Dung Hợp Vô Hạn SSS, Tôi Làm Trùm Mạt Thế, Lập Tổ Đội Toàn Gái Xinh",
-          "url": "https://www.youtube.com/watch?v=4O5BGYEj24o",
-          "id": "4O5BGYEj24o",
-          "duration": 14912,
-          "durationStr": "4:08:32",
-          "publishedAt": "2026-11-12T00:00:00+00:00",
-          "views": 9553,
-          "likes": 222,
-          "isRedundant": false,
-          "channelId": "hh3dtrungquoc",
-          "channelName": "Anime 3D Trung Quốc"
-        },
-        {
-          "index": 2,
-          "label": "Phần 2",
-          "title": "Phần 2, Thức Tỉnh Dung Hợp Vô Hạn SSS, Tôi Làm Trùm Mạt Thế, Lập Tổ Đội Toàn Gái Xinh",
-          "url": "https://www.youtube.com/watch?v=R2ogvJ6MO80",
-          "id": "R2ogvJ6MO80",
-          "duration": 20496,
-          "durationStr": "5:41:36",
-          "publishedAt": "2026-11-28T10:09:12+00:00",
-          "views": 35,
-          "likes": 7,
-          "isRedundant": false,
-          "channelId": "hh3dtrungquoc",
-          "channelName": "Anime 3D Trung Quốc"
-        }
-      ],
-      "channelIds": [
-        "hh3dtrungquoc"
       ]
     },
     {
