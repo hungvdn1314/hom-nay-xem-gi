@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7188,
+    "totalFilms": 7189,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-05T03:15:38.954790+00:00",
+    "lastUpdated": "2026-12-05T03:30:49.390786+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -92,7 +92,7 @@ window.FILMS_DATA = {
       "id": "mycherrysub",
       "name": "MyCherrySub",
       "url": "https://www.youtube.com/@MyCherrySub",
-      "filmCount": 514,
+      "filmCount": 515,
       "groupId": "group_mycherrysub",
       "groupName": "Hệ Thống MyCherrySub"
     },
@@ -244,6 +244,44 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_7191",
+      "title": "[Full 1] Bị Bạn Gái Chê Nghèo Đá Tôi Kích Hoạt Hệ Thống Trở Thành Ông Trùm Thành Phố! | MyCherrySub",
+      "channelId": "mycherrysub",
+      "channelName": "MyCherrySub",
+      "channelUrl": "https://www.youtube.com/@MyCherrySub",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 8601,
+      "totalDurationStr": "2 giờ 23 phút",
+      "totalViews": 0,
+      "totalLikes": 12,
+      "review": "📽Phim: [Full 1] Bị Bạn Gái Chê Nghèo Đá Tôi Kích Hoạt Hệ Thống Trở Thành Ông Trùm Thành Phố! | MyCherrySub Tóm tắt: Bị bạn gái hai năm là Bạch Mộng Như phũ phàng ruồng bỏ để chạy theo thiếu gia nhà giàu Tiền Phong, tân sinh viên nghèo Tô Mộc bất ngờ kích hoạt Hệ thống Trích xuất Thân phận Cấp Thần. Chỉ trong nháy mắt, anh trở thành người nắm quyền tối...",
+      "genres": [
+        "Đô thị / Ngôn tình",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/qSrXwvzLe3E/hqdefault.jpg",
+      "publishedAt": "2026-12-05T03:16:21+00:00",
+      "updatedAt": "2026-12-05T03:16:21+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "[Full 1] Bị Bạn Gái Chê Nghèo Đá Tôi Kích Hoạt Hệ Thống Trở Thành Ông Trùm Thành Phố! | MyCherrySub",
+          "url": "https://www.youtube.com/watch?v=qSrXwvzLe3E",
+          "id": "qSrXwvzLe3E",
+          "duration": 8601,
+          "durationStr": "2:23:21",
+          "publishedAt": "2026-12-05T03:16:21+00:00",
+          "views": 0,
+          "likes": 12,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7190",
       "title": "P1 | Nam Thần Biến Thành Con Gái: Vừa Nhập Học Đã Khiến Cả Trường Chấn Động Vì Nhan Sắc Tuyệt Đỉnh!",
@@ -3142,7 +3180,7 @@ window.FILMS_DATA = {
       "totalLikes": 474,
       "publishedAt": "2026-07-04T00:00:00+00:00",
       "updatedAt": "2026-12-04T03:19:39+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "channelIds": [
         "melacreview"
       ]
