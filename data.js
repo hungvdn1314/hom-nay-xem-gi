@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7185,
+    "totalFilms": 7186,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-05T02:01:07.231515+00:00",
+    "lastUpdated": "2026-12-05T02:15:41.303879+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -130,7 +130,7 @@ window.FILMS_DATA = {
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 727
+      "filmCount": 728
     },
     {
       "id": "naophangtutien",
@@ -245,6 +245,44 @@ window.FILMS_DATA = {
   ],
   "films": [
     {
+      "id": "film_7188",
+      "title": "26 GIỜ 30 THỎA MÃN | Mạt Thế Trọng Sinh: Ta Tích Trữ Vật Tư, Sống Sót Giữa Bão Tuyết Tận Thế!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 95806,
+      "totalDurationStr": "26 giờ 36 phút",
+      "totalViews": 128,
+      "totalLikes": 11,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: **Hạng Vũ** từng sống sót suốt 5 năm giữa mạt thế bão tuyết, nhưng cuối cùng lại bị những kẻ thân cận phản bội nhằm cướp đoạt không gian đặc biệt. May mắn trọng sinh về đúng ngày thảm họa bắt đầu, Hạng Vũ lập tức chuẩn bị lương thực, thuốc men, vũ khí và trở về quê bảo vệ ông bà....",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Xuyên không / Trọng sinh"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/jlvpuXW59sg/hqdefault.jpg",
+      "publishedAt": "2026-12-05T02:07:48+00:00",
+      "updatedAt": "2026-12-05T02:07:48+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "26 GIỜ 30 THỎA MÃN | Mạt Thế Trọng Sinh: Ta Tích Trữ Vật Tư, Sống Sót Giữa Bão Tuyết Tận Thế!",
+          "url": "https://www.youtube.com/watch?v=jlvpuXW59sg",
+          "id": "jlvpuXW59sg",
+          "duration": 95806,
+          "durationStr": "26:36:46",
+          "publishedAt": "2026-12-05T02:07:48+00:00",
+          "views": 128,
+          "likes": 11,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
       "id": "film_7187",
       "title": "Full P1 | Trò Chơi Giáng Lâm: Chỉ Vì Chơi Game Toàn Dùng Nhân Vật Nữ, Ta Bất Ngờ Biến Thành Con Gái",
       "channelId": "vananhstudio",
@@ -317,6 +355,79 @@ window.FILMS_DATA = {
           "likes": 3,
           "isRedundant": false
         }
+      ]
+    },
+    {
+      "id": "film_324",
+      "title": "Phần 1: Một Giây Tu Luyện Vạn Năm, Phế Vật Nghịch Thiên Thành Võ Đế",
+      "channelId": "naophangtutien",
+      "channelName": "Não Phẳng Tu Tiên",
+      "channelUrl": "https://www.youtube.com/@nao-phang",
+      "playlistUrl": null,
+      "totalParts": 3,
+      "partsStr": "3 phần",
+      "totalDurationSec": 45428,
+      "totalDurationStr": "12 giờ 37 phút",
+      "totalViews": 11067,
+      "totalLikes": 6,
+      "review": "",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Cao võ / Dị năng"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/3z-X85A0meo/hqdefault.jpg",
+      "publishedAt": "2026-11-18T10:49:42.537089+00:00",
+      "updatedAt": "2026-12-05T01:52:24+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Phần 1: Một Giây Tu Luyện Vạn Năm, Phế Vật Nghịch Thiên Thành Võ Đế",
+          "url": "https://www.youtube.com/watch?v=3z-X85A0meo",
+          "id": "3z-X85A0meo",
+          "duration": 28801,
+          "durationStr": "8:00:01",
+          "publishedAt": "2026-11-18T10:49:42.537089+00:00",
+          "views": 11000,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "naophangtutien",
+          "channelName": "Não Phẳng Tu Tiên"
+        },
+        {
+          "index": 2,
+          "label": "Phần 2",
+          "title": "Phần 2(1-136): Một Giây Tu Luyện Vạn Năm, Phế Vật Nghịch Thiên Thành Võ Đế",
+          "url": "https://www.youtube.com/watch?v=hFvHGjBwdRM",
+          "id": "hFvHGjBwdRM",
+          "duration": 8848,
+          "durationStr": "2:27:28",
+          "publishedAt": "2026-11-29T10:01:43+00:00",
+          "views": 34,
+          "likes": 3,
+          "isRedundant": false,
+          "channelId": "naophangtutien",
+          "channelName": "Não Phẳng Tu Tiên"
+        },
+        {
+          "index": 3,
+          "label": "Phần 3",
+          "title": "Phần 3: Một Giây Tu Luyện Vạn Năm, Phế Vật Nghịch Thiên Thành Võ Đế",
+          "url": "https://www.youtube.com/watch?v=JyI3ogaok7U",
+          "id": "JyI3ogaok7U",
+          "duration": 7779,
+          "durationStr": "2:09:39",
+          "publishedAt": "2026-12-05T01:52:24+00:00",
+          "views": 33,
+          "likes": 3,
+          "isRedundant": false,
+          "channelId": "naophangtutien",
+          "channelName": "Não Phẳng Tu Tiên"
+        }
+      ],
+      "channelIds": [
+        "naophangtutien"
       ]
     },
     {
@@ -3397,7 +3508,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i1.ytimg.com/vi/PHFCEvvhkG4/hqdefault.jpg",
       "publishedAt": "2026-12-04T02:05:24+00:00",
       "updatedAt": "2026-12-04T02:05:24+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -16271,64 +16382,6 @@ window.FILMS_DATA = {
           "likes": 23,
           "isRedundant": false
         }
-      ]
-    },
-    {
-      "id": "film_324",
-      "title": "Phần 1: Một Giây Tu Luyện Vạn Năm, Phế Vật Nghịch Thiên Thành Võ Đế",
-      "channelId": "naophangtutien",
-      "channelName": "Não Phẳng Tu Tiên",
-      "channelUrl": "https://www.youtube.com/@nao-phang",
-      "playlistUrl": null,
-      "totalParts": 2,
-      "partsStr": "2 phần",
-      "totalDurationSec": 37649,
-      "totalDurationStr": "10 giờ 27 phút",
-      "totalViews": 11034,
-      "totalLikes": 3,
-      "review": "",
-      "genres": [
-        "Tu tiên / Huyền huyễn",
-        "Cao võ / Dị năng"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/3z-X85A0meo/hqdefault.jpg",
-      "publishedAt": "2026-11-18T10:49:42.537089+00:00",
-      "updatedAt": "2026-11-29T10:01:43+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 1",
-          "title": "Phần 1: Một Giây Tu Luyện Vạn Năm, Phế Vật Nghịch Thiên Thành Võ Đế",
-          "url": "https://www.youtube.com/watch?v=3z-X85A0meo",
-          "id": "3z-X85A0meo",
-          "duration": 28801,
-          "durationStr": "8:00:01",
-          "publishedAt": "2026-11-18T10:49:42.537089+00:00",
-          "views": 11000,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "naophangtutien",
-          "channelName": "Não Phẳng Tu Tiên"
-        },
-        {
-          "index": 2,
-          "label": "Phần 2",
-          "title": "Phần 2(1-136): Một Giây Tu Luyện Vạn Năm, Phế Vật Nghịch Thiên Thành Võ Đế",
-          "url": "https://www.youtube.com/watch?v=hFvHGjBwdRM",
-          "id": "hFvHGjBwdRM",
-          "duration": 8848,
-          "durationStr": "2:27:28",
-          "publishedAt": "2026-11-29T10:01:43+00:00",
-          "views": 34,
-          "likes": 3,
-          "isRedundant": false,
-          "channelId": "naophangtutien",
-          "channelName": "Não Phẳng Tu Tiên"
-        }
-      ],
-      "channelIds": [
-        "naophangtutien"
       ]
     },
     {
