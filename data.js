@@ -6,7 +6,7 @@ window.FILMS_DATA = {
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-04T23:45:38.328945+00:00",
+    "lastUpdated": "2026-12-05T00:00:50.299996+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -3512,7 +3512,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i.ytimg.com/vi/8P-VpGtBPXM/hqdefault.jpg",
       "publishedAt": "2026-10-29T00:00:00+00:00",
       "updatedAt": "2026-12-04T00:00:29+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3897,7 +3897,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i4.ytimg.com/vi/W9vSp8HYaQE/hqdefault.jpg",
       "publishedAt": "2026-12-03T23:52:30+00:00",
       "updatedAt": "2026-12-03T23:52:30+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
