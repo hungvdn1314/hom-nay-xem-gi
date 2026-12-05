@@ -6,7 +6,7 @@ window.FILMS_DATA = {
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-05T06:45:41.567527+00:00",
+    "lastUpdated": "2026-12-05T07:00:50.235273+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -244,6 +244,123 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_135",
+      "title": "Nhà có năm cô con gái, anh chàng xuyên không thâu đêm lập nghiệp",
+      "channelId": "melacreview",
+      "channelName": "Mễ Lạc Review",
+      "channelUrl": "https://www.youtube.com/@M%E1%BB%85L%E1%BA%A1cReview",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLPhCFoGMkwZ8",
+      "totalParts": 6,
+      "partsStr": "6 phần",
+      "totalDurationSec": 123956,
+      "totalDurationStr": "34 giờ 25 phút",
+      "review": "Nhà có năm cô con gái, anh chàng xuyên không thâu đêm lập nghiệp",
+      "genres": [
+        "Xuyên không / Trọng sinh"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/qd9YZS1NR6I/hqdefault.jpg",
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 1 - P1",
+          "title": "Mùa 1 - P1 | Nhà có năm cô con gái, anh chàng xuyên không thâu đêm lập nghiệp",
+          "url": "https://www.youtube.com/watch?v=qd9YZS1NR6I",
+          "id": "qd9YZS1NR6I",
+          "duration": 33398,
+          "durationStr": "9:16:38",
+          "isRedundant": false,
+          "views": 45825,
+          "likes": 336,
+          "publishedAt": "2026-10-08T00:00:00+00:00",
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        },
+        {
+          "index": 2,
+          "label": "Mùa 1 - P2",
+          "title": "Mùa 1 - P2 | Nhà có năm cô con gái, anh chàng xuyên không thâu đêm lập nghiệp",
+          "url": "https://www.youtube.com/watch?v=Bxc8QoJRk4U",
+          "id": "Bxc8QoJRk4U",
+          "duration": 33195,
+          "durationStr": "9:13:15",
+          "isRedundant": false,
+          "views": 35035,
+          "likes": 301,
+          "publishedAt": "2026-10-08T00:00:00+00:00",
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        },
+        {
+          "index": 3,
+          "label": "Mùa 2 - P1",
+          "title": "Mùa 2 - P1 | Nhà có năm cô con gái, anh chàng xuyên không thâu đêm lập nghiệp",
+          "url": "https://www.youtube.com/watch?v=WrC-mVcnivo",
+          "id": "WrC-mVcnivo",
+          "duration": 21942,
+          "durationStr": "6:05:42",
+          "isRedundant": false,
+          "views": 24432,
+          "likes": 245,
+          "publishedAt": "2026-11-04T00:00:00+00:00",
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        },
+        {
+          "index": 4,
+          "label": "Mùa 2 - P2",
+          "title": "Mùa 2 - P2 | Nhà có năm cô con gái, anh chàng xuyên không thâu đêm lập nghiệp",
+          "url": "https://www.youtube.com/watch?v=7adupUCPNrY",
+          "id": "7adupUCPNrY",
+          "duration": 21514,
+          "durationStr": "5:58:34",
+          "isRedundant": false,
+          "views": 21239,
+          "likes": 227,
+          "publishedAt": "2026-11-04T00:00:00+00:00",
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        },
+        {
+          "index": 5,
+          "label": "Mùa 2 - P3",
+          "title": "Mùa 2 - P3 (EP759-892) | Nhà có năm cô con gái, anh chàng xuyên không thâu đêm lập nghiệp",
+          "url": "https://www.youtube.com/watch?v=p09XpkYOhnc",
+          "id": "p09XpkYOhnc",
+          "duration": 8939,
+          "durationStr": "2:28:59",
+          "publishedAt": "2026-11-21T13:52:08+00:00",
+          "views": 80,
+          "likes": 8,
+          "isRedundant": false,
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        },
+        {
+          "index": 6,
+          "label": "Mùa 2 - P4",
+          "title": "Mùa 2 - P4 (EP893-972) | Nhà có năm cô con gái, anh chàng xuyên không thâu đêm lập nghiệp",
+          "url": "https://www.youtube.com/watch?v=m-3rT8Matb0",
+          "id": "m-3rT8Matb0",
+          "duration": 4968,
+          "durationStr": "1:22:48",
+          "publishedAt": "2026-12-05T06:56:03+00:00",
+          "views": 28,
+          "likes": 5,
+          "isRedundant": false,
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        }
+      ],
+      "totalViews": 126639,
+      "totalLikes": 1122,
+      "publishedAt": "2026-10-08T00:00:00+00:00",
+      "updatedAt": "2026-12-05T06:56:03+00:00",
+      "isRecent24h": true,
+      "channelIds": [
+        "melacreview"
+      ]
+    },
     {
       "id": "film_943",
       "title": "Tiểu Diêm Vương Thiếu 1 Mảnh Đế Hồn Trọng Sinh Lịch Kiếp",
@@ -3230,7 +3347,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i4.ytimg.com/vi/c3FjxEZniMI/hqdefault.jpg",
       "publishedAt": "2026-12-04T07:00:17+00:00",
       "updatedAt": "2026-12-04T07:00:17+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -37371,108 +37488,6 @@ window.FILMS_DATA = {
       ],
       "channelIds": [
         "daudauvietsub"
-      ]
-    },
-    {
-      "id": "film_135",
-      "title": "Nhà có năm cô con gái, anh chàng xuyên không thâu đêm lập nghiệp",
-      "channelId": "melacreview",
-      "channelName": "Mễ Lạc Review",
-      "channelUrl": "https://www.youtube.com/@M%E1%BB%85L%E1%BA%A1cReview",
-      "playlistUrl": "https://www.youtube.com/playlist?list=PLPhCFoGMkwZ8",
-      "totalParts": 5,
-      "partsStr": "5 phần",
-      "totalDurationSec": 118988,
-      "totalDurationStr": "33 giờ 03 phút",
-      "review": "Nhà có năm cô con gái, anh chàng xuyên không thâu đêm lập nghiệp",
-      "genres": [
-        "Xuyên không / Trọng sinh"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/qd9YZS1NR6I/hqdefault.jpg",
-      "parts": [
-        {
-          "index": 1,
-          "label": "Mùa 1 - P1",
-          "title": "Mùa 1 - P1 | Nhà có năm cô con gái, anh chàng xuyên không thâu đêm lập nghiệp",
-          "url": "https://www.youtube.com/watch?v=qd9YZS1NR6I",
-          "id": "qd9YZS1NR6I",
-          "duration": 33398,
-          "durationStr": "9:16:38",
-          "isRedundant": false,
-          "views": 45825,
-          "likes": 336,
-          "publishedAt": "2026-10-08T00:00:00+00:00",
-          "channelId": "melacreview",
-          "channelName": "Mễ Lạc Review"
-        },
-        {
-          "index": 2,
-          "label": "Mùa 1 - P2",
-          "title": "Mùa 1 - P2 | Nhà có năm cô con gái, anh chàng xuyên không thâu đêm lập nghiệp",
-          "url": "https://www.youtube.com/watch?v=Bxc8QoJRk4U",
-          "id": "Bxc8QoJRk4U",
-          "duration": 33195,
-          "durationStr": "9:13:15",
-          "isRedundant": false,
-          "views": 35035,
-          "likes": 301,
-          "publishedAt": "2026-10-08T00:00:00+00:00",
-          "channelId": "melacreview",
-          "channelName": "Mễ Lạc Review"
-        },
-        {
-          "index": 3,
-          "label": "Mùa 2 - P1",
-          "title": "Mùa 2 - P1 | Nhà có năm cô con gái, anh chàng xuyên không thâu đêm lập nghiệp",
-          "url": "https://www.youtube.com/watch?v=WrC-mVcnivo",
-          "id": "WrC-mVcnivo",
-          "duration": 21942,
-          "durationStr": "6:05:42",
-          "isRedundant": false,
-          "views": 24432,
-          "likes": 245,
-          "publishedAt": "2026-11-04T00:00:00+00:00",
-          "channelId": "melacreview",
-          "channelName": "Mễ Lạc Review"
-        },
-        {
-          "index": 4,
-          "label": "Mùa 2 - P2",
-          "title": "Mùa 2 - P2 | Nhà có năm cô con gái, anh chàng xuyên không thâu đêm lập nghiệp",
-          "url": "https://www.youtube.com/watch?v=7adupUCPNrY",
-          "id": "7adupUCPNrY",
-          "duration": 21514,
-          "durationStr": "5:58:34",
-          "isRedundant": false,
-          "views": 21239,
-          "likes": 227,
-          "publishedAt": "2026-11-04T00:00:00+00:00",
-          "channelId": "melacreview",
-          "channelName": "Mễ Lạc Review"
-        },
-        {
-          "index": 5,
-          "label": "Mùa 2 - P3",
-          "title": "Mùa 2 - P3 (EP759-892) | Nhà có năm cô con gái, anh chàng xuyên không thâu đêm lập nghiệp",
-          "url": "https://www.youtube.com/watch?v=p09XpkYOhnc",
-          "id": "p09XpkYOhnc",
-          "duration": 8939,
-          "durationStr": "2:28:59",
-          "publishedAt": "2026-11-21T13:52:08+00:00",
-          "views": 80,
-          "likes": 8,
-          "isRedundant": false,
-          "channelId": "melacreview",
-          "channelName": "Mễ Lạc Review"
-        }
-      ],
-      "totalViews": 126611,
-      "totalLikes": 1117,
-      "publishedAt": "2026-10-08T00:00:00+00:00",
-      "updatedAt": "2026-11-21T13:52:08+00:00",
-      "isRecent24h": false,
-      "channelIds": [
-        "melacreview"
       ]
     },
     {
