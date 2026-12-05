@@ -6,7 +6,7 @@
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-05T18:01:03.434428+00:00",
+    "lastUpdated": "2026-12-05T18:15:50.589971+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -244,6 +244,78 @@
     }
   ],
   "films": [
+    {
+      "id": "film_2505",
+      "title": "Ngạo Cốt Cũng Hóa Nhu Tình",
+      "channelId": "melacreview",
+      "channelName": "Mễ Lạc Review",
+      "channelUrl": "https://www.youtube.com/@M%E1%BB%85L%E1%BA%A1cReview",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLLJ6jIynZxNA",
+      "totalParts": 3,
+      "partsStr": "3 phần",
+      "totalDurationSec": 29591,
+      "totalDurationStr": "8 giờ 13 phút",
+      "review": "Ngạo Cốt Cũng Hóa Nhu Tình. (1 video (Mùa 4))",
+      "genres": [
+        "Hoạt hình 3D Chọn Lọc"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/00QL0IG9n34/hqdefault.jpg",
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 4",
+          "title": "Mùa 4 | Ngạo Cốt Cũng Hóa Nhu Tình",
+          "url": "https://www.youtube.com/watch?v=00QL0IG9n34",
+          "id": "00QL0IG9n34",
+          "duration": 10357,
+          "durationStr": "2:52:37",
+          "isRedundant": false,
+          "views": 63889,
+          "likes": 749,
+          "publishedAt": "2026-10-14T00:00:00+00:00",
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        },
+        {
+          "index": 2,
+          "label": "Mùa 5",
+          "title": "Mùa 5 | Ngạo Cốt Cũng Hóa Nhu Tình",
+          "url": "https://www.youtube.com/watch?v=Dws0xZ-Px9s",
+          "id": "Dws0xZ-Px9s",
+          "duration": 9890,
+          "durationStr": "2:44:50",
+          "publishedAt": "2026-12-03T13:15:05+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        },
+        {
+          "index": 3,
+          "label": "Mùa 6",
+          "title": "Mùa 6 | Ngạo Cốt Cũng Hóa Nhu Tình",
+          "url": "https://www.youtube.com/watch?v=-w2LlzndDa8",
+          "id": "-w2LlzndDa8",
+          "duration": 9344,
+          "durationStr": "2:35:44",
+          "publishedAt": "2026-12-05T18:13:06+00:00",
+          "views": 6,
+          "likes": 2,
+          "isRedundant": false,
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        }
+      ],
+      "totalViews": 63895,
+      "totalLikes": 751,
+      "publishedAt": "2026-10-14T00:00:00+00:00",
+      "updatedAt": "2026-12-05T18:13:06+00:00",
+      "isRecent24h": true,
+      "channelIds": [
+        "melacreview"
+      ]
+    },
     {
       "id": "film_7143",
       "title": "Phần 2- 1: Trảm Thần Quan Thân Thể Mang Thần Tai",
@@ -3485,7 +3557,7 @@
         }
       ],
       "updatedAt": "2026-12-04T18:05:07+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "publishedAt": "2026-11-13T23:01:03+00:00",
       "totalViews": 135133,
       "totalLikes": 978,
@@ -6920,63 +6992,6 @@
           "likes": 2,
           "isRedundant": false
         }
-      ]
-    },
-    {
-      "id": "film_2505",
-      "title": "Ngạo Cốt Cũng Hóa Nhu Tình",
-      "channelId": "melacreview",
-      "channelName": "Mễ Lạc Review",
-      "channelUrl": "https://www.youtube.com/@M%E1%BB%85L%E1%BA%A1cReview",
-      "playlistUrl": "https://www.youtube.com/playlist?list=PLLJ6jIynZxNA",
-      "totalParts": 2,
-      "partsStr": "2 phần",
-      "totalDurationSec": 20247,
-      "totalDurationStr": "5 giờ 37 phút",
-      "review": "Ngạo Cốt Cũng Hóa Nhu Tình. (1 video (Mùa 4))",
-      "genres": [
-        "Hoạt hình 3D Chọn Lọc"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/00QL0IG9n34/hqdefault.jpg",
-      "parts": [
-        {
-          "index": 1,
-          "label": "Mùa 4",
-          "title": "Mùa 4 | Ngạo Cốt Cũng Hóa Nhu Tình",
-          "url": "https://www.youtube.com/watch?v=00QL0IG9n34",
-          "id": "00QL0IG9n34",
-          "duration": 10357,
-          "durationStr": "2:52:37",
-          "isRedundant": false,
-          "views": 63889,
-          "likes": 749,
-          "publishedAt": "2026-10-14T00:00:00+00:00",
-          "channelId": "melacreview",
-          "channelName": "Mễ Lạc Review"
-        },
-        {
-          "index": 2,
-          "label": "Mùa 5",
-          "title": "Mùa 5 | Ngạo Cốt Cũng Hóa Nhu Tình",
-          "url": "https://www.youtube.com/watch?v=Dws0xZ-Px9s",
-          "id": "Dws0xZ-Px9s",
-          "duration": 9890,
-          "durationStr": "2:44:50",
-          "publishedAt": "2026-12-03T13:15:05+00:00",
-          "views": 0,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "melacreview",
-          "channelName": "Mễ Lạc Review"
-        }
-      ],
-      "totalViews": 63889,
-      "totalLikes": 749,
-      "publishedAt": "2026-10-14T00:00:00+00:00",
-      "updatedAt": "2026-12-03T13:15:05+00:00",
-      "isRecent24h": false,
-      "channelIds": [
-        "melacreview"
       ]
     },
     {
