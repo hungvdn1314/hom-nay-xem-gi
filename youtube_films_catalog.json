@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 7199,
+    "totalFilms": 7200,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-05T09:30:56.242079+00:00",
+    "lastUpdated": "2026-12-05T09:45:42.052637+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -180,7 +180,7 @@
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 146,
+      "filmCount": 147,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -244,6 +244,43 @@
     }
   ],
   "films": [
+    {
+      "id": "film_7202",
+      "title": "Full P1 | Bé Con 3 Tuổi Rưỡi Sống Trong Hang Gấu: Dùng Mỹ Thực Khiến Cả Thế Giới Thèm Đến Phát Khóc!",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 8937,
+      "totalDurationStr": "2 giờ 28 phút",
+      "totalViews": 17,
+      "totalLikes": 2,
+      "review": "🎬 【Bé Con 3 Tuổi Rưỡi Sống Trong Hang Gấu: Dùng Mỹ Thực Khiến Cả Thế Giới Thèm Đến Phát Khóc!】 👧🐻 Mới chỉ 3 tuổi rưỡi, bé con đã có một cuộc sống vô cùng đặc biệt trong hang gấu giữa thiên nhiên hoang dã! Tưởng chừng cuộc sống nơi đây sẽ đầy khó khăn và thiếu thốn, nào ngờ bé lại sở hữu tài nghệ nấu nướng khiến mọi người phải kinh ngạc. Từ những nguyên...",
+      "genres": [
+        "Hoạt hình 3D Chọn Lọc"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/Kb0Z8HzR9o8/hqdefault.jpg",
+      "publishedAt": "2026-12-05T09:34:09+00:00",
+      "updatedAt": "2026-12-05T09:34:09+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full P1 | Bé Con 3 Tuổi Rưỡi Sống Trong Hang Gấu: Dùng Mỹ Thực Khiến Cả Thế Giới Thèm Đến Phát Khóc!",
+          "url": "https://www.youtube.com/watch?v=Kb0Z8HzR9o8",
+          "id": "Kb0Z8HzR9o8",
+          "duration": 8937,
+          "durationStr": "2:28:57",
+          "publishedAt": "2026-12-05T09:34:09+00:00",
+          "views": 17,
+          "likes": 2,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7201",
       "title": "9 GIỜ 30 THỎA MÃN | Từ Mạt Thế Xuyên Về Cổ Đại, Ta Mang Dị Năng Không Gian Nuôi 3 Con Gái!",
@@ -3235,7 +3272,7 @@
       "thumbnail": "https://i2.ytimg.com/vi/IhaveK72BSQ/hqdefault.jpg",
       "publishedAt": "2026-12-04T09:37:04+00:00",
       "updatedAt": "2026-12-04T09:37:04+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
