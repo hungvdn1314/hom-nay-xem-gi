@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 7213,
+    "totalFilms": 7214,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-05T13:31:02.846040+00:00",
+    "lastUpdated": "2026-12-05T13:45:43.312408+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -230,7 +230,7 @@
       "id": "mycherrysub2",
       "name": "Bản Tin Cherry",
       "url": "https://www.youtube.com/@MyCherrySub2",
-      "filmCount": 190,
+      "filmCount": 191,
       "groupId": "group_mycherrysub",
       "groupName": "Hệ Thống MyCherrySub"
     },
@@ -244,6 +244,44 @@
     }
   ],
   "films": [
+    {
+      "id": "film_7216",
+      "title": "[Full] Bố Mẹ Hào Môn Nghe Nhầm Tiếng Hệ Thống Thành Của Tôi Liền Cưng Chiều Hết Mực! | MyCherrySub",
+      "channelId": "mycherrysub2",
+      "channelName": "Bản Tin Cherry",
+      "channelUrl": "https://www.youtube.com/@MyCherrySub2",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 8576,
+      "totalDurationStr": "2 giờ 22 phút",
+      "totalViews": 172,
+      "totalLikes": 20,
+      "review": "📽Phim: [Full] Bố Mẹ Hào Môn Nghe Nhầm Tiếng Hệ Thống Thành Của Tôi Liền Cưng Chiều Hết Mực! | MyCherrySub Tóm tắt: Nam chính Tiểu Phàm vốn là một chàng shipper nghèo bất ngờ được đón về nhà họ Trần nhận lại thân phận thiếu gia thật sau 18 năm lưu lạc. Cùng lúc đó, anh kích hoạt hệ thống \"Ngữ Lục Tiên Tôn\", chỉ cần nghe đủ một vạn câu thoại ảo tưởng từ...",
+      "genres": [
+        "Đô thị / Ngôn tình",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/XKRp4NZ0E1I/hqdefault.jpg",
+      "publishedAt": "2026-12-05T13:33:28+00:00",
+      "updatedAt": "2026-12-05T13:33:28+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "[Full] Bố Mẹ Hào Môn Nghe Nhầm Tiếng Hệ Thống Thành Của Tôi Liền Cưng Chiều Hết Mực! | MyCherrySub",
+          "url": "https://www.youtube.com/watch?v=XKRp4NZ0E1I",
+          "id": "XKRp4NZ0E1I",
+          "duration": 8576,
+          "durationStr": "2:22:56",
+          "publishedAt": "2026-12-05T13:33:28+00:00",
+          "views": 172,
+          "likes": 20,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7215",
       "title": "P1 | Bảo Bối Nhỏ Được Nhặt Về Từ Nhà Tù Vực Thẳm, Khiến Ba Quái Vật Cấp EX Tranh Nhau Cưng Chiều!",
