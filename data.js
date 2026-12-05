@@ -6,7 +6,7 @@ window.FILMS_DATA = {
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-05T12:01:52.981402+00:00",
+    "lastUpdated": "2026-12-05T12:15:41.055027+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -291,8 +291,8 @@ window.FILMS_DATA = {
       "playlistUrl": "https://www.youtube.com/playlist?list=PLMKccARvg2DU",
       "totalParts": 3,
       "partsStr": "3 phần",
-      "totalDurationSec": 24358,
-      "totalDurationStr": "6 giờ 45 phút",
+      "totalDurationSec": 39246,
+      "totalDurationStr": "10 giờ 54 phút",
       "review": "KÍCH HOẠT HỆ THỐNG THẦN CẤP, CHÉM 1000 ZOMBIE ĐỂ TIẾN HÓA",
       "genres": [
         "Sinh tồn / Mạt thế",
@@ -336,8 +336,8 @@ window.FILMS_DATA = {
           "title": "Phần 4 | SINH TỒN MẠT THẾ: KÍCH HOẠT HỆ THỐNG THẦN CẤP, CHÉM 1000 ZOMBIE ĐỂ TIẾN HÓA",
           "url": "https://www.youtube.com/watch?v=JhQHnScn1jA",
           "id": "JhQHnScn1jA",
-          "duration": 0,
-          "durationStr": "",
+          "duration": 14888,
+          "durationStr": "4:08:08",
           "publishedAt": "2026-12-05T12:00:30+00:00",
           "views": 0,
           "likes": 0,
