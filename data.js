@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7206,
+    "totalFilms": 7209,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-05T11:45:35.491028+00:00",
+    "lastUpdated": "2026-12-05T12:01:52.981402+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -74,7 +74,7 @@ window.FILMS_DATA = {
       "id": "zzzphim",
       "name": "Zzzphim",
       "url": "https://www.youtube.com/@Zzzphim",
-      "filmCount": 355
+      "filmCount": 356
     },
     {
       "id": "gianhireview",
@@ -130,7 +130,7 @@ window.FILMS_DATA = {
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 733
+      "filmCount": 734
     },
     {
       "id": "naophangtutien",
@@ -154,7 +154,7 @@ window.FILMS_DATA = {
       "id": "daudauvietsub",
       "name": "Đậu Đậu Vietsub",
       "url": "https://www.youtube.com/@daudau.vietsub",
-      "filmCount": 390
+      "filmCount": 391
     },
     {
       "id": "godsub",
@@ -244,6 +244,192 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_7211",
+      "title": "Thức Tỉnh Thiên Phú Ngủ Thần Cấp SS Trong Trò Chơi Ác Mộng Sinh Tử | Đậu Đậu Vietsub",
+      "channelId": "daudauvietsub",
+      "channelName": "Đậu Đậu Vietsub",
+      "channelUrl": "https://www.youtube.com/@daudau.vietsub",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 11923,
+      "totalDurationStr": "3 giờ 18 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Thức Tỉnh Thiên Phú Ngủ Thần Cấp SS Trong Trò Chơi Ác Mộng Sinh Tử | Đậu Đậu Vietsub 📋 TÓM TẮT : Tưởng Tỉnh dùng thiên phú Ngủ thần cấp SS để sống sót qua Trò chơi Ác mộng sinh tử của lớp 64 người, khám phá bí ẩn và kịch bản 📋 THÔNG ĐIỆP TÍCH CỰC * Dù bị người đời gắn mác hay rơi vào nghịch cảnh khắc nghiệt, giá trị của bạn vẫn do chính bạn định nghĩa....",
+      "genres": [
+        "Trò chơi / Phó bản",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/9QnxB2lonnU/hqdefault.jpg",
+      "publishedAt": "2026-12-05T12:00:31+00:00",
+      "updatedAt": "2026-12-05T12:00:31+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Thức Tỉnh Thiên Phú Ngủ Thần Cấp SS Trong Trò Chơi Ác Mộng Sinh Tử | Đậu Đậu Vietsub",
+          "url": "https://www.youtube.com/watch?v=9QnxB2lonnU",
+          "id": "9QnxB2lonnU",
+          "duration": 11923,
+          "durationStr": "3:18:43",
+          "publishedAt": "2026-12-05T12:00:31+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_1591",
+      "title": "Sinh Tồn Mạt Thế: Kích Hoạt Hệ Thống Thần Cấp, Chém 1000 Zombie Để Tiến Hóa",
+      "channelId": "thienphatreview",
+      "channelName": "Thiên Phạt Review",
+      "channelUrl": "https://www.youtube.com/@thienphatreview",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLMKccARvg2DU",
+      "totalParts": 3,
+      "partsStr": "3 phần",
+      "totalDurationSec": 24358,
+      "totalDurationStr": "6 giờ 45 phút",
+      "review": "KÍCH HOẠT HỆ THỐNG THẦN CẤP, CHÉM 1000 ZOMBIE ĐỂ TIẾN HÓA",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/6PxkWDw_oYA/hqdefault.jpg",
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Sinh Tồn Mạt Thế: Kích Hoạt Hệ Thống Thần Cấp, Chém 1000 Zombie Để Tiến Hóa",
+          "url": "https://www.youtube.com/watch?v=6PxkWDw_oYA",
+          "id": "6PxkWDw_oYA",
+          "duration": 10133,
+          "durationStr": "2:48:53",
+          "isRedundant": false,
+          "views": 16987,
+          "likes": 188,
+          "publishedAt": "2026-09-11T00:00:00+00:00",
+          "channelId": "thienphatreview",
+          "channelName": "Thiên Phạt Review"
+        },
+        {
+          "index": 2,
+          "label": "Phần 3",
+          "title": "Phần 3 | Sinh Tồn Mạt Thế: Kích Hoạt Hệ Thống Thần Cấp, Chém 1000 Zombie Để Tiến Hóa",
+          "url": "https://www.youtube.com/watch?v=_KOfx8c7Sd4",
+          "id": "_KOfx8c7Sd4",
+          "duration": 14225,
+          "durationStr": "3:57:05",
+          "isRedundant": false,
+          "views": 7997,
+          "likes": 107,
+          "publishedAt": "2026-11-01T00:00:00+00:00",
+          "channelId": "thienphatreview",
+          "channelName": "Thiên Phạt Review"
+        },
+        {
+          "index": 3,
+          "label": "Phần 4",
+          "title": "Phần 4 | SINH TỒN MẠT THẾ: KÍCH HOẠT HỆ THỐNG THẦN CẤP, CHÉM 1000 ZOMBIE ĐỂ TIẾN HÓA",
+          "url": "https://www.youtube.com/watch?v=JhQHnScn1jA",
+          "id": "JhQHnScn1jA",
+          "duration": 0,
+          "durationStr": "",
+          "publishedAt": "2026-12-05T12:00:30+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "thienphatreview",
+          "channelName": "Thiên Phạt Review"
+        }
+      ],
+      "totalViews": 24984,
+      "totalLikes": 295,
+      "publishedAt": "2026-09-11T00:00:00+00:00",
+      "updatedAt": "2026-12-05T12:00:30+00:00",
+      "isRecent24h": true,
+      "channelIds": [
+        "thienphatreview"
+      ]
+    },
+    {
+      "id": "film_7210",
+      "title": "5 GIỜ 40 | Toàn Dân Lãnh Chúa: Chọn Nhân Tộc Yếu Nhất, Ta Thức Tỉnh Thiên Phú Đế Hoàng!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 20643,
+      "totalDurationStr": "5 giờ 44 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: ⚔️ Lục Phong xuyên không đến thế giới lãnh chúa toàn dân, nơi các thiên tài khế ước Thần tộc, Cự Long và Thiên Sứ. Riêng hắn lựa chọn Nhân tộc bị xem là yếu nhất, nhưng bất ngờ thức tỉnh thiên phú Nhân Loại Đế Hoàng, giúp phát triển lãnh địa, binh chủng và công nghệ. 🔥 Nhờ Mật...",
+      "genres": [
+        "Trò chơi / Phó bản",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/-kdtJCWRiZE/hqdefault.jpg",
+      "publishedAt": "2026-12-05T12:00:03+00:00",
+      "updatedAt": "2026-12-05T12:00:03+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "5 GIỜ 40 | Toàn Dân Lãnh Chúa: Chọn Nhân Tộc Yếu Nhất, Ta Thức Tỉnh Thiên Phú Đế Hoàng!",
+          "url": "https://www.youtube.com/watch?v=-kdtJCWRiZE",
+          "id": "-kdtJCWRiZE",
+          "duration": 20643,
+          "durationStr": "5:44:03",
+          "publishedAt": "2026-12-05T12:00:03+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_7209",
+      "title": "Xuyên Không Vào Bí Cảnh Sinh Tử Người Ta Liền Mạng Đánh Quái, Còn Hắn Lại Lén Nhận Nhiệm Vụ Từ NPC!",
+      "channelId": "zzzphim",
+      "channelName": "Zzzphim",
+      "channelUrl": "https://www.youtube.com/@Zzzphim",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 9554,
+      "totalDurationStr": "2 giờ 39 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Xuyên Không Vào Bí Cảnh Sinh Tử Người Ta Liền Mạng Đánh Quái, Còn Hắn Lại Lén Nhận Nhiệm Vụ Từ NPC!",
+      "genres": [
+        "Xuyên không / Trọng sinh"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/cqaZaEn8p-4/hqdefault.jpg",
+      "publishedAt": "2026-12-05T11:50:48+00:00",
+      "updatedAt": "2026-12-05T11:50:48+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Xuyên Không Vào Bí Cảnh Sinh Tử Người Ta Liền Mạng Đánh Quái, Còn Hắn Lại Lén Nhận Nhiệm Vụ Từ NPC!",
+          "url": "https://www.youtube.com/watch?v=cqaZaEn8p-4",
+          "id": "cqaZaEn8p-4",
+          "duration": 9554,
+          "durationStr": "2:39:14",
+          "publishedAt": "2026-12-05T11:50:48+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7207",
       "title": "9 GIỜ THỎA MÃN | Xuyên Không Thành Tú Tài Phế Vật, Ta Đọc Đạo Kinh Khiến Đại Yêu Ngộ Đạo!",
@@ -3153,7 +3339,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i1.ytimg.com/vi/xtZLdadLPuI/hqdefault.jpg",
       "publishedAt": "2026-12-04T12:00:39+00:00",
       "updatedAt": "2026-12-04T12:00:39+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3191,7 +3377,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i3.ytimg.com/vi/zliAJEAfWCg/hqdefault.jpg",
       "publishedAt": "2026-12-04T12:00:32+00:00",
       "updatedAt": "2026-12-04T12:00:32+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3228,7 +3414,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i2.ytimg.com/vi/Q7AJUmZPYqI/hqdefault.jpg",
       "publishedAt": "2026-12-04T11:51:00+00:00",
       "updatedAt": "2026-12-04T11:51:00+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -105335,64 +105521,6 @@ window.FILMS_DATA = {
       ],
       "channelIds": [
         "hh3dtrungquoc"
-      ]
-    },
-    {
-      "id": "film_1591",
-      "title": "Sinh Tồn Mạt Thế: Kích Hoạt Hệ Thống Thần Cấp, Chém 1000 Zombie Để Tiến Hóa",
-      "channelId": "thienphatreview",
-      "channelName": "Thiên Phạt Review",
-      "channelUrl": "https://www.youtube.com/@thienphatreview",
-      "playlistUrl": "https://www.youtube.com/playlist?list=PLMKccARvg2DU",
-      "totalParts": 2,
-      "partsStr": "2 phần",
-      "totalDurationSec": 24358,
-      "totalDurationStr": "6 giờ 45 phút",
-      "review": "KÍCH HOẠT HỆ THỐNG THẦN CẤP, CHÉM 1000 ZOMBIE ĐỂ TIẾN HÓA",
-      "genres": [
-        "Sinh tồn / Mạt thế",
-        "Hệ thống / Thức tỉnh"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/6PxkWDw_oYA/hqdefault.jpg",
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 1",
-          "title": "Sinh Tồn Mạt Thế: Kích Hoạt Hệ Thống Thần Cấp, Chém 1000 Zombie Để Tiến Hóa",
-          "url": "https://www.youtube.com/watch?v=6PxkWDw_oYA",
-          "id": "6PxkWDw_oYA",
-          "duration": 10133,
-          "durationStr": "2:48:53",
-          "isRedundant": false,
-          "views": 16987,
-          "likes": 188,
-          "publishedAt": "2026-09-11T00:00:00+00:00",
-          "channelId": "thienphatreview",
-          "channelName": "Thiên Phạt Review"
-        },
-        {
-          "index": 2,
-          "label": "Phần 3",
-          "title": "Phần 3 | Sinh Tồn Mạt Thế: Kích Hoạt Hệ Thống Thần Cấp, Chém 1000 Zombie Để Tiến Hóa",
-          "url": "https://www.youtube.com/watch?v=_KOfx8c7Sd4",
-          "id": "_KOfx8c7Sd4",
-          "duration": 14225,
-          "durationStr": "3:57:05",
-          "isRedundant": false,
-          "views": 7997,
-          "likes": 107,
-          "publishedAt": "2026-11-01T00:00:00+00:00",
-          "channelId": "thienphatreview",
-          "channelName": "Thiên Phạt Review"
-        }
-      ],
-      "totalViews": 24984,
-      "totalLikes": 295,
-      "publishedAt": "2026-09-11T00:00:00+00:00",
-      "updatedAt": "2026-11-01T00:00:00+00:00",
-      "isRecent24h": false,
-      "channelIds": [
-        "thienphatreview"
       ]
     },
     {
