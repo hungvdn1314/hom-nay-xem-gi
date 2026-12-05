@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 7193,
+    "totalFilms": 7194,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-05T05:15:37.923595+00:00",
+    "lastUpdated": "2026-12-05T05:30:47.057333+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -106,7 +106,7 @@
       "id": "tieumuoingontinh",
       "name": "Tiểu Muội Ngôn Tình",
       "url": "https://www.youtube.com/@TieuMuoiNgonTinh",
-      "filmCount": 96
+      "filmCount": 97
     },
     {
       "id": "cibiisub",
@@ -244,6 +244,44 @@
     }
   ],
   "films": [
+    {
+      "id": "film_7196",
+      "title": "Full P3 01~196 | Thức Tỉnh Hệ Thống Game Nhập Vai, Mượn Thân Phận Thiên Kim Thuần Hóa Dàn Thiếu Gia",
+      "channelId": "tieumuoingontinh",
+      "channelName": "Tiểu Muội Ngôn Tình",
+      "channelUrl": "https://www.youtube.com/@TieuMuoiNgonTinh",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 18506,
+      "totalDurationStr": "5 giờ 08 phút",
+      "totalViews": 87,
+      "totalLikes": 20,
+      "review": "Mắc bệnh hiểm nghèo, Khương Trĩ Nhã kích hoạt Hệ thống để mượn thân phận thiên kim Bạch Doãn Hy giành lại sự sống. Giữa học viện quý tộc, cô khéo léo thuần hóa vị hôn phu chiếm hữu cùng dàn thiếu gia vây quanh, đồng thời che giấu bí mật thân thế. ❖ Thể loại: Phim Hoạt Hình 3D, Donghua Thuyết Minh, Tiên Tôn Trùng Sinh Đô Thị, Cơ Giáp Mạt Nhật, Phim Ngôn...",
+      "genres": [
+        "Đô thị / Ngôn tình",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/PYi_1Xl_5bs/hqdefault.jpg",
+      "publishedAt": "2026-12-05T05:17:49+00:00",
+      "updatedAt": "2026-12-05T05:17:49+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 3",
+          "title": "Full P3 01~196 | Thức Tỉnh Hệ Thống Game Nhập Vai, Mượn Thân Phận Thiên Kim Thuần Hóa Dàn Thiếu Gia",
+          "url": "https://www.youtube.com/watch?v=PYi_1Xl_5bs",
+          "id": "PYi_1Xl_5bs",
+          "duration": 18506,
+          "durationStr": "5:08:26",
+          "publishedAt": "2026-12-05T05:17:49+00:00",
+          "views": 87,
+          "likes": 20,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_3226",
       "title": "Khế Ước Của Cô Toàn Là Đại Lão Liên Tinh",
@@ -2982,7 +3020,7 @@
       "thumbnail": "https://i2.ytimg.com/vi/edzpnDkHuZ8/hqdefault.jpg",
       "publishedAt": "2026-12-04T05:24:19+00:00",
       "updatedAt": "2026-12-04T05:24:19+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
