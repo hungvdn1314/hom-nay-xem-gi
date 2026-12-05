@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7182,
+    "totalFilms": 7183,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-05T00:45:40.334326+00:00",
+    "lastUpdated": "2026-12-05T01:00:46.540384+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -180,7 +180,7 @@ window.FILMS_DATA = {
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 139,
+      "filmCount": 140,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -244,6 +244,43 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_7185",
+      "title": "Full Phần 1 |【Đây Mà Là Thần Y Sao? Rõ Ràng Là Tên Bắt Cóc!】",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 5764,
+      "totalDurationStr": "1 giờ 36 phút",
+      "totalViews": 23,
+      "totalLikes": 3,
+      "review": "🎬 【Đây Mà Là Thần Y Sao? Rõ Ràng Là Tên Bắt Cóc!】 💉😂 Người khác hành nghề y cứu người bằng những phương pháp thông thường, còn vị thần y này lại có cách hành sự khiến mọi người phải hoài nghi nhân sinh! Sở hữu y thuật đặc biệt nhưng phong cách chữa bệnh chẳng giống ai, nhân vật chính liên tục khiến những người xung quanh rơi vào tình huống dở khóc dở...",
+      "genres": [
+        "Hoạt hình 3D Chọn Lọc"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/OYWxvIVywPI/hqdefault.jpg",
+      "publishedAt": "2026-12-05T00:47:11+00:00",
+      "updatedAt": "2026-12-05T00:47:11+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full Phần 1 |【Đây Mà Là Thần Y Sao? Rõ Ràng Là Tên Bắt Cóc!】",
+          "url": "https://www.youtube.com/watch?v=OYWxvIVywPI",
+          "id": "OYWxvIVywPI",
+          "duration": 5764,
+          "durationStr": "1:36:04",
+          "publishedAt": "2026-12-05T00:47:11+00:00",
+          "views": 23,
+          "likes": 3,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_6945",
       "title": "Ngoại Truyện | Thiên Kim Giả Dắt Theo Nhóc Con Làm Giàu!",
@@ -3381,7 +3418,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i1.ytimg.com/vi/P0qxU_usYjQ/hqdefault.jpg",
       "publishedAt": "2026-12-02T11:00:29+00:00",
       "updatedAt": "2026-12-04T01:00:25+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3483,7 +3520,7 @@ window.FILMS_DATA = {
       "totalLikes": 1191,
       "publishedAt": "2026-11-03T00:00:00+00:00",
       "updatedAt": "2026-12-04T00:54:40+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "channelIds": [
         "thienanhstudio9",
         "vananhstudio"
