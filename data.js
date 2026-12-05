@@ -6,7 +6,7 @@ window.FILMS_DATA = {
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-05T15:30:44.684903+00:00",
+    "lastUpdated": "2026-12-05T15:45:39.931144+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -251,10 +251,10 @@ window.FILMS_DATA = {
       "channelName": "Não Phẳng Tu Tiên",
       "channelUrl": "https://www.youtube.com/@nao-phang",
       "playlistUrl": null,
-      "totalParts": 8,
-      "partsStr": "8 phần",
-      "totalDurationSec": 88869,
-      "totalDurationStr": "24 giờ 41 phút",
+      "totalParts": 9,
+      "partsStr": "9 phần",
+      "totalDurationSec": 99626,
+      "totalDurationStr": "27 giờ 40 phút",
       "totalViews": 86,
       "totalLikes": 4,
       "review": "Tên Phim: Trảm Thần Quan Thân Thể Mang Thần Tai 👉 “Video này chạy bằng cơm với niềm đam mê 🥲 Ai thương thì donate cho ad có động lực tiếp tục nha! Không có gì ngoài lòng biết ơn 🚀” Từ khoá: ✔ Phàm Nhân Bách Thế Thư ✔ Phim Hoạt Hình Trung Quốc ✔ Hoạt Hình 3D ✔ Hoạt Hình Xuyên Không ✔ Hoạt Hình Cổ Trang ✔ Hoạt Hình TQ ✔ HHTQ ✔ HH3D ✔ Hoạt Hình Hay Nhất ✔...",
@@ -264,7 +264,7 @@ window.FILMS_DATA = {
       ],
       "thumbnail": "https://i1.ytimg.com/vi/ddzOLZwMBJ4/hqdefault.jpg",
       "publishedAt": "2026-12-03T17:52:57+00:00",
-      "updatedAt": "2026-12-05T15:20:21+00:00",
+      "updatedAt": "2026-12-05T15:44:30+00:00",
       "isRecent24h": true,
       "parts": [
         {
@@ -381,6 +381,21 @@ window.FILMS_DATA = {
           "publishedAt": "2026-12-05T15:19:27+00:00",
           "views": 56,
           "likes": 3,
+          "isRedundant": false,
+          "channelId": "naophangtutien",
+          "channelName": "Não Phẳng Tu Tiên"
+        },
+        {
+          "index": 9,
+          "label": "Phần 5.2",
+          "title": "Phần 5- P2: Trảm Thần Quan: Thân Thể Mang Thần Tai",
+          "url": "https://www.youtube.com/watch?v=r75vkSuXQzQ",
+          "id": "r75vkSuXQzQ",
+          "duration": 10757,
+          "durationStr": "2:59:17",
+          "publishedAt": "2026-12-05T15:44:30+00:00",
+          "views": 0,
+          "likes": 0,
           "isRedundant": false,
           "channelId": "naophangtutien",
           "channelName": "Não Phẳng Tu Tiên"
