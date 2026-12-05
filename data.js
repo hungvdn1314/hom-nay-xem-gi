@@ -6,7 +6,7 @@ window.FILMS_DATA = {
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-05T05:00:57.679448+00:00",
+    "lastUpdated": "2026-12-05T05:15:37.923595+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -180,7 +180,7 @@ window.FILMS_DATA = {
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 143,
+      "filmCount": 144,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -244,6 +244,64 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_3226",
+      "title": "Khế Ước Của Cô Toàn Là Đại Lão Liên Tinh",
+      "channelId": "hoathinhmonganh",
+      "channelName": "Mộng Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@HoatHinhMongAnh",
+      "playlistUrl": null,
+      "totalParts": 2,
+      "partsStr": "2 phần",
+      "totalDurationSec": 25976,
+      "totalDurationStr": "7 giờ 12 phút",
+      "review": "Khế Ước Của Cô Toàn Là Đại Lão Liên Tinh",
+      "genres": [
+        "Tu tiên / Huyền huyễn"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/Vm8C8X-2jgo/hqdefault.jpg",
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full Phần 1 | Khế Ước Của Cô Toàn Là Đại Lão Liên Tinh",
+          "url": "https://www.youtube.com/watch?v=Vm8C8X-2jgo",
+          "id": "Vm8C8X-2jgo",
+          "duration": 7784,
+          "durationStr": "2:09:44",
+          "isRedundant": false,
+          "views": 76575,
+          "likes": 1824,
+          "publishedAt": "2026-09-05T00:00:00+00:00",
+          "channelId": "hoathinhmonganh",
+          "channelName": "Mộng Ảnh Studio"
+        },
+        {
+          "index": 2,
+          "label": "Phần 1-2",
+          "title": "Full Phần 1-2 | Khế Ước Của Cô Toàn Là Đại Lão Liên Tinh",
+          "url": "https://www.youtube.com/watch?v=8OYQfJwohXI",
+          "id": "8OYQfJwohXI",
+          "duration": 18192,
+          "durationStr": "5:03:12",
+          "publishedAt": "2026-12-05T05:14:37+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "vananhstudio",
+          "channelName": "Vạn Ảnh Studio"
+        }
+      ],
+      "totalViews": 76575,
+      "totalLikes": 1824,
+      "publishedAt": "2026-09-05T00:00:00+00:00",
+      "updatedAt": "2026-12-05T05:14:37+00:00",
+      "isRecent24h": true,
+      "channelIds": [
+        "hoathinhmonganh",
+        "vananhstudio"
+      ]
+    },
     {
       "id": "film_7195",
       "title": "Shipper Bị Quăng Lên Đảo Núi Lửa Tận Thế Nào Ngờ Kích Hoạt Hoàn Trả Vạn Lần Nuôi Sống Cả Thành Bang",
@@ -187924,48 +187982,6 @@ window.FILMS_DATA = {
       ],
       "totalViews": 17637,
       "totalLikes": 443,
-      "publishedAt": "2026-09-05T00:00:00+00:00",
-      "updatedAt": "2026-09-05T00:00:00+00:00",
-      "isRecent24h": false,
-      "channelIds": [
-        "hoathinhmonganh"
-      ]
-    },
-    {
-      "id": "film_3226",
-      "title": "Khế Ước Của Cô Toàn Là Đại Lão Liên Tinh",
-      "channelId": "hoathinhmonganh",
-      "channelName": "Mộng Ảnh Studio",
-      "channelUrl": "https://www.youtube.com/@HoatHinhMongAnh",
-      "playlistUrl": null,
-      "totalParts": 1,
-      "partsStr": "1 phần (Phần 1)",
-      "totalDurationSec": 7784,
-      "totalDurationStr": "2 giờ 09 phút",
-      "review": "Khế Ước Của Cô Toàn Là Đại Lão Liên Tinh",
-      "genres": [
-        "Tu tiên / Huyền huyễn"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/Vm8C8X-2jgo/hqdefault.jpg",
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 1",
-          "title": "Full Phần 1 | Khế Ước Của Cô Toàn Là Đại Lão Liên Tinh",
-          "url": "https://www.youtube.com/watch?v=Vm8C8X-2jgo",
-          "id": "Vm8C8X-2jgo",
-          "duration": 7784,
-          "durationStr": "2:09:44",
-          "isRedundant": false,
-          "views": 76575,
-          "likes": 1824,
-          "publishedAt": "2026-09-05T00:00:00+00:00",
-          "channelId": "hoathinhmonganh",
-          "channelName": "Mộng Ảnh Studio"
-        }
-      ],
-      "totalViews": 76575,
-      "totalLikes": 1824,
       "publishedAt": "2026-09-05T00:00:00+00:00",
       "updatedAt": "2026-09-05T00:00:00+00:00",
       "isRecent24h": false,
