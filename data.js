@@ -6,7 +6,7 @@ window.FILMS_DATA = {
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-05T08:15:35.755422+00:00",
+    "lastUpdated": "2026-12-05T08:30:43.804022+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -244,6 +244,64 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_405",
+      "title": "Bà Trùm Sát Thủ Về Nhận Thân, Bị Thiên Kim Giả Giở Trò Cả Nhà Quỳ Lạy Cửu Gia",
+      "channelId": "tieumuoingontinh",
+      "channelName": "Tiểu Muội Ngôn Tình",
+      "channelUrl": "https://www.youtube.com/@TieuMuoiNgonTinh",
+      "playlistUrl": null,
+      "totalParts": 2,
+      "partsStr": "2 phần",
+      "totalDurationSec": 19089,
+      "totalDurationStr": "5 giờ 18 phút",
+      "totalViews": 117083,
+      "totalLikes": 13,
+      "review": "",
+      "genres": [
+        "Cao võ / Dị năng",
+        "Đô thị / Ngôn tình"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/Gcp_SmsSyIA/hqdefault.jpg",
+      "publishedAt": "2026-11-17T10:49:42.503394+00:00",
+      "updatedAt": "2026-12-05T08:15:38+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 2",
+          "title": "Full P2 01~171 | Bà Trùm Sát Thủ Về Nhận Thân, Bị Thiên Kim Giả Giở Trò Cả Nhà Quỳ Lạy Cửu Gia",
+          "url": "https://www.youtube.com/watch?v=Gcp_SmsSyIA",
+          "id": "Gcp_SmsSyIA",
+          "duration": 9129,
+          "durationStr": "2:32:09",
+          "publishedAt": "2026-11-17T10:49:42.503394+00:00",
+          "views": 117000,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "tieumuoingontinh",
+          "channelName": "Tiểu Muội Ngôn Tình"
+        },
+        {
+          "index": 2,
+          "label": "Phần 5",
+          "title": "Full P5 01~179 | Bà Trùm Sát Thủ Về Nhận Thân, Bị Thiên Kim Giả Giở Trò Cả Nhà Quỳ Lạy Cửu Gia",
+          "url": "https://www.youtube.com/watch?v=tSBHBN6YBXs",
+          "id": "tSBHBN6YBXs",
+          "duration": 9960,
+          "durationStr": "2:46:00",
+          "publishedAt": "2026-12-05T08:15:38+00:00",
+          "views": 83,
+          "likes": 13,
+          "isRedundant": false,
+          "channelId": "tieumuoingontinh",
+          "channelName": "Tiểu Muội Ngôn Tình"
+        }
+      ],
+      "channelIds": [
+        "tieumuoingontinh"
+      ]
+    },
     {
       "id": "film_7199",
       "title": "5 GIỜ THỎA MÃN | Đô Thị Dị Năng: Thu Thập Đau Khổ Đổi Thần Thông, Hắc Viêm Thiêu Rụi Vạn Vật!",
@@ -3252,7 +3310,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i.ytimg.com/vi/4MeEuB7khg0/hqdefault.jpg",
       "publishedAt": "2026-11-05T00:00:00+00:00",
       "updatedAt": "2026-12-04T08:18:16+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -50465,49 +50523,6 @@ window.FILMS_DATA = {
           "durationStr": "2:56:01",
           "publishedAt": "2026-11-17T10:49:42.503394+00:00",
           "views": 91000,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "tieumuoingontinh",
-          "channelName": "Tiểu Muội Ngôn Tình"
-        }
-      ],
-      "channelIds": [
-        "tieumuoingontinh"
-      ]
-    },
-    {
-      "id": "film_405",
-      "title": "Bà Trùm Sát Thủ Về Nhận Thân, Bị Thiên Kim Giả Giở Trò Cả Nhà Quỳ Lạy Cửu Gia",
-      "channelId": "tieumuoingontinh",
-      "channelName": "Tiểu Muội Ngôn Tình",
-      "channelUrl": "https://www.youtube.com/@TieuMuoiNgonTinh",
-      "playlistUrl": null,
-      "totalParts": 1,
-      "partsStr": "1 phần (Phần 1)",
-      "totalDurationSec": 9129,
-      "totalDurationStr": "2 giờ 32 phút",
-      "totalViews": 117000,
-      "totalLikes": 0,
-      "review": "",
-      "genres": [
-        "Cao võ / Dị năng",
-        "Đô thị / Ngôn tình"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/Gcp_SmsSyIA/hqdefault.jpg",
-      "publishedAt": "2026-11-17T10:49:42.503394+00:00",
-      "updatedAt": "2026-11-17T10:49:42.503394+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 2",
-          "title": "Full P2 01~171 | Bà Trùm Sát Thủ Về Nhận Thân, Bị Thiên Kim Giả Giở Trò Cả Nhà Quỳ Lạy Cửu Gia",
-          "url": "https://www.youtube.com/watch?v=Gcp_SmsSyIA",
-          "id": "Gcp_SmsSyIA",
-          "duration": 9129,
-          "durationStr": "2:32:09",
-          "publishedAt": "2026-11-17T10:49:42.503394+00:00",
-          "views": 117000,
           "likes": 0,
           "isRedundant": false,
           "channelId": "tieumuoingontinh",
