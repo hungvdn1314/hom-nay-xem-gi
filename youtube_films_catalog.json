@@ -6,7 +6,7 @@
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-05T05:45:45.181975+00:00",
+    "lastUpdated": "2026-12-05T06:00:43.941181+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -244,6 +244,64 @@
     }
   ],
   "films": [
+    {
+      "id": "film_320",
+      "title": "Cao Võ: Bị Cướp Thiên Phú SS, Ta Thức Tỉnh Hệ Thống Trang Bị X10!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 2,
+      "partsStr": "2 phần",
+      "totalDurationSec": 41789,
+      "totalDurationStr": "11 giờ 36 phút",
+      "totalViews": 96000,
+      "totalLikes": 0,
+      "review": "",
+      "genres": [
+        "Cao võ / Dị năng",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/Vk7RD94o-Wo/hqdefault.jpg",
+      "publishedAt": "2026-11-17T00:00:00+00:00",
+      "updatedAt": "2026-12-05T06:00:14+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "8 GIỜ | Cao Võ: Bị Cướp Thiên Phú SS, Ta Thức Tỉnh Hệ Thống Trang Bị X10!",
+          "url": "https://www.youtube.com/watch?v=Vk7RD94o-Wo",
+          "id": "Vk7RD94o-Wo",
+          "duration": 28808,
+          "durationStr": "8:00:08",
+          "publishedAt": "2026-11-17T00:00:00+00:00",
+          "views": 96000,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "2ksub",
+          "channelName": "2K Sub"
+        },
+        {
+          "index": 2,
+          "label": "Mùa 3",
+          "title": "SS3 | Cao Võ: Bị Cướp Thiên Phú SS, Ta Thức Tỉnh Hệ Thống Trang Bị X10!",
+          "url": "https://www.youtube.com/watch?v=QNyU4mk6nWo",
+          "id": "QNyU4mk6nWo",
+          "duration": 12981,
+          "durationStr": "3:36:21",
+          "publishedAt": "2026-12-05T06:00:14+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "2ksub",
+          "channelName": "2K Sub"
+        }
+      ],
+      "channelIds": [
+        "2ksub"
+      ]
+    },
     {
       "id": "film_7196",
       "title": "Full P3 01~196 | Thức Tỉnh Hệ Thống Game Nhập Vai, Mượn Thân Phận Thiên Kim Thuần Hóa Dàn Thiếu Gia",
@@ -2982,7 +3040,7 @@
       "thumbnail": "https://i3.ytimg.com/vi/RO5UAuujgro/hqdefault.jpg",
       "publishedAt": "2026-12-04T06:00:39+00:00",
       "updatedAt": "2026-12-04T06:00:39+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -52523,49 +52581,6 @@
           "durationStr": "15:55:27",
           "publishedAt": "2026-11-17T00:00:00+00:00",
           "views": 75000,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "2ksub",
-          "channelName": "2K Sub"
-        }
-      ],
-      "channelIds": [
-        "2ksub"
-      ]
-    },
-    {
-      "id": "film_320",
-      "title": "Cao Võ: Bị Cướp Thiên Phú SS, Ta Thức Tỉnh Hệ Thống Trang Bị X10!",
-      "channelId": "2ksub",
-      "channelName": "2K Sub",
-      "channelUrl": "https://www.youtube.com/@2KSUB2000",
-      "playlistUrl": null,
-      "totalParts": 1,
-      "partsStr": "1 phần (Phần 1)",
-      "totalDurationSec": 28808,
-      "totalDurationStr": "8 giờ 00 phút",
-      "totalViews": 96000,
-      "totalLikes": 0,
-      "review": "",
-      "genres": [
-        "Cao võ / Dị năng",
-        "Hệ thống / Thức tỉnh"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/Vk7RD94o-Wo/hqdefault.jpg",
-      "publishedAt": "2026-11-17T00:00:00+00:00",
-      "updatedAt": "2026-11-17T00:00:00+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 1",
-          "title": "8 GIỜ | Cao Võ: Bị Cướp Thiên Phú SS, Ta Thức Tỉnh Hệ Thống Trang Bị X10!",
-          "url": "https://www.youtube.com/watch?v=Vk7RD94o-Wo",
-          "id": "Vk7RD94o-Wo",
-          "duration": 28808,
-          "durationStr": "8:00:08",
-          "publishedAt": "2026-11-17T00:00:00+00:00",
-          "views": 96000,
           "likes": 0,
           "isRedundant": false,
           "channelId": "2ksub",
