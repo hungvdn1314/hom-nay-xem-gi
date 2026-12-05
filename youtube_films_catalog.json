@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 7186,
+    "totalFilms": 7187,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-05T02:45:41.449504+00:00",
+    "lastUpdated": "2026-12-05T03:00:59.463177+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -154,7 +154,7 @@
       "id": "daudauvietsub",
       "name": "Đậu Đậu Vietsub",
       "url": "https://www.youtube.com/@daudau.vietsub",
-      "filmCount": 385
+      "filmCount": 386
     },
     {
       "id": "godsub",
@@ -244,6 +244,44 @@
     }
   ],
   "films": [
+    {
+      "id": "film_7189",
+      "title": "Full | Xuyên Không Làm Vua Côn Trùng Bị Tộc Rồng Khinh Thường Ta Dùng Biển Trùng Càn Quét Thiên Hạ",
+      "channelId": "daudauvietsub",
+      "channelName": "Đậu Đậu Vietsub",
+      "channelUrl": "https://www.youtube.com/@daudau.vietsub",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 6258,
+      "totalDurationStr": "1 giờ 44 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Full | Xuyên Không Làm Vua Côn Trùng Bị Tộc Rồng Khinh Thường Ta Dùng Biển Trùng Càn Quét Thiên Hạ 📋 TÓM TẮT : Tô Minh xuyên không vào thế giới ngự thú, dùng hệ thống côn trùng nhân đàn vô hạn, đỗ thủ khoa, vào Chiến Phủ, săn thú triều và phản sát sát thủ Thánh Thiên Giáo 📋 THÔNG ĐIỆP TÍCH CỰC * Dù bị người đời gắn mác hay rơi vào nghịch cảnh khắc...",
+      "genres": [
+        "Ngự thú / Tiến hóa",
+        "Xuyên không / Trọng sinh"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/vJPCkTkYutI/hqdefault.jpg",
+      "publishedAt": "2026-12-05T03:00:01+00:00",
+      "updatedAt": "2026-12-05T03:00:01+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full | Xuyên Không Làm Vua Côn Trùng Bị Tộc Rồng Khinh Thường Ta Dùng Biển Trùng Càn Quét Thiên Hạ",
+          "url": "https://www.youtube.com/watch?v=vJPCkTkYutI",
+          "id": "vJPCkTkYutI",
+          "duration": 6258,
+          "durationStr": "1:44:18",
+          "publishedAt": "2026-12-05T03:00:01+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7188",
       "title": "26 GIỜ 30 THỎA MÃN | Mạt Thế Trọng Sinh: Ta Tích Trữ Vật Tư, Sống Sót Giữa Bão Tuyết Tận Thế!",
@@ -3057,7 +3095,7 @@
       "thumbnail": "https://i1.ytimg.com/vi/dV6pYLWByHI/hqdefault.jpg",
       "publishedAt": "2026-12-04T03:00:37+00:00",
       "updatedAt": "2026-12-04T03:00:37+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3095,7 +3133,7 @@
       "thumbnail": "https://i.ytimg.com/vi/0URFYq4oKSc/hqdefault.jpg",
       "publishedAt": "2026-11-16T00:00:00+00:00",
       "updatedAt": "2026-12-04T03:00:02+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3168,7 +3206,7 @@
       "thumbnail": "https://i3.ytimg.com/vi/fE-ITUCtKuE/hqdefault.jpg",
       "publishedAt": "2026-12-04T02:59:45+00:00",
       "updatedAt": "2026-12-04T02:59:45+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3369,7 +3407,7 @@
         }
       ],
       "updatedAt": "2026-12-04T02:50:10+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "publishedAt": "2026-11-12T14:33:34+00:00",
       "totalViews": 221206,
       "totalLikes": 1862,
