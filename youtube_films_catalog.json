@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 7194,
+    "totalFilms": 7195,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-05T07:00:50.235273+00:00",
+    "lastUpdated": "2026-12-05T07:15:33.914783+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -180,7 +180,7 @@
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 144,
+      "filmCount": 145,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -244,6 +244,44 @@
     }
   ],
   "films": [
+    {
+      "id": "film_7197",
+      "title": "Full Phần 1  | Hóa Thân Thành Nhiều Thân Phận: Các Nhân Vật Của Tôi Đều Đẹp Tuyệt Thế",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 12870,
+      "totalDurationStr": "3 giờ 34 phút",
+      "totalViews": 4,
+      "totalLikes": 0,
+      "review": "🎬 【Hóa Thân Thành Nhiều Thân Phận: Các Nhân Vật Của Tôi Đều Đẹp Tuyệt Thế, Mạnh Vô Địch Nhưng Mang Số Phận Bi Thảm!】 🎭✨ Sở hữu khả năng hóa thân thành nhiều nhân vật khác nhau, nhân vật chính mở ra một hành trình vô cùng đặc biệt! Mỗi thân phận đều sở hữu dung mạo tuyệt thế, thực lực vượt xa người thường, nhưng đằng sau vẻ ngoài hoàn mỹ ấy lại là những...",
+      "genres": [
+        "Cao võ / Dị năng",
+        "Tu tiên / Huyền huyễn"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/f4uM2ndN-20/hqdefault.jpg",
+      "publishedAt": "2026-12-05T07:11:52+00:00",
+      "updatedAt": "2026-12-05T07:11:52+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full Phần 1  | Hóa Thân Thành Nhiều Thân Phận: Các Nhân Vật Của Tôi Đều Đẹp Tuyệt Thế",
+          "url": "https://www.youtube.com/watch?v=f4uM2ndN-20",
+          "id": "f4uM2ndN-20",
+          "duration": 12870,
+          "durationStr": "3:34:30",
+          "publishedAt": "2026-12-05T07:11:52+00:00",
+          "views": 4,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_135",
       "title": "Nhà có năm cô con gái, anh chàng xuyên không thâu đêm lập nghiệp",
@@ -3067,7 +3105,7 @@
       "thumbnail": "https://i.ytimg.com/vi/gbqWjgeWA18/hqdefault.jpg",
       "publishedAt": "2026-10-11T00:00:00+00:00",
       "updatedAt": "2026-12-04T07:06:21+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
