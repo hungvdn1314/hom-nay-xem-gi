@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7197,
+    "totalFilms": 7198,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-05T08:30:43.804022+00:00",
+    "lastUpdated": "2026-12-05T08:45:41.074083+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -180,7 +180,7 @@ window.FILMS_DATA = {
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 145,
+      "filmCount": 146,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -244,6 +244,43 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_7200",
+      "title": "Full Phần 1 |【Thiên Hậu Sân Khấu: Tôi Thật Sự Không Phải Ca Cơ Đâu, Tôi Là Con Trai Mà!】",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 8661,
+      "totalDurationStr": "2 giờ 24 phút",
+      "totalViews": 10,
+      "totalLikes": 0,
+      "review": "🎬 【Thiên Hậu Sân Khấu: Tôi Thật Sự Không Phải Ca Cơ Đâu, Tôi Là Con Trai Mà!】 🎤🌸 Sở hữu tài năng ca hát nổi bật cùng vẻ ngoài khiến mọi người dễ dàng hiểu lầm, nhân vật chính bất ngờ trở thành tâm điểm chú ý trên sân khấu! Những màn trình diễn đầy cuốn hút khiến khán giả mê mẩn, thậm chí còn xem anh là một thiên hậu tài sắc vẹn toàn. Thế nhưng, đằng sau...",
+      "genres": [
+        "Hoạt hình 3D Chọn Lọc"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/knZA9f1jDRQ/hqdefault.jpg",
+      "publishedAt": "2026-12-05T08:39:02+00:00",
+      "updatedAt": "2026-12-05T08:39:02+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full Phần 1 |【Thiên Hậu Sân Khấu: Tôi Thật Sự Không Phải Ca Cơ Đâu, Tôi Là Con Trai Mà!】",
+          "url": "https://www.youtube.com/watch?v=knZA9f1jDRQ",
+          "id": "knZA9f1jDRQ",
+          "duration": 8661,
+          "durationStr": "2:24:21",
+          "publishedAt": "2026-12-05T08:39:02+00:00",
+          "views": 10,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_405",
       "title": "Bà Trùm Sát Thủ Về Nhận Thân, Bị Thiên Kim Giả Giở Trò Cả Nhà Quỳ Lạy Cửu Gia",
