@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 7191,
+    "totalFilms": 7193,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-05T04:45:47.720166+00:00",
+    "lastUpdated": "2026-12-05T05:00:57.679448+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -74,7 +74,7 @@
       "id": "zzzphim",
       "name": "Zzzphim",
       "url": "https://www.youtube.com/@Zzzphim",
-      "filmCount": 353
+      "filmCount": 354
     },
     {
       "id": "gianhireview",
@@ -154,7 +154,7 @@
       "id": "daudauvietsub",
       "name": "Đậu Đậu Vietsub",
       "url": "https://www.youtube.com/@daudau.vietsub",
-      "filmCount": 387
+      "filmCount": 388
     },
     {
       "id": "godsub",
@@ -244,6 +244,82 @@
     }
   ],
   "films": [
+    {
+      "id": "film_7195",
+      "title": "Shipper Bị Quăng Lên Đảo Núi Lửa Tận Thế Nào Ngờ Kích Hoạt Hoàn Trả Vạn Lần Nuôi Sống Cả Thành Bang",
+      "channelId": "daudauvietsub",
+      "channelName": "Đậu Đậu Vietsub",
+      "channelUrl": "https://www.youtube.com/@daudau.vietsub",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 11842,
+      "totalDurationStr": "3 giờ 17 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Shipper Bị Quăng Lên Đảo Núi Lửa Tận Thế Nào Ngờ Kích Hoạt Hoàn Trả Vạn Lần Nuôi Sống Cả Thành Bang 📋 TÓM TẮT : Shipper Lục Viễn lên đảo núi lửa tận thế, nhờ hệ thống hoàn trả vạn lần, vượt biển và hỗ trợ đồng đội mà ngược dòng cứu sống quê nhà 📋 THÔNG ĐIỆP TÍCH CỰC * Dù bị người đời gắn mác hay rơi vào nghịch cảnh khắc nghiệt, giá trị của bạn vẫn do...",
+      "genres": [
+        "Hệ thống / Thức tỉnh",
+        "Sinh tồn / Mạt thế"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/OOUpytRBmII/hqdefault.jpg",
+      "publishedAt": "2026-12-05T05:00:17+00:00",
+      "updatedAt": "2026-12-05T05:00:17+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Shipper Bị Quăng Lên Đảo Núi Lửa Tận Thế Nào Ngờ Kích Hoạt Hoàn Trả Vạn Lần Nuôi Sống Cả Thành Bang",
+          "url": "https://www.youtube.com/watch?v=OOUpytRBmII",
+          "id": "OOUpytRBmII",
+          "duration": 11842,
+          "durationStr": "3:17:22",
+          "publishedAt": "2026-12-05T05:00:17+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_7194",
+      "title": "Trọng Sinh Thành Phế Vật Bị Cả Thành Cười Chê, Nào Ngờ Là Nữ Tướng Khiến Nhiếp Chính Vương Cúi Đầu!",
+      "channelId": "zzzphim",
+      "channelName": "Zzzphim",
+      "channelUrl": "https://www.youtube.com/@Zzzphim",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 13391,
+      "totalDurationStr": "3 giờ 43 phút",
+      "totalViews": 10,
+      "totalLikes": 1,
+      "review": "Trọng Sinh Thành Phế Vật Bị Cả Thành Cười Chê, Nào Ngờ Là Nữ Tướng Khiến Nhiếp Chính Vương Cúi Đầu!",
+      "genres": [
+        "Võ hiệp / Cổ trang",
+        "Xuyên không / Trọng sinh"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/6BBd4e0jUV0/hqdefault.jpg",
+      "publishedAt": "2026-12-05T04:53:59+00:00",
+      "updatedAt": "2026-12-05T04:53:59+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Trọng Sinh Thành Phế Vật Bị Cả Thành Cười Chê, Nào Ngờ Là Nữ Tướng Khiến Nhiếp Chính Vương Cúi Đầu!",
+          "url": "https://www.youtube.com/watch?v=6BBd4e0jUV0",
+          "id": "6BBd4e0jUV0",
+          "duration": 13391,
+          "durationStr": "3:43:11",
+          "publishedAt": "2026-12-05T04:53:59+00:00",
+          "views": 10,
+          "likes": 1,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7193",
       "title": "Full Phần 1 | Xuyên Không Thành Nhạc Sĩ Vô Danh, Tôi Dùng Thần Khúc Làm Chấn Động Giới Âm Nhạc!",
@@ -2885,7 +2961,7 @@
       "thumbnail": "https://i4.ytimg.com/vi/OeFHI30wIZ4/hqdefault.jpg",
       "publishedAt": "2026-12-04T05:00:14+00:00",
       "updatedAt": "2026-12-04T05:00:14+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -2923,7 +2999,7 @@
       "thumbnail": "https://i1.ytimg.com/vi/09crvnfFP0M/hqdefault.jpg",
       "publishedAt": "2026-12-04T05:00:10+00:00",
       "updatedAt": "2026-12-04T05:00:10+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
