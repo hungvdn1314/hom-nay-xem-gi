@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 7205,
+    "totalFilms": 7206,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-05T11:00:53.963937+00:00",
+    "lastUpdated": "2026-12-05T11:15:43.086586+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -154,7 +154,7 @@
       "id": "daudauvietsub",
       "name": "Đậu Đậu Vietsub",
       "url": "https://www.youtube.com/@daudau.vietsub",
-      "filmCount": 389
+      "filmCount": 390
     },
     {
       "id": "godsub",
@@ -253,8 +253,8 @@
       "playlistUrl": null,
       "totalParts": 1,
       "partsStr": "1 phần (Phần 1)",
-      "totalDurationSec": 0,
-      "totalDurationStr": "Đang cập nhật",
+      "totalDurationSec": 32546,
+      "totalDurationStr": "9 giờ 02 phút",
       "totalViews": 0,
       "totalLikes": 0,
       "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim:⚔️ Tống Thừa An xuyên không đến thế giới tu tiên, mang hạ phẩm chân khí nên bị thiên đạo xem là kẻ không có tiền đồ. Trong một lần bị yêu quái ở Lạc Sơn bắt lên núi làm thầy, hắn bất ngờ dùng Đạo Đức Kinh khiến các đại yêu lĩnh ngộ đạo lý và đột phá tu vi. 🔥 Từ một tú tài yếu ớt,...",
@@ -273,11 +273,48 @@
           "title": "9 GIỜ THỎA MÃN | Xuyên Không Thành Tú Tài Phế Vật, Ta Đọc Đạo Kinh Khiến Đại Yêu Ngộ Đạo!",
           "url": "https://www.youtube.com/watch?v=qM7iSAnOgcg",
           "id": "qM7iSAnOgcg",
-          "duration": 0,
-          "durationStr": "",
+          "duration": 32546,
+          "durationStr": "9:02:26",
           "publishedAt": "2026-12-05T11:00:28+00:00",
           "views": 0,
           "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_7208",
+      "title": "Kẻ Dị Loại Giữa Vòng Lặp Dị Thường | Đậu Đậu Vietsub",
+      "channelId": "daudauvietsub",
+      "channelName": "Đậu Đậu Vietsub",
+      "channelUrl": "https://www.youtube.com/@daudau.vietsub",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 9816,
+      "totalDurationStr": "2 giờ 43 phút",
+      "totalViews": 48,
+      "totalLikes": 4,
+      "review": "Kẻ Dị Loại Giữa Vòng Lặp Dị Thường | Đậu Đậu Vietsub 📋 TÓM TẮT : Quái vật lý trí Gus ngụy trang làm dị chủng gia nhập Thụy gia, thôn phệ tiến hóa qua các vòng lặp dị thường, cứu Thụy Y và mưu tính song song giữa đại họa cấp A. 📋 THÔNG ĐIỆP TÍCH CỰC * Dù bị người đời gắn mác hay rơi vào nghịch cảnh khắc nghiệt, giá trị của bạn vẫn do chính bạn định nghĩa....",
+      "genres": [
+        "Ngự thú / Tiến hóa"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/CTR8y6gsah8/hqdefault.jpg",
+      "publishedAt": "2026-12-05T11:00:03+00:00",
+      "updatedAt": "2026-12-05T11:00:03+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Kẻ Dị Loại Giữa Vòng Lặp Dị Thường | Đậu Đậu Vietsub",
+          "url": "https://www.youtube.com/watch?v=CTR8y6gsah8",
+          "id": "CTR8y6gsah8",
+          "duration": 9816,
+          "durationStr": "2:43:36",
+          "publishedAt": "2026-12-05T11:00:03+00:00",
+          "views": 48,
+          "likes": 4,
           "isRedundant": false
         }
       ]
@@ -3267,7 +3304,7 @@
       "thumbnail": "https://i4.ytimg.com/vi/7wcSq9vl28U/hqdefault.jpg",
       "publishedAt": "2026-12-04T11:15:18+00:00",
       "updatedAt": "2026-12-04T11:15:18+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
