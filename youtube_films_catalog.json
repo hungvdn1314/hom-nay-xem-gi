@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 7200,
+    "totalFilms": 7202,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-05T09:45:42.052637+00:00",
+    "lastUpdated": "2026-12-05T10:01:02.159632+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -130,7 +130,7 @@
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 731
+      "filmCount": 732
     },
     {
       "id": "naophangtutien",
@@ -154,7 +154,7 @@
       "id": "daudauvietsub",
       "name": "Đậu Đậu Vietsub",
       "url": "https://www.youtube.com/@daudau.vietsub",
-      "filmCount": 388
+      "filmCount": 389
     },
     {
       "id": "godsub",
@@ -244,6 +244,81 @@
     }
   ],
   "films": [
+    {
+      "id": "film_7204",
+      "title": "Full | Sinh Tồn Đường Bộ: Có Thiên Phú SSS Thần Tài Tôi Bạo Kích Tài Nguyên Đến Giàu Nứt Đố Đổ Vách!",
+      "channelId": "daudauvietsub",
+      "channelName": "Đậu Đậu Vietsub",
+      "channelUrl": "https://www.youtube.com/@daudau.vietsub",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 0,
+      "totalDurationStr": "Đang cập nhật",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Full | Sinh Tồn Đường Bộ: Có Thiên Phú SSS Thần Tài Tôi Bạo Kích Tài Nguyên Đến Giàu Nứt Đố Đổ Vách! 📋 TÓM TẮT : Lâm Dã xuyên không vào trò chơi sinh tồn đường bộ với thiên phú SSS Thần Tài, bạo kích tài nguyên, nâng cấp xe, lập đội diệt quái, hạ băng nhóm rồi gộp kênh 800 nghìn người 📋 THÔNG ĐIỆP TÍCH CỰC * Dù bị người đời gắn mác hay rơi vào nghịch...",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/Lc2QAQm5VYs/hqdefault.jpg",
+      "publishedAt": "2026-12-05T10:00:38+00:00",
+      "updatedAt": "2026-12-05T10:00:38+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full | Sinh Tồn Đường Bộ: Có Thiên Phú SSS Thần Tài Tôi Bạo Kích Tài Nguyên Đến Giàu Nứt Đố Đổ Vách!",
+          "url": "https://www.youtube.com/watch?v=Lc2QAQm5VYs",
+          "id": "Lc2QAQm5VYs",
+          "duration": 0,
+          "durationStr": "",
+          "publishedAt": "2026-12-05T10:00:38+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_7203",
+      "title": "24 GIỜ 20 THỎA MÃN | Bị Thánh Nữ Hủy Hôn, Ta Đột Phá Liên Tục, Dùng Kiếm Đạo Trấn Áp Tông Môn!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 87693,
+      "totalDurationStr": "24 giờ 21 phút",
+      "totalViews": 0,
+      "totalLikes": 2,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: 📌 **TÓM TẮT PHIM: BỊ THÁNH NỮ HỦY HÔN, TA ĐỘT PHÁ LIÊN TỤC TRẤN ÁP TÔNG MÔN | SS1–SS2 – 24H21** ⚔️ **Sở Vân Phi** bị vị hôn thê Tư Đồ Song Nhi hủy hôn sau khi nàng trở thành thánh nữ. Không ngờ, kẻ bị coi là phế vật lại sở hữu thiên phú kiếm đạo nghịch thiên, liên tục đột phá tu...",
+      "genres": [
+        "Tu tiên / Huyền huyễn"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/WbhPQvGZNyo/hqdefault.jpg",
+      "publishedAt": "2026-12-05T10:00:01+00:00",
+      "updatedAt": "2026-12-05T10:00:01+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "24 GIỜ 20 THỎA MÃN | Bị Thánh Nữ Hủy Hôn, Ta Đột Phá Liên Tục, Dùng Kiếm Đạo Trấn Áp Tông Môn!",
+          "url": "https://www.youtube.com/watch?v=WbhPQvGZNyo",
+          "id": "WbhPQvGZNyo",
+          "duration": 87693,
+          "durationStr": "24:21:33",
+          "publishedAt": "2026-12-05T10:00:01+00:00",
+          "views": 0,
+          "likes": 2,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7202",
       "title": "Full P1 | Bé Con 3 Tuổi Rưỡi Sống Trong Hang Gấu: Dùng Mỹ Thực Khiến Cả Thế Giới Thèm Đến Phát Khóc!",
@@ -3159,7 +3234,7 @@
       "thumbnail": "https://i1.ytimg.com/vi/llU72DxaTzk/hqdefault.jpg",
       "publishedAt": "2026-12-04T10:00:28+00:00",
       "updatedAt": "2026-12-04T10:00:28+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3197,7 +3272,7 @@
       "thumbnail": "https://i2.ytimg.com/vi/Y9hcJ0NxGJ8/hqdefault.jpg",
       "publishedAt": "2026-12-04T10:00:21+00:00",
       "updatedAt": "2026-12-04T10:00:21+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3234,7 +3309,7 @@
       "thumbnail": "https://i4.ytimg.com/vi/cuSBysahudY/hqdefault.jpg",
       "publishedAt": "2026-12-04T09:51:52+00:00",
       "updatedAt": "2026-12-04T09:51:52+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
