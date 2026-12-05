@@ -6,7 +6,7 @@
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-05T18:45:39.274231+00:00",
+    "lastUpdated": "2026-12-05T19:01:01.615895+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -244,6 +244,108 @@
     }
   ],
   "films": [
+    {
+      "id": "film_439",
+      "title": "Chúc Cửu Âm",
+      "channelId": "melacreview",
+      "channelName": "Mễ Lạc Review",
+      "channelUrl": "https://www.youtube.com/@M%E1%BB%85L%E1%BA%A1cReview",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLDNgxHFuX2OY",
+      "totalParts": 5,
+      "partsStr": "5 phần",
+      "totalDurationSec": 57417,
+      "totalDurationStr": "15 giờ 56 phút",
+      "review": "Chúc Cửu Âm",
+      "genres": [
+        "Hoạt hình 3D Chọn Lọc"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/iIKFiQJOG1c/hqdefault.jpg",
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 6",
+          "title": "Mùa 6 | Chúc Cửu Âm",
+          "url": "https://www.youtube.com/watch?v=iIKFiQJOG1c",
+          "id": "iIKFiQJOG1c",
+          "duration": 9760,
+          "durationStr": "2:42:40",
+          "isRedundant": false,
+          "views": 20848,
+          "likes": 136,
+          "publishedAt": "2026-09-27T00:00:00+00:00",
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        },
+        {
+          "index": 2,
+          "label": "Mùa 7",
+          "title": "Mùa 7 | Chúc Cửu Âm",
+          "url": "https://www.youtube.com/watch?v=QFsTvDZ46l8",
+          "id": "QFsTvDZ46l8",
+          "duration": 10943,
+          "durationStr": "3:02:23",
+          "isRedundant": false,
+          "views": 21965,
+          "likes": 150,
+          "publishedAt": "2026-10-10T00:00:00+00:00",
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        },
+        {
+          "index": 3,
+          "label": "Mùa 8",
+          "title": "Mùa 8 | Chúc Cửu Âm",
+          "url": "https://www.youtube.com/watch?v=tps8DDjaQ1U",
+          "id": "tps8DDjaQ1U",
+          "duration": 10039,
+          "durationStr": "2:47:19",
+          "isRedundant": false,
+          "views": 15076,
+          "likes": 120,
+          "publishedAt": "2026-10-28T00:00:00+00:00",
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        },
+        {
+          "index": 4,
+          "label": "Mùa 9",
+          "title": "Mùa 9 | Chúc Cửu Âm",
+          "url": "https://www.youtube.com/watch?v=59RXzZ_U5uA",
+          "id": "59RXzZ_U5uA",
+          "duration": 13665,
+          "durationStr": "3:47:45",
+          "publishedAt": "2026-11-16T20:48:28+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        },
+        {
+          "index": 5,
+          "label": "Mùa 10",
+          "title": "Mùa 10 | Chúc Cửu Âm",
+          "url": "https://www.youtube.com/watch?v=eVUdIKsX78s",
+          "id": "eVUdIKsX78s",
+          "duration": 13010,
+          "durationStr": "3:36:50",
+          "publishedAt": "2026-12-05T18:47:42+00:00",
+          "views": 48,
+          "likes": 3,
+          "isRedundant": false,
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        }
+      ],
+      "totalViews": 57937,
+      "totalLikes": 409,
+      "publishedAt": "2026-09-27T00:00:00+00:00",
+      "updatedAt": "2026-12-05T18:47:42+00:00",
+      "isRecent24h": true,
+      "channelIds": [
+        "melacreview"
+      ]
+    },
     {
       "id": "film_2505",
       "title": "Ngạo Cốt Cũng Hóa Nhu Tình",
@@ -54567,93 +54669,6 @@
       ],
       "channelIds": [
         "vanmonggiao"
-      ]
-    },
-    {
-      "id": "film_439",
-      "title": "Chúc Cửu Âm",
-      "channelId": "melacreview",
-      "channelName": "Mễ Lạc Review",
-      "channelUrl": "https://www.youtube.com/@M%E1%BB%85L%E1%BA%A1cReview",
-      "playlistUrl": "https://www.youtube.com/playlist?list=PLDNgxHFuX2OY",
-      "totalParts": 4,
-      "partsStr": "4 phần",
-      "totalDurationSec": 44407,
-      "totalDurationStr": "12 giờ 20 phút",
-      "review": "Chúc Cửu Âm",
-      "genres": [
-        "Hoạt hình 3D Chọn Lọc"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/iIKFiQJOG1c/hqdefault.jpg",
-      "parts": [
-        {
-          "index": 1,
-          "label": "Mùa 6",
-          "title": "Mùa 6 | Chúc Cửu Âm",
-          "url": "https://www.youtube.com/watch?v=iIKFiQJOG1c",
-          "id": "iIKFiQJOG1c",
-          "duration": 9760,
-          "durationStr": "2:42:40",
-          "isRedundant": false,
-          "views": 20848,
-          "likes": 136,
-          "publishedAt": "2026-09-27T00:00:00+00:00",
-          "channelId": "melacreview",
-          "channelName": "Mễ Lạc Review"
-        },
-        {
-          "index": 2,
-          "label": "Mùa 7",
-          "title": "Mùa 7 | Chúc Cửu Âm",
-          "url": "https://www.youtube.com/watch?v=QFsTvDZ46l8",
-          "id": "QFsTvDZ46l8",
-          "duration": 10943,
-          "durationStr": "3:02:23",
-          "isRedundant": false,
-          "views": 21965,
-          "likes": 150,
-          "publishedAt": "2026-10-10T00:00:00+00:00",
-          "channelId": "melacreview",
-          "channelName": "Mễ Lạc Review"
-        },
-        {
-          "index": 3,
-          "label": "Mùa 8",
-          "title": "Mùa 8 | Chúc Cửu Âm",
-          "url": "https://www.youtube.com/watch?v=tps8DDjaQ1U",
-          "id": "tps8DDjaQ1U",
-          "duration": 10039,
-          "durationStr": "2:47:19",
-          "isRedundant": false,
-          "views": 15076,
-          "likes": 120,
-          "publishedAt": "2026-10-28T00:00:00+00:00",
-          "channelId": "melacreview",
-          "channelName": "Mễ Lạc Review"
-        },
-        {
-          "index": 4,
-          "label": "Mùa 9",
-          "title": "Mùa 9 | Chúc Cửu Âm",
-          "url": "https://www.youtube.com/watch?v=59RXzZ_U5uA",
-          "id": "59RXzZ_U5uA",
-          "duration": 13665,
-          "durationStr": "3:47:45",
-          "publishedAt": "2026-11-16T20:48:28+00:00",
-          "views": 0,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "melacreview",
-          "channelName": "Mễ Lạc Review"
-        }
-      ],
-      "totalViews": 57889,
-      "totalLikes": 406,
-      "publishedAt": "2026-09-27T00:00:00+00:00",
-      "updatedAt": "2026-11-16T20:48:28+00:00",
-      "isRecent24h": false,
-      "channelIds": [
-        "melacreview"
       ]
     },
     {
