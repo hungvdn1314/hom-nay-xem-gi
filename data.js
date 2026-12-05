@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7195,
+    "totalFilms": 7196,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-05T07:15:33.914783+00:00",
+    "lastUpdated": "2026-12-05T07:30:59.092998+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -130,7 +130,7 @@ window.FILMS_DATA = {
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 728
+      "filmCount": 729
     },
     {
       "id": "naophangtutien",
@@ -278,6 +278,44 @@ window.FILMS_DATA = {
           "publishedAt": "2026-12-05T07:11:52+00:00",
           "views": 4,
           "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_7198",
+      "title": "14 GIỜ THỎA MÃN | Mạt Thế Tột Cùng: Ta Ẩn Mình Sinh Tồn Đến Tận Cùng Thời Gian",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 51115,
+      "totalDurationStr": "14 giờ 11 phút",
+      "totalViews": 929,
+      "totalLikes": 44,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: Mạt thế giáng lâm, trật tự xã hội sụp đổ. Ở kiếp trước, vì quá dễ dàng tin tưởng người khác, cô đã phải nhận lấy một kết cục vô cùng thê thảm. Sau khi trọng sinh, cô trở về thời điểm ngay trước khi thảm họa bùng nổ. Sở hữu không gian lưu trữ, cô quyết tâm bảo vệ gia đình và tìm...",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Xuyên không / Trọng sinh"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/SZQfBouPSqo/hqdefault.jpg",
+      "publishedAt": "2026-12-05T07:00:23+00:00",
+      "updatedAt": "2026-12-05T07:00:23+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "14 GIỜ THỎA MÃN | Mạt Thế Tột Cùng: Ta Ẩn Mình Sinh Tồn Đến Tận Cùng Thời Gian",
+          "url": "https://www.youtube.com/watch?v=SZQfBouPSqo",
+          "id": "SZQfBouPSqo",
+          "duration": 51115,
+          "durationStr": "14:11:55",
+          "publishedAt": "2026-12-05T07:00:23+00:00",
+          "views": 929,
+          "likes": 44,
           "isRedundant": false
         }
       ]
