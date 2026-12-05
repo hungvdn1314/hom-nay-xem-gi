@@ -6,7 +6,7 @@ window.FILMS_DATA = {
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-05T15:45:39.931144+00:00",
+    "lastUpdated": "2026-12-05T16:01:05.575570+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -251,11 +251,11 @@ window.FILMS_DATA = {
       "channelName": "Não Phẳng Tu Tiên",
       "channelUrl": "https://www.youtube.com/@nao-phang",
       "playlistUrl": null,
-      "totalParts": 9,
-      "partsStr": "9 phần",
-      "totalDurationSec": 99626,
-      "totalDurationStr": "27 giờ 40 phút",
-      "totalViews": 86,
+      "totalParts": 10,
+      "partsStr": "10 phần",
+      "totalDurationSec": 107975,
+      "totalDurationStr": "29 giờ 59 phút",
+      "totalViews": 93,
       "totalLikes": 4,
       "review": "Tên Phim: Trảm Thần Quan Thân Thể Mang Thần Tai 👉 “Video này chạy bằng cơm với niềm đam mê 🥲 Ai thương thì donate cho ad có động lực tiếp tục nha! Không có gì ngoài lòng biết ơn 🚀” Từ khoá: ✔ Phàm Nhân Bách Thế Thư ✔ Phim Hoạt Hình Trung Quốc ✔ Hoạt Hình 3D ✔ Hoạt Hình Xuyên Không ✔ Hoạt Hình Cổ Trang ✔ Hoạt Hình TQ ✔ HHTQ ✔ HH3D ✔ Hoạt Hình Hay Nhất ✔...",
       "genres": [
@@ -264,7 +264,7 @@ window.FILMS_DATA = {
       ],
       "thumbnail": "https://i1.ytimg.com/vi/ddzOLZwMBJ4/hqdefault.jpg",
       "publishedAt": "2026-12-03T17:52:57+00:00",
-      "updatedAt": "2026-12-05T15:44:30+00:00",
+      "updatedAt": "2026-12-05T15:47:00+00:00",
       "isRecent24h": true,
       "parts": [
         {
@@ -395,6 +395,21 @@ window.FILMS_DATA = {
           "durationStr": "2:59:17",
           "publishedAt": "2026-12-05T15:44:30+00:00",
           "views": 0,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "naophangtutien",
+          "channelName": "Não Phẳng Tu Tiên"
+        },
+        {
+          "index": 10,
+          "label": "Phần 6",
+          "title": "Phần 6: Trảm Thần Quan: Thân Thể Mang Thần Tai",
+          "url": "https://www.youtube.com/watch?v=11aaORdWz_M",
+          "id": "11aaORdWz_M",
+          "duration": 8349,
+          "durationStr": "2:19:09",
+          "publishedAt": "2026-12-05T15:47:00+00:00",
+          "views": 7,
           "likes": 0,
           "isRedundant": false,
           "channelId": "naophangtutien",
