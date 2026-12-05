@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7209,
+    "totalFilms": 7211,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-05T12:45:34.943039+00:00",
+    "lastUpdated": "2026-12-05T13:00:58.322470+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -74,7 +74,7 @@ window.FILMS_DATA = {
       "id": "zzzphim",
       "name": "Zzzphim",
       "url": "https://www.youtube.com/@Zzzphim",
-      "filmCount": 356
+      "filmCount": 357
     },
     {
       "id": "gianhireview",
@@ -130,7 +130,7 @@ window.FILMS_DATA = {
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 734
+      "filmCount": 735
     },
     {
       "id": "naophangtutien",
@@ -244,6 +244,81 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_7213",
+      "title": "9 GIỜ THỎA MÃN | Hệ Thống 003 Bắt Hồ Tiên Làm Nhiệm Vụ, Ta Xuyên Không Tẩy Trắng Ác Nữ!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 0,
+      "totalDurationStr": "Đang cập nhật",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: 🦊 Một Hồ Tiên tu luyện vạn năm bất ngờ bị Hệ Thống 003 nhận nhầm thành phàm nhân và ký khế ước. Nhân cơ hội tu luyện trong hồng trần, nàng chấp nhận xuyên qua các tiểu thế giới, thực hiện nhiệm vụ thay đổi số phận những nhân vật mang tiếng ác nữ. 🔥 Tại mỗi thế giới, nàng nhập vai...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Xuyên không / Trọng sinh"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/uIZi70rb_S8/hqdefault.jpg",
+      "publishedAt": "2026-12-05T13:00:39+00:00",
+      "updatedAt": "2026-12-05T13:00:39+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "9 GIỜ THỎA MÃN | Hệ Thống 003 Bắt Hồ Tiên Làm Nhiệm Vụ, Ta Xuyên Không Tẩy Trắng Ác Nữ!",
+          "url": "https://www.youtube.com/watch?v=uIZi70rb_S8",
+          "id": "uIZi70rb_S8",
+          "duration": 0,
+          "durationStr": "",
+          "publishedAt": "2026-12-05T13:00:39+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_7212",
+      "title": "Xuyên Không Về Đại Đường, Đổi Vận Hoàng Tộc Nhờ Tiếng Lòng Bị Nghe Lén!",
+      "channelId": "zzzphim",
+      "channelName": "Zzzphim",
+      "channelUrl": "https://www.youtube.com/@Zzzphim",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 9483,
+      "totalDurationStr": "2 giờ 38 phút",
+      "totalViews": 12,
+      "totalLikes": 4,
+      "review": "Xuyên Không Về Đại Đường, Đổi Vận Hoàng Tộc Nhờ Tiếng Lòng Bị Nghe Lén!",
+      "genres": [
+        "Xuyên không / Trọng sinh"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/0_5JvbsR8RM/hqdefault.jpg",
+      "publishedAt": "2026-12-05T12:52:31+00:00",
+      "updatedAt": "2026-12-05T12:52:31+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Xuyên Không Về Đại Đường, Đổi Vận Hoàng Tộc Nhờ Tiếng Lòng Bị Nghe Lén!",
+          "url": "https://www.youtube.com/watch?v=0_5JvbsR8RM",
+          "id": "0_5JvbsR8RM",
+          "duration": 9483,
+          "durationStr": "2:38:03",
+          "publishedAt": "2026-12-05T12:52:31+00:00",
+          "views": 12,
+          "likes": 4,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7211",
       "title": "Thức Tỉnh Thiên Phú Ngủ Thần Cấp SS Trong Trò Chơi Ác Mộng Sinh Tử | Đậu Đậu Vietsub",
@@ -3188,7 +3263,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i3.ytimg.com/vi/JdMK6Le7TJ4/hqdefault.jpg",
       "publishedAt": "2026-12-04T13:00:34+00:00",
       "updatedAt": "2026-12-04T13:00:34+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3226,7 +3301,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i2.ytimg.com/vi/ei1FtA_8zuo/hqdefault.jpg",
       "publishedAt": "2026-12-04T13:00:33+00:00",
       "updatedAt": "2026-12-04T13:00:33+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3263,7 +3338,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i2.ytimg.com/vi/qZw3iP5n-aU/hqdefault.jpg",
       "publishedAt": "2026-12-04T12:53:41+00:00",
       "updatedAt": "2026-12-04T12:53:41+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
