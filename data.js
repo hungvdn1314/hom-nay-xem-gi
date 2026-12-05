@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7187,
+    "totalFilms": 7188,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-05T03:00:59.463177+00:00",
+    "lastUpdated": "2026-12-05T03:15:38.954790+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -180,7 +180,7 @@ window.FILMS_DATA = {
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 141,
+      "filmCount": 142,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -244,6 +244,116 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_7190",
+      "title": "P1 | Nam Thần Biến Thành Con Gái: Vừa Nhập Học Đã Khiến Cả Trường Chấn Động Vì Nhan Sắc Tuyệt Đỉnh!",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 8759,
+      "totalDurationStr": "2 giờ 25 phút",
+      "totalViews": 0,
+      "totalLikes": 1,
+      "review": "🎬 【Nam Thần Thẳng Tính Bất Ngờ Biến Thành Con Gái: Vừa Nhập Học Đã Khiến Cả Trường Chấn Động Vì Nhan Sắc Tuyệt Đỉnh!】 🌸😳 Vốn là một nam thần có tính cách thẳng thắn, nhân vật chính bất ngờ gặp phải biến cố khó tin khi biến thành một cô gái sở hữu nhan sắc tuyệt đỉnh! Chưa kịp thích nghi với thân phận mới, ngay ngày đầu nhập học, vẻ đẹp nổi bật đã khiến...",
+      "genres": [
+        "Đô thị / Ngôn tình"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/tVoLQsvOR6U/hqdefault.jpg",
+      "publishedAt": "2026-12-05T03:09:23+00:00",
+      "updatedAt": "2026-12-05T03:09:23+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "P1 | Nam Thần Biến Thành Con Gái: Vừa Nhập Học Đã Khiến Cả Trường Chấn Động Vì Nhan Sắc Tuyệt Đỉnh!",
+          "url": "https://www.youtube.com/watch?v=tVoLQsvOR6U",
+          "id": "tVoLQsvOR6U",
+          "duration": 8759,
+          "durationStr": "2:25:59",
+          "publishedAt": "2026-12-05T03:09:23+00:00",
+          "views": 0,
+          "likes": 1,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_154",
+      "title": "Toàn Dân Chuyển Chức, Nam Chính Hóa Mỹ Nữ Sở Hữu Hỏa Lực Vô Hạn!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 3,
+      "partsStr": "3 phần",
+      "totalDurationSec": 88230,
+      "totalDurationStr": "24 giờ 30 phút",
+      "totalViews": 19034,
+      "totalLikes": 11,
+      "review": "",
+      "genres": [
+        "Trò chơi / Phó bản",
+        "Đô thị / Ngôn tình"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/0_TdGO5XlS4/hqdefault.jpg",
+      "publishedAt": "2026-11-20T00:00:00+00:00",
+      "updatedAt": "2026-12-05T03:00:03+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "17 GIỜ THỎA MÃN | Toàn Dân Chuyển Chức, Nam Chính Hóa Mỹ Nữ Sở Hữu Hỏa Lực Vô Hạn!",
+          "url": "https://www.youtube.com/watch?v=0_TdGO5XlS4",
+          "id": "0_TdGO5XlS4",
+          "duration": 61598,
+          "durationStr": "17:06:38",
+          "publishedAt": "2026-11-20T00:00:00+00:00",
+          "views": 19000,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "2ksub",
+          "channelName": "2K Sub"
+        },
+        {
+          "index": 2,
+          "label": "Mùa 4",
+          "title": "SS4 | Toàn Dân Chuyển Chức, Nam Chính Hóa Mỹ Nữ Sở Hữu Hỏa Lực Vô Hạn!",
+          "url": "https://www.youtube.com/watch?v=WTcgE2y9BUM",
+          "id": "WTcgE2y9BUM",
+          "duration": 13250,
+          "durationStr": "3:40:50",
+          "publishedAt": "2026-11-27T03:00:22+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "2ksub",
+          "channelName": "2K Sub"
+        },
+        {
+          "index": 3,
+          "label": "Mùa 5",
+          "title": "SS5 | Toàn Dân Chuyển Chức, Nam Chính Hóa Mỹ Nữ Sở Hữu Hỏa Lực Vô Hạn!",
+          "url": "https://www.youtube.com/watch?v=wqFHdPnB2JQ",
+          "id": "wqFHdPnB2JQ",
+          "duration": 13382,
+          "durationStr": "3:43:02",
+          "publishedAt": "2026-12-05T03:00:03+00:00",
+          "views": 34,
+          "likes": 11,
+          "isRedundant": false,
+          "channelId": "2ksub",
+          "channelName": "2K Sub"
+        }
+      ],
+      "channelIds": [
+        "2ksub"
+      ]
+    },
     {
       "id": "film_7189",
       "title": "Full | Xuyên Không Làm Vua Côn Trùng Bị Tộc Rồng Khinh Thường Ta Dùng Biển Trùng Càn Quét Thiên Hạ",
@@ -3057,7 +3167,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i3.ytimg.com/vi/f-yMjS0RExo/hqdefault.jpg",
       "publishedAt": "2026-12-04T03:12:46+00:00",
       "updatedAt": "2026-12-04T03:12:46+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -23797,64 +23907,6 @@ window.FILMS_DATA = {
           "likes": 0,
           "isRedundant": false
         }
-      ]
-    },
-    {
-      "id": "film_154",
-      "title": "Toàn Dân Chuyển Chức, Nam Chính Hóa Mỹ Nữ Sở Hữu Hỏa Lực Vô Hạn!",
-      "channelId": "2ksub",
-      "channelName": "2K Sub",
-      "channelUrl": "https://www.youtube.com/@2KSUB2000",
-      "playlistUrl": null,
-      "totalParts": 2,
-      "partsStr": "2 phần",
-      "totalDurationSec": 74848,
-      "totalDurationStr": "20 giờ 47 phút",
-      "totalViews": 19000,
-      "totalLikes": 0,
-      "review": "",
-      "genres": [
-        "Trò chơi / Phó bản",
-        "Đô thị / Ngôn tình"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/0_TdGO5XlS4/hqdefault.jpg",
-      "publishedAt": "2026-11-20T00:00:00+00:00",
-      "updatedAt": "2026-11-27T03:00:22+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 1",
-          "title": "17 GIỜ THỎA MÃN | Toàn Dân Chuyển Chức, Nam Chính Hóa Mỹ Nữ Sở Hữu Hỏa Lực Vô Hạn!",
-          "url": "https://www.youtube.com/watch?v=0_TdGO5XlS4",
-          "id": "0_TdGO5XlS4",
-          "duration": 61598,
-          "durationStr": "17:06:38",
-          "publishedAt": "2026-11-20T00:00:00+00:00",
-          "views": 19000,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "2ksub",
-          "channelName": "2K Sub"
-        },
-        {
-          "index": 2,
-          "label": "Mùa 4",
-          "title": "SS4 | Toàn Dân Chuyển Chức, Nam Chính Hóa Mỹ Nữ Sở Hữu Hỏa Lực Vô Hạn!",
-          "url": "https://www.youtube.com/watch?v=WTcgE2y9BUM",
-          "id": "WTcgE2y9BUM",
-          "duration": 13250,
-          "durationStr": "3:40:50",
-          "publishedAt": "2026-11-27T03:00:22+00:00",
-          "views": 0,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "2ksub",
-          "channelName": "2K Sub"
-        }
-      ],
-      "channelIds": [
-        "2ksub"
       ]
     },
     {
