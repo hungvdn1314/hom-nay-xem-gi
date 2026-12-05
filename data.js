@@ -6,7 +6,7 @@ window.FILMS_DATA = {
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-05T15:15:57.353985+00:00",
+    "lastUpdated": "2026-12-05T15:30:44.684903+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -244,6 +244,209 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_7143",
+      "title": "Phần 2- 1: Trảm Thần Quan Thân Thể Mang Thần Tai",
+      "channelId": "naophangtutien",
+      "channelName": "Não Phẳng Tu Tiên",
+      "channelUrl": "https://www.youtube.com/@nao-phang",
+      "playlistUrl": null,
+      "totalParts": 8,
+      "partsStr": "8 phần",
+      "totalDurationSec": 88869,
+      "totalDurationStr": "24 giờ 41 phút",
+      "totalViews": 86,
+      "totalLikes": 4,
+      "review": "Tên Phim: Trảm Thần Quan Thân Thể Mang Thần Tai 👉 “Video này chạy bằng cơm với niềm đam mê 🥲 Ai thương thì donate cho ad có động lực tiếp tục nha! Không có gì ngoài lòng biết ơn 🚀” Từ khoá: ✔ Phàm Nhân Bách Thế Thư ✔ Phim Hoạt Hình Trung Quốc ✔ Hoạt Hình 3D ✔ Hoạt Hình Xuyên Không ✔ Hoạt Hình Cổ Trang ✔ Hoạt Hình TQ ✔ HHTQ ✔ HH3D ✔ Hoạt Hình Hay Nhất ✔...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Võ hiệp / Cổ trang"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/ddzOLZwMBJ4/hqdefault.jpg",
+      "publishedAt": "2026-12-03T17:52:57+00:00",
+      "updatedAt": "2026-12-05T15:20:21+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Phần 1: Trảm Thần Quan Thân Thể Mang Thần Tai",
+          "url": "https://www.youtube.com/watch?v=36kHuLjNbvg",
+          "id": "36kHuLjNbvg",
+          "duration": 12343,
+          "durationStr": "3:25:43",
+          "publishedAt": "2026-12-03T17:58:05+00:00",
+          "views": 1,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "naophangtutien",
+          "channelName": "Não Phẳng Tu Tiên"
+        },
+        {
+          "index": 2,
+          "label": "Phần 2",
+          "title": "Phần 2- 2:  Trảm Thần Quan Thân Thể Mang Thần Tai",
+          "url": "https://www.youtube.com/watch?v=aynJpaKmxiI",
+          "id": "aynJpaKmxiI",
+          "duration": 10185,
+          "durationStr": "2:49:45",
+          "publishedAt": "2026-12-03T17:56:53+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "naophangtutien",
+          "channelName": "Não Phẳng Tu Tiên"
+        },
+        {
+          "index": 3,
+          "label": "Phần 2.1",
+          "title": "Phần 2- 1: Trảm Thần Quan Thân Thể Mang Thần Tai",
+          "url": "https://www.youtube.com/watch?v=ddzOLZwMBJ4",
+          "id": "ddzOLZwMBJ4",
+          "duration": 9696,
+          "durationStr": "2:41:36",
+          "publishedAt": "2026-12-03T17:52:57+00:00",
+          "views": 7,
+          "likes": 0,
+          "isRedundant": false
+        },
+        {
+          "index": 4,
+          "label": "Phần 3.2",
+          "title": "Phần 3-P2: Trảm Thần Quan Thân Thể Mang Thần Tai",
+          "url": "https://www.youtube.com/watch?v=dkkXXq66RMk",
+          "id": "dkkXXq66RMk",
+          "duration": 10278,
+          "durationStr": "2:51:18",
+          "publishedAt": "2026-12-03T18:05:54+00:00",
+          "views": 4,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "naophangtutien",
+          "channelName": "Não Phẳng Tu Tiên"
+        },
+        {
+          "index": 5,
+          "label": "Phần 4.1",
+          "title": "Phần 4- P1: Trảm Thần Quan: Thân Thể Mang Thần Tai",
+          "url": "https://www.youtube.com/watch?v=uZ_dw0dAM_A",
+          "id": "uZ_dw0dAM_A",
+          "duration": 10589,
+          "durationStr": "2:56:29",
+          "publishedAt": "2026-12-05T15:20:21+00:00",
+          "views": 8,
+          "likes": 1,
+          "isRedundant": false,
+          "channelId": "naophangtutien",
+          "channelName": "Não Phẳng Tu Tiên"
+        },
+        {
+          "index": 6,
+          "label": "Phần 4.2",
+          "title": "Phần 4- P2: Trảm Thần Quan: Thân Thể Mang Thần Tai",
+          "url": "https://www.youtube.com/watch?v=PZu2Ay5u9ew",
+          "id": "PZu2Ay5u9ew",
+          "duration": 10991,
+          "durationStr": "3:03:11",
+          "publishedAt": "2026-12-05T15:20:02+00:00",
+          "views": 3,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "naophangtutien",
+          "channelName": "Não Phẳng Tu Tiên"
+        },
+        {
+          "index": 7,
+          "label": "Phần 4.3",
+          "title": "Phần 4- P3: Trảm Thần Quan: Thân Thể Mang Thần Tai",
+          "url": "https://www.youtube.com/watch?v=vSo7zdh6AbM",
+          "id": "vSo7zdh6AbM",
+          "duration": 16092,
+          "durationStr": "4:28:12",
+          "publishedAt": "2026-12-05T15:19:45+00:00",
+          "views": 7,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "naophangtutien",
+          "channelName": "Não Phẳng Tu Tiên"
+        },
+        {
+          "index": 8,
+          "label": "Phần 5.1",
+          "title": "Phần 5- P1: Trảm Thần Quan: Thân Thể Mang Thần Tai",
+          "url": "https://www.youtube.com/watch?v=VU-9GofpaQc",
+          "id": "VU-9GofpaQc",
+          "duration": 8695,
+          "durationStr": "2:24:55",
+          "publishedAt": "2026-12-05T15:19:27+00:00",
+          "views": 56,
+          "likes": 3,
+          "isRedundant": false,
+          "channelId": "naophangtutien",
+          "channelName": "Não Phẳng Tu Tiên"
+        }
+      ],
+      "channelIds": [
+        "naophangtutien"
+      ]
+    },
+    {
+      "id": "film_1517",
+      "title": "Phần 2: Bị Coi Là Phế Vật, Thiếu Chủ Âm Thầm Tu Luyện Thành Cường Giả Nghịch Thiên",
+      "channelId": "naophangtutien",
+      "channelName": "Não Phẳng Tu Tiên",
+      "channelUrl": "https://www.youtube.com/@nao-phang",
+      "playlistUrl": null,
+      "totalParts": 2,
+      "partsStr": "2 phần",
+      "totalDurationSec": 17409,
+      "totalDurationStr": "4 giờ 50 phút",
+      "totalViews": 5058,
+      "totalLikes": 6,
+      "review": "",
+      "genres": [
+        "Tu tiên / Huyền huyễn"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/urRKC07cJt8/hqdefault.jpg",
+      "publishedAt": "2026-10-29T00:00:00+00:00",
+      "updatedAt": "2026-12-05T15:08:11+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 2",
+          "title": "Phần 2: Bị Coi Là Phế Vật, Thiếu Chủ Âm Thầm Tu Luyện Thành Cường Giả Nghịch Thiên",
+          "url": "https://www.youtube.com/watch?v=urRKC07cJt8",
+          "id": "urRKC07cJt8",
+          "duration": 8940,
+          "durationStr": "2:29:00",
+          "publishedAt": "2026-10-29T00:00:00+00:00",
+          "views": 5000,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "naophangtutien",
+          "channelName": "Não Phẳng Tu Tiên"
+        },
+        {
+          "index": 2,
+          "label": "Phần 3",
+          "title": "Phần 3: Bị Coi Là Phế Vật, Thiếu Chủ Âm Thầm Tu Luyện Thành Cường Giả Nghịch Thiên",
+          "url": "https://www.youtube.com/watch?v=Ui7wrYHdeiU",
+          "id": "Ui7wrYHdeiU",
+          "duration": 8469,
+          "durationStr": "2:21:09",
+          "publishedAt": "2026-12-05T15:08:11+00:00",
+          "views": 58,
+          "likes": 6,
+          "isRedundant": false,
+          "channelId": "naophangtutien",
+          "channelName": "Não Phẳng Tu Tiên"
+        }
+      ],
+      "channelIds": [
+        "naophangtutien"
+      ]
+    },
     {
       "id": "film_7218",
       "title": "Full Phần 1 |【Đóng Sai Thân Phận Là Chết: Tôi Vô Hạn Chuyển Sinh Trong Trò Chơi Kinh Dị!】",
@@ -6497,92 +6700,6 @@ window.FILMS_DATA = {
           "views": 8,
           "likes": 0,
           "isRedundant": false
-        }
-      ],
-      "channelIds": [
-        "naophangtutien"
-      ]
-    },
-    {
-      "id": "film_7143",
-      "title": "Phần 2- 1: Trảm Thần Quan Thân Thể Mang Thần Tai",
-      "channelId": "naophangtutien",
-      "channelName": "Não Phẳng Tu Tiên",
-      "channelUrl": "https://www.youtube.com/@nao-phang",
-      "playlistUrl": null,
-      "totalParts": 4,
-      "partsStr": "4 phần",
-      "totalDurationSec": 42502,
-      "totalDurationStr": "11 giờ 48 phút",
-      "totalViews": 12,
-      "totalLikes": 0,
-      "review": "Tên Phim: Trảm Thần Quan Thân Thể Mang Thần Tai 👉 “Video này chạy bằng cơm với niềm đam mê 🥲 Ai thương thì donate cho ad có động lực tiếp tục nha! Không có gì ngoài lòng biết ơn 🚀” Từ khoá: ✔ Phàm Nhân Bách Thế Thư ✔ Phim Hoạt Hình Trung Quốc ✔ Hoạt Hình 3D ✔ Hoạt Hình Xuyên Không ✔ Hoạt Hình Cổ Trang ✔ Hoạt Hình TQ ✔ HHTQ ✔ HH3D ✔ Hoạt Hình Hay Nhất ✔...",
-      "genres": [
-        "Tu tiên / Huyền huyễn",
-        "Võ hiệp / Cổ trang"
-      ],
-      "thumbnail": "https://i1.ytimg.com/vi/ddzOLZwMBJ4/hqdefault.jpg",
-      "publishedAt": "2026-12-03T17:52:57+00:00",
-      "updatedAt": "2026-12-03T18:05:54+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 1",
-          "title": "Phần 1: Trảm Thần Quan Thân Thể Mang Thần Tai",
-          "url": "https://www.youtube.com/watch?v=36kHuLjNbvg",
-          "id": "36kHuLjNbvg",
-          "duration": 12343,
-          "durationStr": "3:25:43",
-          "publishedAt": "2026-12-03T17:58:05+00:00",
-          "views": 1,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "naophangtutien",
-          "channelName": "Não Phẳng Tu Tiên"
-        },
-        {
-          "index": 2,
-          "label": "Phần 2",
-          "title": "Phần 2- 2:  Trảm Thần Quan Thân Thể Mang Thần Tai",
-          "url": "https://www.youtube.com/watch?v=aynJpaKmxiI",
-          "id": "aynJpaKmxiI",
-          "duration": 10185,
-          "durationStr": "2:49:45",
-          "publishedAt": "2026-12-03T17:56:53+00:00",
-          "views": 0,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "naophangtutien",
-          "channelName": "Não Phẳng Tu Tiên"
-        },
-        {
-          "index": 3,
-          "label": "Phần 2.1",
-          "title": "Phần 2- 1: Trảm Thần Quan Thân Thể Mang Thần Tai",
-          "url": "https://www.youtube.com/watch?v=ddzOLZwMBJ4",
-          "id": "ddzOLZwMBJ4",
-          "duration": 9696,
-          "durationStr": "2:41:36",
-          "publishedAt": "2026-12-03T17:52:57+00:00",
-          "views": 7,
-          "likes": 0,
-          "isRedundant": false
-        },
-        {
-          "index": 4,
-          "label": "Phần 3.2",
-          "title": "Phần 3-P2: Trảm Thần Quan Thân Thể Mang Thần Tai",
-          "url": "https://www.youtube.com/watch?v=dkkXXq66RMk",
-          "id": "dkkXXq66RMk",
-          "duration": 10278,
-          "durationStr": "2:51:18",
-          "publishedAt": "2026-12-03T18:05:54+00:00",
-          "views": 4,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "naophangtutien",
-          "channelName": "Não Phẳng Tu Tiên"
         }
       ],
       "channelIds": [
@@ -113222,48 +113339,6 @@ window.FILMS_DATA = {
           "durationStr": "1:36:42",
           "publishedAt": "2026-10-29T00:00:00+00:00",
           "views": 26000,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "naophangtutien",
-          "channelName": "Não Phẳng Tu Tiên"
-        }
-      ],
-      "channelIds": [
-        "naophangtutien"
-      ]
-    },
-    {
-      "id": "film_1517",
-      "title": "Phần 2: Bị Coi Là Phế Vật, Thiếu Chủ Âm Thầm Tu Luyện Thành Cường Giả Nghịch Thiên",
-      "channelId": "naophangtutien",
-      "channelName": "Não Phẳng Tu Tiên",
-      "channelUrl": "https://www.youtube.com/@nao-phang",
-      "playlistUrl": null,
-      "totalParts": 1,
-      "partsStr": "1 phần (Phần 1)",
-      "totalDurationSec": 8940,
-      "totalDurationStr": "2 giờ 29 phút",
-      "totalViews": 5000,
-      "totalLikes": 0,
-      "review": "",
-      "genres": [
-        "Tu tiên / Huyền huyễn"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/urRKC07cJt8/hqdefault.jpg",
-      "publishedAt": "2026-10-29T00:00:00+00:00",
-      "updatedAt": "2026-10-29T00:00:00+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 2",
-          "title": "Phần 2: Bị Coi Là Phế Vật, Thiếu Chủ Âm Thầm Tu Luyện Thành Cường Giả Nghịch Thiên",
-          "url": "https://www.youtube.com/watch?v=urRKC07cJt8",
-          "id": "urRKC07cJt8",
-          "duration": 8940,
-          "durationStr": "2:29:00",
-          "publishedAt": "2026-10-29T00:00:00+00:00",
-          "views": 5000,
           "likes": 0,
           "isRedundant": false,
           "channelId": "naophangtutien",
