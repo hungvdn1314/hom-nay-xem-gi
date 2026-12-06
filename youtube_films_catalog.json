@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 7232,
+    "totalFilms": 7233,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-06T06:00:51.841013+00:00",
+    "lastUpdated": "2026-12-06T06:16:39.473707+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -180,7 +180,7 @@
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 157,
+      "filmCount": 158,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -244,6 +244,43 @@
     }
   ],
   "films": [
+    {
+      "id": "film_7235",
+      "title": "Full Phần 1 |【Thiên Tai Tận Thế: Bắt Đầu Bằng Việc Thu Gom Sạch Kho Hàng Toàn Cầu!】",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 25073,
+      "totalDurationStr": "6 giờ 57 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "🎬 【Thiên Tai Tận Thế: Bắt Đầu Bằng Việc Thu Gom Sạch Kho Hàng Toàn Cầu!】 🌍🌪️ Khi thiên tai tận thế sắp giáng lâm, nhân vật chính quyết định chuẩn bị cho cuộc chiến sinh tồn bằng một kế hoạch vô cùng táo bạo: thu gom sạch kho hàng toàn cầu! Từ lương thực, nước uống, thuốc men đến những vật tư thiết yếu, tất cả đều trở thành nguồn tài nguyên quý giá để đối...",
+      "genres": [
+        "Sinh tồn / Mạt thế"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/_n2gn_x00Ck/hqdefault.jpg",
+      "publishedAt": "2026-12-06T06:05:46+00:00",
+      "updatedAt": "2026-12-06T06:05:46+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full Phần 1 |【Thiên Tai Tận Thế: Bắt Đầu Bằng Việc Thu Gom Sạch Kho Hàng Toàn Cầu!】",
+          "url": "https://www.youtube.com/watch?v=_n2gn_x00Ck",
+          "id": "_n2gn_x00Ck",
+          "duration": 25073,
+          "durationStr": "6:57:53",
+          "publishedAt": "2026-12-06T06:05:46+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7234",
       "title": "8 GIỜ THỎA MÃN | Toàn Dân Ngự Thú: Thức Tỉnh Hệ Thống Biên Tập Rồng, Ta Tự Tạo Thần Long!",
