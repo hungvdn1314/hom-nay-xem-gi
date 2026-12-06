@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 7226,
+    "totalFilms": 7228,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-06T03:45:42.744109+00:00",
+    "lastUpdated": "2026-12-06T04:00:48.827465+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -154,7 +154,7 @@
       "id": "daudauvietsub",
       "name": "Đậu Đậu Vietsub",
       "url": "https://www.youtube.com/@daudau.vietsub",
-      "filmCount": 393
+      "filmCount": 394
     },
     {
       "id": "godsub",
@@ -180,7 +180,7 @@
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 155,
+      "filmCount": 156,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -244,6 +244,81 @@
     }
   ],
   "films": [
+    {
+      "id": "film_7229",
+      "title": "Từ Ca Đêm Khu 9 Đến Đại Học Lũng Nam: Hành Trình Sinh Tồn Giữa Bẫy Dị Loại | Đậu Đậu Vietsub",
+      "channelId": "daudauvietsub",
+      "channelName": "Đậu Đậu Vietsub",
+      "channelUrl": "https://www.youtube.com/@daudau.vietsub",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 0,
+      "totalDurationStr": "Đang cập nhật",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Từ Ca Đêm Khu 9 Đến Đại Học Lũng Nam: Hành Trình Sinh Tồn Giữa Bẫy Dị Loại | Đậu Đậu Vietsub 📋 TÓM TẮT : Trần Mặc và Lưu Kỳ làm thuê ở Khu 9, thoát bẫy dị loại tại nhà máy Tiểu An, rồi vướng ân oán ngầm khi nhập học Lũng Nam và chuẩn bị về nghỉ lễ 📋 THÔNG ĐIỆP TÍCH CỰC * Dù bị người đời gắn mác hay rơi vào nghịch cảnh khắc nghiệt, giá trị của bạn vẫn do...",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Đô thị / Ngôn tình"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/6a_SADa8fdQ/hqdefault.jpg",
+      "publishedAt": "2026-12-06T04:00:28+00:00",
+      "updatedAt": "2026-12-06T04:00:28+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Từ Ca Đêm Khu 9 Đến Đại Học Lũng Nam: Hành Trình Sinh Tồn Giữa Bẫy Dị Loại | Đậu Đậu Vietsub",
+          "url": "https://www.youtube.com/watch?v=6a_SADa8fdQ",
+          "id": "6a_SADa8fdQ",
+          "duration": 0,
+          "durationStr": "",
+          "publishedAt": "2026-12-06T04:00:28+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_7230",
+      "title": "Full Phần 1 |【Khắc Tinh Của Học Bá: Càng Bị Căm Ghét, Tôi Càng Trở Nên Mạnh Mẽ!】",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 15581,
+      "totalDurationStr": "4 giờ 19 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "🎬 【Khắc Tinh Của Học Bá: Càng Bị Căm Ghét, Tôi Càng Trở Nên Mạnh Mẽ!】 📚⚡ Trong khi những học bá không ngừng nỗ lực để nâng cao thành tích, nhân vật chính lại sở hữu một năng lực vô cùng đặc biệt: càng bị người khác căm ghét, bản thân càng trở nên mạnh mẽ! Thay vì lo lắng trước sự đố kỵ và những lời chỉ trích, anh lại biến chúng thành động lực để nâng cao...",
+      "genres": [
+        "Cao võ / Dị năng"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/zHhet41g6aQ/hqdefault.jpg",
+      "publishedAt": "2026-12-06T03:59:22+00:00",
+      "updatedAt": "2026-12-06T03:59:22+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full Phần 1 |【Khắc Tinh Của Học Bá: Càng Bị Căm Ghét, Tôi Càng Trở Nên Mạnh Mẽ!】",
+          "url": "https://www.youtube.com/watch?v=zHhet41g6aQ",
+          "id": "zHhet41g6aQ",
+          "duration": 15581,
+          "durationStr": "4:19:41",
+          "publishedAt": "2026-12-06T03:59:22+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7228",
       "title": "Xuyên Không Thành Cô Gái Mồ Côi, Thức Tỉnh Hệ Thống Núi Rừng, Dựa Vào Cả Ngọn Núi Đổi Đời!",
@@ -3083,7 +3158,7 @@
       "thumbnail": "https://i.ytimg.com/vi/_W0NhuczaFw/hqdefault.jpg",
       "publishedAt": "2026-11-18T00:00:00+00:00",
       "updatedAt": "2026-12-05T04:00:13+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3141,7 +3216,7 @@
       "thumbnail": "https://i1.ytimg.com/vi/toEDructq58/hqdefault.jpg",
       "publishedAt": "2026-12-05T04:00:10+00:00",
       "updatedAt": "2026-12-05T04:00:10+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
