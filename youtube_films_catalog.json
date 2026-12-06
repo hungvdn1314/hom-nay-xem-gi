@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 7238,
+    "totalFilms": 7239,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-06T09:00:49.025999+00:00",
+    "lastUpdated": "2026-12-06T09:15:47.709511+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -180,7 +180,7 @@
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 160,
+      "filmCount": 161,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -244,6 +244,44 @@
     }
   ],
   "films": [
+    {
+      "id": "film_7241",
+      "title": "Full END |【Ngày Đầu Về Nước, Bạn Trai Cũ Qua Mạng Bất Ngờ Trở Thành Vị Hôn Phu Của Tôi!】",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 4311,
+      "totalDurationStr": "1 giờ 11 phút",
+      "totalViews": 4,
+      "totalLikes": 1,
+      "review": "🎬 【Ngày Đầu Về Nước, Bạn Trai Cũ Qua Mạng Bất Ngờ Trở Thành Vị Hôn Phu Của Tôi!】 💍💕 Ngay ngày đầu tiên trở về nước, nữ chính bất ngờ phát hiện vị hôn phu được gia đình sắp đặt lại chính là người bạn trai cũ từng yêu qua mạng! Trớ trêu hơn, mọi người đều cho rằng cô chỉ là người thay thế cho Bạch Nguyệt Quang trong lòng anh, mà không hề hay biết thân phận...",
+      "genres": [
+        "Đô thị / Ngôn tình",
+        "Xuyên không / Trọng sinh"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/9SveRsXcN1w/hqdefault.jpg",
+      "publishedAt": "2026-12-06T09:09:01+00:00",
+      "updatedAt": "2026-12-06T09:09:01+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full END |【Ngày Đầu Về Nước, Bạn Trai Cũ Qua Mạng Bất Ngờ Trở Thành Vị Hôn Phu Của Tôi!】",
+          "url": "https://www.youtube.com/watch?v=9SveRsXcN1w",
+          "id": "9SveRsXcN1w",
+          "duration": 4311,
+          "durationStr": "1:11:51",
+          "publishedAt": "2026-12-06T09:09:01+00:00",
+          "views": 4,
+          "likes": 1,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7240",
       "title": "7 GIỜ THỎA MÃN | Xuyên Không Thành Thánh Tử Phế Vật, Ta Dùng Hệ Thống Triệu Hồi Bách Đế!",
