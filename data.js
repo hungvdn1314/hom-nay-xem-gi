@@ -6,7 +6,7 @@ window.FILMS_DATA = {
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-06T16:00:58.019478+00:00",
+    "lastUpdated": "2026-12-06T16:15:44.541517+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -244,6 +244,92 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_6583",
+      "title": "Phần 2 | Thiên Kim 3 Tuổi Thất Lạc Trở Về Cứu Cả Gia Tộc Tần Gia | Lara Sub",
+      "channelId": "larasub22",
+      "channelName": "Lara Sub",
+      "channelUrl": "https://www.youtube.com/@larasub22",
+      "playlistUrl": null,
+      "totalParts": 4,
+      "partsStr": "4 phần",
+      "totalDurationSec": 39479,
+      "totalDurationStr": "10 giờ 57 phút",
+      "totalViews": 23248,
+      "totalLikes": 418,
+      "review": "Thiên Kim 3 Tuổi Thất Lạc Trở Về Cứu Cả Gia Tộc Tần Gia — Tuyển tập hoạt hình 3D đặc sắc từ kênh Lara Sub.",
+      "genres": [
+        "Đô thị / Ngôn tình",
+        "Xuyên không / Trọng sinh"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/LdqS0T7YNSU/hqdefault.jpg",
+      "publishedAt": "2026-10-07T00:00:00+00:00",
+      "updatedAt": "2026-12-06T16:02:04+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full phần 1 | Thiên Kim 3 Tuổi Thất Lạc Trở Về Cứu Cả Gia Tộc Tần Gia | Lara Sub",
+          "url": "https://www.youtube.com/watch?v=6j_zexXFb-g",
+          "id": "6j_zexXFb-g",
+          "duration": 14243,
+          "durationStr": "3:57:23",
+          "publishedAt": "2026-10-07T00:00:00+00:00",
+          "views": 16590,
+          "likes": 270,
+          "isRedundant": false,
+          "channelId": "larasub22",
+          "channelName": "Lara Sub"
+        },
+        {
+          "index": 2,
+          "label": "Phần 2",
+          "title": "Phần 2 | Thiên Kim 3 Tuổi Thất Lạc Trở Về Cứu Cả Gia Tộc Tần Gia | Lara Sub",
+          "url": "https://www.youtube.com/watch?v=LdqS0T7YNSU",
+          "id": "LdqS0T7YNSU",
+          "duration": 9192,
+          "durationStr": "2:33:12",
+          "publishedAt": "2026-10-10T00:00:00+00:00",
+          "views": 2221,
+          "likes": 70,
+          "isRedundant": false
+        },
+        {
+          "index": 3,
+          "label": "Phần 3",
+          "title": "Phần 3 | Thiên Kim 3 Tuổi Thất Lạc Trở Về Cứu Cả Gia Tộc Tần Gia | Lara Sub",
+          "url": "https://www.youtube.com/watch?v=cQSXwIlswzw",
+          "id": "cQSXwIlswzw",
+          "duration": 8722,
+          "durationStr": "2:25:22",
+          "publishedAt": "2026-11-05T14:24:34+00:00",
+          "views": 4432,
+          "likes": 77,
+          "isRedundant": false,
+          "channelId": "larasub22",
+          "channelName": "Lara Sub"
+        },
+        {
+          "index": 4,
+          "label": "Phần 4",
+          "title": "Phần 4 | Thiên Kim 3 Tuổi Thất Lạc Trở Về Cứu Cả Gia Tộc Tần Gia | Lara Sub",
+          "url": "https://www.youtube.com/watch?v=NpUuUxE-xFY",
+          "id": "NpUuUxE-xFY",
+          "duration": 7322,
+          "durationStr": "2:02:02",
+          "publishedAt": "2026-12-06T16:02:04+00:00",
+          "views": 5,
+          "likes": 1,
+          "isRedundant": false,
+          "channelId": "larasub22",
+          "channelName": "Lara Sub"
+        }
+      ],
+      "channelIds": [
+        "larasub22"
+      ]
+    },
     {
       "id": "film_7255",
       "title": "Mùa 1 | Học Viện Thần Lâm",
@@ -94328,77 +94414,6 @@ window.FILMS_DATA = {
       "isRecent24h": false,
       "channelIds": [
         "tieusumuoi"
-      ]
-    },
-    {
-      "id": "film_6583",
-      "title": "Phần 2 | Thiên Kim 3 Tuổi Thất Lạc Trở Về Cứu Cả Gia Tộc Tần Gia | Lara Sub",
-      "channelId": "larasub22",
-      "channelName": "Lara Sub",
-      "channelUrl": "https://www.youtube.com/@larasub22",
-      "playlistUrl": null,
-      "totalParts": 3,
-      "partsStr": "3 phần",
-      "totalDurationSec": 32157,
-      "totalDurationStr": "8 giờ 55 phút",
-      "totalViews": 23243,
-      "totalLikes": 417,
-      "review": "Thiên Kim 3 Tuổi Thất Lạc Trở Về Cứu Cả Gia Tộc Tần Gia — Tuyển tập hoạt hình 3D đặc sắc từ kênh Lara Sub.",
-      "genres": [
-        "Đô thị / Ngôn tình",
-        "Xuyên không / Trọng sinh"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/LdqS0T7YNSU/hqdefault.jpg",
-      "publishedAt": "2026-10-07T00:00:00+00:00",
-      "updatedAt": "2026-11-05T14:24:34+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 1",
-          "title": "Full phần 1 | Thiên Kim 3 Tuổi Thất Lạc Trở Về Cứu Cả Gia Tộc Tần Gia | Lara Sub",
-          "url": "https://www.youtube.com/watch?v=6j_zexXFb-g",
-          "id": "6j_zexXFb-g",
-          "duration": 14243,
-          "durationStr": "3:57:23",
-          "publishedAt": "2026-10-07T00:00:00+00:00",
-          "views": 16590,
-          "likes": 270,
-          "isRedundant": false,
-          "channelId": "larasub22",
-          "channelName": "Lara Sub"
-        },
-        {
-          "index": 2,
-          "label": "Phần 2",
-          "title": "Phần 2 | Thiên Kim 3 Tuổi Thất Lạc Trở Về Cứu Cả Gia Tộc Tần Gia | Lara Sub",
-          "url": "https://www.youtube.com/watch?v=LdqS0T7YNSU",
-          "id": "LdqS0T7YNSU",
-          "duration": 9192,
-          "durationStr": "2:33:12",
-          "publishedAt": "2026-10-10T00:00:00+00:00",
-          "views": 2221,
-          "likes": 70,
-          "isRedundant": false
-        },
-        {
-          "index": 3,
-          "label": "Phần 3",
-          "title": "Phần 3 | Thiên Kim 3 Tuổi Thất Lạc Trở Về Cứu Cả Gia Tộc Tần Gia | Lara Sub",
-          "url": "https://www.youtube.com/watch?v=cQSXwIlswzw",
-          "id": "cQSXwIlswzw",
-          "duration": 8722,
-          "durationStr": "2:25:22",
-          "publishedAt": "2026-11-05T14:24:34+00:00",
-          "views": 4432,
-          "likes": 77,
-          "isRedundant": false,
-          "channelId": "larasub22",
-          "channelName": "Lara Sub"
-        }
-      ],
-      "channelIds": [
-        "larasub22"
       ]
     },
     {
