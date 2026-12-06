@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 7221,
+    "totalFilms": 7223,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-06T02:40:22.771105+00:00",
+    "lastUpdated": "2026-12-06T02:45:53.324972+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -92,7 +92,7 @@
       "id": "mycherrysub",
       "name": "MyCherrySub",
       "url": "https://www.youtube.com/@MyCherrySub",
-      "filmCount": 515,
+      "filmCount": 516,
       "groupId": "group_mycherrysub",
       "groupName": "Hệ Thống MyCherrySub"
     },
@@ -180,7 +180,7 @@
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 153,
+      "filmCount": 154,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -244,6 +244,82 @@
     }
   ],
   "films": [
+    {
+      "id": "film_7224",
+      "title": "[Full] Bị Hệ Thống Ép Yêu Tôi Bỏ Tiền Thuê Hoa Khôi Đóng Giả Bạn Gái Để Thoát Chết! | MyCherrySub",
+      "channelId": "mycherrysub",
+      "channelName": "MyCherrySub",
+      "channelUrl": "https://www.youtube.com/@MyCherrySub",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 8665,
+      "totalDurationStr": "2 giờ 24 phút",
+      "totalViews": 39,
+      "totalLikes": 7,
+      "review": "📽Phim: [Full] Bị Hệ Thống Ép Yêu Tôi Bỏ Tiền Thuê Hoa Khôi Đóng Giả Bạn Gái Để Thoát Chết! | MyCherrySub Tóm tắt: Kiếp trước là công tử ăn chơi, sau khi trọng sinh, Lục Thắng quyết tâm làm lại cuộc đời, thi đỗ Đại học Tài chính hàng đầu, đứng nhất chuyên ngành và làm lớp trưởng. Ngỡ tưởng sẽ thuận lợi bước lên đỉnh cao nhân sinh, cậu bất ngờ bị trói buộc...",
+      "genres": [
+        "Đô thị / Ngôn tình",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/BA0_wk7Mhbk/hqdefault.jpg",
+      "publishedAt": "2026-12-06T02:38:47+00:00",
+      "updatedAt": "2026-12-06T02:38:47+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "[Full] Bị Hệ Thống Ép Yêu Tôi Bỏ Tiền Thuê Hoa Khôi Đóng Giả Bạn Gái Để Thoát Chết! | MyCherrySub",
+          "url": "https://www.youtube.com/watch?v=BA0_wk7Mhbk",
+          "id": "BA0_wk7Mhbk",
+          "duration": 8665,
+          "durationStr": "2:24:25",
+          "publishedAt": "2026-12-06T02:38:47+00:00",
+          "views": 39,
+          "likes": 7,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_7225",
+      "title": "P1 | Thiên Đạo Sụp Đổ, Ta Xuyên Đến Hiện Đại Mở Khu Du Lịch Vạn Giới: Toàn Bộ NPC Đều Là Đại Lão",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 9669,
+      "totalDurationStr": "2 giờ 41 phút",
+      "totalViews": 31,
+      "totalLikes": 3,
+      "review": "🎬 【Thiên Đạo Sụp Đổ, Ta Xuyên Đến Hiện Đại Mở Khu Du Lịch Vạn Giới: Toàn Bộ NPC Đều Là Đại Lão Yêu Vương!】 🐉🏞️ Sau khi Thiên Đạo sụp đổ, nhân vật chính bất ngờ xuyên không đến thế giới hiện đại, bắt đầu hành trình xây dựng khu du lịch Vạn Giới vô cùng đặc biệt! Điều khiến mọi người kinh ngạc là những nhân viên NPC tưởng chừng chỉ đang hóa trang lại đều...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Xuyên không / Trọng sinh"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/bqCJRoDt-uI/hqdefault.jpg",
+      "publishedAt": "2026-12-06T02:31:53+00:00",
+      "updatedAt": "2026-12-06T02:31:53+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "P1 | Thiên Đạo Sụp Đổ, Ta Xuyên Đến Hiện Đại Mở Khu Du Lịch Vạn Giới: Toàn Bộ NPC Đều Là Đại Lão",
+          "url": "https://www.youtube.com/watch?v=bqCJRoDt-uI",
+          "id": "bqCJRoDt-uI",
+          "duration": 9669,
+          "durationStr": "2:41:09",
+          "publishedAt": "2026-12-06T02:31:53+00:00",
+          "views": 31,
+          "likes": 3,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7223",
       "title": "Full P3 01~134 | Bị Cả Giới Hào Môn Xa Lánh Vì Mở Đạo Quán, Cô Lại Được Tam Gia Cưng Chiều Hết Mực",
