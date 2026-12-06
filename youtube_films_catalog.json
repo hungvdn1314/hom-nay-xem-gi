@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 7254,
+    "totalFilms": 7255,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-06T22:15:39.183094+00:00",
+    "lastUpdated": "2026-12-06T22:30:49.967460+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -32,7 +32,7 @@
       "id": "melacreview",
       "name": "Mễ Lạc Review",
       "url": "https://www.youtube.com/@M%E1%BB%85L%E1%BA%A1cReview",
-      "filmCount": 167
+      "filmCount": 168
     },
     {
       "id": "thienanhstudio9",
@@ -244,6 +244,130 @@
     }
   ],
   "films": [
+    {
+      "id": "film_7257",
+      "title": "Mùa 10 | Vua Chống Lưng Thời Mạt Thế: Chơi Bẩn Mới Đứng Vững",
+      "channelId": "melacreview",
+      "channelName": "Mễ Lạc Review",
+      "channelUrl": "https://www.youtube.com/@M%E1%BB%85L%E1%BA%A1cReview",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 7706,
+      "totalDurationStr": "2 giờ 08 phút",
+      "totalViews": 13,
+      "totalLikes": 0,
+      "review": "Ủng hộ AD qua Tpbank 0396 0012 601 (NTL) or ghé shopee dưới cmt Mùa 10 | Vua Chống Lưng Thời Mạt Thế: Chơi Bẩn Mới Đứng VữngThiếu niên Tư Không Dã đến từ vùng không người dẫn dắt các đồng đội trong Nhất Mệnh Hội bám rễ tại Hắc Phủ, thúc đẩy kế hoạch \"Phong Thương Lợi Dân\" (làm đầy kho lương, mang lại lợi ích cho dân), nỗ lực cải thiện cuộc sống của tầng...",
+      "genres": [
+        "Sinh tồn / Mạt thế"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/iXw0L7WFTik/hqdefault.jpg",
+      "publishedAt": "2026-12-06T22:18:21+00:00",
+      "updatedAt": "2026-12-06T22:18:21+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 10",
+          "title": "Mùa 10 | Vua Chống Lưng Thời Mạt Thế: Chơi Bẩn Mới Đứng Vững",
+          "url": "https://www.youtube.com/watch?v=iXw0L7WFTik",
+          "id": "iXw0L7WFTik",
+          "duration": 7706,
+          "durationStr": "2:08:26",
+          "publishedAt": "2026-12-06T22:18:21+00:00",
+          "views": 13,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_430",
+      "title": "Nàng Đến Từ Màn Đêm",
+      "channelId": "melacreview",
+      "channelName": "Mễ Lạc Review",
+      "channelUrl": "https://www.youtube.com/@M%E1%BB%85L%E1%BA%A1cReview",
+      "playlistUrl": null,
+      "totalParts": 4,
+      "partsStr": "4 phần",
+      "totalDurationSec": 48815,
+      "totalDurationStr": "13 giờ 33 phút",
+      "totalViews": 25,
+      "totalLikes": 6,
+      "review": "Ủng hộ AD qua Tpbank 0396 0012 601 (NTL) or ghé shopee dưới cmt Mùa 1 + Mùa 2 | Nàng Đến Từ Màn Đêm Khương Ly thất lạc từ nhỏ, trong môi trường xa lạ đã tự rèn luyện cho mình bản lĩnh hơn người. Khi trưởng thành, cô mang theo tờ giấy xét nghiệm quan hệ huyết thống trở về nhà họ Khương ở Hải Thị, nhưng lại phát hiện cha mẹ ruột đã sớm nhận nuôi một cô con.",
+      "genres": [
+        "Xuyên không / Trọng sinh"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/KbioO4-V_Yc/hqdefault.jpg",
+      "publishedAt": "2026-11-17T02:06:32+00:00",
+      "updatedAt": "2026-12-06T22:17:54+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 1+2",
+          "title": "Mùa 1 + Mùa 2 | Nàng Đến Từ Màn Đêm",
+          "url": "https://www.youtube.com/watch?v=KbioO4-V_Yc",
+          "id": "KbioO4-V_Yc",
+          "duration": 19916,
+          "durationStr": "5:31:56",
+          "publishedAt": "2026-11-17T02:06:32+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        },
+        {
+          "index": 2,
+          "label": "Mùa 3",
+          "title": "Mùa 3 | Nàng Đến Từ Màn Đêm",
+          "url": "https://www.youtube.com/watch?v=jU3IoC8Z7Eo",
+          "id": "jU3IoC8Z7Eo",
+          "duration": 8411,
+          "durationStr": "2:20:11",
+          "publishedAt": "2026-11-30T19:13:08+00:00",
+          "views": 1,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        },
+        {
+          "index": 3,
+          "label": "Mùa 4",
+          "title": "Mùa 4 | Nàng Đến Từ Màn Đêm",
+          "url": "https://www.youtube.com/watch?v=QzmoFdr_N-4",
+          "id": "QzmoFdr_N-4",
+          "duration": 10567,
+          "durationStr": "2:56:07",
+          "publishedAt": "2026-12-04T19:41:48+00:00",
+          "views": 2,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        },
+        {
+          "index": 4,
+          "label": "Mùa 5",
+          "title": "Mùa 5 | Nàng Đến Từ Màn Đêm",
+          "url": "https://www.youtube.com/watch?v=UtKLaboD5tI",
+          "id": "UtKLaboD5tI",
+          "duration": 9921,
+          "durationStr": "2:45:21",
+          "publishedAt": "2026-12-06T22:17:54+00:00",
+          "views": 22,
+          "likes": 6,
+          "isRedundant": false,
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        }
+      ],
+      "channelIds": [
+        "melacreview"
+      ]
+    },
     {
       "id": "film_29",
       "title": "Trảm Thần Quan: Thần Tai Chi Thể",
@@ -2679,7 +2803,7 @@
       "thumbnail": "https://i1.ytimg.com/vi/xld2iIhkR6Y/hqdefault.jpg",
       "publishedAt": "2026-12-05T22:22:26+00:00",
       "updatedAt": "2026-12-05T22:22:26+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -5585,78 +5709,6 @@
           "likes": 0,
           "isRedundant": false
         }
-      ]
-    },
-    {
-      "id": "film_430",
-      "title": "Nàng Đến Từ Màn Đêm",
-      "channelId": "melacreview",
-      "channelName": "Mễ Lạc Review",
-      "channelUrl": "https://www.youtube.com/@M%E1%BB%85L%E1%BA%A1cReview",
-      "playlistUrl": null,
-      "totalParts": 3,
-      "partsStr": "3 phần",
-      "totalDurationSec": 38894,
-      "totalDurationStr": "10 giờ 48 phút",
-      "totalViews": 3,
-      "totalLikes": 0,
-      "review": "Ủng hộ AD qua Tpbank 0396 0012 601 (NTL) or ghé shopee dưới cmt Mùa 1 + Mùa 2 | Nàng Đến Từ Màn Đêm Khương Ly thất lạc từ nhỏ, trong môi trường xa lạ đã tự rèn luyện cho mình bản lĩnh hơn người. Khi trưởng thành, cô mang theo tờ giấy xét nghiệm quan hệ huyết thống trở về nhà họ Khương ở Hải Thị, nhưng lại phát hiện cha mẹ ruột đã sớm nhận nuôi một cô con.",
-      "genres": [
-        "Xuyên không / Trọng sinh"
-      ],
-      "thumbnail": "https://i4.ytimg.com/vi/KbioO4-V_Yc/hqdefault.jpg",
-      "publishedAt": "2026-11-17T02:06:32+00:00",
-      "updatedAt": "2026-12-04T19:41:48+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Mùa 1+2",
-          "title": "Mùa 1 + Mùa 2 | Nàng Đến Từ Màn Đêm",
-          "url": "https://www.youtube.com/watch?v=KbioO4-V_Yc",
-          "id": "KbioO4-V_Yc",
-          "duration": 19916,
-          "durationStr": "5:31:56",
-          "publishedAt": "2026-11-17T02:06:32+00:00",
-          "views": 0,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "melacreview",
-          "channelName": "Mễ Lạc Review"
-        },
-        {
-          "index": 2,
-          "label": "Mùa 3",
-          "title": "Mùa 3 | Nàng Đến Từ Màn Đêm",
-          "url": "https://www.youtube.com/watch?v=jU3IoC8Z7Eo",
-          "id": "jU3IoC8Z7Eo",
-          "duration": 8411,
-          "durationStr": "2:20:11",
-          "publishedAt": "2026-11-30T19:13:08+00:00",
-          "views": 1,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "melacreview",
-          "channelName": "Mễ Lạc Review"
-        },
-        {
-          "index": 3,
-          "label": "Mùa 4",
-          "title": "Mùa 4 | Nàng Đến Từ Màn Đêm",
-          "url": "https://www.youtube.com/watch?v=QzmoFdr_N-4",
-          "id": "QzmoFdr_N-4",
-          "duration": 10567,
-          "durationStr": "2:56:07",
-          "publishedAt": "2026-12-04T19:41:48+00:00",
-          "views": 2,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "melacreview",
-          "channelName": "Mễ Lạc Review"
-        }
-      ],
-      "channelIds": [
-        "melacreview"
       ]
     },
     {
