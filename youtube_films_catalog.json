@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 7234,
+    "totalFilms": 7236,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-06T07:45:44.263816+00:00",
+    "lastUpdated": "2026-12-06T08:00:59.315460+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -32,7 +32,7 @@
       "id": "melacreview",
       "name": "Mễ Lạc Review",
       "url": "https://www.youtube.com/@M%E1%BB%85L%E1%BA%A1cReview",
-      "filmCount": 165
+      "filmCount": 166
     },
     {
       "id": "thienanhstudio9",
@@ -130,7 +130,7 @@
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 739
+      "filmCount": 740
     },
     {
       "id": "naophangtutien",
@@ -244,6 +244,114 @@
     }
   ],
   "films": [
+    {
+      "id": "film_7238",
+      "title": "14 GIỜ 40 THỎA MÃN | Xuyên Không Tinh Tế: Cố Tình Thi Rớt, Ta Lại Thành Thiên Tài Chỉ Huy Quân Sự!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 0,
+      "totalDurationStr": "Đang cập nhật",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: 🚀 Khương Vãn Chi vốn là chuyên gia phân tích game, bất ngờ xuyên không đến thế giới tinh tế, trở thành thiên kim giàu có. Chỉ muốn nghỉ học về thừa kế gia sản, cô lại bị ràng buộc bởi hợp đồng quân bộ, không thể rời trường quân sự. 🔥 Để được đuổi học, Khương Vãn Chi cố tình tìm...",
+      "genres": [
+        "Cao võ / Dị năng",
+        "Xuyên không / Trọng sinh"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/9-EYwPkwwwI/hqdefault.jpg",
+      "publishedAt": "2026-12-06T08:00:31+00:00",
+      "updatedAt": "2026-12-06T08:00:31+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "14 GIỜ 40 THỎA MÃN | Xuyên Không Tinh Tế: Cố Tình Thi Rớt, Ta Lại Thành Thiên Tài Chỉ Huy Quân Sự!",
+          "url": "https://www.youtube.com/watch?v=9-EYwPkwwwI",
+          "id": "9-EYwPkwwwI",
+          "duration": 0,
+          "durationStr": "",
+          "publishedAt": "2026-12-06T08:00:31+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_7237",
+      "title": "Mùa 1 | Ai Bảo Tên Sơn Tặc Này Đi Tu Tiên!",
+      "channelId": "melacreview",
+      "channelName": "Mễ Lạc Review",
+      "channelUrl": "https://www.youtube.com/@M%E1%BB%85L%E1%BA%A1cReview",
+      "playlistUrl": null,
+      "totalParts": 3,
+      "partsStr": "3 phần",
+      "totalDurationSec": 22640,
+      "totalDurationStr": "6 giờ 17 phút",
+      "totalViews": 126,
+      "totalLikes": 11,
+      "review": "Ủng hộ AD qua Tpbank 0396 0012 601 (NTL) or ghé shopee dưới cmt Mùa 1 | Ai Bảo Tên Sơn Tặc Này Đi Tu Tiên! Thiếu niên tu tiên Thuần Tiểu Bạch đột phá cảnh giới, lĩnh ngộ đao kỹ uy lực, rồi tập hợp một nhóm đồng đội chuẩn bị lập nên Hắc Phong Trại. Trong phạm vi Đông Cảnh, các thế lực thi nhau bày mưu tính kế đủ kiểu; không ít tông môn bắt đầu học theo...",
+      "genres": [
+        "Tu tiên / Huyền huyễn"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/Ethrjupygq8/hqdefault.jpg",
+      "publishedAt": "2026-12-06T07:51:09+00:00",
+      "updatedAt": "2026-12-06T07:51:17+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 1",
+          "title": "Mùa 1 | Ai Bảo Tên Sơn Tặc Này Đi Tu Tiên!",
+          "url": "https://www.youtube.com/watch?v=Ethrjupygq8",
+          "id": "Ethrjupygq8",
+          "duration": 7216,
+          "durationStr": "2:00:16",
+          "publishedAt": "2026-12-06T07:51:09+00:00",
+          "views": 56,
+          "likes": 4,
+          "isRedundant": false
+        },
+        {
+          "index": 2,
+          "label": "Mùa 2",
+          "title": "Mùa 2 | Ai Bảo Tên Sơn Tặc Này Đi Tu Tiên!",
+          "url": "https://www.youtube.com/watch?v=XGSX8lXNAlw",
+          "id": "XGSX8lXNAlw",
+          "duration": 7500,
+          "durationStr": "2:05:00",
+          "publishedAt": "2026-12-06T07:51:14+00:00",
+          "views": 48,
+          "likes": 6,
+          "isRedundant": false,
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        },
+        {
+          "index": 3,
+          "label": "Mùa 4",
+          "title": "Mùa 4 | Ai Bảo Tên Sơn Tặc Này Đi Tu Tiên!",
+          "url": "https://www.youtube.com/watch?v=xs0YtQlpw3M",
+          "id": "xs0YtQlpw3M",
+          "duration": 7924,
+          "durationStr": "2:12:04",
+          "publishedAt": "2026-12-06T07:51:17+00:00",
+          "views": 22,
+          "likes": 1,
+          "isRedundant": false,
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        }
+      ],
+      "channelIds": [
+        "melacreview"
+      ]
+    },
     {
       "id": "film_1633",
       "title": "Thần Bếp Nhập Thể, Tôi Biến Quán Sa Huyện Thành “Hắc Điếm”",
@@ -2544,7 +2652,7 @@
       "thumbnail": "https://i2.ytimg.com/vi/mUekFVazAPA/hqdefault.jpg",
       "publishedAt": "2026-12-05T08:00:26+00:00",
       "updatedAt": "2026-12-05T08:00:26+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -2582,7 +2690,7 @@
       "thumbnail": "https://i.ytimg.com/vi/VwgK9LdDGZM/hqdefault.jpg",
       "publishedAt": "2026-11-11T04:53:59.404293+00:00",
       "updatedAt": "2026-12-05T07:46:51+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
