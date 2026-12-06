@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 7218,
+    "totalFilms": 7220,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-06T01:30:48.328452+00:00",
+    "lastUpdated": "2026-12-06T01:45:41.409387+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -74,7 +74,7 @@
       "id": "zzzphim",
       "name": "Zzzphim",
       "url": "https://www.youtube.com/@Zzzphim",
-      "filmCount": 357
+      "filmCount": 358
     },
     {
       "id": "gianhireview",
@@ -180,7 +180,7 @@
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 152,
+      "filmCount": 153,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -244,6 +244,82 @@
     }
   ],
   "films": [
+    {
+      "id": "film_7222",
+      "title": "Không Gian Của Tôi Xuất Hiện Trước Tận Thế 30 Ngày: Trọng Sinh Báo Thù, Tích Trữ Vật Tư Nghịch Thiên",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 11975,
+      "totalDurationStr": "3 giờ 19 phút",
+      "totalViews": 8,
+      "totalLikes": 7,
+      "review": "🎬 【Không Gian Của Tôi Xuất Hiện Trước Tận Thế 30 Ngày: Trọng Sinh Báo Thù, Tích Trữ Vật Tư Nghịch Thiên!】 🌍❄️ Trọng sinh trở về trước khi tận thế giáng lâm 30 ngày, nhân vật chính bất ngờ sở hữu không gian thần kỳ, mở ra cơ hội thay đổi hoàn toàn vận mệnh! Không muốn lặp lại bi kịch kiếp trước, nhân vật chính lập tức lên kế hoạch tích trữ lương thực,...",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Tu tiên / Huyền huyễn"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/IyP0dCKBw3Y/hqdefault.jpg",
+      "publishedAt": "2026-12-06T01:40:12+00:00",
+      "updatedAt": "2026-12-06T01:40:12+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Không Gian Của Tôi Xuất Hiện Trước Tận Thế 30 Ngày: Trọng Sinh Báo Thù, Tích Trữ Vật Tư Nghịch Thiên",
+          "url": "https://www.youtube.com/watch?v=IyP0dCKBw3Y",
+          "id": "IyP0dCKBw3Y",
+          "duration": 11975,
+          "durationStr": "3:19:35",
+          "publishedAt": "2026-12-06T01:40:12+00:00",
+          "views": 8,
+          "likes": 7,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_7221",
+      "title": "Trọng Sinh Sao Chép Vô Hạn Kỹ Năng Bị Động, Khiến Cường Giả Gục Ngã Bởi Chính Đòn Của Mình!",
+      "channelId": "zzzphim",
+      "channelName": "Zzzphim",
+      "channelUrl": "https://www.youtube.com/@Zzzphim",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 23083,
+      "totalDurationStr": "6 giờ 24 phút",
+      "totalViews": 3,
+      "totalLikes": 0,
+      "review": "Trọng Sinh Sao Chép Vô Hạn Kỹ Năng Bị Động, Khiến Cường Giả Gục Ngã Bởi Chính Đòn Của Mình!",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Xuyên không / Trọng sinh"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/uWWFVr5wAfM/hqdefault.jpg",
+      "publishedAt": "2026-12-06T01:38:02+00:00",
+      "updatedAt": "2026-12-06T01:38:02+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Trọng Sinh Sao Chép Vô Hạn Kỹ Năng Bị Động, Khiến Cường Giả Gục Ngã Bởi Chính Đòn Của Mình!",
+          "url": "https://www.youtube.com/watch?v=uWWFVr5wAfM",
+          "id": "uWWFVr5wAfM",
+          "duration": 23083,
+          "durationStr": "6:24:43",
+          "publishedAt": "2026-12-06T01:38:02+00:00",
+          "views": 3,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7220",
       "title": "Full Phần 1 | Xuyên Không Thành Anti-Fan Thất Nghiệp: Bị Ép Tham Gia Show Hẹn Hò Livestream",
