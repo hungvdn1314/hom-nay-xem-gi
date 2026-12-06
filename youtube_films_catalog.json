@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 7231,
+    "totalFilms": 7232,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-06T05:45:43.636348+00:00",
+    "lastUpdated": "2026-12-06T06:00:51.841013+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -130,7 +130,7 @@
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 737
+      "filmCount": 738
     },
     {
       "id": "naophangtutien",
@@ -244,6 +244,44 @@
     }
   ],
   "films": [
+    {
+      "id": "film_7234",
+      "title": "8 GIỜ THỎA MÃN | Toàn Dân Ngự Thú: Thức Tỉnh Hệ Thống Biên Tập Rồng, Ta Tự Tạo Thần Long!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 28956,
+      "totalDurationStr": "8 giờ 02 phút",
+      "totalViews": 0,
+      "totalLikes": 1,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: 🐉 Lâm Bắc xuyên không đến thế giới Ngự Thú Sư, thức tỉnh thiên phú Long Tộc Thân Hòa. Tưởng chừng đây là thiên phú vô dụng vì rồng quá hiếm, hắn bất ngờ kích hoạt Hệ Thống Biên Tập Long Tộc, có thể nhận ấu long, dung hợp nguyên liệu và chỉnh sửa khả năng của rồng. 🔥 Nhờ hệ thống...",
+      "genres": [
+        "Hệ thống / Thức tỉnh",
+        "Ngự thú / Tiến hóa"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/FouaI-loXrI/hqdefault.jpg",
+      "publishedAt": "2026-12-06T06:00:04+00:00",
+      "updatedAt": "2026-12-06T06:00:04+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "8 GIỜ THỎA MÃN | Toàn Dân Ngự Thú: Thức Tỉnh Hệ Thống Biên Tập Rồng, Ta Tự Tạo Thần Long!",
+          "url": "https://www.youtube.com/watch?v=FouaI-loXrI",
+          "id": "FouaI-loXrI",
+          "duration": 28956,
+          "durationStr": "8:02:36",
+          "publishedAt": "2026-12-06T06:00:04+00:00",
+          "views": 0,
+          "likes": 1,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7232",
       "title": "Pháo Đài Máu Giữa Tận Thế: Từ Xe Tải Rách Thành Cỗ Máy Hủy Diệt Của Lục Thần | Đậu Đậu Vietsub",
@@ -3062,7 +3100,7 @@
       "thumbnail": "https://i.ytimg.com/vi/Vk7RD94o-Wo/hqdefault.jpg",
       "publishedAt": "2026-11-17T00:00:00+00:00",
       "updatedAt": "2026-12-05T06:00:14+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
