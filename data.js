@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7252,
+    "totalFilms": 7254,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-06T14:00:55.227779+00:00",
+    "lastUpdated": "2026-12-06T14:15:45.177664+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -32,7 +32,7 @@ window.FILMS_DATA = {
       "id": "melacreview",
       "name": "Mễ Lạc Review",
       "url": "https://www.youtube.com/@M%E1%BB%85L%E1%BA%A1cReview",
-      "filmCount": 166
+      "filmCount": 167
     },
     {
       "id": "thienanhstudio9",
@@ -130,7 +130,7 @@ window.FILMS_DATA = {
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 745
+      "filmCount": 746
     },
     {
       "id": "naophangtutien",
@@ -244,6 +244,139 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_7255",
+      "title": "Mùa 1 | Học Viện Thần Lâm",
+      "channelId": "melacreview",
+      "channelName": "Mễ Lạc Review",
+      "channelUrl": "https://www.youtube.com/@M%E1%BB%85L%E1%BA%A1cReview",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 7279,
+      "totalDurationStr": "2 giờ 01 phút",
+      "totalViews": 67,
+      "totalLikes": 15,
+      "review": "Ủng hộ AD qua Tpbank 0396 0012 601 (NTL) or ghé shopee dưới cmt Mùa 1 | Học Viện Thần Lâm Thần hồn của tu chân giả Quyền Gia Vân xuyên tới thế giới luyện thể thời mạt thế, nhập vào thân xác một thiếu nữ bị vị hôn phu Hạ Chính Hạo và Mạc Sân Sân hãm hại đến chết. Dựa vào thực lực tu tiên, nàng tỏa sáng rực rỡ trong kỳ khảo hạch tại bãi săn thú; sau khi...",
+      "genres": [
+        "Cao võ / Dị năng",
+        "Tu tiên / Huyền huyễn"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/Nk1ULOsRCq8/hqdefault.jpg",
+      "publishedAt": "2026-12-06T14:10:12+00:00",
+      "updatedAt": "2026-12-06T14:10:12+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 1",
+          "title": "Mùa 1 | Học Viện Thần Lâm",
+          "url": "https://www.youtube.com/watch?v=Nk1ULOsRCq8",
+          "id": "Nk1ULOsRCq8",
+          "duration": 7279,
+          "durationStr": "2:01:19",
+          "publishedAt": "2026-12-06T14:10:12+00:00",
+          "views": 67,
+          "likes": 15,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_343",
+      "title": "Hệ Thống Ép Tôi Đến Cứu Người Bố Hắc Hóa Và Người Mẹ Mất Trí Nhớ",
+      "channelId": "akatsukireview",
+      "channelIds": [
+        "akatsukireview"
+      ],
+      "channelName": "Akatsuki Review",
+      "channelUrl": "https://www.youtube.com/@Akatsuki-KT",
+      "playlistUrl": null,
+      "totalParts": 2,
+      "partsStr": "2 phần",
+      "totalDurationSec": 5826,
+      "totalDurationStr": "1 giờ 37 phút",
+      "totalViews": 842,
+      "totalLikes": 1,
+      "review": "",
+      "genres": [
+        "Hệ thống / Thức tỉnh"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/CQNoys_jOx0/hqdefault.jpg",
+      "publishedAt": "2026-11-17T00:00:00+00:00",
+      "updatedAt": "2026-12-06T14:07:18+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Tập 1-17",
+          "title": "Tập 1-17 | Hệ Thống Ép Tôi Đến Cứu Người Bố Hắc Hóa Và Người Mẹ Mất Trí Nhớ | Akatsuki Review",
+          "url": "https://www.youtube.com/watch?v=CQNoys_jOx0",
+          "id": "CQNoys_jOx0",
+          "duration": 3291,
+          "durationStr": "54:51",
+          "publishedAt": "2026-11-17T00:00:00+00:00",
+          "views": 830,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "akatsukireview",
+          "channelName": "Akatsuki Review"
+        },
+        {
+          "index": 2,
+          "label": "Tập 18-29",
+          "title": "Tập 18-29 | Hệ Thống Ép Tôi Đến Cứu Người Bố Hắc Hóa Và Người Mẹ Mất Trí Nhớ | Akatsuki Review",
+          "url": "https://www.youtube.com/watch?v=aISxTpEORvs",
+          "id": "aISxTpEORvs",
+          "duration": 2535,
+          "durationStr": "42:15",
+          "publishedAt": "2026-12-06T14:07:18+00:00",
+          "views": 12,
+          "likes": 1,
+          "isRedundant": false,
+          "channelId": "akatsukireview",
+          "channelName": "Akatsuki Review"
+        }
+      ]
+    },
+    {
+      "id": "film_7256",
+      "title": "7 GIỜ 30 THỎA MÃN | Xuyên Không Về Năm Mất Mùa, Ta Thức Tỉnh Hệ Thống Săn Thú Làm Giàu!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 27361,
+      "totalDurationStr": "7 giờ 36 phút",
+      "totalViews": 245,
+      "totalLikes": 20,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: 🏹 Lâm Uyên xuyên không về thời cổ đại mất mùa, nhập vào thân xác một thiếu niên bị gia tộc đối xử bất công. Sau khi bị phạt quỳ suýt mất mạng, hắn thức tỉnh Hệ Thống Sinh Tồn Năm Mất Mùa, có thể dùng tiền đổi điểm để mua vật phẩm. 🔥 Không chấp nhận cảnh nghèo khó, Lâm Uyên lên núi...",
+      "genres": [
+        "Hệ thống / Thức tỉnh",
+        "Xuyên không / Trọng sinh"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/JorQyw6NNRM/hqdefault.jpg",
+      "publishedAt": "2026-12-06T14:00:16+00:00",
+      "updatedAt": "2026-12-06T14:00:16+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "7 GIỜ 30 THỎA MÃN | Xuyên Không Về Năm Mất Mùa, Ta Thức Tỉnh Hệ Thống Săn Thú Làm Giàu!",
+          "url": "https://www.youtube.com/watch?v=JorQyw6NNRM",
+          "id": "JorQyw6NNRM",
+          "duration": 27361,
+          "durationStr": "7:36:01",
+          "publishedAt": "2026-12-06T14:00:16+00:00",
+          "views": 245,
+          "likes": 20,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7254",
       "title": "Full Phần 1 |【Mỹ Thực Của Tôi Đều 0 Calo: Nhật Ký Bày Hàng Ngẫu Nhiên!】",
@@ -2538,7 +2671,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i4.ytimg.com/vi/3tcp6VToXxo/hqdefault.jpg",
       "publishedAt": "2026-12-05T14:12:57+00:00",
       "updatedAt": "2026-12-05T14:12:57+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -56119,48 +56252,6 @@ window.FILMS_DATA = {
           "durationStr": "4:13:41",
           "publishedAt": "2026-11-17T00:00:00+00:00",
           "views": 19000,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "akatsukireview",
-          "channelName": "Akatsuki Review"
-        }
-      ]
-    },
-    {
-      "id": "film_343",
-      "title": "Hệ Thống Ép Tôi Đến Cứu Người Bố Hắc Hóa Và Người Mẹ Mất Trí Nhớ",
-      "channelId": "akatsukireview",
-      "channelIds": [
-        "akatsukireview"
-      ],
-      "channelName": "Akatsuki Review",
-      "channelUrl": "https://www.youtube.com/@Akatsuki-KT",
-      "playlistUrl": null,
-      "totalParts": 1,
-      "partsStr": "1 phần (Phần 1)",
-      "totalDurationSec": 3291,
-      "totalDurationStr": "54 phút 51 giây",
-      "totalViews": 830,
-      "totalLikes": 0,
-      "review": "",
-      "genres": [
-        "Hệ thống / Thức tỉnh"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/CQNoys_jOx0/hqdefault.jpg",
-      "publishedAt": "2026-11-17T00:00:00+00:00",
-      "updatedAt": "2026-11-17T00:00:00+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Tập 1-17",
-          "title": "Tập 1-17 | Hệ Thống Ép Tôi Đến Cứu Người Bố Hắc Hóa Và Người Mẹ Mất Trí Nhớ | Akatsuki Review",
-          "url": "https://www.youtube.com/watch?v=CQNoys_jOx0",
-          "id": "CQNoys_jOx0",
-          "duration": 3291,
-          "durationStr": "54:51",
-          "publishedAt": "2026-11-17T00:00:00+00:00",
-          "views": 830,
           "likes": 0,
           "isRedundant": false,
           "channelId": "akatsukireview",
