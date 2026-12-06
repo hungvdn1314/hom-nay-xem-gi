@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 7248,
+    "totalFilms": 7249,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-06T12:31:01.392253+00:00",
+    "lastUpdated": "2026-12-06T12:45:42.185894+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -180,7 +180,7 @@
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 162,
+      "filmCount": 163,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -244,6 +244,43 @@
     }
   ],
   "films": [
+    {
+      "id": "film_7251",
+      "title": "Full Phần 1 |【Bé Câm Tận Thế: Những Con Búp Bê Tôi Nuôi Còn Đáng Sợ Hơn Cả Quái Vật!】",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 10619,
+      "totalDurationStr": "2 giờ 56 phút",
+      "totalViews": 10,
+      "totalLikes": 1,
+      "review": "🎬 【Bé Câm Tận Thế: Những Con Búp Bê Tôi Nuôi Còn Đáng Sợ Hơn Cả Quái Vật!】 🧸🌑 Giữa thế giới tận thế đầy rẫy quái vật và hiểm nguy, một bé con không thể cất tiếng nói lại sở hữu những người bạn vô cùng đặc biệt – những con búp bê mang sức mạnh đáng sợ! Tưởng chừng chỉ là những món đồ chơi vô hại, nào ngờ chúng lại là những tồn tại khiến ngay cả quái vật...",
+      "genres": [
+        "Sinh tồn / Mạt thế"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/nC7O6dTd4P4/hqdefault.jpg",
+      "publishedAt": "2026-12-06T12:40:40+00:00",
+      "updatedAt": "2026-12-06T12:40:40+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full Phần 1 |【Bé Câm Tận Thế: Những Con Búp Bê Tôi Nuôi Còn Đáng Sợ Hơn Cả Quái Vật!】",
+          "url": "https://www.youtube.com/watch?v=nC7O6dTd4P4",
+          "id": "nC7O6dTd4P4",
+          "duration": 10619,
+          "durationStr": "2:56:59",
+          "publishedAt": "2026-12-06T12:40:40+00:00",
+          "views": 10,
+          "likes": 1,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_4970",
       "title": "Vũ Động Càn Khôn",
