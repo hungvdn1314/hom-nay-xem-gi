@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7228,
+    "totalFilms": 7231,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-06T04:45:41.098524+00:00",
+    "lastUpdated": "2026-12-06T05:00:47.624776+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -130,7 +130,7 @@ window.FILMS_DATA = {
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 736
+      "filmCount": 737
     },
     {
       "id": "naophangtutien",
@@ -154,7 +154,7 @@ window.FILMS_DATA = {
       "id": "daudauvietsub",
       "name": "Đậu Đậu Vietsub",
       "url": "https://www.youtube.com/@daudau.vietsub",
-      "filmCount": 394
+      "filmCount": 395
     },
     {
       "id": "godsub",
@@ -180,7 +180,7 @@ window.FILMS_DATA = {
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 156,
+      "filmCount": 157,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -244,6 +244,119 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_7232",
+      "title": "Pháo Đài Máu Giữa Tận Thế: Từ Xe Tải Rách Thành Cỗ Máy Hủy Diệt Của Lục Thần | Đậu Đậu Vietsub",
+      "channelId": "daudauvietsub",
+      "channelName": "Đậu Đậu Vietsub",
+      "channelUrl": "https://www.youtube.com/@daudau.vietsub",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 9040,
+      "totalDurationStr": "2 giờ 30 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Pháo Đài Máu Giữa Tận Thế: Từ Xe Tải Rách Thành Cỗ Máy Hủy Diệt Của Lục Thần | Đậu Đậu Vietsub 📋 TÓM TẮT : Lục Thần dùng song năng lực cơ khí và ma dược độ xe tải thành pháo đài, thâu tóm đoàn xe, vạch trần âm mưu tạo thần của giáo đoàn và phản công. 📋 THÔNG ĐIỆP TÍCH CỰC * Dù bị người đời gắn mác hay rơi vào nghịch cảnh khắc nghiệt, giá trị của bạn vẫn...",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Cao võ / Dị năng"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/X2WNyoM1oYI/hqdefault.jpg",
+      "publishedAt": "2026-12-06T05:00:08+00:00",
+      "updatedAt": "2026-12-06T05:00:08+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Pháo Đài Máu Giữa Tận Thế: Từ Xe Tải Rách Thành Cỗ Máy Hủy Diệt Của Lục Thần | Đậu Đậu Vietsub",
+          "url": "https://www.youtube.com/watch?v=X2WNyoM1oYI",
+          "id": "X2WNyoM1oYI",
+          "duration": 9040,
+          "durationStr": "2:30:40",
+          "publishedAt": "2026-12-06T05:00:08+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_7231",
+      "title": "12 GIỜ 50 THỎA MÃN | Toàn Dân Sinh Tồn: Ta Cùng Thanh Mai Trúc Mã Xây Nhà Cây Thành Pháo Đài!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 46387,
+      "totalDurationStr": "12 giờ 53 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: ⚔️ Vương Bình An cùng cô bạn thanh mai trúc mã Ninh Tuyết bất ngờ bị đưa vào thế giới sinh tồn, nơi mỗi đội hai người được cấp một lõi nhà cây. Để sống sót, họ phải thu thập tài nguyên, săn quái, nâng cấp nơi trú ẩn và đối mặt với những nguy hiểm trong đêm. 🔥 Vương Bình An thức...",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Trò chơi / Phó bản"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/mHKy82ja0aA/hqdefault.jpg",
+      "publishedAt": "2026-12-06T05:00:07+00:00",
+      "updatedAt": "2026-12-06T05:00:07+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "12 GIỜ 50 THỎA MÃN | Toàn Dân Sinh Tồn: Ta Cùng Thanh Mai Trúc Mã Xây Nhà Cây Thành Pháo Đài!",
+          "url": "https://www.youtube.com/watch?v=mHKy82ja0aA",
+          "id": "mHKy82ja0aA",
+          "duration": 46387,
+          "durationStr": "12:53:07",
+          "publishedAt": "2026-12-06T05:00:07+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_7233",
+      "title": "Kỳ Ngộ Bắt Hải Sản:Trọng Sinh Về Thập Niên 80, Ta Đoạn Tuyệt Quan Hệ Gia Đình, Bắt Đầu Cuộc Sống Mới",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 19615,
+      "totalDurationStr": "5 giờ 26 phút",
+      "totalViews": 11,
+      "totalLikes": 0,
+      "review": "🎬 【Kỳ Ngộ Bắt Hải Sản: Trọng Sinh Về Thập Niên 80, Ta Đoạn Tuyệt Quan Hệ Gia Đình, Bắt Đầu Cuộc Sống Mới Bên Bờ Biển!】 🌊🦀 Trọng sinh trở về thập niên 80, nhân vật chính quyết tâm không lặp lại những tháng ngày đau khổ của kiếp trước, dứt khoát đoạn tuyệt quan hệ gia đình và bắt đầu cuộc sống mới bên bờ biển! Dựa vào những kỳ ngộ khi đánh bắt hải sản,...",
+      "genres": [
+        "Xuyên không / Trọng sinh"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/iW5ARMFAfQI/hqdefault.jpg",
+      "publishedAt": "2026-12-06T04:53:30+00:00",
+      "updatedAt": "2026-12-06T04:53:30+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Kỳ Ngộ Bắt Hải Sản:Trọng Sinh Về Thập Niên 80, Ta Đoạn Tuyệt Quan Hệ Gia Đình, Bắt Đầu Cuộc Sống Mới",
+          "url": "https://www.youtube.com/watch?v=iW5ARMFAfQI",
+          "id": "iW5ARMFAfQI",
+          "duration": 19615,
+          "durationStr": "5:26:55",
+          "publishedAt": "2026-12-06T04:53:30+00:00",
+          "views": 11,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7229",
       "title": "Từ Ca Đêm Khu 9 Đến Đại Học Lũng Nam: Hành Trình Sinh Tồn Giữa Bẫy Dị Loại | Đậu Đậu Vietsub",
@@ -3103,7 +3216,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i4.ytimg.com/vi/OOUpytRBmII/hqdefault.jpg",
       "publishedAt": "2026-12-05T05:00:17+00:00",
       "updatedAt": "2026-12-05T05:00:17+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3141,7 +3254,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i3.ytimg.com/vi/6BBd4e0jUV0/hqdefault.jpg",
       "publishedAt": "2026-12-05T04:53:59+00:00",
       "updatedAt": "2026-12-05T04:53:59+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
