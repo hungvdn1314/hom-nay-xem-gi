@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7242,
+    "totalFilms": 7244,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-06T10:45:39.808517+00:00",
+    "lastUpdated": "2026-12-06T11:01:03.514991+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -130,7 +130,7 @@ window.FILMS_DATA = {
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 742
+      "filmCount": 743
     },
     {
       "id": "naophangtutien",
@@ -154,7 +154,7 @@ window.FILMS_DATA = {
       "id": "daudauvietsub",
       "name": "Đậu Đậu Vietsub",
       "url": "https://www.youtube.com/@daudau.vietsub",
-      "filmCount": 396
+      "filmCount": 397
     },
     {
       "id": "godsub",
@@ -244,6 +244,82 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_7246",
+      "title": "Kẻ Vô Danh Giữa Cõi Tu Tiên Và Bí Mật 36 Thế Kỷ | Đậu Đậu Vietsub",
+      "channelId": "daudauvietsub",
+      "channelName": "Đậu Đậu Vietsub",
+      "channelUrl": "https://www.youtube.com/@daudau.vietsub",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 0,
+      "totalDurationStr": "Đang cập nhật",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Kẻ Vô Danh Giữa Cõi Tu Tiên Và Bí Mật 36 Thế Kỷ | Đậu Đậu Vietsub 📋 TÓM TẮT : Tạ Vô Cữu xuyên không, dùng sức mạnh trấn áp phá âm mưu Nghịch Hằng Hội, lật mặt kẻ chủ mưu 3.600 năm, mở đường Thiên Môn mới và xông thẳng lên Tiên Đình 📋 THÔNG ĐIỆP TÍCH CỰC * Dù bị người đời gắn mác hay rơi vào nghịch cảnh khắc nghiệt, giá trị của bạn vẫn do chính bạn định...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Xuyên không / Trọng sinh"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/hL5YPGJLZU4/hqdefault.jpg",
+      "publishedAt": "2026-12-06T11:00:32+00:00",
+      "updatedAt": "2026-12-06T11:00:32+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Kẻ Vô Danh Giữa Cõi Tu Tiên Và Bí Mật 36 Thế Kỷ | Đậu Đậu Vietsub",
+          "url": "https://www.youtube.com/watch?v=hL5YPGJLZU4",
+          "id": "hL5YPGJLZU4",
+          "duration": 0,
+          "durationStr": "",
+          "publishedAt": "2026-12-06T11:00:32+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_7245",
+      "title": "9 GIỜ THỎA MÃN | Trấn Linh Vệ: Thức Tỉnh Thập Đại Linh Thị, Ta Triệu Hồi Quân Đoàn Trấn Áp Quỷ Vương",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 0,
+      "totalDurationStr": "Đang cập nhật",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: ⚔️ Vân Niệm là thiếu chủ Trấn Linh Vệ, đã thức tỉnh Linh Thị từ 13 năm trước, trong khi người bình thường phải đợi đến 18 tuổi. Mang trách nhiệm bảo vệ Phàm Giới và Linh Giới, hắn bước vào Bất Dạ Quỷ Thành, đối đầu quỷ vật và những thế lực nguy hiểm. 🔥 Với sự trợ giúp của Yêu...",
+      "genres": [
+        "Trò chơi / Phó bản",
+        "Quỷ dị / Linh dị"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/BWjfxySC58Y/hqdefault.jpg",
+      "publishedAt": "2026-12-06T11:00:26+00:00",
+      "updatedAt": "2026-12-06T11:00:26+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "9 GIỜ THỎA MÃN | Trấn Linh Vệ: Thức Tỉnh Thập Đại Linh Thị, Ta Triệu Hồi Quân Đoàn Trấn Áp Quỷ Vương",
+          "url": "https://www.youtube.com/watch?v=BWjfxySC58Y",
+          "id": "BWjfxySC58Y",
+          "duration": 0,
+          "durationStr": "",
+          "publishedAt": "2026-12-06T11:00:26+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7244",
       "title": "Full END |【Lạc Vào Phó Bản Kinh Dị: Tôi Lại Nhầm Boss Bệnh Kiều Thành Đối Tượng Xem Mắt!】",
@@ -2540,7 +2616,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i2.ytimg.com/vi/qM7iSAnOgcg/hqdefault.jpg",
       "publishedAt": "2026-12-05T11:00:28+00:00",
       "updatedAt": "2026-12-05T11:00:28+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -2577,7 +2653,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i4.ytimg.com/vi/CTR8y6gsah8/hqdefault.jpg",
       "publishedAt": "2026-12-05T11:00:03+00:00",
       "updatedAt": "2026-12-05T11:00:03+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
