@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 7251,
+    "totalFilms": 7252,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-06T13:46:47.599605+00:00",
+    "lastUpdated": "2026-12-06T14:00:55.227779+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -180,7 +180,7 @@
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 164,
+      "filmCount": 165,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -244,6 +244,43 @@
     }
   ],
   "films": [
+    {
+      "id": "film_7254",
+      "title": "Full Phần 1 |【Mỹ Thực Của Tôi Đều 0 Calo: Nhật Ký Bày Hàng Ngẫu Nhiên!】",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 8301,
+      "totalDurationStr": "2 giờ 18 phút",
+      "totalViews": 36,
+      "totalLikes": 5,
+      "review": "🎬 【Mỹ Thực Của Tôi Đều 0 Calo: Nhật Ký Bày Hàng Ngẫu Nhiên!】 👨‍🍳🍜 Sau khi nghỉ việc, lập trình viên Phương Nguyên vốn chỉ muốn nằm dài tận hưởng cuộc sống, nào ngờ lại bị Hệ Thống Bày Hàng Mạnh Nhất cưỡng chế liên kết! Mỗi tuần, hệ thống sẽ ngẫu nhiên thay đổi địa điểm bày hàng và món ăn kinh doanh, khiến anh liên tục gặp phải những tình huống dở khóc dở...",
+      "genres": [
+        "Hệ thống / Thức tỉnh"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/rWy9rh57QGw/hqdefault.jpg",
+      "publishedAt": "2026-12-06T13:49:05+00:00",
+      "updatedAt": "2026-12-06T13:49:05+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full Phần 1 |【Mỹ Thực Của Tôi Đều 0 Calo: Nhật Ký Bày Hàng Ngẫu Nhiên!】",
+          "url": "https://www.youtube.com/watch?v=rWy9rh57QGw",
+          "id": "rWy9rh57QGw",
+          "duration": 8301,
+          "durationStr": "2:18:21",
+          "publishedAt": "2026-12-06T13:49:05+00:00",
+          "views": 36,
+          "likes": 5,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7237",
       "title": "Mùa 1 | Ai Bảo Tên Sơn Tặc Này Đi Tu Tiên!",
@@ -2539,7 +2576,7 @@
       "thumbnail": "https://i2.ytimg.com/vi/iSu6kMPo-9Q/hqdefault.jpg",
       "publishedAt": "2026-12-05T14:00:27+00:00",
       "updatedAt": "2026-12-05T14:00:27+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
