@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 7246,
+    "totalFilms": 7247,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-06T11:45:34.454963+00:00",
+    "lastUpdated": "2026-12-06T12:00:52.589452+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -154,7 +154,7 @@
       "id": "daudauvietsub",
       "name": "Đậu Đậu Vietsub",
       "url": "https://www.youtube.com/@daudau.vietsub",
-      "filmCount": 397
+      "filmCount": 398
     },
     {
       "id": "godsub",
@@ -244,6 +244,43 @@
     }
   ],
   "films": [
+    {
+      "id": "film_7249",
+      "title": "Tận Thế Sương Đen: Dùng Đàn Kiến Hàng Vạn Con Xưng Bá Sinh Tồn | Đậu Đậu Vietsub",
+      "channelId": "daudauvietsub",
+      "channelName": "Đậu Đậu Vietsub",
+      "channelUrl": "https://www.youtube.com/@daudau.vietsub",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 9023,
+      "totalDurationStr": "2 giờ 30 phút",
+      "totalViews": 0,
+      "totalLikes": 1,
+      "review": "Tận Thế Sương Đen: Dùng Đàn Kiến Hàng Vạn Con Xưng Bá Sinh Tồn | Đậu Đậu Vietsub 📋 TÓM TẮT : Tiền Trình sinh tồn giữa sương đen và thiên tai khắc nghiệt, thu phục đàn kiến cùng đồng đội, vượt quái dị và đối thủ, xây pháo đài ngầm cấp 4 đón bão tuyết. 📋 THÔNG ĐIỆP TÍCH CỰC * Dù bị người đời gắn mác hay rơi vào nghịch cảnh khắc nghiệt, giá trị của bạn vẫn...",
+      "genres": [
+        "Sinh tồn / Mạt thế"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/W8gip5ubFiA/hqdefault.jpg",
+      "publishedAt": "2026-12-06T12:00:11+00:00",
+      "updatedAt": "2026-12-06T12:00:11+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Tận Thế Sương Đen: Dùng Đàn Kiến Hàng Vạn Con Xưng Bá Sinh Tồn | Đậu Đậu Vietsub",
+          "url": "https://www.youtube.com/watch?v=W8gip5ubFiA",
+          "id": "W8gip5ubFiA",
+          "duration": 9023,
+          "durationStr": "2:30:23",
+          "publishedAt": "2026-12-06T12:00:11+00:00",
+          "views": 0,
+          "likes": 1,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7248",
       "title": "[Full]Tiệc Đầy Tháng Tôi Lật Tẩy Vợ Ngoại Tình Với Bạn Đạp Xe Ngay Trước Mặt Quan Khách| MyCherrySub",
@@ -2505,7 +2542,7 @@
       "thumbnail": "https://i2.ytimg.com/vi/9QnxB2lonnU/hqdefault.jpg",
       "publishedAt": "2026-12-05T12:00:31+00:00",
       "updatedAt": "2026-12-05T12:00:31+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -2590,7 +2627,7 @@
       "totalLikes": 295,
       "publishedAt": "2026-09-11T00:00:00+00:00",
       "updatedAt": "2026-12-05T12:00:30+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "channelIds": [
         "thienphatreview"
       ]
@@ -2616,7 +2653,7 @@
       "thumbnail": "https://i2.ytimg.com/vi/-kdtJCWRiZE/hqdefault.jpg",
       "publishedAt": "2026-12-05T12:00:03+00:00",
       "updatedAt": "2026-12-05T12:00:03+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -2653,7 +2690,7 @@
       "thumbnail": "https://i4.ytimg.com/vi/cqaZaEn8p-4/hqdefault.jpg",
       "publishedAt": "2026-12-05T11:50:48+00:00",
       "updatedAt": "2026-12-05T11:50:48+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
