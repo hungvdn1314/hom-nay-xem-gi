@@ -6,7 +6,7 @@
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-06T19:01:07.594709+00:00",
+    "lastUpdated": "2026-12-06T19:15:43.540147+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -244,6 +244,108 @@
     }
   ],
   "films": [
+    {
+      "id": "film_597",
+      "title": "Đại Sư Huyền Thuật Đi Học Luật, Lạ Lắm Sao?",
+      "channelId": "melacreview",
+      "channelName": "Mễ Lạc Review",
+      "channelUrl": "https://www.youtube.com/@M%E1%BB%85L%E1%BA%A1cReview",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLH6Memg4Q1eM",
+      "totalParts": 5,
+      "partsStr": "5 phần",
+      "totalDurationSec": 54427,
+      "totalDurationStr": "15 giờ 07 phút",
+      "review": "Đại Sư Huyền Thuật Đi Học Luật, Lạ Lắm Sao?",
+      "genres": [
+        "Hoạt hình 3D Chọn Lọc"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/DmmOw7e1IKQ/hqdefault.jpg",
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 1",
+          "title": "Mùa 1 | Đại Sư Huyền Thuật Đi Học Luật, Lạ Lắm Sao?",
+          "url": "https://www.youtube.com/watch?v=DmmOw7e1IKQ",
+          "id": "DmmOw7e1IKQ",
+          "duration": 10210,
+          "durationStr": "2:50:10",
+          "isRedundant": false,
+          "views": 82144,
+          "likes": 1791,
+          "publishedAt": "2026-10-13T00:00:00+00:00",
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        },
+        {
+          "index": 2,
+          "label": "Mùa 2",
+          "title": "Mùa 2 | Đại Sư Huyền Thuật Đi Học Luật, Lạ Lắm Sao?",
+          "url": "https://www.youtube.com/watch?v=Paz4M67U-rI",
+          "id": "Paz4M67U-rI",
+          "duration": 11886,
+          "durationStr": "3:18:06",
+          "isRedundant": false,
+          "views": 57620,
+          "likes": 1230,
+          "publishedAt": "2026-10-27T00:00:00+00:00",
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        },
+        {
+          "index": 3,
+          "label": "Mùa 3",
+          "title": "Mùa 3 | Đại Sư Huyền Thuật Đi Học Luật, Lạ Lắm Sao?",
+          "url": "https://www.youtube.com/watch?v=7wS1-oZ7nE8",
+          "id": "7wS1-oZ7nE8",
+          "duration": 10956,
+          "durationStr": "3:02:36",
+          "publishedAt": "2026-11-13T19:34:42+00:00",
+          "isRedundant": false,
+          "views": 22722,
+          "likes": 806,
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        },
+        {
+          "index": 4,
+          "label": "Mùa 3",
+          "title": "Mùa 3 (FIX) | Đại Sư Huyền Thuật Đi Học Luật, Lạ Lắm Sao?",
+          "url": "https://www.youtube.com/watch?v=HwJXhKCPZiI",
+          "id": "HwJXhKCPZiI",
+          "duration": 11092,
+          "durationStr": "3:04:52",
+          "publishedAt": "2026-11-14T00:00:00+00:00",
+          "views": 10652,
+          "likes": 217,
+          "isRedundant": false,
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        },
+        {
+          "index": 5,
+          "label": "Mùa 4",
+          "title": "Mùa 4 | Đại Sư Huyền Thuật Đi Học Luật, Lạ Lắm Sao?",
+          "url": "https://www.youtube.com/watch?v=GgVnOwl5xMM",
+          "id": "GgVnOwl5xMM",
+          "duration": 10283,
+          "durationStr": "2:51:23",
+          "publishedAt": "2026-12-06T18:57:46+00:00",
+          "views": 87,
+          "likes": 20,
+          "isRedundant": false,
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        }
+      ],
+      "updatedAt": "2026-12-06T18:57:46+00:00",
+      "isRecent24h": true,
+      "publishedAt": "2026-10-13T00:00:00+00:00",
+      "totalViews": 173225,
+      "totalLikes": 4064,
+      "channelIds": [
+        "melacreview"
+      ]
+    },
     {
       "id": "film_596",
       "title": "Ta Đã Nguyên Anh Kỳ Rồi, Ngươi Còn Bảo Ta Đi Học?",
@@ -67389,93 +67491,6 @@
       ],
       "channelIds": [
         "thienphatreview"
-      ]
-    },
-    {
-      "id": "film_597",
-      "title": "Đại Sư Huyền Thuật Đi Học Luật, Lạ Lắm Sao?",
-      "channelId": "melacreview",
-      "channelName": "Mễ Lạc Review",
-      "channelUrl": "https://www.youtube.com/@M%E1%BB%85L%E1%BA%A1cReview",
-      "playlistUrl": "https://www.youtube.com/playlist?list=PLH6Memg4Q1eM",
-      "totalParts": 4,
-      "partsStr": "4 phần",
-      "totalDurationSec": 44144,
-      "totalDurationStr": "12 giờ 15 phút",
-      "review": "Đại Sư Huyền Thuật Đi Học Luật, Lạ Lắm Sao?",
-      "genres": [
-        "Hoạt hình 3D Chọn Lọc"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/DmmOw7e1IKQ/hqdefault.jpg",
-      "parts": [
-        {
-          "index": 1,
-          "label": "Mùa 1",
-          "title": "Mùa 1 | Đại Sư Huyền Thuật Đi Học Luật, Lạ Lắm Sao?",
-          "url": "https://www.youtube.com/watch?v=DmmOw7e1IKQ",
-          "id": "DmmOw7e1IKQ",
-          "duration": 10210,
-          "durationStr": "2:50:10",
-          "isRedundant": false,
-          "views": 82144,
-          "likes": 1791,
-          "publishedAt": "2026-10-13T00:00:00+00:00",
-          "channelId": "melacreview",
-          "channelName": "Mễ Lạc Review"
-        },
-        {
-          "index": 2,
-          "label": "Mùa 2",
-          "title": "Mùa 2 | Đại Sư Huyền Thuật Đi Học Luật, Lạ Lắm Sao?",
-          "url": "https://www.youtube.com/watch?v=Paz4M67U-rI",
-          "id": "Paz4M67U-rI",
-          "duration": 11886,
-          "durationStr": "3:18:06",
-          "isRedundant": false,
-          "views": 57620,
-          "likes": 1230,
-          "publishedAt": "2026-10-27T00:00:00+00:00",
-          "channelId": "melacreview",
-          "channelName": "Mễ Lạc Review"
-        },
-        {
-          "index": 3,
-          "label": "Mùa 3",
-          "title": "Mùa 3 | Đại Sư Huyền Thuật Đi Học Luật, Lạ Lắm Sao?",
-          "url": "https://www.youtube.com/watch?v=7wS1-oZ7nE8",
-          "id": "7wS1-oZ7nE8",
-          "duration": 10956,
-          "durationStr": "3:02:36",
-          "publishedAt": "2026-11-13T19:34:42+00:00",
-          "isRedundant": false,
-          "views": 22722,
-          "likes": 806,
-          "channelId": "melacreview",
-          "channelName": "Mễ Lạc Review"
-        },
-        {
-          "index": 4,
-          "label": "Mùa 3",
-          "title": "Mùa 3 (FIX) | Đại Sư Huyền Thuật Đi Học Luật, Lạ Lắm Sao?",
-          "url": "https://www.youtube.com/watch?v=HwJXhKCPZiI",
-          "id": "HwJXhKCPZiI",
-          "duration": 11092,
-          "durationStr": "3:04:52",
-          "publishedAt": "2026-11-14T00:00:00+00:00",
-          "views": 10652,
-          "likes": 217,
-          "isRedundant": false,
-          "channelId": "melacreview",
-          "channelName": "Mễ Lạc Review"
-        }
-      ],
-      "updatedAt": "2026-11-14T00:00:00+00:00",
-      "isRecent24h": false,
-      "publishedAt": "2026-10-13T00:00:00+00:00",
-      "totalViews": 173138,
-      "totalLikes": 4044,
-      "channelIds": [
-        "melacreview"
       ]
     },
     {
