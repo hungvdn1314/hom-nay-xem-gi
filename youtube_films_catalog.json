@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 7220,
+    "totalFilms": 7221,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-06T02:15:44.662085+00:00",
+    "lastUpdated": "2026-12-06T02:31:02.720025+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -106,7 +106,7 @@
       "id": "tieumuoingontinh",
       "name": "Tiểu Muội Ngôn Tình",
       "url": "https://www.youtube.com/@TieuMuoiNgonTinh",
-      "filmCount": 97
+      "filmCount": 98
     },
     {
       "id": "cibiisub",
@@ -244,6 +244,44 @@
     }
   ],
   "films": [
+    {
+      "id": "film_7223",
+      "title": "Full P3 01~134 | Bị Cả Giới Hào Môn Xa Lánh Vì Mở Đạo Quán, Cô Lại Được Tam Gia Cưng Chiều Hết Mực",
+      "channelId": "tieumuoingontinh",
+      "channelName": "Tiểu Muội Ngôn Tình",
+      "channelUrl": "https://www.youtube.com/@TieuMuoiNgonTinh",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 11122,
+      "totalDurationStr": "3 giờ 05 phút",
+      "totalViews": 48,
+      "totalLikes": 9,
+      "review": "Được đón về hào môn, đại tiểu thư Tô Cẩm bị giới thượng lưu xa lánh vì mở đạo quán xem bói, trừ tà. Nào ngờ cô là truyền nhân huyền môn đỉnh cấp, liên tiếp phá giải âm mưu tà đạo, vả mặt kẻ ác và được Nguyên Tam Gia quyền thế Kinh Thành bảo vệ. ❖ Thể loại: Phim Hoạt Hình 3D, Donghua Thuyết Minh, Tiên Tôn Trùng Sinh Đô Thị, Cơ Giáp Mạt Nhật, Phim Ngôn...",
+      "genres": [
+        "Đô thị / Ngôn tình",
+        "Tu tiên / Huyền huyễn"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/1JzZaiRsJfM/hqdefault.jpg",
+      "publishedAt": "2026-12-06T02:22:39+00:00",
+      "updatedAt": "2026-12-06T02:22:39+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 3",
+          "title": "Full P3 01~134 | Bị Cả Giới Hào Môn Xa Lánh Vì Mở Đạo Quán, Cô Lại Được Tam Gia Cưng Chiều Hết Mực",
+          "url": "https://www.youtube.com/watch?v=1JzZaiRsJfM",
+          "id": "1JzZaiRsJfM",
+          "duration": 11122,
+          "durationStr": "3:05:22",
+          "publishedAt": "2026-12-06T02:22:39+00:00",
+          "views": 48,
+          "likes": 9,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_619",
       "title": "Hệ Thống Đại Hoại Đản: Bị Gia Tộc Ruồng Bỏ, Ta Có Bất Tử Chi Thân, Càng Vô Sỉ Càng Mạnh!",
