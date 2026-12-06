@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7249,
+    "totalFilms": 7251,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-06T12:45:42.185894+00:00",
+    "lastUpdated": "2026-12-06T13:01:07.742565+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -130,7 +130,7 @@ window.FILMS_DATA = {
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 744
+      "filmCount": 745
     },
     {
       "id": "naophangtutien",
@@ -180,7 +180,7 @@ window.FILMS_DATA = {
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 163,
+      "filmCount": 164,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -244,6 +244,81 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_7252",
+      "title": "7 GIỜ THỎA MÃN | Hệ Thống Đế Hoàng: Giết Địch Nhận Điểm, Triệu Hồi Triệu Vân Và Điển Vi!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 25689,
+      "totalDurationStr": "7 giờ 08 phút",
+      "totalViews": 0,
+      "totalLikes": 1,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: ⚔️ Doanh Kiền xuyên không thành Lục hoàng tử Đại Tần, không có mẫu tộc chống lưng nên bị đưa đến An Viễn Thành nơi biên ải đầy nguy hiểm. Đúng lúc tưởng chừng không còn đường sống, hắn thức tỉnh Vạn Giới Đế Hoàng Hệ Thống, nhận danh tướng Triệu Vân cùng một vạn Bạch Mã Nghĩa Tòng....",
+      "genres": [
+        "Trò chơi / Phó bản",
+        "Võ hiệp / Cổ trang"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/nzv1VPWRxS0/hqdefault.jpg",
+      "publishedAt": "2026-12-06T13:00:06+00:00",
+      "updatedAt": "2026-12-06T13:00:06+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "7 GIỜ THỎA MÃN | Hệ Thống Đế Hoàng: Giết Địch Nhận Điểm, Triệu Hồi Triệu Vân Và Điển Vi!",
+          "url": "https://www.youtube.com/watch?v=nzv1VPWRxS0",
+          "id": "nzv1VPWRxS0",
+          "duration": 25689,
+          "durationStr": "7:08:09",
+          "publishedAt": "2026-12-06T13:00:06+00:00",
+          "views": 0,
+          "likes": 1,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_7253",
+      "title": "Full Phần 1 |【Hệ Thống Gây Họa, Không Liên Quan Gì Đến Mục Sư Ta!】",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 6522,
+      "totalDurationStr": "1 giờ 48 phút",
+      "totalViews": 33,
+      "totalLikes": 3,
+      "review": "🎬 【Hệ Thống Gây Họa, Không Liên Quan Gì Đến Mục Sư Ta!】 ✨😂 Tưởng chừng trở thành mục sư sẽ mở ra một cuộc sống chữa trị, cứu người và giúp đỡ đồng đội, nào ngờ nhân vật chính lại sở hữu một hệ thống chuyên gây họa! Những tình huống oái oăm liên tục xuất hiện, khiến vị mục sư này trở thành tâm điểm của hàng loạt rắc rối. Trước những ánh mắt đầy nghi ngờ...",
+      "genres": [
+        "Hệ thống / Thức tỉnh"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/Gh8scKn6LJg/hqdefault.jpg",
+      "publishedAt": "2026-12-06T12:50:17+00:00",
+      "updatedAt": "2026-12-06T12:50:17+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full Phần 1 |【Hệ Thống Gây Họa, Không Liên Quan Gì Đến Mục Sư Ta!】",
+          "url": "https://www.youtube.com/watch?v=Gh8scKn6LJg",
+          "id": "Gh8scKn6LJg",
+          "duration": 6522,
+          "durationStr": "1:48:42",
+          "publishedAt": "2026-12-06T12:50:17+00:00",
+          "views": 33,
+          "likes": 3,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7251",
       "title": "Full Phần 1 |【Bé Câm Tận Thế: Những Con Búp Bê Tôi Nuôi Còn Đáng Sợ Hơn Cả Quái Vật!】",
@@ -2562,7 +2637,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i3.ytimg.com/vi/rlDV6WmXyec/hqdefault.jpg",
       "publishedAt": "2026-12-05T13:00:39+00:00",
       "updatedAt": "2026-12-05T13:00:39+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -2600,7 +2675,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i2.ytimg.com/vi/uIZi70rb_S8/hqdefault.jpg",
       "publishedAt": "2026-12-05T13:00:39+00:00",
       "updatedAt": "2026-12-05T13:00:39+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -2637,7 +2712,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i1.ytimg.com/vi/0_5JvbsR8RM/hqdefault.jpg",
       "publishedAt": "2026-12-05T12:52:31+00:00",
       "updatedAt": "2026-12-05T12:52:31+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
