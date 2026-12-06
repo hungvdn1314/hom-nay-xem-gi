@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7239,
+    "totalFilms": 7240,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-06T09:45:35.137046+00:00",
+    "lastUpdated": "2026-12-06T10:01:02.371892+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -154,7 +154,7 @@ window.FILMS_DATA = {
       "id": "daudauvietsub",
       "name": "Đậu Đậu Vietsub",
       "url": "https://www.youtube.com/@daudau.vietsub",
-      "filmCount": 395
+      "filmCount": 396
     },
     {
       "id": "godsub",
@@ -244,6 +244,44 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_7242",
+      "title": "Mạt Thế Huyết Nguyệt: Sở Châu Hợp Thành Dị Vật & Đột Phá Chuỗi 8 | Đậu Đậu Vietsub",
+      "channelId": "daudauvietsub",
+      "channelName": "Đậu Đậu Vietsub",
+      "channelUrl": "https://www.youtube.com/@daudau.vietsub",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 0,
+      "totalDurationStr": "Đang cập nhật",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Mạt Thế Huyết Nguyệt: Sở Châu Hợp Thành Dị Vật & Đột Phá Chuỗi 8 | Đậu Đậu Vietsub 📋 TÓM TẮT : Xuyên không vào mạt thế Huyết Nguyệt, Sở Châu sửa \"cái giá\" dị vật, hợp thành Trảm Phách Đao và xe Xích Lang, đánh thức đao linh lửa rồi thăng cấp Chuỗi 8 📋 THÔNG ĐIỆP TÍCH CỰC * Dù bị người đời gắn mác hay rơi vào nghịch cảnh khắc nghiệt, giá trị của bạn vẫn...",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Tu tiên / Huyền huyễn"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/9HxidAb9RnI/hqdefault.jpg",
+      "publishedAt": "2026-12-06T10:00:31+00:00",
+      "updatedAt": "2026-12-06T10:00:31+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Mạt Thế Huyết Nguyệt: Sở Châu Hợp Thành Dị Vật & Đột Phá Chuỗi 8 | Đậu Đậu Vietsub",
+          "url": "https://www.youtube.com/watch?v=9HxidAb9RnI",
+          "id": "9HxidAb9RnI",
+          "duration": 0,
+          "durationStr": "",
+          "publishedAt": "2026-12-06T10:00:31+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7241",
       "title": "Full END |【Ngày Đầu Về Nước, Bạn Trai Cũ Qua Mạng Bất Ngờ Trở Thành Vị Hôn Phu Của Tôi!】",
@@ -2575,7 +2613,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i1.ytimg.com/vi/Lc2QAQm5VYs/hqdefault.jpg",
       "publishedAt": "2026-12-05T10:00:38+00:00",
       "updatedAt": "2026-12-05T10:00:38+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -2612,7 +2650,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i4.ytimg.com/vi/WbhPQvGZNyo/hqdefault.jpg",
       "publishedAt": "2026-12-05T10:00:01+00:00",
       "updatedAt": "2026-12-05T10:00:01+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -2650,7 +2688,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i.ytimg.com/vi/4O5BGYEj24o/hqdefault.jpg",
       "publishedAt": "2026-11-12T00:00:00+00:00",
       "updatedAt": "2026-12-05T09:55:34+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
