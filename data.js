@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7240,
+    "totalFilms": 7241,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-06T10:01:02.371892+00:00",
+    "lastUpdated": "2026-12-06T10:15:38.428206+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -130,7 +130,7 @@ window.FILMS_DATA = {
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 741
+      "filmCount": 742
     },
     {
       "id": "naophangtutien",
@@ -245,6 +245,44 @@ window.FILMS_DATA = {
   ],
   "films": [
     {
+      "id": "film_7243",
+      "title": "11 GIỜ 30 THỎA MÃN | Xuyên Không Tu Tiên: Ta Mang Hệ Thống Hextech, Nằm Thẳng 3 Năm Vẫn Đột Phá!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 41661,
+      "totalDurationStr": "11 giờ 34 phút",
+      "totalViews": 547,
+      "totalLikes": 37,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: ⚔️ Tiêu Thần xuyên không đến thế giới tu tiên, mang tạp Mộc Linh Căn nên bị coi thường. Không ngờ hắn thức tỉnh Hệ Thống Cường Hóa Hextech, có thể lựa chọn các hiệu ứng đặc biệt để tăng sức mạnh. Ngay từ đầu, hắn chọn cường hóa Nằm Thẳng, không tu luyện trong 3 năm nhưng sau đó...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/FBLR4uDtSmE/hqdefault.jpg",
+      "publishedAt": "2026-12-06T10:00:37+00:00",
+      "updatedAt": "2026-12-06T10:00:37+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "11 GIỜ 30 THỎA MÃN | Xuyên Không Tu Tiên: Ta Mang Hệ Thống Hextech, Nằm Thẳng 3 Năm Vẫn Đột Phá!",
+          "url": "https://www.youtube.com/watch?v=FBLR4uDtSmE",
+          "id": "FBLR4uDtSmE",
+          "duration": 41661,
+          "durationStr": "11:34:21",
+          "publishedAt": "2026-12-06T10:00:37+00:00",
+          "views": 547,
+          "likes": 37,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
       "id": "film_7242",
       "title": "Mạt Thế Huyết Nguyệt: Sở Châu Hợp Thành Dị Vật & Đột Phá Chuỗi 8 | Đậu Đậu Vietsub",
       "channelId": "daudauvietsub",
@@ -253,8 +291,8 @@ window.FILMS_DATA = {
       "playlistUrl": null,
       "totalParts": 1,
       "partsStr": "1 phần (Phần 1)",
-      "totalDurationSec": 0,
-      "totalDurationStr": "Đang cập nhật",
+      "totalDurationSec": 9290,
+      "totalDurationStr": "2 giờ 34 phút",
       "totalViews": 0,
       "totalLikes": 0,
       "review": "Mạt Thế Huyết Nguyệt: Sở Châu Hợp Thành Dị Vật & Đột Phá Chuỗi 8 | Đậu Đậu Vietsub 📋 TÓM TẮT : Xuyên không vào mạt thế Huyết Nguyệt, Sở Châu sửa \"cái giá\" dị vật, hợp thành Trảm Phách Đao và xe Xích Lang, đánh thức đao linh lửa rồi thăng cấp Chuỗi 8 📋 THÔNG ĐIỆP TÍCH CỰC * Dù bị người đời gắn mác hay rơi vào nghịch cảnh khắc nghiệt, giá trị của bạn vẫn...",
@@ -273,8 +311,8 @@ window.FILMS_DATA = {
           "title": "Mạt Thế Huyết Nguyệt: Sở Châu Hợp Thành Dị Vật & Đột Phá Chuỗi 8 | Đậu Đậu Vietsub",
           "url": "https://www.youtube.com/watch?v=9HxidAb9RnI",
           "id": "9HxidAb9RnI",
-          "duration": 0,
-          "durationStr": "",
+          "duration": 9290,
+          "durationStr": "2:34:50",
           "publishedAt": "2026-12-06T10:00:31+00:00",
           "views": 0,
           "likes": 0,
