@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 7224,
+    "totalFilms": 7225,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-06T03:15:56.055613+00:00",
+    "lastUpdated": "2026-12-06T03:30:48.673809+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -180,7 +180,7 @@
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 154,
+      "filmCount": 155,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -244,6 +244,44 @@
     }
   ],
   "films": [
+    {
+      "id": "film_7227",
+      "title": "Vua Mì Xào Xuyên Không: Từ Gánh Hàng Rong Kiếm Sống Đến Nhân Vật Quyết Định Cục Diện Chiến Trường",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 3107,
+      "totalDurationStr": "51 phút 47 giây",
+      "totalViews": 10,
+      "totalLikes": 2,
+      "review": "🎬 【Vua Mì Xào Xuyên Không: Từ Gánh Hàng Rong Kiếm Sống Đến Nhân Vật Quyết Định Cục Diện Chiến Trường Biên Cương!】 🍜🔥 Bất ngờ xuyên không về thời cổ đại, nhân vật chính bắt đầu cuộc sống mới bằng một gánh hàng rong bán mì xào. Tưởng chừng chỉ có thể dựa vào tài nghệ nấu nướng để kiếm sống qua ngày, nào ngờ những món ăn bình dị ấy lại mở ra con đường thay...",
+      "genres": [
+        "Xuyên không / Trọng sinh",
+        "Võ hiệp / Cổ trang"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/iexgkdWG8oE/hqdefault.jpg",
+      "publishedAt": "2026-12-06T03:17:40+00:00",
+      "updatedAt": "2026-12-06T03:17:40+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Vua Mì Xào Xuyên Không: Từ Gánh Hàng Rong Kiếm Sống Đến Nhân Vật Quyết Định Cục Diện Chiến Trường",
+          "url": "https://www.youtube.com/watch?v=iexgkdWG8oE",
+          "id": "iexgkdWG8oE",
+          "duration": 3107,
+          "durationStr": "51:47",
+          "publishedAt": "2026-12-06T03:17:40+00:00",
+          "views": 10,
+          "likes": 2,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_1023",
       "title": "Hệ Thống Trường Sinh: Ngủ Qua Vạn Năm, Ta Trở Thành Đế Sư Khiến Thiên Hạ Kính Sợ!",
@@ -3103,7 +3141,7 @@
       "thumbnail": "https://i2.ytimg.com/vi/qSrXwvzLe3E/hqdefault.jpg",
       "publishedAt": "2026-12-05T03:16:21+00:00",
       "updatedAt": "2026-12-05T03:16:21+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
