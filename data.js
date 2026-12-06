@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7247,
+    "totalFilms": 7248,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-06T12:00:52.589452+00:00",
+    "lastUpdated": "2026-12-06T12:15:39.359978+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -130,7 +130,7 @@ window.FILMS_DATA = {
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 743
+      "filmCount": 744
     },
     {
       "id": "naophangtutien",
@@ -148,7 +148,7 @@ window.FILMS_DATA = {
       "id": "hhanime",
       "name": "HHANIME CHANNEL",
       "url": "https://www.youtube.com/@hhanimeofficial",
-      "filmCount": 62
+      "filmCount": 63
     },
     {
       "id": "daudauvietsub",
@@ -245,6 +245,64 @@ window.FILMS_DATA = {
   ],
   "films": [
     {
+      "id": "film_4970",
+      "title": "Vũ Động Càn Khôn",
+      "channelId": "2ksub",
+      "channelIds": [
+        "2ksub",
+        "hhanime"
+      ],
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 2,
+      "partsStr": "2 phần",
+      "totalDurationSec": 150362,
+      "totalDurationStr": "41 giờ 46 phút",
+      "totalViews": 761008,
+      "totalLikes": 2,
+      "review": "",
+      "genres": [
+        "Tu tiên / Huyền huyễn"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/h1VihPbNjvk/hqdefault.jpg",
+      "publishedAt": "2025-04-28T00:00:00+00:00",
+      "updatedAt": "2026-12-06T12:07:31+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "( Trọn Bộ Siêu Dài ) | Vũ Động Càn Khôn | 2K Sub",
+          "url": "https://www.youtube.com/watch?v=h1VihPbNjvk",
+          "id": "h1VihPbNjvk",
+          "duration": 145744,
+          "durationStr": "40:29:04",
+          "publishedAt": "2025-04-28T00:00:00+00:00",
+          "views": 761000,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "2ksub",
+          "channelName": "2K Sub"
+        },
+        {
+          "index": 2,
+          "label": "Phần 7",
+          "title": "Vũ Động Càn Khôn Phần 7 Tập 1 - 4 Thuyết Minh 4K SIÊU NÉT",
+          "url": "https://www.youtube.com/watch?v=fIIdPAYHLk8",
+          "id": "fIIdPAYHLk8",
+          "duration": 4618,
+          "durationStr": "1:16:58",
+          "publishedAt": "2026-12-06T12:07:31+00:00",
+          "views": 8,
+          "likes": 2,
+          "isRedundant": false,
+          "channelId": "hhanime",
+          "channelName": "HHANIME CHANNEL"
+        }
+      ]
+    },
+    {
       "id": "film_7249",
       "title": "Tận Thế Sương Đen: Dùng Đàn Kiến Hàng Vạn Con Xưng Bá Sinh Tồn | Đậu Đậu Vietsub",
       "channelId": "daudauvietsub",
@@ -277,6 +335,44 @@ window.FILMS_DATA = {
           "publishedAt": "2026-12-06T12:00:11+00:00",
           "views": 0,
           "likes": 1,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_7250",
+      "title": "21 GIỜ 10 THỎA MÃN | Xuyên Không Thành Công Tử Họ Viên, Ta Khiến Tào Tháo Và Lưu Bị Phải Khiếp Sợ!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 76630,
+      "totalDurationStr": "21 giờ 17 phút",
+      "totalViews": 253,
+      "totalLikes": 9,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: ⚔️ Viên Văn bị gia tộc đẩy đến vùng biên ải Nhạn Môn đầy nguy hiểm. Khởi đầu chỉ với 800 binh lính, hắn quyết tâm xây dựng thế lực riêng, từng bước tranh bá trong thời loạn Tam Quốc. 🔥 Không chỉ dựa vào quân sự, Viên Văn còn thực hiện cải cách ruộng đất, phát triển nông nghiệp,...",
+      "genres": [
+        "Xuyên không / Trọng sinh",
+        "Võ hiệp / Cổ trang"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/bM1ISKlRQTk/hqdefault.jpg",
+      "publishedAt": "2026-12-06T12:00:03+00:00",
+      "updatedAt": "2026-12-06T12:00:03+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "21 GIỜ 10 THỎA MÃN | Xuyên Không Thành Công Tử Họ Viên, Ta Khiến Tào Tháo Và Lưu Bị Phải Khiếp Sợ!",
+          "url": "https://www.youtube.com/watch?v=bM1ISKlRQTk",
+          "id": "bM1ISKlRQTk",
+          "duration": 76630,
+          "durationStr": "21:17:10",
+          "publishedAt": "2026-12-06T12:00:03+00:00",
+          "views": 253,
+          "likes": 9,
           "isRedundant": false
         }
       ]
@@ -288477,48 +288573,6 @@ window.FILMS_DATA = {
       ],
       "channelIds": [
         "2ksub"
-      ]
-    },
-    {
-      "id": "film_4970",
-      "title": "Vũ Động Càn Khôn",
-      "channelId": "2ksub",
-      "channelIds": [
-        "2ksub"
-      ],
-      "channelName": "2K Sub",
-      "channelUrl": "https://www.youtube.com/@2KSUB2000",
-      "playlistUrl": null,
-      "totalParts": 1,
-      "partsStr": "1 phần (Phần 1)",
-      "totalDurationSec": 145744,
-      "totalDurationStr": "40 giờ 29 phút",
-      "totalViews": 761000,
-      "totalLikes": 0,
-      "review": "",
-      "genres": [
-        "Tu tiên / Huyền huyễn"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/h1VihPbNjvk/hqdefault.jpg",
-      "publishedAt": "2025-04-28T00:00:00+00:00",
-      "updatedAt": "2025-04-28T00:00:00+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 1",
-          "title": "( Trọn Bộ Siêu Dài ) | Vũ Động Càn Khôn | 2K Sub",
-          "url": "https://www.youtube.com/watch?v=h1VihPbNjvk",
-          "id": "h1VihPbNjvk",
-          "duration": 145744,
-          "durationStr": "40:29:04",
-          "publishedAt": "2025-04-28T00:00:00+00:00",
-          "views": 761000,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "2ksub",
-          "channelName": "2K Sub"
-        }
       ]
     },
     {
