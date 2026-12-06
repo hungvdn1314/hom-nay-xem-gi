@@ -6,7 +6,7 @@
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-06T04:00:48.827465+00:00",
+    "lastUpdated": "2026-12-06T04:15:34.872685+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -253,8 +253,8 @@
       "playlistUrl": null,
       "totalParts": 1,
       "partsStr": "1 phần (Phần 1)",
-      "totalDurationSec": 0,
-      "totalDurationStr": "Đang cập nhật",
+      "totalDurationSec": 9147,
+      "totalDurationStr": "2 giờ 32 phút",
       "totalViews": 0,
       "totalLikes": 0,
       "review": "Từ Ca Đêm Khu 9 Đến Đại Học Lũng Nam: Hành Trình Sinh Tồn Giữa Bẫy Dị Loại | Đậu Đậu Vietsub 📋 TÓM TẮT : Trần Mặc và Lưu Kỳ làm thuê ở Khu 9, thoát bẫy dị loại tại nhà máy Tiểu An, rồi vướng ân oán ngầm khi nhập học Lũng Nam và chuẩn bị về nghỉ lễ 📋 THÔNG ĐIỆP TÍCH CỰC * Dù bị người đời gắn mác hay rơi vào nghịch cảnh khắc nghiệt, giá trị của bạn vẫn do...",
@@ -273,12 +273,70 @@
           "title": "Từ Ca Đêm Khu 9 Đến Đại Học Lũng Nam: Hành Trình Sinh Tồn Giữa Bẫy Dị Loại | Đậu Đậu Vietsub",
           "url": "https://www.youtube.com/watch?v=6a_SADa8fdQ",
           "id": "6a_SADa8fdQ",
-          "duration": 0,
-          "durationStr": "",
+          "duration": 9147,
+          "durationStr": "2:32:27",
           "publishedAt": "2026-12-06T04:00:28+00:00",
           "views": 0,
           "likes": 0,
           "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_1777",
+      "title": "Hệ Thống Vạn Giới Vô Địch: Mỗi Giây Tăng 1 Vạn Năm Tu Vi, Từ Phế Nhân Thành Điện Chủ Vô Địch",
+      "channelId": "2ksub",
+      "channelIds": [
+        "2ksub"
+      ],
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 2,
+      "partsStr": "2 phần",
+      "totalDurationSec": 49328,
+      "totalDurationStr": "13 giờ 42 phút",
+      "totalViews": 117338,
+      "totalLikes": 21,
+      "review": "",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/f8POw9nA8Wc/hqdefault.jpg",
+      "publishedAt": "2026-10-24T00:00:00+00:00",
+      "updatedAt": "2026-12-06T04:00:18+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Hệ Thống Vạn Giới Vô Địch: Mỗi Giây Tăng 1 Vạn Năm Tu Vi, Từ Phế Nhân Thành Điện Chủ Vô Địch",
+          "url": "https://www.youtube.com/watch?v=f8POw9nA8Wc",
+          "id": "f8POw9nA8Wc",
+          "duration": 40222,
+          "durationStr": "11:10:22",
+          "publishedAt": "2026-10-24T00:00:00+00:00",
+          "views": 117000,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "2ksub",
+          "channelName": "2K Sub"
+        },
+        {
+          "index": 2,
+          "label": "Mùa 5",
+          "title": "SS5 | HỆ THỐNG VẠN GIỚI VÔ ĐỊCH: MỖI GIÂY TĂNG 1 VẠN NĂM TU VI, TỪ PHẾ NHÂN THÀNH ĐIỆN CHỦ VÔ ĐỊCH",
+          "url": "https://www.youtube.com/watch?v=B358_35bo_k",
+          "id": "B358_35bo_k",
+          "duration": 9106,
+          "durationStr": "2:31:46",
+          "publishedAt": "2026-12-06T04:00:18+00:00",
+          "views": 338,
+          "likes": 21,
+          "isRedundant": false,
+          "channelId": "2ksub",
+          "channelName": "2K Sub"
         }
       ]
     },
@@ -3120,7 +3178,7 @@
       "thumbnail": "https://i1.ytimg.com/vi/4wNPZykXSww/hqdefault.jpg",
       "publishedAt": "2026-12-05T04:08:10+00:00",
       "updatedAt": "2026-12-05T04:08:10+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -124797,49 +124855,6 @@
           "durationStr": "4:54:34",
           "publishedAt": "2026-10-24T00:00:00+00:00",
           "views": 23000,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "2ksub",
-          "channelName": "2K Sub"
-        }
-      ]
-    },
-    {
-      "id": "film_1777",
-      "title": "Hệ Thống Vạn Giới Vô Địch: Mỗi Giây Tăng 1 Vạn Năm Tu Vi, Từ Phế Nhân Thành Điện Chủ Vô Địch",
-      "channelId": "2ksub",
-      "channelIds": [
-        "2ksub"
-      ],
-      "channelName": "2K Sub",
-      "channelUrl": "https://www.youtube.com/@2KSUB2000",
-      "playlistUrl": null,
-      "totalParts": 1,
-      "partsStr": "1 phần (Phần 1)",
-      "totalDurationSec": 40222,
-      "totalDurationStr": "11 giờ 10 phút",
-      "totalViews": 117000,
-      "totalLikes": 0,
-      "review": "",
-      "genres": [
-        "Tu tiên / Huyền huyễn",
-        "Hệ thống / Thức tỉnh"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/f8POw9nA8Wc/hqdefault.jpg",
-      "publishedAt": "2026-10-24T00:00:00+00:00",
-      "updatedAt": "2026-10-24T00:00:00+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 1",
-          "title": "Hệ Thống Vạn Giới Vô Địch: Mỗi Giây Tăng 1 Vạn Năm Tu Vi, Từ Phế Nhân Thành Điện Chủ Vô Địch",
-          "url": "https://www.youtube.com/watch?v=f8POw9nA8Wc",
-          "id": "f8POw9nA8Wc",
-          "duration": 40222,
-          "durationStr": "11:10:22",
-          "publishedAt": "2026-10-24T00:00:00+00:00",
-          "views": 117000,
           "likes": 0,
           "isRedundant": false,
           "channelId": "2ksub",
