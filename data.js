@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7244,
+    "totalFilms": 7246,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-06T11:30:45.217159+00:00",
+    "lastUpdated": "2026-12-06T11:45:34.454963+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -74,7 +74,7 @@ window.FILMS_DATA = {
       "id": "zzzphim",
       "name": "Zzzphim",
       "url": "https://www.youtube.com/@Zzzphim",
-      "filmCount": 359
+      "filmCount": 360
     },
     {
       "id": "gianhireview",
@@ -92,7 +92,7 @@ window.FILMS_DATA = {
       "id": "mycherrysub",
       "name": "MyCherrySub",
       "url": "https://www.youtube.com/@MyCherrySub",
-      "filmCount": 516,
+      "filmCount": 517,
       "groupId": "group_mycherrysub",
       "groupName": "Hệ Thống MyCherrySub"
     },
@@ -244,6 +244,81 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_7248",
+      "title": "[Full]Tiệc Đầy Tháng Tôi Lật Tẩy Vợ Ngoại Tình Với Bạn Đạp Xe Ngay Trước Mặt Quan Khách| MyCherrySub",
+      "channelId": "mycherrysub",
+      "channelName": "MyCherrySub",
+      "channelUrl": "https://www.youtube.com/@MyCherrySub",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 2603,
+      "totalDurationStr": "43 phút 23 giây",
+      "totalViews": 25,
+      "totalLikes": 5,
+      "review": "📽Phim: [Full] Tiệc Đầy Tháng Tôi Lật Tẩy Vợ Ngoại Tình Với Bạn Đạp Xe Ngay Trước Mặt Quan Khách! | MyCherrySub Tóm tắt: Vừa hết cữ chưa lâu, Lâm Nguyệt lấy cớ phục hồi thể lực để tham gia hội đạp xe đêm, tối nào cũng đi biền biệt suốt 3 tiếng đồng hồ. Ngay trước ngày tiệc đầy tháng của con gái, Giang Niệm bất ngờ nhận được đoạn video từ người em thân...",
+      "genres": [
+        "Hoạt hình 3D Chọn Lọc"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/wmNQvUuxBGw/hqdefault.jpg",
+      "publishedAt": "2026-12-06T11:42:38+00:00",
+      "updatedAt": "2026-12-06T11:42:38+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "[Full]Tiệc Đầy Tháng Tôi Lật Tẩy Vợ Ngoại Tình Với Bạn Đạp Xe Ngay Trước Mặt Quan Khách| MyCherrySub",
+          "url": "https://www.youtube.com/watch?v=wmNQvUuxBGw",
+          "id": "wmNQvUuxBGw",
+          "duration": 2603,
+          "durationStr": "43:23",
+          "publishedAt": "2026-12-06T11:42:38+00:00",
+          "views": 25,
+          "likes": 5,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_7247",
+      "title": "Trọng Sinh 30 Ngày Trước Tận Thế, Thức Tỉnh Không Gian, Cả Nhà Tích Trữ Sinh Tồn!",
+      "channelId": "zzzphim",
+      "channelName": "Zzzphim",
+      "channelUrl": "https://www.youtube.com/@Zzzphim",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 9023,
+      "totalDurationStr": "2 giờ 30 phút",
+      "totalViews": 28,
+      "totalLikes": 4,
+      "review": "Trọng Sinh 30 Ngày Trước Tận Thế, Thức Tỉnh Không Gian, Cả Nhà Tích Trữ Sinh Tồn!",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/ztLDKbxJnlo/hqdefault.jpg",
+      "publishedAt": "2026-12-06T11:37:47+00:00",
+      "updatedAt": "2026-12-06T11:37:47+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Trọng Sinh 30 Ngày Trước Tận Thế, Thức Tỉnh Không Gian, Cả Nhà Tích Trữ Sinh Tồn!",
+          "url": "https://www.youtube.com/watch?v=ztLDKbxJnlo",
+          "id": "ztLDKbxJnlo",
+          "duration": 9023,
+          "durationStr": "2:30:23",
+          "publishedAt": "2026-12-06T11:37:47+00:00",
+          "views": 28,
+          "likes": 4,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7246",
       "title": "Kẻ Vô Danh Giữa Cõi Tu Tiên Và Bí Mật 36 Thế Kỷ | Đậu Đậu Vietsub",
