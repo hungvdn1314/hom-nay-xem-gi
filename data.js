@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7237,
+    "totalFilms": 7238,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-06T08:45:39.180807+00:00",
+    "lastUpdated": "2026-12-06T09:00:49.025999+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -130,7 +130,7 @@ window.FILMS_DATA = {
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 740
+      "filmCount": 741
     },
     {
       "id": "naophangtutien",
@@ -244,6 +244,44 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_7240",
+      "title": "7 GIỜ THỎA MÃN | Xuyên Không Thành Thánh Tử Phế Vật, Ta Dùng Hệ Thống Triệu Hồi Bách Đế!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 27794,
+      "totalDurationStr": "7 giờ 43 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: ⚔️ Lục Huyền xuyên không thành Thánh tử Kiếm Tông đang suy tàn, tu luyện hơn mười năm vẫn chỉ đạt Luyện Khí tầng 3. Đúng lúc tông môn đứng trước nguy cơ diệt vong, hắn thức tỉnh Hệ Thống Tối Cường Tông Môn, nhận Hỗn Độn Tiên Thể và thẻ triệu hồi cường giả. 🔥 Nhờ khả năng triệu hồi...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Trò chơi / Phó bản"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/0AR5fppfGL8/hqdefault.jpg",
+      "publishedAt": "2026-12-06T09:00:24+00:00",
+      "updatedAt": "2026-12-06T09:00:24+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "7 GIỜ THỎA MÃN | Xuyên Không Thành Thánh Tử Phế Vật, Ta Dùng Hệ Thống Triệu Hồi Bách Đế!",
+          "url": "https://www.youtube.com/watch?v=0AR5fppfGL8",
+          "id": "0AR5fppfGL8",
+          "duration": 27794,
+          "durationStr": "7:43:14",
+          "publishedAt": "2026-12-06T09:00:24+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7239",
       "title": "[Full] Thức Tỉnh Hệ Thống Tỏ Tình Thất Bại Là Mạnh Lên Tôi Liền Tìm Hoa Khôi Cao Lãnh! | MyCherrySub",
@@ -2684,7 +2722,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i1.ytimg.com/vi/tmjyy32H1lI/hqdefault.jpg",
       "publishedAt": "2026-12-05T09:00:00+00:00",
       "updatedAt": "2026-12-05T09:00:00+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
