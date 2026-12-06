@@ -6,7 +6,7 @@ window.FILMS_DATA = {
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-06T08:00:59.315460+00:00",
+    "lastUpdated": "2026-12-06T08:15:47.866602+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -180,7 +180,7 @@ window.FILMS_DATA = {
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 159,
+      "filmCount": 160,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -245,6 +245,133 @@ window.FILMS_DATA = {
   ],
   "films": [
     {
+      "id": "film_179",
+      "title": "Ngụy Nhân Giáng Lâm! Ta Là Nhà Tiên Tri Duy Nhất Toàn Trường!",
+      "channelId": "thienanhstudio9",
+      "channelName": "Thiên Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@thienanhstudio9",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLJAhtCeZ1kNk",
+      "totalParts": 7,
+      "partsStr": "7 phần",
+      "totalDurationSec": 75116,
+      "totalDurationStr": "20 giờ 51 phút",
+      "review": "Ngụy Nhân Giáng Lâm! Ta Là Nhà Tiên Tri Duy Nhất Toàn Trường!",
+      "genres": [
+        "Quỷ dị / Linh dị"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/htnZk-EbRZQ/hqdefault.jpg",
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full Phần 1 | Ngụy Nhân Giáng Lâm! Ta Là Nhà Tiên Tri Duy Nhất Toàn Trường!",
+          "url": "https://www.youtube.com/watch?v=htnZk-EbRZQ",
+          "id": "htnZk-EbRZQ",
+          "duration": 8200,
+          "durationStr": "2:16:40",
+          "isRedundant": false,
+          "views": 13200,
+          "likes": 322,
+          "publishedAt": "2026-10-01T00:00:00+00:00",
+          "channelId": "thienanhstudio9",
+          "channelName": "Thiên Ảnh Studio"
+        },
+        {
+          "index": 2,
+          "label": "Phần 2",
+          "title": "Full Phần 2 | Ngụy Nhân Giáng Lâm! Ta Là Nhà Tiên Tri Duy Nhất Toàn Trường!",
+          "url": "https://www.youtube.com/watch?v=NDoCuBrbc9A",
+          "id": "NDoCuBrbc9A",
+          "duration": 8033,
+          "durationStr": "2:13:53",
+          "isRedundant": false,
+          "channelId": "thienanhstudio9",
+          "channelName": "Thiên Ảnh Studio"
+        },
+        {
+          "index": 3,
+          "label": "Phần 3",
+          "title": "Full Phần 3 | Ngụy Nhân Giáng Lâm! Ta Là Nhà Tiên Tri Duy Nhất Toàn Trường!",
+          "url": "https://www.youtube.com/watch?v=yEHfL74bgso",
+          "id": "yEHfL74bgso",
+          "duration": 9111,
+          "durationStr": "2:31:51",
+          "isRedundant": false,
+          "channelId": "thienanhstudio9",
+          "channelName": "Thiên Ảnh Studio"
+        },
+        {
+          "index": 4,
+          "label": "Phần 4",
+          "title": "Full Phần 4 | Ngụy Nhân Giáng Lâm! Ta Là Nhà Tiên Tri Duy Nhất Toàn Trường!",
+          "url": "https://www.youtube.com/watch?v=Cp-2AF5Bfho",
+          "id": "Cp-2AF5Bfho",
+          "duration": 17733,
+          "durationStr": "4:55:33",
+          "isRedundant": false,
+          "views": 16299,
+          "likes": 179,
+          "publishedAt": "2026-10-28T00:00:00+00:00",
+          "channelId": "thienanhstudio9",
+          "channelName": "Thiên Ảnh Studio"
+        },
+        {
+          "index": 5,
+          "label": "Phần 5",
+          "title": "Full Phần 5 | Ngụy Nhân Giáng Lâm! Ta Là Nhà Tiên Tri Duy Nhất Toàn Trường!",
+          "url": "https://www.youtube.com/watch?v=O8KZ0FJaL3o",
+          "id": "O8KZ0FJaL3o",
+          "duration": 9301,
+          "durationStr": "2:35:01",
+          "isRedundant": false,
+          "views": 6774,
+          "likes": 112,
+          "publishedAt": "2026-11-05T00:00:00+00:00",
+          "channelId": "thienanhstudio9",
+          "channelName": "Thiên Ảnh Studio"
+        },
+        {
+          "index": 6,
+          "label": "Phần 6",
+          "title": "Full Phần 6 | Ngụy Nhân Giáng Lâm! Ta Là Nhà Tiên Tri Duy Nhất Toàn Trường!",
+          "url": "https://www.youtube.com/watch?v=2fxM8cDt2oA",
+          "id": "2fxM8cDt2oA",
+          "duration": 11812,
+          "durationStr": "3:16:52",
+          "publishedAt": "2026-11-21T02:35:14+00:00",
+          "views": 56,
+          "likes": 6,
+          "isRedundant": false,
+          "channelId": "thienanhstudio9",
+          "channelName": "Thiên Ảnh Studio"
+        },
+        {
+          "index": 7,
+          "label": "Phần 7",
+          "title": "Full Phần 7 | Ngụy Nhân Giáng Lâm! Ta Là Nhà Tiên Tri Duy Nhất Toàn Trường!",
+          "url": "https://www.youtube.com/watch?v=ppB_8ibMyjA",
+          "id": "ppB_8ibMyjA",
+          "duration": 10926,
+          "durationStr": "3:02:06",
+          "publishedAt": "2026-12-06T08:10:03+00:00",
+          "views": 3,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "vananhstudio",
+          "channelName": "Vạn Ảnh Studio"
+        }
+      ],
+      "totalViews": 36332,
+      "totalLikes": 619,
+      "publishedAt": "2026-10-01T00:00:00+00:00",
+      "updatedAt": "2026-12-06T08:10:03+00:00",
+      "isRecent24h": true,
+      "channelIds": [
+        "thienanhstudio9",
+        "vananhstudio"
+      ]
+    },
+    {
       "id": "film_7238",
       "title": "14 GIỜ 40 THỎA MÃN | Xuyên Không Tinh Tế: Cố Tình Thi Rớt, Ta Lại Thành Thiên Tài Chỉ Huy Quân Sự!",
       "channelId": "2ksub",
@@ -253,8 +380,8 @@ window.FILMS_DATA = {
       "playlistUrl": null,
       "totalParts": 1,
       "partsStr": "1 phần (Phần 1)",
-      "totalDurationSec": 0,
-      "totalDurationStr": "Đang cập nhật",
+      "totalDurationSec": 53225,
+      "totalDurationStr": "14 giờ 47 phút",
       "totalViews": 0,
       "totalLikes": 0,
       "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: 🚀 Khương Vãn Chi vốn là chuyên gia phân tích game, bất ngờ xuyên không đến thế giới tinh tế, trở thành thiên kim giàu có. Chỉ muốn nghỉ học về thừa kế gia sản, cô lại bị ràng buộc bởi hợp đồng quân bộ, không thể rời trường quân sự. 🔥 Để được đuổi học, Khương Vãn Chi cố tình tìm...",
@@ -273,8 +400,8 @@ window.FILMS_DATA = {
           "title": "14 GIỜ 40 THỎA MÃN | Xuyên Không Tinh Tế: Cố Tình Thi Rớt, Ta Lại Thành Thiên Tài Chỉ Huy Quân Sự!",
           "url": "https://www.youtube.com/watch?v=9-EYwPkwwwI",
           "id": "9-EYwPkwwwI",
-          "duration": 0,
-          "durationStr": "",
+          "duration": 53225,
+          "durationStr": "14:47:05",
           "publishedAt": "2026-12-06T08:00:31+00:00",
           "views": 0,
           "likes": 0,
@@ -2594,7 +2721,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i.ytimg.com/vi/Gcp_SmsSyIA/hqdefault.jpg",
       "publishedAt": "2026-11-17T10:49:42.503394+00:00",
       "updatedAt": "2026-12-05T08:15:38+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -40797,117 +40924,6 @@ window.FILMS_DATA = {
       ],
       "channelIds": [
         "vanmonggiao"
-      ]
-    },
-    {
-      "id": "film_179",
-      "title": "Ngụy Nhân Giáng Lâm! Ta Là Nhà Tiên Tri Duy Nhất Toàn Trường!",
-      "channelId": "thienanhstudio9",
-      "channelName": "Thiên Ảnh Studio",
-      "channelUrl": "https://www.youtube.com/@thienanhstudio9",
-      "playlistUrl": "https://www.youtube.com/playlist?list=PLJAhtCeZ1kNk",
-      "totalParts": 6,
-      "partsStr": "6 phần",
-      "totalDurationSec": 64190,
-      "totalDurationStr": "17 giờ 49 phút",
-      "review": "Ngụy Nhân Giáng Lâm! Ta Là Nhà Tiên Tri Duy Nhất Toàn Trường!",
-      "genres": [
-        "Quỷ dị / Linh dị"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/htnZk-EbRZQ/hqdefault.jpg",
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 1",
-          "title": "Full Phần 1 | Ngụy Nhân Giáng Lâm! Ta Là Nhà Tiên Tri Duy Nhất Toàn Trường!",
-          "url": "https://www.youtube.com/watch?v=htnZk-EbRZQ",
-          "id": "htnZk-EbRZQ",
-          "duration": 8200,
-          "durationStr": "2:16:40",
-          "isRedundant": false,
-          "views": 13200,
-          "likes": 322,
-          "publishedAt": "2026-10-01T00:00:00+00:00",
-          "channelId": "thienanhstudio9",
-          "channelName": "Thiên Ảnh Studio"
-        },
-        {
-          "index": 2,
-          "label": "Phần 2",
-          "title": "Full Phần 2 | Ngụy Nhân Giáng Lâm! Ta Là Nhà Tiên Tri Duy Nhất Toàn Trường!",
-          "url": "https://www.youtube.com/watch?v=NDoCuBrbc9A",
-          "id": "NDoCuBrbc9A",
-          "duration": 8033,
-          "durationStr": "2:13:53",
-          "isRedundant": false,
-          "channelId": "thienanhstudio9",
-          "channelName": "Thiên Ảnh Studio"
-        },
-        {
-          "index": 3,
-          "label": "Phần 3",
-          "title": "Full Phần 3 | Ngụy Nhân Giáng Lâm! Ta Là Nhà Tiên Tri Duy Nhất Toàn Trường!",
-          "url": "https://www.youtube.com/watch?v=yEHfL74bgso",
-          "id": "yEHfL74bgso",
-          "duration": 9111,
-          "durationStr": "2:31:51",
-          "isRedundant": false,
-          "channelId": "thienanhstudio9",
-          "channelName": "Thiên Ảnh Studio"
-        },
-        {
-          "index": 4,
-          "label": "Phần 4",
-          "title": "Full Phần 4 | Ngụy Nhân Giáng Lâm! Ta Là Nhà Tiên Tri Duy Nhất Toàn Trường!",
-          "url": "https://www.youtube.com/watch?v=Cp-2AF5Bfho",
-          "id": "Cp-2AF5Bfho",
-          "duration": 17733,
-          "durationStr": "4:55:33",
-          "isRedundant": false,
-          "views": 16299,
-          "likes": 179,
-          "publishedAt": "2026-10-28T00:00:00+00:00",
-          "channelId": "thienanhstudio9",
-          "channelName": "Thiên Ảnh Studio"
-        },
-        {
-          "index": 5,
-          "label": "Phần 5",
-          "title": "Full Phần 5 | Ngụy Nhân Giáng Lâm! Ta Là Nhà Tiên Tri Duy Nhất Toàn Trường!",
-          "url": "https://www.youtube.com/watch?v=O8KZ0FJaL3o",
-          "id": "O8KZ0FJaL3o",
-          "duration": 9301,
-          "durationStr": "2:35:01",
-          "isRedundant": false,
-          "views": 6774,
-          "likes": 112,
-          "publishedAt": "2026-11-05T00:00:00+00:00",
-          "channelId": "thienanhstudio9",
-          "channelName": "Thiên Ảnh Studio"
-        },
-        {
-          "index": 6,
-          "label": "Phần 6",
-          "title": "Full Phần 6 | Ngụy Nhân Giáng Lâm! Ta Là Nhà Tiên Tri Duy Nhất Toàn Trường!",
-          "url": "https://www.youtube.com/watch?v=2fxM8cDt2oA",
-          "id": "2fxM8cDt2oA",
-          "duration": 11812,
-          "durationStr": "3:16:52",
-          "publishedAt": "2026-11-21T02:35:14+00:00",
-          "views": 56,
-          "likes": 6,
-          "isRedundant": false,
-          "channelId": "thienanhstudio9",
-          "channelName": "Thiên Ảnh Studio"
-        }
-      ],
-      "totalViews": 36329,
-      "totalLikes": 619,
-      "publishedAt": "2026-10-01T00:00:00+00:00",
-      "updatedAt": "2026-11-21T02:35:14+00:00",
-      "isRecent24h": false,
-      "channelIds": [
-        "thienanhstudio9"
       ]
     },
     {
