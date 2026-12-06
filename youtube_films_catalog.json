@@ -6,7 +6,7 @@
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-06T01:45:41.409387+00:00",
+    "lastUpdated": "2026-12-06T02:00:49.281334+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -244,6 +244,79 @@
     }
   ],
   "films": [
+    {
+      "id": "film_619",
+      "title": "Hệ Thống Đại Hoại Đản: Bị Gia Tộc Ruồng Bỏ, Ta Có Bất Tử Chi Thân, Càng Vô Sỉ Càng Mạnh!",
+      "channelId": "2ksub",
+      "channelIds": [
+        "2ksub"
+      ],
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 3,
+      "partsStr": "3 phần",
+      "totalDurationSec": 36447,
+      "totalDurationStr": "10 giờ 07 phút",
+      "totalViews": 12000,
+      "totalLikes": 0,
+      "review": "",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/9tueIize9iQ/hqdefault.jpg",
+      "publishedAt": "2026-10-28T00:00:00+00:00",
+      "updatedAt": "2026-12-06T02:00:19+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 6",
+          "title": "SS6 | Hệ Thống Đại Hoại Đản: Bị Gia Tộc Ruồng Bỏ, Ta Có Bất Tử Chi Thân, Càng Vô Sỉ Càng Mạnh!",
+          "url": "https://www.youtube.com/watch?v=9tueIize9iQ",
+          "id": "9tueIize9iQ",
+          "duration": 9761,
+          "durationStr": "2:42:41",
+          "publishedAt": "2026-10-28T00:00:00+00:00",
+          "views": 7400,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "2ksub",
+          "channelName": "2K Sub"
+        },
+        {
+          "index": 2,
+          "label": "Mùa 7",
+          "title": "SS7 | Hệ Thống Đại Hoại Đản: Bị Gia Tộc Ruồng Bỏ, Ta Có Bất Tử Chi Thân, Càng Vô Sỉ Càng Mạnh!",
+          "url": "https://www.youtube.com/watch?v=ee5NRJ1z4g0",
+          "id": "ee5NRJ1z4g0",
+          "duration": 13296,
+          "durationStr": "3:41:36",
+          "publishedAt": "2026-11-13T00:00:00+00:00",
+          "views": 4600,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "2ksub",
+          "channelName": "2K Sub"
+        },
+        {
+          "index": 3,
+          "label": "Mùa 8",
+          "title": "SS8 | Hệ Thống Đại Hoại Đản: Bị Gia Tộc Ruồng Bỏ, Ta Có Bất Tử Chi Thân, Càng Vô Sỉ Càng Mạnh!",
+          "url": "https://www.youtube.com/watch?v=8DNT_5HPYew",
+          "id": "8DNT_5HPYew",
+          "duration": 13390,
+          "durationStr": "3:43:10",
+          "publishedAt": "2026-12-06T02:00:19+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "2ksub",
+          "channelName": "2K Sub"
+        }
+      ]
+    },
     {
       "id": "film_7222",
       "title": "Không Gian Của Tôi Xuất Hiện Trước Tận Thế 30 Ngày: Trọng Sinh Báo Thù, Tích Trữ Vật Tư Nghịch Thiên",
@@ -3028,7 +3101,7 @@
       "thumbnail": "https://i3.ytimg.com/vi/61EdRsMTaTY/hqdefault.jpg",
       "publishedAt": "2026-12-05T01:57:22+00:00",
       "updatedAt": "2026-12-05T01:57:22+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3066,7 +3139,7 @@
       "thumbnail": "https://i1.ytimg.com/vi/LF8xh5dXnQ0/hqdefault.jpg",
       "publishedAt": "2026-12-05T01:56:30+00:00",
       "updatedAt": "2026-12-05T01:56:30+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3104,7 +3177,7 @@
       "thumbnail": "https://i.ytimg.com/vi/3z-X85A0meo/hqdefault.jpg",
       "publishedAt": "2026-11-18T10:49:42.537089+00:00",
       "updatedAt": "2026-12-05T01:52:24+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -68759,64 +68832,6 @@
       ],
       "channelIds": [
         "kasvietsub"
-      ]
-    },
-    {
-      "id": "film_619",
-      "title": "Hệ Thống Đại Hoại Đản: Bị Gia Tộc Ruồng Bỏ, Ta Có Bất Tử Chi Thân, Càng Vô Sỉ Càng Mạnh!",
-      "channelId": "2ksub",
-      "channelIds": [
-        "2ksub"
-      ],
-      "channelName": "2K Sub",
-      "channelUrl": "https://www.youtube.com/@2KSUB2000",
-      "playlistUrl": null,
-      "totalParts": 2,
-      "partsStr": "2 phần",
-      "totalDurationSec": 23057,
-      "totalDurationStr": "6 giờ 24 phút",
-      "totalViews": 12000,
-      "totalLikes": 0,
-      "review": "",
-      "genres": [
-        "Tu tiên / Huyền huyễn",
-        "Hệ thống / Thức tỉnh"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/9tueIize9iQ/hqdefault.jpg",
-      "publishedAt": "2026-10-28T00:00:00+00:00",
-      "updatedAt": "2026-11-13T00:00:00+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Mùa 6",
-          "title": "SS6 | Hệ Thống Đại Hoại Đản: Bị Gia Tộc Ruồng Bỏ, Ta Có Bất Tử Chi Thân, Càng Vô Sỉ Càng Mạnh!",
-          "url": "https://www.youtube.com/watch?v=9tueIize9iQ",
-          "id": "9tueIize9iQ",
-          "duration": 9761,
-          "durationStr": "2:42:41",
-          "publishedAt": "2026-10-28T00:00:00+00:00",
-          "views": 7400,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "2ksub",
-          "channelName": "2K Sub"
-        },
-        {
-          "index": 2,
-          "label": "Mùa 7",
-          "title": "SS7 | Hệ Thống Đại Hoại Đản: Bị Gia Tộc Ruồng Bỏ, Ta Có Bất Tử Chi Thân, Càng Vô Sỉ Càng Mạnh!",
-          "url": "https://www.youtube.com/watch?v=ee5NRJ1z4g0",
-          "id": "ee5NRJ1z4g0",
-          "duration": 13296,
-          "durationStr": "3:41:36",
-          "publishedAt": "2026-11-13T00:00:00+00:00",
-          "views": 4600,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "2ksub",
-          "channelName": "2K Sub"
-        }
       ]
     },
     {
