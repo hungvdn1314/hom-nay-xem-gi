@@ -6,7 +6,7 @@ window.FILMS_DATA = {
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-06T07:15:45.362898+00:00",
+    "lastUpdated": "2026-12-06T07:31:05.336630+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -180,7 +180,7 @@ window.FILMS_DATA = {
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 158,
+      "filmCount": 159,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -244,6 +244,76 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_1633",
+      "title": "Thần Bếp Nhập Thể, Tôi Biến Quán Sa Huyện Thành “Hắc Điếm”",
+      "channelId": "thienanhstudio9",
+      "channelName": "Thiên Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@thienanhstudio9",
+      "playlistUrl": null,
+      "totalParts": 3,
+      "partsStr": "3 phần",
+      "totalDurationSec": 27800,
+      "totalDurationStr": "7 giờ 43 phút",
+      "review": "Thần Bếp Nhập Thể, Tôi Biến Quán Sa Huyện Thành “Hắc Điếm”",
+      "genres": [
+        "Hoạt hình 3D Chọn Lọc"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/yROBTxK4h78/hqdefault.jpg",
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 5",
+          "title": "Full Phần 5 | Thần Bếp Nhập Thể, Tôi Biến Quán Sa Huyện Thành “Hắc Điếm”",
+          "url": "https://www.youtube.com/watch?v=yROBTxK4h78",
+          "id": "yROBTxK4h78",
+          "duration": 9691,
+          "durationStr": "2:41:31",
+          "isRedundant": false,
+          "channelId": "thienanhstudio9",
+          "channelName": "Thiên Ảnh Studio"
+        },
+        {
+          "index": 2,
+          "label": "Phần 6",
+          "title": "Full Phần 6 | Thần Bếp Nhập Thể, Tôi Biến Quán Sa Huyện Thành “Hắc Điếm”",
+          "url": "https://www.youtube.com/watch?v=kgRrVZNe_t0",
+          "id": "kgRrVZNe_t0",
+          "duration": 8767,
+          "durationStr": "2:26:07",
+          "isRedundant": false,
+          "views": 11008,
+          "likes": 191,
+          "publishedAt": "2026-10-31T00:00:00+00:00",
+          "channelId": "thienanhstudio9",
+          "channelName": "Thiên Ảnh Studio"
+        },
+        {
+          "index": 3,
+          "label": "Phần 6",
+          "title": "Full Phần 6 | Thần Bếp Nhập Thể, Tôi Biến Quán Sa Huyện Thành “Hắc Điếm”",
+          "url": "https://www.youtube.com/watch?v=uNt-f1x3e-Y",
+          "id": "uNt-f1x3e-Y",
+          "duration": 9342,
+          "durationStr": "2:35:42",
+          "publishedAt": "2026-12-06T07:19:36+00:00",
+          "views": 30,
+          "likes": 5,
+          "isRedundant": false,
+          "channelId": "vananhstudio",
+          "channelName": "Vạn Ảnh Studio"
+        }
+      ],
+      "totalViews": 11038,
+      "totalLikes": 196,
+      "publishedAt": "2026-10-31T00:00:00+00:00",
+      "updatedAt": "2026-12-06T07:19:36+00:00",
+      "isRecent24h": true,
+      "channelIds": [
+        "thienanhstudio9",
+        "vananhstudio"
+      ]
+    },
     {
       "id": "film_7236",
       "title": "8 GIỜ THỎA MÃN | Cao Võ: Bị Gia Đình Cướp Võ Cốt SS, Ta Thức Tỉnh Sát Thần Cốt Nghịch Thiên!",
@@ -110284,60 +110354,6 @@ window.FILMS_DATA = {
       ],
       "totalViews": 6598,
       "totalLikes": 99,
-      "publishedAt": "2026-10-31T00:00:00+00:00",
-      "updatedAt": "2026-10-31T00:00:00+00:00",
-      "isRecent24h": false,
-      "channelIds": [
-        "thienanhstudio9"
-      ]
-    },
-    {
-      "id": "film_1633",
-      "title": "Thần Bếp Nhập Thể, Tôi Biến Quán Sa Huyện Thành “Hắc Điếm”",
-      "channelId": "thienanhstudio9",
-      "channelName": "Thiên Ảnh Studio",
-      "channelUrl": "https://www.youtube.com/@thienanhstudio9",
-      "playlistUrl": null,
-      "totalParts": 2,
-      "partsStr": "2 phần",
-      "totalDurationSec": 18458,
-      "totalDurationStr": "5 giờ 07 phút",
-      "review": "Thần Bếp Nhập Thể, Tôi Biến Quán Sa Huyện Thành “Hắc Điếm”",
-      "genres": [
-        "Hoạt hình 3D Chọn Lọc"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/yROBTxK4h78/hqdefault.jpg",
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 5",
-          "title": "Full Phần 5 | Thần Bếp Nhập Thể, Tôi Biến Quán Sa Huyện Thành “Hắc Điếm”",
-          "url": "https://www.youtube.com/watch?v=yROBTxK4h78",
-          "id": "yROBTxK4h78",
-          "duration": 9691,
-          "durationStr": "2:41:31",
-          "isRedundant": false,
-          "channelId": "thienanhstudio9",
-          "channelName": "Thiên Ảnh Studio"
-        },
-        {
-          "index": 2,
-          "label": "Phần 6",
-          "title": "Full Phần 6 | Thần Bếp Nhập Thể, Tôi Biến Quán Sa Huyện Thành “Hắc Điếm”",
-          "url": "https://www.youtube.com/watch?v=kgRrVZNe_t0",
-          "id": "kgRrVZNe_t0",
-          "duration": 8767,
-          "durationStr": "2:26:07",
-          "isRedundant": false,
-          "views": 11008,
-          "likes": 191,
-          "publishedAt": "2026-10-31T00:00:00+00:00",
-          "channelId": "thienanhstudio9",
-          "channelName": "Thiên Ảnh Studio"
-        }
-      ],
-      "totalViews": 11008,
-      "totalLikes": 191,
       "publishedAt": "2026-10-31T00:00:00+00:00",
       "updatedAt": "2026-10-31T00:00:00+00:00",
       "isRecent24h": false,
