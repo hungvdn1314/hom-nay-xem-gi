@@ -6,7 +6,7 @@ window.FILMS_DATA = {
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-06T02:54:34.456249+00:00",
+    "lastUpdated": "2026-12-06T03:01:14.992329+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -244,6 +244,79 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_1023",
+      "title": "Hệ Thống Trường Sinh: Ngủ Qua Vạn Năm, Ta Trở Thành Đế Sư Khiến Thiên Hạ Kính Sợ!",
+      "channelId": "2ksub",
+      "channelIds": [
+        "2ksub"
+      ],
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 3,
+      "partsStr": "3 phần",
+      "totalDurationSec": 146480,
+      "totalDurationStr": "40 giờ 41 phút",
+      "totalViews": 199800,
+      "totalLikes": 0,
+      "review": "",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/FCvk9yL5S0E/hqdefault.jpg",
+      "publishedAt": "2026-10-22T00:00:00+00:00",
+      "updatedAt": "2026-12-06T03:00:20+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "34 GIỜ THỎA MÃN | Hệ Thống Trường Sinh: Ngủ Qua Vạn Năm, Ta Trở Thành Đế Sư Khiến Thiên Hạ Kính Sợ!",
+          "url": "https://www.youtube.com/watch?v=FCvk9yL5S0E",
+          "id": "FCvk9yL5S0E",
+          "duration": 124467,
+          "durationStr": "34:34:27",
+          "publishedAt": "2026-10-22T00:00:00+00:00",
+          "views": 192000,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "2ksub",
+          "channelName": "2K Sub"
+        },
+        {
+          "index": 2,
+          "label": "Mùa 9",
+          "title": "SS9 |  Hệ Thống Trường Sinh: Ngủ Qua Vạn Năm, Ta Trở Thành Đế Sư Khiến Thiên Hạ Kính Sợ!",
+          "url": "https://www.youtube.com/watch?v=Txdw41gHd90",
+          "id": "Txdw41gHd90",
+          "duration": 12447,
+          "durationStr": "3:27:27",
+          "publishedAt": "2026-11-07T00:00:00+00:00",
+          "views": 7800,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "2ksub",
+          "channelName": "2K Sub"
+        },
+        {
+          "index": 3,
+          "label": "Mùa 10",
+          "title": "SS10 | Hệ Thống Trường Sinh: Ngủ Qua Vạn Năm, Ta Trở Thành Đế Sư Khiến Thiên Hạ Kính Sợ!",
+          "url": "https://www.youtube.com/watch?v=qFM42OlxDNI",
+          "id": "qFM42OlxDNI",
+          "duration": 9566,
+          "durationStr": "2:39:26",
+          "publishedAt": "2026-12-06T03:00:20+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "2ksub",
+          "channelName": "2K Sub"
+        }
+      ]
+    },
     {
       "id": "film_7224",
       "title": "[Full] Bị Hệ Thống Ép Yêu Tôi Bỏ Tiền Thuê Hoa Khôi Đóng Giả Bạn Gái Để Thoát Chết! | MyCherrySub",
@@ -3067,7 +3140,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i.ytimg.com/vi/0_TdGO5XlS4/hqdefault.jpg",
       "publishedAt": "2026-11-20T00:00:00+00:00",
       "updatedAt": "2026-12-05T03:00:03+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3140,7 +3213,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i3.ytimg.com/vi/vJPCkTkYutI/hqdefault.jpg",
       "publishedAt": "2026-12-05T03:00:01+00:00",
       "updatedAt": "2026-12-05T03:00:01+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -87076,64 +87149,6 @@ window.FILMS_DATA = {
           "isRedundant": false,
           "channelId": "daudauvietsub",
           "channelName": "Đậu Đậu Vietsub"
-        }
-      ]
-    },
-    {
-      "id": "film_1023",
-      "title": "Hệ Thống Trường Sinh: Ngủ Qua Vạn Năm, Ta Trở Thành Đế Sư Khiến Thiên Hạ Kính Sợ!",
-      "channelId": "2ksub",
-      "channelIds": [
-        "2ksub"
-      ],
-      "channelName": "2K Sub",
-      "channelUrl": "https://www.youtube.com/@2KSUB2000",
-      "playlistUrl": null,
-      "totalParts": 2,
-      "partsStr": "2 phần",
-      "totalDurationSec": 136914,
-      "totalDurationStr": "38 giờ 01 phút",
-      "totalViews": 199800,
-      "totalLikes": 0,
-      "review": "",
-      "genres": [
-        "Tu tiên / Huyền huyễn",
-        "Hệ thống / Thức tỉnh"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/FCvk9yL5S0E/hqdefault.jpg",
-      "publishedAt": "2026-10-22T00:00:00+00:00",
-      "updatedAt": "2026-11-07T00:00:00+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 1",
-          "title": "34 GIỜ THỎA MÃN | Hệ Thống Trường Sinh: Ngủ Qua Vạn Năm, Ta Trở Thành Đế Sư Khiến Thiên Hạ Kính Sợ!",
-          "url": "https://www.youtube.com/watch?v=FCvk9yL5S0E",
-          "id": "FCvk9yL5S0E",
-          "duration": 124467,
-          "durationStr": "34:34:27",
-          "publishedAt": "2026-10-22T00:00:00+00:00",
-          "views": 192000,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "2ksub",
-          "channelName": "2K Sub"
-        },
-        {
-          "index": 2,
-          "label": "Mùa 9",
-          "title": "SS9 |  Hệ Thống Trường Sinh: Ngủ Qua Vạn Năm, Ta Trở Thành Đế Sư Khiến Thiên Hạ Kính Sợ!",
-          "url": "https://www.youtube.com/watch?v=Txdw41gHd90",
-          "id": "Txdw41gHd90",
-          "duration": 12447,
-          "durationStr": "3:27:27",
-          "publishedAt": "2026-11-07T00:00:00+00:00",
-          "views": 7800,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "2ksub",
-          "channelName": "2K Sub"
         }
       ]
     },
