@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 7223,
+    "totalFilms": 7224,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-06T03:01:14.992329+00:00",
+    "lastUpdated": "2026-12-06T03:15:56.055613+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -154,7 +154,7 @@
       "id": "daudauvietsub",
       "name": "Đậu Đậu Vietsub",
       "url": "https://www.youtube.com/@daudau.vietsub",
-      "filmCount": 392
+      "filmCount": 393
     },
     {
       "id": "godsub",
@@ -314,6 +314,44 @@
           "isRedundant": false,
           "channelId": "2ksub",
           "channelName": "2K Sub"
+        }
+      ]
+    },
+    {
+      "id": "film_7226",
+      "title": "Từ Quái Vật Bị Coi Thường Thành Đế Chế Goblin Khủng Khiếp Nhất Dị Giới | Đậu Đậu Vietsub",
+      "channelId": "daudauvietsub",
+      "channelName": "Đậu Đậu Vietsub",
+      "channelUrl": "https://www.youtube.com/@daudau.vietsub",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 53165,
+      "totalDurationStr": "14 giờ 46 phút",
+      "totalViews": 36,
+      "totalLikes": 1,
+      "review": "Từ Quái Vật Bị Coi Thường Thành Đế Chế Goblin Khủng Khiếp Nhất Dị Giới | Đậu Đậu Vietsub 📋 TÓM TẮT : Xuyên không thành Golem, nhân vật chính dùng cơ chế game chiêu mộ Goblin, trồng trọt, rèn sắt, xây quân đội và đánh bại Kobold, Ogre để lập đế chế. 📋 THÔNG ĐIỆP TÍCH CỰC * Dù bị người đời gắn mác hay rơi vào nghịch cảnh khắc nghiệt, giá trị của bạn vẫn do...",
+      "genres": [
+        "Trò chơi / Phó bản",
+        "Xuyên không / Trọng sinh"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/Yj2iv0GjFlk/hqdefault.jpg",
+      "publishedAt": "2026-12-06T03:00:14+00:00",
+      "updatedAt": "2026-12-06T03:00:14+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Từ Quái Vật Bị Coi Thường Thành Đế Chế Goblin Khủng Khiếp Nhất Dị Giới | Đậu Đậu Vietsub",
+          "url": "https://www.youtube.com/watch?v=Yj2iv0GjFlk",
+          "id": "Yj2iv0GjFlk",
+          "duration": 53165,
+          "durationStr": "14:46:05",
+          "publishedAt": "2026-12-06T03:00:14+00:00",
+          "views": 36,
+          "likes": 1,
+          "isRedundant": false
         }
       ]
     },
@@ -3102,7 +3140,7 @@
       "thumbnail": "https://i1.ytimg.com/vi/tVoLQsvOR6U/hqdefault.jpg",
       "publishedAt": "2026-12-05T03:09:23+00:00",
       "updatedAt": "2026-12-05T03:09:23+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
