@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 7236,
+    "totalFilms": 7237,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-06T08:15:47.866602+00:00",
+    "lastUpdated": "2026-12-06T08:31:09.710125+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -230,7 +230,7 @@
       "id": "mycherrysub2",
       "name": "Bản Tin Cherry",
       "url": "https://www.youtube.com/@MyCherrySub2",
-      "filmCount": 191,
+      "filmCount": 192,
       "groupId": "group_mycherrysub",
       "groupName": "Hệ Thống MyCherrySub"
     },
@@ -244,6 +244,44 @@
     }
   ],
   "films": [
+    {
+      "id": "film_7239",
+      "title": "[Full] Thức Tỉnh Hệ Thống Tỏ Tình Thất Bại Là Mạnh Lên Tôi Liền Tìm Hoa Khôi Cao Lãnh! | MyCherrySub",
+      "channelId": "mycherrysub2",
+      "channelName": "Bản Tin Cherry",
+      "channelUrl": "https://www.youtube.com/@MyCherrySub2",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 8207,
+      "totalDurationStr": "2 giờ 16 phút",
+      "totalViews": 86,
+      "totalLikes": 18,
+      "review": "📽Phim: [Full] Thức Tỉnh Hệ Thống Tỏ Tình Thất Bại Là Mạnh Lên Tôi Liền Tìm Hoa Khôi Cao Lãnh! | MyCherrySub Tóm tắt: Tân sinh viên Thẩm Tú bất ngờ thức tỉnh hệ thống kỳ lạ: chỉ cần tỏ tình thất bại là sẽ nhận được phần thưởng giúp bản thân mạnh lên. Để chắc chắn bị từ chối, cậu nhắm thẳng vào Tống Lăng Vi – đệ nhất hoa khôi hệ thanh lãnh, nổi tiếng khó...",
+      "genres": [
+        "Đô thị / Ngôn tình",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/MYPANwnusZ8/hqdefault.jpg",
+      "publishedAt": "2026-12-06T08:18:55+00:00",
+      "updatedAt": "2026-12-06T08:18:55+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "[Full] Thức Tỉnh Hệ Thống Tỏ Tình Thất Bại Là Mạnh Lên Tôi Liền Tìm Hoa Khôi Cao Lãnh! | MyCherrySub",
+          "url": "https://www.youtube.com/watch?v=MYPANwnusZ8",
+          "id": "MYPANwnusZ8",
+          "duration": 8207,
+          "durationStr": "2:16:47",
+          "publishedAt": "2026-12-06T08:18:55+00:00",
+          "views": 86,
+          "likes": 18,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_179",
       "title": "Ngụy Nhân Giáng Lâm! Ta Là Nhà Tiên Tri Duy Nhất Toàn Trường!",
