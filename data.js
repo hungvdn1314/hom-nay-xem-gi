@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7217,
+    "totalFilms": 7218,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-05T23:45:49.632069+00:00",
+    "lastUpdated": "2026-12-06T00:00:57.245214+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -180,7 +180,7 @@ window.FILMS_DATA = {
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 151,
+      "filmCount": 152,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -244,6 +244,44 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_7220",
+      "title": "Full Phần 1 | Xuyên Không Thành Anti-Fan Thất Nghiệp: Bị Ép Tham Gia Show Hẹn Hò Livestream",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 8291,
+      "totalDurationStr": "2 giờ 18 phút",
+      "totalViews": 3,
+      "totalLikes": 1,
+      "review": "🎬 【Xuyên Không Thành Anti-Fan Thất Nghiệp: Bị Ép Tham Gia Show Hẹn Hò Livestream, Nào Ngờ Lại Liên Tục Giải Cứu Nữ Minh Tinh!】 📱😂 Bất ngờ xuyên không trở thành một anti-fan thất nghiệp, nhân vật chính lại bị ép tham gia chương trình hẹn hò phát sóng trực tiếp cùng các minh tinh! Tưởng chừng sẽ trở thành đối tượng bị cư dân mạng chỉ trích, nào ngờ anh lại...",
+      "genres": [
+        "Đô thị / Ngôn tình",
+        "Xuyên không / Trọng sinh"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/fcRxsJb0nAQ/hqdefault.jpg",
+      "publishedAt": "2026-12-05T23:58:12+00:00",
+      "updatedAt": "2026-12-05T23:58:12+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full Phần 1 | Xuyên Không Thành Anti-Fan Thất Nghiệp: Bị Ép Tham Gia Show Hẹn Hò Livestream",
+          "url": "https://www.youtube.com/watch?v=fcRxsJb0nAQ",
+          "id": "fcRxsJb0nAQ",
+          "duration": 8291,
+          "durationStr": "2:18:11",
+          "publishedAt": "2026-12-05T23:58:12+00:00",
+          "views": 3,
+          "likes": 1,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7219",
       "title": "Full Phần 1 |【Hệ Thống Mặc Cả: Từ 8 Tệ Nghịch Tập Thành Đại Gia, Càng Trả Giá Càng Giàu!】",
