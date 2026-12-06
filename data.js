@@ -6,7 +6,7 @@ window.FILMS_DATA = {
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-06T13:30:48.409494+00:00",
+    "lastUpdated": "2026-12-06T13:46:47.599605+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -244,6 +244,91 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_7237",
+      "title": "Mùa 1 | Ai Bảo Tên Sơn Tặc Này Đi Tu Tiên!",
+      "channelId": "melacreview",
+      "channelName": "Mễ Lạc Review",
+      "channelUrl": "https://www.youtube.com/@M%E1%BB%85L%E1%BA%A1cReview",
+      "playlistUrl": null,
+      "totalParts": 4,
+      "partsStr": "4 phần",
+      "totalDurationSec": 33959,
+      "totalDurationStr": "9 giờ 25 phút",
+      "totalViews": 126,
+      "totalLikes": 11,
+      "review": "Ủng hộ AD qua Tpbank 0396 0012 601 (NTL) or ghé shopee dưới cmt Mùa 1 | Ai Bảo Tên Sơn Tặc Này Đi Tu Tiên! Thiếu niên tu tiên Thuần Tiểu Bạch đột phá cảnh giới, lĩnh ngộ đao kỹ uy lực, rồi tập hợp một nhóm đồng đội chuẩn bị lập nên Hắc Phong Trại. Trong phạm vi Đông Cảnh, các thế lực thi nhau bày mưu tính kế đủ kiểu; không ít tông môn bắt đầu học theo...",
+      "genres": [
+        "Tu tiên / Huyền huyễn"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/Ethrjupygq8/hqdefault.jpg",
+      "publishedAt": "2026-12-06T07:51:09+00:00",
+      "updatedAt": "2026-12-06T13:44:04+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 1",
+          "title": "Mùa 1 | Ai Bảo Tên Sơn Tặc Này Đi Tu Tiên!",
+          "url": "https://www.youtube.com/watch?v=Ethrjupygq8",
+          "id": "Ethrjupygq8",
+          "duration": 7216,
+          "durationStr": "2:00:16",
+          "publishedAt": "2026-12-06T07:51:09+00:00",
+          "views": 56,
+          "likes": 4,
+          "isRedundant": false
+        },
+        {
+          "index": 2,
+          "label": "Mùa 2",
+          "title": "Mùa 2 | Ai Bảo Tên Sơn Tặc Này Đi Tu Tiên!",
+          "url": "https://www.youtube.com/watch?v=XGSX8lXNAlw",
+          "id": "XGSX8lXNAlw",
+          "duration": 7500,
+          "durationStr": "2:05:00",
+          "publishedAt": "2026-12-06T07:51:14+00:00",
+          "views": 48,
+          "likes": 6,
+          "isRedundant": false,
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        },
+        {
+          "index": 3,
+          "label": "Mùa 4",
+          "title": "Mùa 4 | Ai Bảo Tên Sơn Tặc Này Đi Tu Tiên!",
+          "url": "https://www.youtube.com/watch?v=xs0YtQlpw3M",
+          "id": "xs0YtQlpw3M",
+          "duration": 7924,
+          "durationStr": "2:12:04",
+          "publishedAt": "2026-12-06T07:51:17+00:00",
+          "views": 22,
+          "likes": 1,
+          "isRedundant": false,
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        },
+        {
+          "index": 4,
+          "label": "Mùa 7",
+          "title": "Mùa 7 | Ai Bảo Tên Sơn Tặc Này Đi Tu Tiên!",
+          "url": "https://www.youtube.com/watch?v=v6gNZAEIVBw",
+          "id": "v6gNZAEIVBw",
+          "duration": 11319,
+          "durationStr": "3:08:39",
+          "publishedAt": "2026-12-06T13:44:04+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        }
+      ],
+      "channelIds": [
+        "melacreview"
+      ]
+    },
     {
       "id": "film_7252",
       "title": "7 GIỜ THỎA MÃN | Hệ Thống Đế Hoàng: Giết Địch Nhận Điểm, Triệu Hồi Triệu Vân Và Điển Vi!",
@@ -1031,76 +1116,6 @@ window.FILMS_DATA = {
           "likes": 0,
           "isRedundant": false
         }
-      ]
-    },
-    {
-      "id": "film_7237",
-      "title": "Mùa 1 | Ai Bảo Tên Sơn Tặc Này Đi Tu Tiên!",
-      "channelId": "melacreview",
-      "channelName": "Mễ Lạc Review",
-      "channelUrl": "https://www.youtube.com/@M%E1%BB%85L%E1%BA%A1cReview",
-      "playlistUrl": null,
-      "totalParts": 3,
-      "partsStr": "3 phần",
-      "totalDurationSec": 22640,
-      "totalDurationStr": "6 giờ 17 phút",
-      "totalViews": 126,
-      "totalLikes": 11,
-      "review": "Ủng hộ AD qua Tpbank 0396 0012 601 (NTL) or ghé shopee dưới cmt Mùa 1 | Ai Bảo Tên Sơn Tặc Này Đi Tu Tiên! Thiếu niên tu tiên Thuần Tiểu Bạch đột phá cảnh giới, lĩnh ngộ đao kỹ uy lực, rồi tập hợp một nhóm đồng đội chuẩn bị lập nên Hắc Phong Trại. Trong phạm vi Đông Cảnh, các thế lực thi nhau bày mưu tính kế đủ kiểu; không ít tông môn bắt đầu học theo...",
-      "genres": [
-        "Tu tiên / Huyền huyễn"
-      ],
-      "thumbnail": "https://i2.ytimg.com/vi/Ethrjupygq8/hqdefault.jpg",
-      "publishedAt": "2026-12-06T07:51:09+00:00",
-      "updatedAt": "2026-12-06T07:51:17+00:00",
-      "isRecent24h": true,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Mùa 1",
-          "title": "Mùa 1 | Ai Bảo Tên Sơn Tặc Này Đi Tu Tiên!",
-          "url": "https://www.youtube.com/watch?v=Ethrjupygq8",
-          "id": "Ethrjupygq8",
-          "duration": 7216,
-          "durationStr": "2:00:16",
-          "publishedAt": "2026-12-06T07:51:09+00:00",
-          "views": 56,
-          "likes": 4,
-          "isRedundant": false
-        },
-        {
-          "index": 2,
-          "label": "Mùa 2",
-          "title": "Mùa 2 | Ai Bảo Tên Sơn Tặc Này Đi Tu Tiên!",
-          "url": "https://www.youtube.com/watch?v=XGSX8lXNAlw",
-          "id": "XGSX8lXNAlw",
-          "duration": 7500,
-          "durationStr": "2:05:00",
-          "publishedAt": "2026-12-06T07:51:14+00:00",
-          "views": 48,
-          "likes": 6,
-          "isRedundant": false,
-          "channelId": "melacreview",
-          "channelName": "Mễ Lạc Review"
-        },
-        {
-          "index": 3,
-          "label": "Mùa 4",
-          "title": "Mùa 4 | Ai Bảo Tên Sơn Tặc Này Đi Tu Tiên!",
-          "url": "https://www.youtube.com/watch?v=xs0YtQlpw3M",
-          "id": "xs0YtQlpw3M",
-          "duration": 7924,
-          "durationStr": "2:12:04",
-          "publishedAt": "2026-12-06T07:51:17+00:00",
-          "views": 22,
-          "likes": 1,
-          "isRedundant": false,
-          "channelId": "melacreview",
-          "channelName": "Mễ Lạc Review"
-        }
-      ],
-      "channelIds": [
-        "melacreview"
       ]
     },
     {
@@ -2562,7 +2577,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i1.ytimg.com/vi/XKRp4NZ0E1I/hqdefault.jpg",
       "publishedAt": "2026-12-05T13:33:28+00:00",
       "updatedAt": "2026-12-05T13:33:28+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
