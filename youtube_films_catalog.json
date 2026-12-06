@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 7225,
+    "totalFilms": 7226,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-06T03:30:48.673809+00:00",
+    "lastUpdated": "2026-12-06T03:45:42.744109+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -74,7 +74,7 @@
       "id": "zzzphim",
       "name": "Zzzphim",
       "url": "https://www.youtube.com/@Zzzphim",
-      "filmCount": 358
+      "filmCount": 359
     },
     {
       "id": "gianhireview",
@@ -244,6 +244,44 @@
     }
   ],
   "films": [
+    {
+      "id": "film_7228",
+      "title": "Xuyên Không Thành Cô Gái Mồ Côi, Thức Tỉnh Hệ Thống Núi Rừng, Dựa Vào Cả Ngọn Núi Đổi Đời!",
+      "channelId": "zzzphim",
+      "channelName": "Zzzphim",
+      "channelUrl": "https://www.youtube.com/@Zzzphim",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 8730,
+      "totalDurationStr": "2 giờ 25 phút",
+      "totalViews": 32,
+      "totalLikes": 2,
+      "review": "Xuyên Không Thành Cô Gái Mồ Côi, Thức Tỉnh Hệ Thống Núi Rừng, Dựa Vào Cả Ngọn Núi Đổi Đời!",
+      "genres": [
+        "Đô thị / Ngôn tình",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/fIbUOzYpmn4/hqdefault.jpg",
+      "publishedAt": "2026-12-06T03:32:05+00:00",
+      "updatedAt": "2026-12-06T03:32:05+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Xuyên Không Thành Cô Gái Mồ Côi, Thức Tỉnh Hệ Thống Núi Rừng, Dựa Vào Cả Ngọn Núi Đổi Đời!",
+          "url": "https://www.youtube.com/watch?v=fIbUOzYpmn4",
+          "id": "fIbUOzYpmn4",
+          "duration": 8730,
+          "durationStr": "2:25:30",
+          "publishedAt": "2026-12-06T03:32:05+00:00",
+          "views": 32,
+          "likes": 2,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7227",
       "title": "Vua Mì Xào Xuyên Không: Từ Gánh Hàng Rong Kiếm Sống Đến Nhân Vật Quyết Định Cục Diện Chiến Trường",
