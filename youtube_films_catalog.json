@@ -6,7 +6,7 @@
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-06T07:01:09.085333+00:00",
+    "lastUpdated": "2026-12-06T07:15:45.362898+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -253,8 +253,8 @@
       "playlistUrl": null,
       "totalParts": 1,
       "partsStr": "1 phần (Phần 1)",
-      "totalDurationSec": 0,
-      "totalDurationStr": "Đang cập nhật",
+      "totalDurationSec": 31670,
+      "totalDurationStr": "8 giờ 47 phút",
       "totalViews": 0,
       "totalLikes": 0,
       "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: ⚔️ Lâm Uyên bị chính gia đình ép hiến Thiên Nhãn Võ Cốt cấp SS cho em trai Lâm Hạo, bất chấp nguy cơ tàn phế và mất mạng. Tưởng chừng tiền đồ võ đạo bị hủy hoại, hắn bất ngờ thức tỉnh Sát Thần Cốt, mở ra con đường nghịch tập. 🔥 Nhờ sức mạnh Sát Thần Cốt và điểm sát lục, Lâm Uyên...",
@@ -273,8 +273,8 @@
           "title": "8 GIỜ THỎA MÃN | Cao Võ: Bị Gia Đình Cướp Võ Cốt SS, Ta Thức Tỉnh Sát Thần Cốt Nghịch Thiên!",
           "url": "https://www.youtube.com/watch?v=Tw3PgSyNrOU",
           "id": "Tw3PgSyNrOU",
-          "duration": 0,
-          "durationStr": "",
+          "duration": 31670,
+          "durationStr": "8:47:50",
           "publishedAt": "2026-12-06T07:00:33+00:00",
           "views": 0,
           "likes": 0,
@@ -2717,7 +2717,7 @@
       "thumbnail": "https://i3.ytimg.com/vi/f4uM2ndN-20/hqdefault.jpg",
       "publishedAt": "2026-12-05T07:11:52+00:00",
       "updatedAt": "2026-12-05T07:11:52+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
