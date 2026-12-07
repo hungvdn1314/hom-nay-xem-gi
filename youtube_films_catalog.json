@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 7285,
+    "totalFilms": 7286,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-07T13:45:42.049075+00:00",
+    "lastUpdated": "2026-12-07T14:00:59.340830+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -130,7 +130,7 @@
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 757
+      "filmCount": 758
     },
     {
       "id": "naophangtutien",
@@ -244,6 +244,44 @@
     }
   ],
   "films": [
+    {
+      "id": "film_7288",
+      "title": "7 GIỜ | Linh Căn Kém Cỏi, Thức Tỉnh Khuy Thiên Nhãn Nghịch Thiên Cải Mệnh",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 25783,
+      "totalDurationStr": "7 giờ 09 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: 🔥 Lý Quan Vân, 21 tuổi, linh căn kém cỏi, cha mẹ mất tích, tỷ tỷ bặt vô âm tín. Sau bảy ngày chịu đói, hắn bị người dân xung quanh coi thường, ai cũng nghĩ hắn khó lòng sống sót. 👁️ Trong lúc tuyệt vọng, hắn liều mạng đến Chân Quân Miếu cầu một con đường sống, bất ngờ thức tỉnh...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/hgOXddpltq0/hqdefault.jpg",
+      "publishedAt": "2026-12-07T14:00:16+00:00",
+      "updatedAt": "2026-12-07T14:00:16+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "7 GIỜ | Linh Căn Kém Cỏi, Thức Tỉnh Khuy Thiên Nhãn Nghịch Thiên Cải Mệnh",
+          "url": "https://www.youtube.com/watch?v=hgOXddpltq0",
+          "id": "hgOXddpltq0",
+          "duration": 25783,
+          "durationStr": "7:09:43",
+          "publishedAt": "2026-12-07T14:00:16+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7287",
       "title": "Full Phần 1 | Đoàn Tàu Tận Thế: Sở Hữu Thiên Phú Cẩm Lý, Tôi Dựa Vào Vận May Vượt Qua Mọi Trạm Dừng!",
@@ -3479,7 +3517,7 @@
       "thumbnail": "https://i3.ytimg.com/vi/JorQyw6NNRM/hqdefault.jpg",
       "publishedAt": "2026-12-06T14:00:16+00:00",
       "updatedAt": "2026-12-06T14:00:16+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3516,7 +3554,7 @@
       "thumbnail": "https://i3.ytimg.com/vi/rWy9rh57QGw/hqdefault.jpg",
       "publishedAt": "2026-12-06T13:49:05+00:00",
       "updatedAt": "2026-12-06T13:49:05+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
