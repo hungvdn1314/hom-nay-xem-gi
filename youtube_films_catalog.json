@@ -6,7 +6,7 @@
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-07T16:45:47.295116+00:00",
+    "lastUpdated": "2026-12-07T17:01:01.219296+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -244,6 +244,78 @@
     }
   ],
   "films": [
+    {
+      "id": "film_842",
+      "title": "Sơn Hải Hiển Thánh - Con Đường Từ Kẻ Hái Thuốc Đến Thành Chí Tôn",
+      "channelId": "naophangtutien",
+      "channelIds": [
+        "naophangtutien"
+      ],
+      "channelName": "Não Phẳng Tu Tiên",
+      "channelUrl": "https://www.youtube.com/@nao-phang",
+      "playlistUrl": null,
+      "totalParts": 3,
+      "partsStr": "3 phần",
+      "totalDurationSec": 48967,
+      "totalDurationStr": "13 giờ 36 phút",
+      "totalViews": 703000,
+      "totalLikes": 0,
+      "review": "Tên Phim: Sơn Hải Hiển Thánh Phần 4 Tên Khác: Con Đường Từ Kẻ Hái Thuốc Đến Thành Chí Tôn 👉 “Video này chạy bằng cơm với niềm đam mê 🥲 Ai thương thì donate cho ad có động lực tiếp tục nha! Không có gì ngoài lòng biết ơn 🚀” All Music , Pictures, Videos and Sounds That Appear In This Video Are Owned By Their Respective Owners Từ khoá: ✔ Não Phẳng Studio ✔...",
+      "genres": [
+        "Hoạt hình 3D Chọn Lọc"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/CHAUqjR7Rzo/hqdefault.jpg",
+      "publishedAt": "2026-07-18T00:00:00+00:00",
+      "updatedAt": "2026-12-07T16:59:35+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1-4",
+          "title": "Phần 1-4: Sơn Hải Hiển Thánh - Con Đường Từ Kẻ Hái Thuốc Đến Thành Chí Tôn",
+          "url": "https://www.youtube.com/watch?v=CHAUqjR7Rzo",
+          "id": "CHAUqjR7Rzo",
+          "duration": 32503,
+          "durationStr": "9:01:43",
+          "publishedAt": "2026-07-18T00:00:00+00:00",
+          "views": 688000,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "naophangtutien",
+          "channelName": "Não Phẳng Tu Tiên"
+        },
+        {
+          "index": 2,
+          "label": "Phần 8",
+          "title": "Phần 8: Sơn Hải Hiển Thánh - Con Đường Từ Kẻ Hái Thuốc Đến Thành Chí Tôn",
+          "url": "https://www.youtube.com/watch?v=Be65Ib37Qws",
+          "id": "Be65Ib37Qws",
+          "duration": 7359,
+          "durationStr": "2:02:39",
+          "publishedAt": "2026-11-11T10:49:42.537089+00:00",
+          "views": 15000,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "naophangtutien",
+          "channelName": "Não Phẳng Tu Tiên"
+        },
+        {
+          "index": 3,
+          "label": "Phần 9",
+          "title": "Phần 9: Sơn Hải Hiển Thánh - Con Đường Từ Kẻ Hái Thuốc Đến Thành Chí Tôn",
+          "url": "https://www.youtube.com/watch?v=C30DAWEF6Zg",
+          "id": "C30DAWEF6Zg",
+          "duration": 9105,
+          "durationStr": "2:31:45",
+          "publishedAt": "2026-12-07T16:59:35+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "naophangtutien",
+          "channelName": "Não Phẳng Tu Tiên"
+        }
+      ]
+    },
     {
       "id": "film_7291",
       "title": "[Full 1] Từ Chối Hoa Khôi Trăm Tỷ Để Giữ Mình Cho Thanh Mai Ai Ngờ Lại Cùng 1 Người! | MyCherrySub",
@@ -77207,63 +77279,6 @@
       "totalLikes": 719,
       "channelIds": [
         "chiuchiusubtv"
-      ]
-    },
-    {
-      "id": "film_842",
-      "title": "Sơn Hải Hiển Thánh - Con Đường Từ Kẻ Hái Thuốc Đến Thành Chí Tôn",
-      "channelId": "naophangtutien",
-      "channelIds": [
-        "naophangtutien"
-      ],
-      "channelName": "Não Phẳng Tu Tiên",
-      "channelUrl": "https://www.youtube.com/@nao-phang",
-      "playlistUrl": null,
-      "totalParts": 2,
-      "partsStr": "2 phần",
-      "totalDurationSec": 39862,
-      "totalDurationStr": "11 giờ 04 phút",
-      "totalViews": 703000,
-      "totalLikes": 0,
-      "review": "Tên Phim: Sơn Hải Hiển Thánh Phần 4 Tên Khác: Con Đường Từ Kẻ Hái Thuốc Đến Thành Chí Tôn 👉 “Video này chạy bằng cơm với niềm đam mê 🥲 Ai thương thì donate cho ad có động lực tiếp tục nha! Không có gì ngoài lòng biết ơn 🚀” All Music , Pictures, Videos and Sounds That Appear In This Video Are Owned By Their Respective Owners Từ khoá: ✔ Não Phẳng Studio ✔...",
-      "genres": [
-        "Hoạt hình 3D Chọn Lọc"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/CHAUqjR7Rzo/hqdefault.jpg",
-      "publishedAt": "2026-07-18T00:00:00+00:00",
-      "updatedAt": "2026-11-11T10:49:42.537089+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 1-4",
-          "title": "Phần 1-4: Sơn Hải Hiển Thánh - Con Đường Từ Kẻ Hái Thuốc Đến Thành Chí Tôn",
-          "url": "https://www.youtube.com/watch?v=CHAUqjR7Rzo",
-          "id": "CHAUqjR7Rzo",
-          "duration": 32503,
-          "durationStr": "9:01:43",
-          "publishedAt": "2026-07-18T00:00:00+00:00",
-          "views": 688000,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "naophangtutien",
-          "channelName": "Não Phẳng Tu Tiên"
-        },
-        {
-          "index": 2,
-          "label": "Phần 8",
-          "title": "Phần 8: Sơn Hải Hiển Thánh - Con Đường Từ Kẻ Hái Thuốc Đến Thành Chí Tôn",
-          "url": "https://www.youtube.com/watch?v=Be65Ib37Qws",
-          "id": "Be65Ib37Qws",
-          "duration": 7359,
-          "durationStr": "2:02:39",
-          "publishedAt": "2026-11-11T10:49:42.537089+00:00",
-          "views": 15000,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "naophangtutien",
-          "channelName": "Não Phẳng Tu Tiên"
-        }
       ]
     },
     {
