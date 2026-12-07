@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 7263,
+    "totalFilms": 7266,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-07T05:00:45.921771+00:00",
+    "lastUpdated": "2026-12-07T05:15:41.477570+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -130,7 +130,7 @@
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 748
+      "filmCount": 749
     },
     {
       "id": "naophangtutien",
@@ -154,7 +154,7 @@
       "id": "daudauvietsub",
       "name": "Đậu Đậu Vietsub",
       "url": "https://www.youtube.com/@daudau.vietsub",
-      "filmCount": 400
+      "filmCount": 401
     },
     {
       "id": "godsub",
@@ -180,7 +180,7 @@
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 169,
+      "filmCount": 170,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -244,6 +244,119 @@
     }
   ],
   "films": [
+    {
+      "id": "film_7267",
+      "title": "Full Mùa 8+9+10 | Hữu Thiên Phú Sát Thương Độc Bá Đạo Khiến Cả Server Khiếp Sợ | Đậu Đậu Vietsub",
+      "channelId": "daudauvietsub",
+      "channelName": "Đậu Đậu Vietsub",
+      "channelUrl": "https://www.youtube.com/@daudau.vietsub",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 34218,
+      "totalDurationStr": "9 giờ 30 phút",
+      "totalViews": 18,
+      "totalLikes": 0,
+      "review": "Full Mùa 8+9+10 | Hữu Thiên Phú Sát Thương Độc Bá Đạo Khiến Cả Server Khiếp Sợ | Đậu Đậu Vietsub 📋 THÔNG ĐIỆP TÍCH CỰC * Dù bị người đời gắn mác hay rơi vào nghịch cảnh khắc nghiệt, giá trị của bạn vẫn do chính bạn định nghĩa. Giữ vững bản lĩnh, tinh thần đồng đội và chút lạc quan hài hước sẽ giúp bạn biến thử thách thành bàn đạp để vươn lên và bảo vệ...",
+      "genres": [
+        "Trò chơi / Phó bản",
+        "Đô thị / Ngôn tình"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/XYXfyhC2UzQ/hqdefault.jpg",
+      "publishedAt": "2026-12-07T05:00:37+00:00",
+      "updatedAt": "2026-12-07T05:00:37+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 8+9+10",
+          "title": "Full Mùa 8+9+10 | Hữu Thiên Phú Sát Thương Độc Bá Đạo Khiến Cả Server Khiếp Sợ | Đậu Đậu Vietsub",
+          "url": "https://www.youtube.com/watch?v=XYXfyhC2UzQ",
+          "id": "XYXfyhC2UzQ",
+          "duration": 34218,
+          "durationStr": "9:30:18",
+          "publishedAt": "2026-12-07T05:00:37+00:00",
+          "views": 18,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_7266",
+      "title": "26 GIỜ 10 THỎA MÃN | Xuyên Không Bị Ép Cưới Công Chúa Hôn Mê, Ta Thức Tỉnh Hệ Thống Phu Thê!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 94501,
+      "totalDurationStr": "26 giờ 15 phút",
+      "totalViews": 498,
+      "totalLikes": 45,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: ❤️ Tống Phong vừa xuyên không đến Đại Hạ đã bị ép làm phò mã, cưới công chúa Thanh Loan đang hôn mê để xung hỷ. Nếu công chúa qua đời, hắn cũng phải chôn theo. May mắn, hắn thức tỉnh Hệ Thống Phu Thê Thủ Vọng, có thể nhận điểm thưởng khi chăm sóc và bầu bạn cùng thê tử. 🔥 Nhờ hệ...",
+      "genres": [
+        "Võ hiệp / Cổ trang",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/2KVJlKOsua0/hqdefault.jpg",
+      "publishedAt": "2026-12-07T05:00:17+00:00",
+      "updatedAt": "2026-12-07T05:00:17+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "26 GIỜ 10 THỎA MÃN | Xuyên Không Bị Ép Cưới Công Chúa Hôn Mê, Ta Thức Tỉnh Hệ Thống Phu Thê!",
+          "url": "https://www.youtube.com/watch?v=2KVJlKOsua0",
+          "id": "2KVJlKOsua0",
+          "duration": 94501,
+          "durationStr": "26:15:01",
+          "publishedAt": "2026-12-07T05:00:17+00:00",
+          "views": 498,
+          "likes": 45,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_7268",
+      "title": "Full Phần 1 |【Dưới Hắc Viêm, Vạn Vật Đều Hóa Hư Vô!】",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 8512,
+      "totalDurationStr": "2 giờ 21 phút",
+      "totalViews": 29,
+      "totalLikes": 4,
+      "review": "🎬 【Dưới Hắc Viêm, Vạn Vật Đều Hóa Hư Vô!】 🔥🌑 Giữa thế giới nơi cường giả vi tôn, nhân vật chính sở hữu sức mạnh Hắc Viêm thần bí với uy năng hủy diệt vượt xa sức tưởng tượng! Ngọn lửa đen không chỉ mang theo khí tức đáng sợ mà còn ẩn chứa quyền năng khiến vạn vật hóa thành hư vô. Trước những đối thủ hùng mạnh và hiểm nguy trùng trùng, Hắc Viêm trở thành...",
+      "genres": [
+        "Tu tiên / Huyền huyễn"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/VsfmZf99kAs/hqdefault.jpg",
+      "publishedAt": "2026-12-07T04:57:14+00:00",
+      "updatedAt": "2026-12-07T04:57:14+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full Phần 1 |【Dưới Hắc Viêm, Vạn Vật Đều Hóa Hư Vô!】",
+          "url": "https://www.youtube.com/watch?v=VsfmZf99kAs",
+          "id": "VsfmZf99kAs",
+          "duration": 8512,
+          "durationStr": "2:21:52",
+          "publishedAt": "2026-12-07T04:57:14+00:00",
+          "views": 29,
+          "likes": 4,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7263",
       "title": "9 GIỜ THỎA MÃN | Mạt Thế Quỷ Dị: Thức Tỉnh Thiên Phú Dung Hợp, Ta Chế Tạo Thần Binh Vô Địch!",
