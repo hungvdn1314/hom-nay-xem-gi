@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7280,
+    "totalFilms": 7282,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-07T11:45:48.814578+00:00",
+    "lastUpdated": "2026-12-07T12:00:59.029412+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -130,7 +130,7 @@ window.FILMS_DATA = {
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 755
+      "filmCount": 756
     },
     {
       "id": "naophangtutien",
@@ -154,7 +154,7 @@ window.FILMS_DATA = {
       "id": "daudauvietsub",
       "name": "Đậu Đậu Vietsub",
       "url": "https://www.youtube.com/@daudau.vietsub",
-      "filmCount": 402
+      "filmCount": 403
     },
     {
       "id": "godsub",
@@ -244,6 +244,154 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_7284",
+      "title": "Full |  Tận Thế Tôi Bán Nhà Tích Trữ Xây Pháo Đài Xe RV Sống Sót Qua Mưa Axit Cực Nhiệt Và Cực Hàn",
+      "channelId": "daudauvietsub",
+      "channelName": "Đậu Đậu Vietsub",
+      "channelUrl": "https://www.youtube.com/@daudau.vietsub",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 0,
+      "totalDurationStr": "Đang cập nhật",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "📋 TÓM TẮT : Cố Diễn trùng sinh trước tận thế 15 ngày, tích trữ vật tư cùng xe RV không gian, lập nhóm sinh tồn vượt qua mưa axit, cực nhiệt, cực hàn và quái vật biến dị. 📋 THÔNG ĐIỆP TÍCH CỰC * Dù bị người đời gắn mác hay rơi vào nghịch cảnh khắc nghiệt, giá trị của bạn vẫn do chính bạn định nghĩa. Giữ vững bản lĩnh, tinh thần đồng đội và chút lạc quan...",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Xuyên không / Trọng sinh"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/jNIof13GCEc/hqdefault.jpg",
+      "publishedAt": "2026-12-07T12:00:40+00:00",
+      "updatedAt": "2026-12-07T12:00:40+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full |  Tận Thế Tôi Bán Nhà Tích Trữ Xây Pháo Đài Xe RV Sống Sót Qua Mưa Axit Cực Nhiệt Và Cực Hàn",
+          "url": "https://www.youtube.com/watch?v=jNIof13GCEc",
+          "id": "jNIof13GCEc",
+          "duration": 0,
+          "durationStr": "",
+          "publishedAt": "2026-12-07T12:00:40+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_7283",
+      "title": "12H17 THỎA MÃN | Xuyên Thành Hoàng Tử Bị Ghẻ Lạnh, Ta Dùng Trí Tuệ Hiện Đại Khuấy Đảo Đại Hạ",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 44261,
+      "totalDurationStr": "12 giờ 17 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: Sở Tiêu vốn là một nhân viên văn phòng với mức lương còm cõi, ngày đêm làm việc vất vả. Bất ngờ xuyên không thành Cửu hoàng tử của Đại Hạ, hắn cứ tưởng từ nay có thể an nhàn hưởng thụ cuộc sống. Nào ngờ, thân là hoàng tử nhưng không được sủng ái, đến cả thái giám cũng dám bắt nạt...",
+      "genres": [
+        "Võ hiệp / Cổ trang",
+        "Đô thị / Ngôn tình"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/g6bWKQLP0uE/hqdefault.jpg",
+      "publishedAt": "2026-12-07T12:00:18+00:00",
+      "updatedAt": "2026-12-07T12:00:18+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "12H17 THỎA MÃN | Xuyên Thành Hoàng Tử Bị Ghẻ Lạnh, Ta Dùng Trí Tuệ Hiện Đại Khuấy Đảo Đại Hạ",
+          "url": "https://www.youtube.com/watch?v=g6bWKQLP0uE",
+          "id": "g6bWKQLP0uE",
+          "duration": 44261,
+          "durationStr": "12:17:41",
+          "publishedAt": "2026-12-07T12:00:18+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_1398",
+      "title": "Bà Nội Xuyên Đến Cổ Đại, Liên Tục Gửi Vàng Bạc Cho Cháu Gái Hiện Đại",
+      "channelId": "zzzphim",
+      "channelName": "Zzzphim",
+      "channelUrl": "https://www.youtube.com/@Zzzphim",
+      "playlistUrl": null,
+      "totalParts": 3,
+      "partsStr": "3 phần",
+      "totalDurationSec": 28467,
+      "totalDurationStr": "7 giờ 54 phút",
+      "totalViews": 86576,
+      "totalLikes": 1740,
+      "review": "Bà Nội Xuyên Đến Cổ Đại, Liên Tục Gửi Vàng Bạc Cho Cháu Gái Hiện Đại",
+      "genres": [
+        "Võ hiệp / Cổ trang"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/fFp8y0uj9-Q/hqdefault.jpg",
+      "publishedAt": "2026-11-02T00:00:00+00:00",
+      "updatedAt": "2026-12-07T11:34:12+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Bà Nội Xuyên Đến Cổ Đại, Liên Tục Gửi Vàng Bạc Cho Cháu Gái Hiện Đại",
+          "url": "https://www.youtube.com/watch?v=fFp8y0uj9-Q",
+          "id": "fFp8y0uj9-Q",
+          "duration": 13547,
+          "durationStr": "3:45:47",
+          "publishedAt": "2026-11-02T00:00:00+00:00",
+          "views": 86512,
+          "likes": 1731,
+          "isRedundant": false,
+          "channelId": "zzzphim",
+          "channelName": "Zzzphim"
+        },
+        {
+          "index": 2,
+          "label": "Phần 2",
+          "title": "Phần 2 | Bà Nội Xuyên Đến Cổ Đại, Liên Tục Gửi Vàng Bạc Cho Cháu Gái Hiện Đại",
+          "url": "https://www.youtube.com/watch?v=4Oi4v_NREWc",
+          "id": "4Oi4v_NREWc",
+          "duration": 10687,
+          "durationStr": "2:58:07",
+          "publishedAt": "2026-12-07T03:41:04+00:00",
+          "views": 16,
+          "likes": 5,
+          "isRedundant": false,
+          "channelId": "zzzphim",
+          "channelName": "Zzzphim"
+        },
+        {
+          "index": 3,
+          "label": "Phần 3",
+          "title": "Phần 3 | Bà Nội Xuyên Đến Cổ Đại, Liên Tục Gửi Vàng Bạc Cho Cháu Gái Hiện Đại",
+          "url": "https://www.youtube.com/watch?v=wbX4_Xj1Ekw",
+          "id": "wbX4_Xj1Ekw",
+          "duration": 4233,
+          "durationStr": "1:10:33",
+          "publishedAt": "2026-12-07T11:34:12+00:00",
+          "views": 48,
+          "likes": 4,
+          "isRedundant": false,
+          "channelId": "zzzphim",
+          "channelName": "Zzzphim"
+        }
+      ],
+      "channelIds": [
+        "zzzphim"
+      ]
+    },
     {
       "id": "film_7282",
       "title": "Full P4 01~168 | Bị Bắt Vào Làng Quỷ Mất Sạch Pháp Lực, Nữ Pháp Sư Vẽ Bùa Hư Không Lật Kèo",
@@ -1170,63 +1318,6 @@ window.FILMS_DATA = {
           "likes": 0,
           "isRedundant": false
         }
-      ]
-    },
-    {
-      "id": "film_1398",
-      "title": "Bà Nội Xuyên Đến Cổ Đại, Liên Tục Gửi Vàng Bạc Cho Cháu Gái Hiện Đại",
-      "channelId": "zzzphim",
-      "channelName": "Zzzphim",
-      "channelUrl": "https://www.youtube.com/@Zzzphim",
-      "playlistUrl": null,
-      "totalParts": 2,
-      "partsStr": "2 phần",
-      "totalDurationSec": 24234,
-      "totalDurationStr": "6 giờ 43 phút",
-      "totalViews": 86528,
-      "totalLikes": 1736,
-      "review": "Bà Nội Xuyên Đến Cổ Đại, Liên Tục Gửi Vàng Bạc Cho Cháu Gái Hiện Đại",
-      "genres": [
-        "Võ hiệp / Cổ trang"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/fFp8y0uj9-Q/hqdefault.jpg",
-      "publishedAt": "2026-11-02T00:00:00+00:00",
-      "updatedAt": "2026-12-07T03:41:04+00:00",
-      "isRecent24h": true,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 1",
-          "title": "Bà Nội Xuyên Đến Cổ Đại, Liên Tục Gửi Vàng Bạc Cho Cháu Gái Hiện Đại",
-          "url": "https://www.youtube.com/watch?v=fFp8y0uj9-Q",
-          "id": "fFp8y0uj9-Q",
-          "duration": 13547,
-          "durationStr": "3:45:47",
-          "publishedAt": "2026-11-02T00:00:00+00:00",
-          "views": 86512,
-          "likes": 1731,
-          "isRedundant": false,
-          "channelId": "zzzphim",
-          "channelName": "Zzzphim"
-        },
-        {
-          "index": 2,
-          "label": "Phần 2",
-          "title": "Phần 2 | Bà Nội Xuyên Đến Cổ Đại, Liên Tục Gửi Vàng Bạc Cho Cháu Gái Hiện Đại",
-          "url": "https://www.youtube.com/watch?v=4Oi4v_NREWc",
-          "id": "4Oi4v_NREWc",
-          "duration": 10687,
-          "durationStr": "2:58:07",
-          "publishedAt": "2026-12-07T03:41:04+00:00",
-          "views": 16,
-          "likes": 5,
-          "isRedundant": false,
-          "channelId": "zzzphim",
-          "channelName": "Zzzphim"
-        }
-      ],
-      "channelIds": [
-        "zzzphim"
       ]
     },
     {
@@ -3070,7 +3161,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i4.ytimg.com/vi/W8gip5ubFiA/hqdefault.jpg",
       "publishedAt": "2026-12-06T12:00:11+00:00",
       "updatedAt": "2026-12-06T12:00:11+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3108,7 +3199,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i3.ytimg.com/vi/bM1ISKlRQTk/hqdefault.jpg",
       "publishedAt": "2026-12-06T12:00:03+00:00",
       "updatedAt": "2026-12-06T12:00:03+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
