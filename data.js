@@ -6,7 +6,7 @@ window.FILMS_DATA = {
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-07T12:00:59.029412+00:00",
+    "lastUpdated": "2026-12-07T12:15:35.737694+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -253,8 +253,8 @@ window.FILMS_DATA = {
       "playlistUrl": null,
       "totalParts": 1,
       "partsStr": "1 phần (Phần 1)",
-      "totalDurationSec": 0,
-      "totalDurationStr": "Đang cập nhật",
+      "totalDurationSec": 9102,
+      "totalDurationStr": "2 giờ 31 phút",
       "totalViews": 0,
       "totalLikes": 0,
       "review": "📋 TÓM TẮT : Cố Diễn trùng sinh trước tận thế 15 ngày, tích trữ vật tư cùng xe RV không gian, lập nhóm sinh tồn vượt qua mưa axit, cực nhiệt, cực hàn và quái vật biến dị. 📋 THÔNG ĐIỆP TÍCH CỰC * Dù bị người đời gắn mác hay rơi vào nghịch cảnh khắc nghiệt, giá trị của bạn vẫn do chính bạn định nghĩa. Giữ vững bản lĩnh, tinh thần đồng đội và chút lạc quan...",
@@ -273,8 +273,8 @@ window.FILMS_DATA = {
           "title": "Full |  Tận Thế Tôi Bán Nhà Tích Trữ Xây Pháo Đài Xe RV Sống Sót Qua Mưa Axit Cực Nhiệt Và Cực Hàn",
           "url": "https://www.youtube.com/watch?v=jNIof13GCEc",
           "id": "jNIof13GCEc",
-          "duration": 0,
-          "durationStr": "",
+          "duration": 9102,
+          "durationStr": "2:31:42",
           "publishedAt": "2026-12-07T12:00:40+00:00",
           "views": 0,
           "likes": 0,
@@ -3107,7 +3107,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i.ytimg.com/vi/h1VihPbNjvk/hqdefault.jpg",
       "publishedAt": "2025-04-28T00:00:00+00:00",
       "updatedAt": "2026-12-06T12:07:31+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
