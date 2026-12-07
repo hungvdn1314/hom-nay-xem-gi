@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 7274,
+    "totalFilms": 7275,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-07T09:30:53.536945+00:00",
+    "lastUpdated": "2026-12-07T09:45:46.198515+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -180,7 +180,7 @@
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 173,
+      "filmCount": 174,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -244,6 +244,44 @@
     }
   ],
   "films": [
+    {
+      "id": "film_7277",
+      "title": "Full Phần 1 |【Xuyên Không Về Kỷ Jura: Tôi Biến Cả Đàn Khủng Long Thành Huynh Đệ!】",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 10339,
+      "totalDurationStr": "2 giờ 52 phút",
+      "totalViews": 3,
+      "totalLikes": 0,
+      "review": "🎬 【Xuyên Không Về Kỷ Jura: Tôi Biến Cả Đàn Khủng Long Thành Huynh Đệ!】 🦖🌿 Bất ngờ xuyên không về kỷ Jura, nhân vật chính phải đối mặt với thế giới tiền sử hoang dã, nơi những loài khủng long khổng lồ thống trị mặt đất! Tưởng chừng sẽ trở thành con mồi giữa thiên nhiên khắc nghiệt, nào ngờ nhân vật chính lại lựa chọn một con đường sinh tồn chẳng giống ai:...",
+      "genres": [
+        "Xuyên không / Trọng sinh",
+        "Sinh tồn / Mạt thế"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/_PRqgiWdMnA/hqdefault.jpg",
+      "publishedAt": "2026-12-07T09:42:10+00:00",
+      "updatedAt": "2026-12-07T09:42:10+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full Phần 1 |【Xuyên Không Về Kỷ Jura: Tôi Biến Cả Đàn Khủng Long Thành Huynh Đệ!】",
+          "url": "https://www.youtube.com/watch?v=_PRqgiWdMnA",
+          "id": "_PRqgiWdMnA",
+          "duration": 10339,
+          "durationStr": "2:52:19",
+          "publishedAt": "2026-12-07T09:42:10+00:00",
+          "views": 3,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7276",
       "title": "13 GIỜ THỎA MÃN | Đô Thị Hệ Thống: Ta Cho Nhân Viên Nghỉ Dưỡng, Phát Phúc Lợi Để Kiếm Tiền!",
