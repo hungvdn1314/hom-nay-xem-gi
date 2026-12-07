@@ -6,7 +6,7 @@
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-07T03:30:48.377951+00:00",
+    "lastUpdated": "2026-12-07T03:45:40.343601+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -244,6 +244,63 @@
     }
   ],
   "films": [
+    {
+      "id": "film_1398",
+      "title": "Bà Nội Xuyên Đến Cổ Đại, Liên Tục Gửi Vàng Bạc Cho Cháu Gái Hiện Đại",
+      "channelId": "zzzphim",
+      "channelName": "Zzzphim",
+      "channelUrl": "https://www.youtube.com/@Zzzphim",
+      "playlistUrl": null,
+      "totalParts": 2,
+      "partsStr": "2 phần",
+      "totalDurationSec": 24234,
+      "totalDurationStr": "6 giờ 43 phút",
+      "totalViews": 86528,
+      "totalLikes": 1736,
+      "review": "Bà Nội Xuyên Đến Cổ Đại, Liên Tục Gửi Vàng Bạc Cho Cháu Gái Hiện Đại",
+      "genres": [
+        "Võ hiệp / Cổ trang"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/fFp8y0uj9-Q/hqdefault.jpg",
+      "publishedAt": "2026-11-02T00:00:00+00:00",
+      "updatedAt": "2026-12-07T03:41:04+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Bà Nội Xuyên Đến Cổ Đại, Liên Tục Gửi Vàng Bạc Cho Cháu Gái Hiện Đại",
+          "url": "https://www.youtube.com/watch?v=fFp8y0uj9-Q",
+          "id": "fFp8y0uj9-Q",
+          "duration": 13547,
+          "durationStr": "3:45:47",
+          "publishedAt": "2026-11-02T00:00:00+00:00",
+          "views": 86512,
+          "likes": 1731,
+          "isRedundant": false,
+          "channelId": "zzzphim",
+          "channelName": "Zzzphim"
+        },
+        {
+          "index": 2,
+          "label": "Phần 2",
+          "title": "Phần 2 | Bà Nội Xuyên Đến Cổ Đại, Liên Tục Gửi Vàng Bạc Cho Cháu Gái Hiện Đại",
+          "url": "https://www.youtube.com/watch?v=4Oi4v_NREWc",
+          "id": "4Oi4v_NREWc",
+          "duration": 10687,
+          "durationStr": "2:58:07",
+          "publishedAt": "2026-12-07T03:41:04+00:00",
+          "views": 16,
+          "likes": 5,
+          "isRedundant": false,
+          "channelId": "zzzphim",
+          "channelName": "Zzzphim"
+        }
+      ],
+      "channelIds": [
+        "zzzphim"
+      ]
+    },
     {
       "id": "film_6769",
       "title": "16 GIỜ 20 THỎA MÃN | Phàm Nhân Tu Tiên: Nhặt Hồ Lô Thần Bí, Trồng Linh Dược Đột Phá Trúc Cơ!",
@@ -3134,7 +3191,7 @@
       "thumbnail": "https://i3.ytimg.com/vi/fIbUOzYpmn4/hqdefault.jpg",
       "publishedAt": "2026-12-06T03:32:05+00:00",
       "updatedAt": "2026-12-06T03:32:05+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -105370,48 +105427,6 @@
           "publishedAt": "2026-11-02T00:00:00+00:00",
           "views": 10273,
           "likes": 212,
-          "isRedundant": false,
-          "channelId": "zzzphim",
-          "channelName": "Zzzphim"
-        }
-      ],
-      "channelIds": [
-        "zzzphim"
-      ]
-    },
-    {
-      "id": "film_1398",
-      "title": "Bà Nội Xuyên Đến Cổ Đại, Liên Tục Gửi Vàng Bạc Cho Cháu Gái Hiện Đại",
-      "channelId": "zzzphim",
-      "channelName": "Zzzphim",
-      "channelUrl": "https://www.youtube.com/@Zzzphim",
-      "playlistUrl": null,
-      "totalParts": 1,
-      "partsStr": "1 phần (Phần 1)",
-      "totalDurationSec": 13547,
-      "totalDurationStr": "3 giờ 45 phút",
-      "totalViews": 86512,
-      "totalLikes": 1731,
-      "review": "Bà Nội Xuyên Đến Cổ Đại, Liên Tục Gửi Vàng Bạc Cho Cháu Gái Hiện Đại",
-      "genres": [
-        "Võ hiệp / Cổ trang"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/fFp8y0uj9-Q/hqdefault.jpg",
-      "publishedAt": "2026-11-02T00:00:00+00:00",
-      "updatedAt": "2026-11-02T00:00:00+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 1",
-          "title": "Bà Nội Xuyên Đến Cổ Đại, Liên Tục Gửi Vàng Bạc Cho Cháu Gái Hiện Đại",
-          "url": "https://www.youtube.com/watch?v=fFp8y0uj9-Q",
-          "id": "fFp8y0uj9-Q",
-          "duration": 13547,
-          "durationStr": "3:45:47",
-          "publishedAt": "2026-11-02T00:00:00+00:00",
-          "views": 86512,
-          "likes": 1731,
           "isRedundant": false,
           "channelId": "zzzphim",
           "channelName": "Zzzphim"
