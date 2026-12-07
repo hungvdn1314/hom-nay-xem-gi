@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7266,
+    "totalFilms": 7267,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-07T05:45:33.166177+00:00",
+    "lastUpdated": "2026-12-07T06:00:46.923205+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -180,7 +180,7 @@ window.FILMS_DATA = {
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 170,
+      "filmCount": 171,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -244,6 +244,44 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_7269",
+      "title": "Full Phần 1 |【Mỗi Tuần Thức Tỉnh Một Siêu Năng Lực Ngẫu Nhiên: Vừa Bắt Đầu Đã Mất Kiểm Soát!】",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 8412,
+      "totalDurationStr": "2 giờ 20 phút",
+      "totalViews": 6,
+      "totalLikes": 0,
+      "review": "🎬 【Mỗi Tuần Thức Tỉnh Một Siêu Năng Lực Ngẫu Nhiên: Vừa Bắt Đầu Đã Mất Kiểm Soát!】 ⚡😂 Nhân vật chính bất ngờ sở hữu khả năng thức tỉnh một siêu năng lực ngẫu nhiên mỗi tuần! Tưởng chừng đây là cơ hội để nghịch tập cuộc đời và trở thành một siêu nhân vô địch, nào ngờ ngay từ lần thức tỉnh đầu tiên, mọi chuyện đã vượt khỏi tầm kiểm soát. Những năng lực kỳ...",
+      "genres": [
+        "Cao võ / Dị năng",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/ve7-75Dfv0E/hqdefault.jpg",
+      "publishedAt": "2026-12-07T05:56:52+00:00",
+      "updatedAt": "2026-12-07T05:56:52+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full Phần 1 |【Mỗi Tuần Thức Tỉnh Một Siêu Năng Lực Ngẫu Nhiên: Vừa Bắt Đầu Đã Mất Kiểm Soát!】",
+          "url": "https://www.youtube.com/watch?v=ve7-75Dfv0E",
+          "id": "ve7-75Dfv0E",
+          "duration": 8412,
+          "durationStr": "2:20:12",
+          "publishedAt": "2026-12-07T05:56:52+00:00",
+          "views": 6,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7267",
       "title": "Full Mùa 8+9+10 | Hữu Thiên Phú Sát Thương Độc Bá Đạo Khiến Cả Server Khiếp Sợ | Đậu Đậu Vietsub",
@@ -3133,7 +3171,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i3.ytimg.com/vi/FouaI-loXrI/hqdefault.jpg",
       "publishedAt": "2026-12-06T06:00:04+00:00",
       "updatedAt": "2026-12-06T06:00:04+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
