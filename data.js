@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7279,
+    "totalFilms": 7280,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-07T11:15:40.089165+00:00",
+    "lastUpdated": "2026-12-07T11:31:04.432577+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -106,7 +106,7 @@ window.FILMS_DATA = {
       "id": "tieumuoingontinh",
       "name": "Tiểu Muội Ngôn Tình",
       "url": "https://www.youtube.com/@TieuMuoiNgonTinh",
-      "filmCount": 98
+      "filmCount": 99
     },
     {
       "id": "cibiisub",
@@ -244,6 +244,44 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_7282",
+      "title": "Full P4 01~168 | Bị Bắt Vào Làng Quỷ Mất Sạch Pháp Lực, Nữ Pháp Sư Vẽ Bùa Hư Không Lật Kèo",
+      "channelId": "tieumuoingontinh",
+      "channelName": "Tiểu Muội Ngôn Tình",
+      "channelUrl": "https://www.youtube.com/@TieuMuoiNgonTinh",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 10165,
+      "totalDurationStr": "2 giờ 49 phút",
+      "totalViews": 95,
+      "totalLikes": 11,
+      "review": "Pháp sư huyền học Hạ Vãn Ca bị bắt vào hang ổ buôn người tại chính ngôi làng từng ruồng bỏ mình. Dù mất linh lực, cô vẫn mưu trí giải cứu nạn nhân, lĩnh ngộ Hư Không Họa Phù phá tan tà trận, rồi cùng tổng tài Lục Thu lật mặt gián điệp, chấn động huyền môn. ❖ Thể loại: Phim Hoạt Hình 3D, Donghua Thuyết Minh, Tiên Tôn Trùng Sinh Đô Thị, Cơ Giáp Mạt Nhật,...",
+      "genres": [
+        "Quỷ dị / Linh dị",
+        "Tu tiên / Huyền huyễn"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/f8G0Gc53wD8/hqdefault.jpg",
+      "publishedAt": "2026-12-07T11:15:37+00:00",
+      "updatedAt": "2026-12-07T11:15:37+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 4",
+          "title": "Full P4 01~168 | Bị Bắt Vào Làng Quỷ Mất Sạch Pháp Lực, Nữ Pháp Sư Vẽ Bùa Hư Không Lật Kèo",
+          "url": "https://www.youtube.com/watch?v=f8G0Gc53wD8",
+          "id": "f8G0Gc53wD8",
+          "duration": 10165,
+          "durationStr": "2:49:25",
+          "publishedAt": "2026-12-07T11:15:37+00:00",
+          "views": 95,
+          "likes": 11,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_83",
       "title": "Người Khác Ngự Thú, Tôi Ngự Thiên Sứ",
