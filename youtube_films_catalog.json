@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 7283,
+    "totalFilms": 7285,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-07T13:00:57.501732+00:00",
+    "lastUpdated": "2026-12-07T13:15:51.840418+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -130,7 +130,7 @@
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 756
+      "filmCount": 757
     },
     {
       "id": "naophangtutien",
@@ -180,7 +180,7 @@
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 175,
+      "filmCount": 176,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -245,6 +245,82 @@
   ],
   "films": [
     {
+      "id": "film_7287",
+      "title": "Full Phần 1 | Đoàn Tàu Tận Thế: Sở Hữu Thiên Phú Cẩm Lý, Tôi Dựa Vào Vận May Vượt Qua Mọi Trạm Dừng!",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 10854,
+      "totalDurationStr": "3 giờ 00 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "🎬 【Đoàn Tàu Tận Thế: Sở Hữu Thiên Phú Cẩm Lý, Tôi Dựa Vào Vận May Vượt Qua Mọi Trạm Dừng!】 🚂🍀 Khi cuộc chiến sinh tồn trên đoàn tàu tận thế bắt đầu, mỗi trạm dừng đều ẩn chứa những cơ hội cùng hiểm nguy khó lường. Trong khi những người chơi khác phải chật vật tìm kiếm vật tư và đối mặt với thử thách sinh tử, nhân vật chính lại sở hữu Thiên Phú Cẩm Lý với...",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Trò chơi / Phó bản"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/7oq3GxpJK-c/hqdefault.jpg",
+      "publishedAt": "2026-12-07T13:14:21+00:00",
+      "updatedAt": "2026-12-07T13:14:21+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full Phần 1 | Đoàn Tàu Tận Thế: Sở Hữu Thiên Phú Cẩm Lý, Tôi Dựa Vào Vận May Vượt Qua Mọi Trạm Dừng!",
+          "url": "https://www.youtube.com/watch?v=7oq3GxpJK-c",
+          "id": "7oq3GxpJK-c",
+          "duration": 10854,
+          "durationStr": "3:00:54",
+          "publishedAt": "2026-12-07T13:14:21+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_7286",
+      "title": "7 GIỜ  | Xuyên Không Mở Quán Net Cổ Đại, Hoàng Đế Chơi Game Để Học Võ Công!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 26073,
+      "totalDurationStr": "7 giờ 14 phút",
+      "totalViews": 204,
+      "totalLikes": 11,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: 🎮 Giữa kinh thành Đại Huyền, một quán net kỳ lạ xuất hiện với giá chơi lên đến 100 lượng bạc mỗi giờ. Ban đầu, các công tử quyền quý đều cho rằng ông chủ đang lừa đảo. Nhưng sau khi trải nghiệm trò chơi, họ lập tức mê mẩn những bí cảnh và sức mạnh thần kỳ bên trong. 🔥 Không lâu...",
+      "genres": [
+        "Võ hiệp / Cổ trang",
+        "Trò chơi / Phó bản"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/U8ys4AfXPqI/hqdefault.jpg",
+      "publishedAt": "2026-12-07T13:00:36+00:00",
+      "updatedAt": "2026-12-07T13:00:36+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "7 GIỜ  | Xuyên Không Mở Quán Net Cổ Đại, Hoàng Đế Chơi Game Để Học Võ Công!",
+          "url": "https://www.youtube.com/watch?v=U8ys4AfXPqI",
+          "id": "U8ys4AfXPqI",
+          "duration": 26073,
+          "durationStr": "7:14:33",
+          "publishedAt": "2026-12-07T13:00:36+00:00",
+          "views": 204,
+          "likes": 11,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
       "id": "film_7285",
       "title": "Sinh Tồn  Trên Hoang Đảo Cùng Hoa Khôi | Đậu Đậu Vietsub",
       "channelId": "daudauvietsub",
@@ -280,6 +356,79 @@
           "likes": 0,
           "isRedundant": false
         }
+      ]
+    },
+    {
+      "id": "film_524",
+      "title": "Sau Khi Trùng Sinh Tôi Quay Xe Chỉ Yêu Chiều Cô Vợ Nhặt Đại Tiểu Thư!",
+      "channelId": "mycherrysub",
+      "channelName": "MyCherrySub",
+      "channelUrl": "https://www.youtube.com/@MyCherrySub",
+      "playlistUrl": null,
+      "totalParts": 3,
+      "partsStr": "3 phần",
+      "totalDurationSec": 34988,
+      "totalDurationStr": "9 giờ 43 phút",
+      "totalViews": 116292,
+      "totalLikes": 52,
+      "review": "",
+      "genres": [
+        "Đô thị / Ngôn tình",
+        "Xuyên không / Trọng sinh"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/PgdkGnhV874/hqdefault.jpg",
+      "publishedAt": "2026-11-06T00:00:00+00:00",
+      "updatedAt": "2026-12-07T12:58:32+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "[Full 1] Sau Khi Trùng Sinh Tôi Quay Xe Chỉ Yêu Chiều Cô Vợ Nhặt Đại Tiểu Thư! | MyCherrySub",
+          "url": "https://www.youtube.com/watch?v=PgdkGnhV874",
+          "id": "PgdkGnhV874",
+          "duration": 11730,
+          "durationStr": "3:15:30",
+          "publishedAt": "2026-11-06T00:00:00+00:00",
+          "views": 88000,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "mycherrysub",
+          "channelName": "MyCherrySub"
+        },
+        {
+          "index": 2,
+          "label": "Phần 2",
+          "title": "[Full 2] Sau Khi Trùng Sinh Tôi Quay Xe Chỉ Yêu Chiều Cô Vợ Nhặt Đại Tiểu Thư! | MyCherrySub",
+          "url": "https://www.youtube.com/watch?v=0MST4i-of_s",
+          "id": "0MST4i-of_s",
+          "duration": 12755,
+          "durationStr": "3:32:35",
+          "publishedAt": "2026-11-15T07:24:18+00:00",
+          "views": 28000,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "mycherrysub",
+          "channelName": "MyCherrySub"
+        },
+        {
+          "index": 3,
+          "label": "Phần 3",
+          "title": "[Full 3] Sau Khi Trùng Sinh Tôi Quay Xe Chỉ Yêu Chiều Cô Vợ Nhặt Đại Tiểu Thư! | MyCherrySub",
+          "url": "https://www.youtube.com/watch?v=FYiACYIIlDY",
+          "id": "FYiACYIIlDY",
+          "duration": 10503,
+          "durationStr": "2:55:03",
+          "publishedAt": "2026-12-07T12:58:32+00:00",
+          "views": 292,
+          "likes": 52,
+          "isRedundant": false,
+          "channelId": "mycherrysub",
+          "channelName": "MyCherrySub"
+        }
+      ],
+      "channelIds": [
+        "mycherrysub"
       ]
     },
     {
@@ -62133,64 +62282,6 @@
       ],
       "channelIds": [
         "eggvietsub"
-      ]
-    },
-    {
-      "id": "film_524",
-      "title": "Sau Khi Trùng Sinh Tôi Quay Xe Chỉ Yêu Chiều Cô Vợ Nhặt Đại Tiểu Thư!",
-      "channelId": "mycherrysub",
-      "channelName": "MyCherrySub",
-      "channelUrl": "https://www.youtube.com/@MyCherrySub",
-      "playlistUrl": null,
-      "totalParts": 2,
-      "partsStr": "2 phần",
-      "totalDurationSec": 24485,
-      "totalDurationStr": "6 giờ 48 phút",
-      "totalViews": 116000,
-      "totalLikes": 0,
-      "review": "",
-      "genres": [
-        "Đô thị / Ngôn tình",
-        "Xuyên không / Trọng sinh"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/PgdkGnhV874/hqdefault.jpg",
-      "publishedAt": "2026-11-06T00:00:00+00:00",
-      "updatedAt": "2026-11-15T07:24:18+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 1",
-          "title": "[Full 1] Sau Khi Trùng Sinh Tôi Quay Xe Chỉ Yêu Chiều Cô Vợ Nhặt Đại Tiểu Thư! | MyCherrySub",
-          "url": "https://www.youtube.com/watch?v=PgdkGnhV874",
-          "id": "PgdkGnhV874",
-          "duration": 11730,
-          "durationStr": "3:15:30",
-          "publishedAt": "2026-11-06T00:00:00+00:00",
-          "views": 88000,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "mycherrysub",
-          "channelName": "MyCherrySub"
-        },
-        {
-          "index": 2,
-          "label": "Phần 2",
-          "title": "[Full 2] Sau Khi Trùng Sinh Tôi Quay Xe Chỉ Yêu Chiều Cô Vợ Nhặt Đại Tiểu Thư! | MyCherrySub",
-          "url": "https://www.youtube.com/watch?v=0MST4i-of_s",
-          "id": "0MST4i-of_s",
-          "duration": 12755,
-          "durationStr": "3:32:35",
-          "publishedAt": "2026-11-15T07:24:18+00:00",
-          "views": 28000,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "mycherrysub",
-          "channelName": "MyCherrySub"
-        }
-      ],
-      "channelIds": [
-        "mycherrysub"
       ]
     },
     {
