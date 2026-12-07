@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7287,
+    "totalFilms": 7288,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-07T14:15:42.408766+00:00",
+    "lastUpdated": "2026-12-07T14:30:49.585942+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -180,7 +180,7 @@ window.FILMS_DATA = {
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 176,
+      "filmCount": 177,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -244,6 +244,139 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_96",
+      "title": "Cao Võ Thức Tỉnh Thiên Phú Vạn Cổ Vô Song, Võ Học Luyện Là Thành!",
+      "channelId": "2ksub",
+      "channelIds": [
+        "2ksub"
+      ],
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 7,
+      "partsStr": "7 phần",
+      "totalDurationSec": 171820,
+      "totalDurationStr": "47 giờ 43 phút",
+      "totalViews": 541700,
+      "totalLikes": 0,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : Nhất Giai → Nhị Giai → Tam Giai → Tứ Giai → Ngũ Giai → Lục Giai → Thất Giai → Bát Giai → Cửu Giai → Phong Vương 📌 Tóm Tắt Phim: *THIÊN PHÚ VẠN CỔ VÔ SONG – NGỘ TÍNH NGHỊCH THIÊN, VÕ HỌC TIẾN BỘ THẦN TỐC!* Tô Hồng sống trong thế giới cao võ, nơi hung thú và Vạn Tộc luôn đe dọa sự tồn vong của Nhân...",
+      "genres": [
+        "Đô thị / Ngôn tình",
+        "Cao võ / Dị năng"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/p2hD_9DFxVc/hqdefault.jpg",
+      "publishedAt": "2026-11-09T00:00:00+00:00",
+      "updatedAt": "2026-12-07T14:30:20+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "37 GIỜ THỎA MÃN | Cao Võ Thức Tỉnh Thiên Phú Vạn Cổ Vô Song, Võ Học Luyện Là Thành!",
+          "url": "https://www.youtube.com/watch?v=p2hD_9DFxVc",
+          "id": "p2hD_9DFxVc",
+          "duration": 133672,
+          "durationStr": "37:07:52",
+          "publishedAt": "2026-11-09T00:00:00+00:00",
+          "views": 468000,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "2ksub",
+          "channelName": "2K Sub"
+        },
+        {
+          "index": 2,
+          "label": "Mùa 8",
+          "title": "SS8 | Cao Võ Thức Tỉnh Thiên Phú Vạn Cổ Vô Song, Võ Học Luyện Là Thành!",
+          "url": "https://www.youtube.com/watch?v=9P2S82Swth8",
+          "id": "9P2S82Swth8",
+          "duration": 11405,
+          "durationStr": "3:10:05",
+          "publishedAt": "2026-11-10T00:00:00+00:00",
+          "views": 25000,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "2ksub",
+          "channelName": "2K Sub"
+        },
+        {
+          "index": 3,
+          "label": "Mùa 8",
+          "title": "SS8 PART 2 | Cao Võ Thức Tỉnh Thiên Phú Vạn Cổ Vô Song, Võ Học Luyện Là Thành!",
+          "url": "https://www.youtube.com/watch?v=hZ-SqsBTyok",
+          "id": "hZ-SqsBTyok",
+          "duration": 8065,
+          "durationStr": "2:14:25",
+          "publishedAt": "2026-11-14T00:00:00+00:00",
+          "views": 19000,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "2ksub",
+          "channelName": "2K Sub"
+        },
+        {
+          "index": 4,
+          "label": "Mùa 8",
+          "title": "SS8 PART 3 | Cao Võ Thức Tỉnh Thiên Phú Vạn Cổ Vô Song, Võ Học Luyện Là Thành!",
+          "url": "https://www.youtube.com/watch?v=ufLpAEKO9Ts",
+          "id": "ufLpAEKO9Ts",
+          "duration": 8009,
+          "durationStr": "2:13:29",
+          "publishedAt": "2026-11-17T00:00:00+00:00",
+          "views": 15000,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "2ksub",
+          "channelName": "2K Sub"
+        },
+        {
+          "index": 5,
+          "label": "Mùa 8",
+          "title": "SS8 PART 4 | Cao Võ Thức Tỉnh Thiên Phú Vạn Cổ Vô Song, Võ Học Luyện Là Thành!",
+          "url": "https://www.youtube.com/watch?v=E7VE7hGu5uY",
+          "id": "E7VE7hGu5uY",
+          "duration": 5261,
+          "durationStr": "1:27:41",
+          "publishedAt": "2026-11-19T00:00:00+00:00",
+          "views": 8400,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "2ksub",
+          "channelName": "2K Sub"
+        },
+        {
+          "index": 6,
+          "label": "Mùa 8",
+          "title": "SS8 PART  | Cao Võ Thức Tỉnh Thiên Phú Vạn Cổ Vô Song, Võ Học Luyện Là Thành!",
+          "url": "https://www.youtube.com/watch?v=TtS7gptKJ4g",
+          "id": "TtS7gptKJ4g",
+          "duration": 5408,
+          "durationStr": "1:30:08",
+          "publishedAt": "2026-11-21T00:00:00+00:00",
+          "views": 6300,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "2ksub",
+          "channelName": "2K Sub"
+        },
+        {
+          "index": 7,
+          "label": "Mùa 8",
+          "title": "SS8 PART 6 | Cao Võ Thức Tỉnh Thiên Phú Vạn Cổ Vô Song, Võ Học Luyện Là Thành!",
+          "url": "https://www.youtube.com/watch?v=YzaiY77bR-w",
+          "id": "YzaiY77bR-w",
+          "duration": 0,
+          "durationStr": "",
+          "publishedAt": "2026-12-07T14:30:20+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "2ksub",
+          "channelName": "2K Sub"
+        }
+      ]
+    },
     {
       "id": "film_7289",
       "title": "Mùa 1 | Siêu Phàm Công Lộ: Quỷ Dị Giáng Lâm",
@@ -328,6 +461,44 @@ window.FILMS_DATA = {
       ],
       "channelIds": [
         "melacreview"
+      ]
+    },
+    {
+      "id": "film_7290",
+      "title": "Full Phần 1 | Quốc Bảo Tu Tiên: Bắt Đầu Từ Một Bé Gấu Trúc!",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 11004,
+      "totalDurationStr": "3 giờ 03 phút",
+      "totalViews": 58,
+      "totalLikes": 2,
+      "review": "🎬 【Quốc Bảo Tu Tiên: Bắt Đầu Từ Một Bé Gấu Trúc!】 🐼🌿 Tưởng chừng chỉ là một bé gấu trúc nhỏ nhắn, đáng yêu, nào ngờ vị quốc bảo này lại bước lên con đường tu tiên đầy kỳ diệu! Trong thế giới tu luyện, nơi vô số sinh linh khao khát trở thành cường giả, bé gấu trúc mở ra hành trình nghịch tập chẳng giống bất kỳ ai. Đằng sau vẻ ngoài tròn trịa, ngây ngô ấy...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Đô thị / Ngôn tình"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/UYypCgtqz7Q/hqdefault.jpg",
+      "publishedAt": "2026-12-07T14:08:31+00:00",
+      "updatedAt": "2026-12-07T14:08:31+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full Phần 1 | Quốc Bảo Tu Tiên: Bắt Đầu Từ Một Bé Gấu Trúc!",
+          "url": "https://www.youtube.com/watch?v=UYypCgtqz7Q",
+          "id": "UYypCgtqz7Q",
+          "duration": 11004,
+          "durationStr": "3:03:24",
+          "publishedAt": "2026-12-07T14:08:31+00:00",
+          "views": 58,
+          "likes": 2,
+          "isRedundant": false
+        }
       ]
     },
     {
@@ -44406,124 +44577,6 @@ window.FILMS_DATA = {
           "durationStr": "2:35:19",
           "publishedAt": "2026-11-21T00:00:00+00:00",
           "views": 10000,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "2ksub",
-          "channelName": "2K Sub"
-        }
-      ]
-    },
-    {
-      "id": "film_96",
-      "title": "Cao Võ Thức Tỉnh Thiên Phú Vạn Cổ Vô Song, Võ Học Luyện Là Thành!",
-      "channelId": "2ksub",
-      "channelIds": [
-        "2ksub"
-      ],
-      "channelName": "2K Sub",
-      "channelUrl": "https://www.youtube.com/@2KSUB2000",
-      "playlistUrl": null,
-      "totalParts": 6,
-      "partsStr": "6 phần",
-      "totalDurationSec": 171820,
-      "totalDurationStr": "47 giờ 43 phút",
-      "totalViews": 541700,
-      "totalLikes": 0,
-      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : Nhất Giai → Nhị Giai → Tam Giai → Tứ Giai → Ngũ Giai → Lục Giai → Thất Giai → Bát Giai → Cửu Giai → Phong Vương 📌 Tóm Tắt Phim: *THIÊN PHÚ VẠN CỔ VÔ SONG – NGỘ TÍNH NGHỊCH THIÊN, VÕ HỌC TIẾN BỘ THẦN TỐC!* Tô Hồng sống trong thế giới cao võ, nơi hung thú và Vạn Tộc luôn đe dọa sự tồn vong của Nhân...",
-      "genres": [
-        "Đô thị / Ngôn tình",
-        "Cao võ / Dị năng"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/p2hD_9DFxVc/hqdefault.jpg",
-      "publishedAt": "2026-11-09T00:00:00+00:00",
-      "updatedAt": "2026-11-21T00:00:00+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 1",
-          "title": "37 GIỜ THỎA MÃN | Cao Võ Thức Tỉnh Thiên Phú Vạn Cổ Vô Song, Võ Học Luyện Là Thành!",
-          "url": "https://www.youtube.com/watch?v=p2hD_9DFxVc",
-          "id": "p2hD_9DFxVc",
-          "duration": 133672,
-          "durationStr": "37:07:52",
-          "publishedAt": "2026-11-09T00:00:00+00:00",
-          "views": 468000,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "2ksub",
-          "channelName": "2K Sub"
-        },
-        {
-          "index": 2,
-          "label": "Mùa 8",
-          "title": "SS8 | Cao Võ Thức Tỉnh Thiên Phú Vạn Cổ Vô Song, Võ Học Luyện Là Thành!",
-          "url": "https://www.youtube.com/watch?v=9P2S82Swth8",
-          "id": "9P2S82Swth8",
-          "duration": 11405,
-          "durationStr": "3:10:05",
-          "publishedAt": "2026-11-10T00:00:00+00:00",
-          "views": 25000,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "2ksub",
-          "channelName": "2K Sub"
-        },
-        {
-          "index": 3,
-          "label": "Mùa 8",
-          "title": "SS8 PART 2 | Cao Võ Thức Tỉnh Thiên Phú Vạn Cổ Vô Song, Võ Học Luyện Là Thành!",
-          "url": "https://www.youtube.com/watch?v=hZ-SqsBTyok",
-          "id": "hZ-SqsBTyok",
-          "duration": 8065,
-          "durationStr": "2:14:25",
-          "publishedAt": "2026-11-14T00:00:00+00:00",
-          "views": 19000,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "2ksub",
-          "channelName": "2K Sub"
-        },
-        {
-          "index": 4,
-          "label": "Mùa 8",
-          "title": "SS8 PART 3 | Cao Võ Thức Tỉnh Thiên Phú Vạn Cổ Vô Song, Võ Học Luyện Là Thành!",
-          "url": "https://www.youtube.com/watch?v=ufLpAEKO9Ts",
-          "id": "ufLpAEKO9Ts",
-          "duration": 8009,
-          "durationStr": "2:13:29",
-          "publishedAt": "2026-11-17T00:00:00+00:00",
-          "views": 15000,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "2ksub",
-          "channelName": "2K Sub"
-        },
-        {
-          "index": 5,
-          "label": "Mùa 8",
-          "title": "SS8 PART 4 | Cao Võ Thức Tỉnh Thiên Phú Vạn Cổ Vô Song, Võ Học Luyện Là Thành!",
-          "url": "https://www.youtube.com/watch?v=E7VE7hGu5uY",
-          "id": "E7VE7hGu5uY",
-          "duration": 5261,
-          "durationStr": "1:27:41",
-          "publishedAt": "2026-11-19T00:00:00+00:00",
-          "views": 8400,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "2ksub",
-          "channelName": "2K Sub"
-        },
-        {
-          "index": 6,
-          "label": "Mùa 8",
-          "title": "SS8 PART  | Cao Võ Thức Tỉnh Thiên Phú Vạn Cổ Vô Song, Võ Học Luyện Là Thành!",
-          "url": "https://www.youtube.com/watch?v=TtS7gptKJ4g",
-          "id": "TtS7gptKJ4g",
-          "duration": 5408,
-          "durationStr": "1:30:08",
-          "publishedAt": "2026-11-21T00:00:00+00:00",
-          "views": 6300,
           "likes": 0,
           "isRedundant": false,
           "channelId": "2ksub",
