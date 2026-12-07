@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 7258,
+    "totalFilms": 7259,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-07T02:40:31.280575+00:00",
+    "lastUpdated": "2026-12-07T02:45:38.888614+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -180,7 +180,7 @@
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 167,
+      "filmCount": 168,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -244,6 +244,44 @@
     }
   ],
   "films": [
+    {
+      "id": "film_7261",
+      "title": "P1 |【Cả Lớp Bị Kéo Vào Trò Chơi Ác Mộng: Tôi Thức Tỉnh Thiên Phú Thụy Thần, Chỉ Cần Ngủ Là Vô Địch!】",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 10519,
+      "totalDurationStr": "2 giờ 55 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "🎬 【Cả Lớp Bị Kéo Vào Trò Chơi Ác Mộng: Tôi Thức Tỉnh Thiên Phú Thụy Thần, Chỉ Cần Ngủ Là Vô Địch!】 👻💤 Cả lớp bất ngờ bị kéo vào trò chơi ác mộng đầy rẫy quỷ dị và những thử thách sinh tử! Trong khi các bạn học phải tìm mọi cách nâng cao thực lực để sống sót, nhân vật chính lại thức tỉnh một thiên phú vô cùng đặc biệt mang tên Thụy Thần – chỉ cần ngủ là...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Trò chơi / Phó bản"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/iz2exhZ6DSo/hqdefault.jpg",
+      "publishedAt": "2026-12-07T02:43:55+00:00",
+      "updatedAt": "2026-12-07T02:43:55+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "P1 |【Cả Lớp Bị Kéo Vào Trò Chơi Ác Mộng: Tôi Thức Tỉnh Thiên Phú Thụy Thần, Chỉ Cần Ngủ Là Vô Địch!】",
+          "url": "https://www.youtube.com/watch?v=iz2exhZ6DSo",
+          "id": "iz2exhZ6DSo",
+          "duration": 10519,
+          "durationStr": "2:55:19",
+          "publishedAt": "2026-12-07T02:43:55+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_405",
       "title": "Bà Trùm Sát Thủ Về Nhận Thân, Bị Thiên Kim Giả Giở Trò Cả Nhà Quỳ Lạy Cửu Gia",
