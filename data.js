@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7273,
+    "totalFilms": 7274,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-07T08:45:51.761907+00:00",
+    "lastUpdated": "2026-12-07T09:00:48.775604+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -130,7 +130,7 @@ window.FILMS_DATA = {
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 752
+      "filmCount": 753
     },
     {
       "id": "naophangtutien",
@@ -244,6 +244,44 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_7276",
+      "title": "13 GIỜ THỎA MÃN | Đô Thị Hệ Thống: Ta Cho Nhân Viên Nghỉ Dưỡng, Phát Phúc Lợi Để Kiếm Tiền!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 0,
+      "totalDurationStr": "Đang cập nhật",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: 💰 Lâm Triệt vừa tốt nghiệp đã bị ông chủ bóc lột, ép tăng ca vô lý. Sau khi nghỉ việc, hắn bất ngờ thức tỉnh Hệ Thống Hoàn Tiền Cho Doanh Nhân Có Tâm, nhận 3 triệu tệ vốn khởi nghiệp. Mọi khoản lương thưởng và phúc lợi hợp lệ dành cho nhân viên đều có thể được hệ thống hoàn trả. 🔥...",
+      "genres": [
+        "Đô thị / Ngôn tình",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/U9K8GzeishQ/hqdefault.jpg",
+      "publishedAt": "2026-12-07T09:00:36+00:00",
+      "updatedAt": "2026-12-07T09:00:36+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "13 GIỜ THỎA MÃN | Đô Thị Hệ Thống: Ta Cho Nhân Viên Nghỉ Dưỡng, Phát Phúc Lợi Để Kiếm Tiền!",
+          "url": "https://www.youtube.com/watch?v=U9K8GzeishQ",
+          "id": "U9K8GzeishQ",
+          "duration": 0,
+          "durationStr": "",
+          "publishedAt": "2026-12-07T09:00:36+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7275",
       "title": "Full Phần 1 |【Giám Định Viên Ngụy Nhân: Ta Là Ngụy Nhân Nhưng Lại Chuyên Săn Lùng Đồng Loại!】",
@@ -3012,7 +3050,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i1.ytimg.com/vi/0AR5fppfGL8/hqdefault.jpg",
       "publishedAt": "2026-12-06T09:00:24+00:00",
       "updatedAt": "2026-12-06T09:00:24+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
