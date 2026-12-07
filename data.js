@@ -6,7 +6,7 @@ window.FILMS_DATA = {
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-07T08:01:51.696791+00:00",
+    "lastUpdated": "2026-12-07T08:15:41.324021+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -3151,7 +3151,7 @@ window.FILMS_DATA = {
       "totalLikes": 619,
       "publishedAt": "2026-10-01T00:00:00+00:00",
       "updatedAt": "2026-12-06T08:10:03+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "channelIds": [
         "thienanhstudio9",
         "vananhstudio"
