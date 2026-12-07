@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 7286,
+    "totalFilms": 7287,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-07T14:00:59.340830+00:00",
+    "lastUpdated": "2026-12-07T14:15:42.408766+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -32,7 +32,7 @@
       "id": "melacreview",
       "name": "Mễ Lạc Review",
       "url": "https://www.youtube.com/@M%E1%BB%85L%E1%BA%A1cReview",
-      "filmCount": 168
+      "filmCount": 169
     },
     {
       "id": "thienanhstudio9",
@@ -244,6 +244,92 @@
     }
   ],
   "films": [
+    {
+      "id": "film_7289",
+      "title": "Mùa 1 | Siêu Phàm Công Lộ: Quỷ Dị Giáng Lâm",
+      "channelId": "melacreview",
+      "channelName": "Mễ Lạc Review",
+      "channelUrl": "https://www.youtube.com/@M%E1%BB%85L%E1%BA%A1cReview",
+      "playlistUrl": null,
+      "totalParts": 4,
+      "partsStr": "4 phần",
+      "totalDurationSec": 48858,
+      "totalDurationStr": "13 giờ 34 phút",
+      "totalViews": 141,
+      "totalLikes": 12,
+      "review": "Ủng hộ AD qua Tpbank 0396 0012 601 (NTL) or ghé shopee dưới cmt Mùa 1 | Siêu Phàm Công Lộ: Quỷ Dị Giáng Lâm Quỷ dị giáng lâm, các thành phố biến thành vùng cấm, nhân loại buộc phải di cư theo các đoàn xe. Quy tắc sinh tồn sắt đá đầu tiên: Tuyệt đối không được tụt lại phía sau! Trần Dã chạy trốn trên một chiếc xe đạp cũ nát, vô tình thức tỉnh hệ thống...",
+      "genres": [
+        "Quỷ dị / Linh dị",
+        "Cao võ / Dị năng"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/dAIUAOU5AZE/hqdefault.jpg",
+      "publishedAt": "2026-12-07T14:10:27+00:00",
+      "updatedAt": "2026-12-07T14:10:38+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 1",
+          "title": "Mùa 1 | Siêu Phàm Công Lộ: Quỷ Dị Giáng Lâm",
+          "url": "https://www.youtube.com/watch?v=dAIUAOU5AZE",
+          "id": "dAIUAOU5AZE",
+          "duration": 18028,
+          "durationStr": "5:00:28",
+          "publishedAt": "2026-12-07T14:10:27+00:00",
+          "views": 78,
+          "likes": 7,
+          "isRedundant": false
+        },
+        {
+          "index": 2,
+          "label": "Mùa 2",
+          "title": "Mùa 2 | Siêu Phàm Công Lộ: Quỷ Dị Giáng Lâm",
+          "url": "https://www.youtube.com/watch?v=zhca5hWfCkw",
+          "id": "zhca5hWfCkw",
+          "duration": 12481,
+          "durationStr": "3:28:01",
+          "publishedAt": "2026-12-07T14:10:31+00:00",
+          "views": 15,
+          "likes": 1,
+          "isRedundant": false,
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        },
+        {
+          "index": 3,
+          "label": "Mùa 3",
+          "title": "Mùa 3 | Siêu Phàm Công Lộ: Quỷ Dị Giáng Lâm",
+          "url": "https://www.youtube.com/watch?v=wMGGXw3aqfk",
+          "id": "wMGGXw3aqfk",
+          "duration": 9403,
+          "durationStr": "2:36:43",
+          "publishedAt": "2026-12-07T14:10:34+00:00",
+          "views": 24,
+          "likes": 3,
+          "isRedundant": false,
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        },
+        {
+          "index": 4,
+          "label": "Mùa 4",
+          "title": "Mùa 4 | Siêu Phàm Công Lộ: Quỷ Dị Giáng Lâm",
+          "url": "https://www.youtube.com/watch?v=oDehS8lu4x0",
+          "id": "oDehS8lu4x0",
+          "duration": 8946,
+          "durationStr": "2:29:06",
+          "publishedAt": "2026-12-07T14:10:38+00:00",
+          "views": 24,
+          "likes": 1,
+          "isRedundant": false,
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        }
+      ],
+      "channelIds": [
+        "melacreview"
+      ]
+    },
     {
       "id": "film_7288",
       "title": "7 GIỜ | Linh Căn Kém Cỏi, Thức Tỉnh Khuy Thiên Nhãn Nghịch Thiên Cải Mệnh",
@@ -3422,7 +3508,7 @@
       "thumbnail": "https://i3.ytimg.com/vi/Nk1ULOsRCq8/hqdefault.jpg",
       "publishedAt": "2026-12-06T14:10:12+00:00",
       "updatedAt": "2026-12-06T14:10:12+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3462,7 +3548,7 @@
       "thumbnail": "https://i.ytimg.com/vi/CQNoys_jOx0/hqdefault.jpg",
       "publishedAt": "2026-11-17T00:00:00+00:00",
       "updatedAt": "2026-12-06T14:07:18+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
