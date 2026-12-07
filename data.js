@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7272,
+    "totalFilms": 7273,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-07T08:30:43.423155+00:00",
+    "lastUpdated": "2026-12-07T08:45:51.761907+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -180,7 +180,7 @@ window.FILMS_DATA = {
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 172,
+      "filmCount": 173,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -244,6 +244,43 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_7275",
+      "title": "Full Phần 1 |【Giám Định Viên Ngụy Nhân: Ta Là Ngụy Nhân Nhưng Lại Chuyên Săn Lùng Đồng Loại!】",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 10191,
+      "totalDurationStr": "2 giờ 49 phút",
+      "totalViews": 14,
+      "totalLikes": 1,
+      "review": "🎬 【Giám Định Viên Ngụy Nhân: Ta Là Ngụy Nhân Nhưng Lại Chuyên Săn Lùng Đồng Loại!】 👁️👻 Trong thế giới nơi Ngụy Nhân trà trộn vào xã hội loài người, việc phân biệt thật giả trở thành một nhiệm vụ vô cùng nguy hiểm. Thế nhưng, nhân vật chính lại mang một thân phận đầy nghịch lý: bản thân là Ngụy Nhân nhưng lại đảm nhiệm công việc giám định và săn lùng...",
+      "genres": [
+        "Quỷ dị / Linh dị"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/LWBC7gVU3iQ/hqdefault.jpg",
+      "publishedAt": "2026-12-07T08:33:39+00:00",
+      "updatedAt": "2026-12-07T08:33:39+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full Phần 1 |【Giám Định Viên Ngụy Nhân: Ta Là Ngụy Nhân Nhưng Lại Chuyên Săn Lùng Đồng Loại!】",
+          "url": "https://www.youtube.com/watch?v=LWBC7gVU3iQ",
+          "id": "LWBC7gVU3iQ",
+          "duration": 10191,
+          "durationStr": "2:49:51",
+          "publishedAt": "2026-12-07T08:33:39+00:00",
+          "views": 14,
+          "likes": 1,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7274",
       "title": "6 GIỜ | Hệ Thống Cường Hóa Vạn Vật, Ta Từ Võ Giả Yếu Nhất Thành Tinh Không Chí Tôn!",
