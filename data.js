@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7268,
+    "totalFilms": 7270,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-07T06:45:44.670204+00:00",
+    "lastUpdated": "2026-12-07T07:00:49.030445+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -68,7 +68,7 @@ window.FILMS_DATA = {
       "id": "hh3dtrungquoc",
       "name": "Anime 3D Trung Quốc",
       "url": "https://www.youtube.com/@HH3dTrungQuocAI",
-      "filmCount": 355
+      "filmCount": 356
     },
     {
       "id": "zzzphim",
@@ -130,7 +130,7 @@ window.FILMS_DATA = {
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 750
+      "filmCount": 751
     },
     {
       "id": "naophangtutien",
@@ -244,6 +244,82 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_7272",
+      "title": "9 GIỜ THỎA MÃN | Hệ Thống Nghịch Thiên: Giết Gà Nhận EXP, Đánh Mặt Kẻ Địch Để Thăng Cấp!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 32615,
+      "totalDurationStr": "9 giờ 03 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: ⚔️ Trần Tiêu xuyên không thành thiếu chủ Trần gia bị tước thân phận, phải xuống bếp làm thịt gà. Không ngờ, hắn thức tỉnh Hệ Thống Thăng Cấp Vô Thượng, chỉ cần giết một con gà cũng nhận EXP, đánh mặt kẻ địch cũng có phần thưởng! 🔥 Nhờ hệ thống, Trần Tiêu liên tục thăng cấp, nhận...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/Uzd4VTpSibk/hqdefault.jpg",
+      "publishedAt": "2026-12-07T07:00:23+00:00",
+      "updatedAt": "2026-12-07T07:00:23+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "9 GIỜ THỎA MÃN | Hệ Thống Nghịch Thiên: Giết Gà Nhận EXP, Đánh Mặt Kẻ Địch Để Thăng Cấp!",
+          "url": "https://www.youtube.com/watch?v=Uzd4VTpSibk",
+          "id": "Uzd4VTpSibk",
+          "duration": 32615,
+          "durationStr": "9:03:35",
+          "publishedAt": "2026-12-07T07:00:23+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_7271",
+      "title": "P1, Kẻ Hành Quyết Số Xuyên Qa Chư Thiên Vạn Giới, Ngịch Thiên Đối Đầu Thần Linh Và Trở Thành Chúa Tể",
+      "channelId": "hh3dtrungquoc",
+      "channelName": "Anime 3D Trung Quốc",
+      "channelUrl": "https://www.youtube.com/@HH3dTrungQuocAI",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 7280,
+      "totalDurationStr": "2 giờ 01 phút",
+      "totalViews": 64,
+      "totalLikes": 2,
+      "review": "[ Full ] P1, Kẻ Hành Quyết Xuyên Qua Chư Thiên Vạn Giới, Nghịch Thiên Đối Đầu Thần Linh Và Trở Thành Chúa Tể Cập nhật Anime, Hoạt Hình Trung Quốc Hay Và Hấp Dẫn Hằng Ngày ! Video được dịch và thuyết minh bởi Anime 3D Trung Quốc",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Xuyên không / Trọng sinh"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/mWXlXf9xYyQ/hqdefault.jpg",
+      "publishedAt": "2026-12-07T06:44:29+00:00",
+      "updatedAt": "2026-12-07T06:44:29+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "P1, Kẻ Hành Quyết Số Xuyên Qa Chư Thiên Vạn Giới, Ngịch Thiên Đối Đầu Thần Linh Và Trở Thành Chúa Tể",
+          "url": "https://www.youtube.com/watch?v=mWXlXf9xYyQ",
+          "id": "mWXlXf9xYyQ",
+          "duration": 7280,
+          "durationStr": "2:01:20",
+          "publishedAt": "2026-12-07T06:44:29+00:00",
+          "views": 64,
+          "likes": 2,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7270",
       "title": "10 GIỜ 30 THỎA MÃN | Cao Võ: Người Khác Chọn Nghề Cấp A, Ta Chọn Đạo Sĩ Triệu Hồi Thiên Lôi!",
@@ -3134,7 +3210,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i1.ytimg.com/vi/Tw3PgSyNrOU/hqdefault.jpg",
       "publishedAt": "2026-12-06T07:00:33+00:00",
       "updatedAt": "2026-12-06T07:00:33+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
