@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 7257,
+    "totalFilms": 7258,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-07T02:00:59.377590+00:00",
+    "lastUpdated": "2026-12-07T02:15:35.863175+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -130,7 +130,7 @@
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 746
+      "filmCount": 747
     },
     {
       "id": "naophangtutien",
@@ -244,6 +244,117 @@
     }
   ],
   "films": [
+    {
+      "id": "film_405",
+      "title": "Bà Trùm Sát Thủ Về Nhận Thân, Bị Thiên Kim Giả Giở Trò Cả Nhà Quỳ Lạy Cửu Gia",
+      "channelId": "tieumuoingontinh",
+      "channelName": "Tiểu Muội Ngôn Tình",
+      "channelUrl": "https://www.youtube.com/@TieuMuoiNgonTinh",
+      "playlistUrl": null,
+      "totalParts": 3,
+      "partsStr": "3 phần",
+      "totalDurationSec": 28384,
+      "totalDurationStr": "7 giờ 53 phút",
+      "totalViews": 117145,
+      "totalLikes": 22,
+      "review": "",
+      "genres": [
+        "Cao võ / Dị năng",
+        "Đô thị / Ngôn tình"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/Gcp_SmsSyIA/hqdefault.jpg",
+      "publishedAt": "2026-11-17T10:49:42.503394+00:00",
+      "updatedAt": "2026-12-07T02:04:29+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 2",
+          "title": "Full P2 01~171 | Bà Trùm Sát Thủ Về Nhận Thân, Bị Thiên Kim Giả Giở Trò Cả Nhà Quỳ Lạy Cửu Gia",
+          "url": "https://www.youtube.com/watch?v=Gcp_SmsSyIA",
+          "id": "Gcp_SmsSyIA",
+          "duration": 9129,
+          "durationStr": "2:32:09",
+          "publishedAt": "2026-11-17T10:49:42.503394+00:00",
+          "views": 117000,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "tieumuoingontinh",
+          "channelName": "Tiểu Muội Ngôn Tình"
+        },
+        {
+          "index": 2,
+          "label": "Phần 5",
+          "title": "Full P5 01~179 | Bà Trùm Sát Thủ Về Nhận Thân, Bị Thiên Kim Giả Giở Trò Cả Nhà Quỳ Lạy Cửu Gia",
+          "url": "https://www.youtube.com/watch?v=tSBHBN6YBXs",
+          "id": "tSBHBN6YBXs",
+          "duration": 9960,
+          "durationStr": "2:46:00",
+          "publishedAt": "2026-12-05T08:15:38+00:00",
+          "views": 83,
+          "likes": 13,
+          "isRedundant": false,
+          "channelId": "tieumuoingontinh",
+          "channelName": "Tiểu Muội Ngôn Tình"
+        },
+        {
+          "index": 3,
+          "label": "Phần 5",
+          "title": "Full P5 01~174 | Bà Trùm Sát Thủ Về Nhận Thân, Bị Thiên Kim Giả Giở Trò Cả Nhà Quỳ Lạy Cửu Gia",
+          "url": "https://www.youtube.com/watch?v=Jt73OYj2zuo",
+          "id": "Jt73OYj2zuo",
+          "duration": 9295,
+          "durationStr": "2:34:55",
+          "publishedAt": "2026-12-07T02:04:29+00:00",
+          "views": 62,
+          "likes": 9,
+          "isRedundant": false,
+          "channelId": "tieumuoingontinh",
+          "channelName": "Tiểu Muội Ngôn Tình"
+        }
+      ],
+      "channelIds": [
+        "tieumuoingontinh"
+      ]
+    },
+    {
+      "id": "film_7260",
+      "title": "SS2 | Tự Ý Sửa Đổi Công Pháp: Không Có Linh Căn Vẫn Có Thể Tu Tiên",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 10973,
+      "totalDurationStr": "3 giờ 02 phút",
+      "totalViews": 79,
+      "totalLikes": 5,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: ⚔️ Hoa Lưu Vân vốn là người xuyên không, mang linh căn kém cỏi nhưng nhờ tự ý sửa đổi công pháp, hắn từng bước nghịch tập, đánh bại cường địch và giành quyền lãnh đạo Tiêu Dao Tông. 🔥 Sang SS2, sau khi sư tôn Thang Khả Vi đột phá thành Thánh, Hoa Lưu Vân được giao chức tông chủ....",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Đô thị / Ngôn tình"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/TI2I2hVPV5M/hqdefault.jpg",
+      "publishedAt": "2026-12-07T02:00:07+00:00",
+      "updatedAt": "2026-12-07T02:00:07+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 2",
+          "title": "SS2 | Tự Ý Sửa Đổi Công Pháp: Không Có Linh Căn Vẫn Có Thể Tu Tiên",
+          "url": "https://www.youtube.com/watch?v=TI2I2hVPV5M",
+          "id": "TI2I2hVPV5M",
+          "duration": 10973,
+          "durationStr": "3:02:53",
+          "publishedAt": "2026-12-07T02:00:07+00:00",
+          "views": 79,
+          "likes": 5,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7259",
       "title": "Full Phần 1 | Những Bé Thú Lông Xù Được Tôi Chữa Trị, Không Ngờ Đều Là Thiên Chi Kiêu Tử!",
@@ -4646,64 +4757,6 @@
           "likes": 0,
           "isRedundant": false
         }
-      ]
-    },
-    {
-      "id": "film_405",
-      "title": "Bà Trùm Sát Thủ Về Nhận Thân, Bị Thiên Kim Giả Giở Trò Cả Nhà Quỳ Lạy Cửu Gia",
-      "channelId": "tieumuoingontinh",
-      "channelName": "Tiểu Muội Ngôn Tình",
-      "channelUrl": "https://www.youtube.com/@TieuMuoiNgonTinh",
-      "playlistUrl": null,
-      "totalParts": 2,
-      "partsStr": "2 phần",
-      "totalDurationSec": 19089,
-      "totalDurationStr": "5 giờ 18 phút",
-      "totalViews": 117083,
-      "totalLikes": 13,
-      "review": "",
-      "genres": [
-        "Cao võ / Dị năng",
-        "Đô thị / Ngôn tình"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/Gcp_SmsSyIA/hqdefault.jpg",
-      "publishedAt": "2026-11-17T10:49:42.503394+00:00",
-      "updatedAt": "2026-12-05T08:15:38+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 2",
-          "title": "Full P2 01~171 | Bà Trùm Sát Thủ Về Nhận Thân, Bị Thiên Kim Giả Giở Trò Cả Nhà Quỳ Lạy Cửu Gia",
-          "url": "https://www.youtube.com/watch?v=Gcp_SmsSyIA",
-          "id": "Gcp_SmsSyIA",
-          "duration": 9129,
-          "durationStr": "2:32:09",
-          "publishedAt": "2026-11-17T10:49:42.503394+00:00",
-          "views": 117000,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "tieumuoingontinh",
-          "channelName": "Tiểu Muội Ngôn Tình"
-        },
-        {
-          "index": 2,
-          "label": "Phần 5",
-          "title": "Full P5 01~179 | Bà Trùm Sát Thủ Về Nhận Thân, Bị Thiên Kim Giả Giở Trò Cả Nhà Quỳ Lạy Cửu Gia",
-          "url": "https://www.youtube.com/watch?v=tSBHBN6YBXs",
-          "id": "tSBHBN6YBXs",
-          "duration": 9960,
-          "durationStr": "2:46:00",
-          "publishedAt": "2026-12-05T08:15:38+00:00",
-          "views": 83,
-          "likes": 13,
-          "isRedundant": false,
-          "channelId": "tieumuoingontinh",
-          "channelName": "Tiểu Muội Ngôn Tình"
-        }
-      ],
-      "channelIds": [
-        "tieumuoingontinh"
       ]
     },
     {
