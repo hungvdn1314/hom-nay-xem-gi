@@ -6,7 +6,7 @@
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-07T18:30:56.862582+00:00",
+    "lastUpdated": "2026-12-07T18:45:42.518966+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -3677,7 +3677,7 @@
       "totalLikes": 1657,
       "publishedAt": "2026-09-17T00:00:00+00:00",
       "updatedAt": "2026-12-06T18:34:19+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "channelIds": [
         "melacreview"
       ]
