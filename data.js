@@ -6,7 +6,7 @@ window.FILMS_DATA = {
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-07T12:15:35.737694+00:00",
+    "lastUpdated": "2026-12-07T12:31:04.119949+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -180,7 +180,7 @@ window.FILMS_DATA = {
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 174,
+      "filmCount": 175,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -244,6 +244,109 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_493",
+      "title": "Bán Đồ Nướng Kèm Bia Ở Trạm Dừng Cao Tốc, Tôi Biến Quán Vắng Thành Địa Danh Ẩm Thực Cả Thành Phố",
+      "channelId": "thienanhstudio9",
+      "channelName": "Thiên Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@thienanhstudio9",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLYcBWgWS9B9g",
+      "totalParts": 5,
+      "partsStr": "5 phần",
+      "totalDurationSec": 49132,
+      "totalDurationStr": "13 giờ 38 phút",
+      "review": "Bán Đồ Nướng Kèm Bia Ở Trạm Dừng Cao Tốc, Tôi Biến Quán Vắng Thành Địa Danh Ẩm Thực Cả Thành Phố",
+      "genres": [
+        "Sinh tồn / Mạt thế"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/L1HADtCJqFI/hqdefault.jpg",
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "P1| Bán Đồ Nướng Kèm Bia Ở Trạm Dừng Cao Tốc, Tôi Biến Quán Vắng Thành Địa Danh Ẩm Thực Cả Thành Phố",
+          "url": "https://www.youtube.com/watch?v=L1HADtCJqFI",
+          "id": "L1HADtCJqFI",
+          "duration": 9616,
+          "durationStr": "2:40:16",
+          "isRedundant": false,
+          "views": 16388,
+          "likes": 404,
+          "publishedAt": "2026-10-05T00:00:00+00:00",
+          "channelId": "thienanhstudio9",
+          "channelName": "Thiên Ảnh Studio"
+        },
+        {
+          "index": 2,
+          "label": "Phần 2",
+          "title": "P2| Bán Đồ Nướng Kèm Bia Ở Trạm Dừng Cao Tốc, Tôi Biến Quán Vắng Thành Địa Danh Ẩm Thực Cả Thành Phố",
+          "url": "https://www.youtube.com/watch?v=6gniIzsT134",
+          "id": "6gniIzsT134",
+          "duration": 9579,
+          "durationStr": "2:39:39",
+          "isRedundant": false,
+          "views": 20394,
+          "likes": 329,
+          "publishedAt": "2026-10-15T00:00:00+00:00",
+          "channelId": "thienanhstudio9",
+          "channelName": "Thiên Ảnh Studio"
+        },
+        {
+          "index": 3,
+          "label": "Phần 3",
+          "title": "P3| Bán Đồ Nướng Kèm Bia Ở Trạm Dừng Cao Tốc, Tôi Biến Quán Vắng Thành Địa Danh Ẩm Thực Cả Thành Phố",
+          "url": "https://www.youtube.com/watch?v=M7dK8-FBIiA",
+          "id": "M7dK8-FBIiA",
+          "duration": 8461,
+          "durationStr": "2:21:01",
+          "isRedundant": false,
+          "views": 6794,
+          "likes": 125,
+          "publishedAt": "2026-10-27T00:00:00+00:00",
+          "channelId": "thienanhstudio9",
+          "channelName": "Thiên Ảnh Studio"
+        },
+        {
+          "index": 4,
+          "label": "Phần 4",
+          "title": "P4| Bán Đồ Nướng Kèm Bia Ở Trạm Dừng Cao Tốc, Tôi Biến Quán Vắng Thành Địa Danh Ẩm Thực Cả Thành Phố",
+          "url": "https://www.youtube.com/watch?v=4vdHpx2QnZ8",
+          "id": "4vdHpx2QnZ8",
+          "duration": 11846,
+          "durationStr": "3:17:26",
+          "publishedAt": "2026-11-16T07:47:59+00:00",
+          "views": 64,
+          "likes": 7,
+          "isRedundant": false,
+          "channelId": "thienanhstudio9",
+          "channelName": "Thiên Ảnh Studio"
+        },
+        {
+          "index": 5,
+          "label": "Phần 5",
+          "title": "P5| Bán Đồ Nướng Kèm Bia Ở Trạm Dừng Cao Tốc, Tôi Biến Quán Vắng Thành Địa Danh Ẩm Thực Cả Thành Phố",
+          "url": "https://www.youtube.com/watch?v=tzq2K8o_Xf0",
+          "id": "tzq2K8o_Xf0",
+          "duration": 9630,
+          "durationStr": "2:40:30",
+          "publishedAt": "2026-12-07T12:17:31+00:00",
+          "views": 16,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "vananhstudio",
+          "channelName": "Vạn Ảnh Studio"
+        }
+      ],
+      "totalViews": 43656,
+      "totalLikes": 865,
+      "publishedAt": "2026-10-05T00:00:00+00:00",
+      "updatedAt": "2026-12-07T12:17:31+00:00",
+      "isRecent24h": true,
+      "channelIds": [
+        "thienanhstudio9",
+        "vananhstudio"
+      ]
+    },
     {
       "id": "film_7284",
       "title": "Full |  Tận Thế Tôi Bán Nhà Tích Trữ Xây Pháo Đài Xe RV Sống Sót Qua Mưa Axit Cực Nhiệt Và Cực Hàn",
@@ -59531,93 +59634,6 @@ window.FILMS_DATA = {
       "isRecent24h": false,
       "channelIds": [
         "vanmonggiao"
-      ]
-    },
-    {
-      "id": "film_493",
-      "title": "Bán Đồ Nướng Kèm Bia Ở Trạm Dừng Cao Tốc, Tôi Biến Quán Vắng Thành Địa Danh Ẩm Thực Cả Thành Phố",
-      "channelId": "thienanhstudio9",
-      "channelName": "Thiên Ảnh Studio",
-      "channelUrl": "https://www.youtube.com/@thienanhstudio9",
-      "playlistUrl": "https://www.youtube.com/playlist?list=PLYcBWgWS9B9g",
-      "totalParts": 4,
-      "partsStr": "4 phần",
-      "totalDurationSec": 39502,
-      "totalDurationStr": "10 giờ 58 phút",
-      "review": "Bán Đồ Nướng Kèm Bia Ở Trạm Dừng Cao Tốc, Tôi Biến Quán Vắng Thành Địa Danh Ẩm Thực Cả Thành Phố",
-      "genres": [
-        "Sinh tồn / Mạt thế"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/L1HADtCJqFI/hqdefault.jpg",
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 1",
-          "title": "P1| Bán Đồ Nướng Kèm Bia Ở Trạm Dừng Cao Tốc, Tôi Biến Quán Vắng Thành Địa Danh Ẩm Thực Cả Thành Phố",
-          "url": "https://www.youtube.com/watch?v=L1HADtCJqFI",
-          "id": "L1HADtCJqFI",
-          "duration": 9616,
-          "durationStr": "2:40:16",
-          "isRedundant": false,
-          "views": 16388,
-          "likes": 404,
-          "publishedAt": "2026-10-05T00:00:00+00:00",
-          "channelId": "thienanhstudio9",
-          "channelName": "Thiên Ảnh Studio"
-        },
-        {
-          "index": 2,
-          "label": "Phần 2",
-          "title": "P2| Bán Đồ Nướng Kèm Bia Ở Trạm Dừng Cao Tốc, Tôi Biến Quán Vắng Thành Địa Danh Ẩm Thực Cả Thành Phố",
-          "url": "https://www.youtube.com/watch?v=6gniIzsT134",
-          "id": "6gniIzsT134",
-          "duration": 9579,
-          "durationStr": "2:39:39",
-          "isRedundant": false,
-          "views": 20394,
-          "likes": 329,
-          "publishedAt": "2026-10-15T00:00:00+00:00",
-          "channelId": "thienanhstudio9",
-          "channelName": "Thiên Ảnh Studio"
-        },
-        {
-          "index": 3,
-          "label": "Phần 3",
-          "title": "P3| Bán Đồ Nướng Kèm Bia Ở Trạm Dừng Cao Tốc, Tôi Biến Quán Vắng Thành Địa Danh Ẩm Thực Cả Thành Phố",
-          "url": "https://www.youtube.com/watch?v=M7dK8-FBIiA",
-          "id": "M7dK8-FBIiA",
-          "duration": 8461,
-          "durationStr": "2:21:01",
-          "isRedundant": false,
-          "views": 6794,
-          "likes": 125,
-          "publishedAt": "2026-10-27T00:00:00+00:00",
-          "channelId": "thienanhstudio9",
-          "channelName": "Thiên Ảnh Studio"
-        },
-        {
-          "index": 4,
-          "label": "Phần 4",
-          "title": "P4| Bán Đồ Nướng Kèm Bia Ở Trạm Dừng Cao Tốc, Tôi Biến Quán Vắng Thành Địa Danh Ẩm Thực Cả Thành Phố",
-          "url": "https://www.youtube.com/watch?v=4vdHpx2QnZ8",
-          "id": "4vdHpx2QnZ8",
-          "duration": 11846,
-          "durationStr": "3:17:26",
-          "publishedAt": "2026-11-16T07:47:59+00:00",
-          "views": 64,
-          "likes": 7,
-          "isRedundant": false,
-          "channelId": "thienanhstudio9",
-          "channelName": "Thiên Ảnh Studio"
-        }
-      ],
-      "totalViews": 43640,
-      "totalLikes": 865,
-      "publishedAt": "2026-10-05T00:00:00+00:00",
-      "updatedAt": "2026-11-16T07:47:59+00:00",
-      "isRecent24h": false,
-      "channelIds": [
-        "thienanhstudio9"
       ]
     },
     {
