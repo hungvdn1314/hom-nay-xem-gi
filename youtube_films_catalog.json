@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 7289,
+    "totalFilms": 7290,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-07T22:45:38.458274+00:00",
+    "lastUpdated": "2026-12-07T23:00:55.997166+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -180,7 +180,7 @@
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 177,
+      "filmCount": 178,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -244,6 +244,44 @@
     }
   ],
   "films": [
+    {
+      "id": "film_7292",
+      "title": "Full Phần 1 |【Thiếu Niên Toàn Năng: Bắt Đầu Từ Hệ Thống Điểm Danh, Nghịch Tập Thành Học Bá!】",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 10709,
+      "totalDurationStr": "2 giờ 58 phút",
+      "totalViews": 4,
+      "totalLikes": 0,
+      "review": "🎬 【Thiếu Niên Toàn Năng: Bắt Đầu Từ Hệ Thống Điểm Danh, Nghịch Tập Thành Học Bá!】 📚 Từ một thiếu niên bình thường với thành tích học tập không mấy nổi bật, nam chính bất ngờ thức tỉnh Hệ Thống Điểm Danh, mở ra cơ hội thay đổi hoàn toàn cuộc đời! ⚡ Nhờ những phần thưởng đặc biệt từ hệ thống, cậu từng bước nâng cao kiến thức, phát triển tài năng và trở...",
+      "genres": [
+        "Đô thị / Ngôn tình",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/I8wqPF4T-N8/hqdefault.jpg",
+      "publishedAt": "2026-12-07T22:54:20+00:00",
+      "updatedAt": "2026-12-07T22:54:20+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full Phần 1 |【Thiếu Niên Toàn Năng: Bắt Đầu Từ Hệ Thống Điểm Danh, Nghịch Tập Thành Học Bá!】",
+          "url": "https://www.youtube.com/watch?v=I8wqPF4T-N8",
+          "id": "I8wqPF4T-N8",
+          "duration": 10709,
+          "durationStr": "2:58:29",
+          "publishedAt": "2026-12-07T22:54:20+00:00",
+          "views": 4,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_842",
       "title": "Sơn Hải Hiển Thánh - Con Đường Từ Kẻ Hái Thuốc Đến Thành Chí Tôn",
