@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7288,
+    "totalFilms": 7289,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-07T14:30:49.585942+00:00",
+    "lastUpdated": "2026-12-07T14:45:52.016892+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -230,7 +230,7 @@ window.FILMS_DATA = {
       "id": "mycherrysub2",
       "name": "Bản Tin Cherry",
       "url": "https://www.youtube.com/@MyCherrySub2",
-      "filmCount": 192,
+      "filmCount": 193,
       "groupId": "group_mycherrysub",
       "groupName": "Hệ Thống MyCherrySub"
     },
@@ -245,6 +245,44 @@ window.FILMS_DATA = {
   ],
   "films": [
     {
+      "id": "film_7291",
+      "title": "[Full 1] Từ Chối Hoa Khôi Trăm Tỷ Để Giữ Mình Cho Thanh Mai Ai Ngờ Lại Cùng 1 Người! | MyCherrySub",
+      "channelId": "mycherrysub2",
+      "channelName": "Bản Tin Cherry",
+      "channelUrl": "https://www.youtube.com/@MyCherrySub2",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 11923,
+      "totalDurationStr": "3 giờ 18 phút",
+      "totalViews": 52,
+      "totalLikes": 6,
+      "review": "📽Phim: [Full 1] Từ Chối Hoa Khôi Trăm Tỷ Để Giữ Mình Cho Thanh Mai Ai Ngờ Lại Cùng 1 Người! | MyCherrySub Tóm tắt: Thuở nhỏ, Lâm Mặc có một cô thanh mai mũm mĩm luôn bám theo anh như cái đuôi, trước khi chuyển đi còn hẹn ước 10 năm sau gặp lại ở Đại học Thiên Hải. Lên đại học, Lâm Mặc bất ngờ kích hoạt Hệ thống Sổ Cái Thần Hào Chung Tình: chỉ cần giữ...",
+      "genres": [
+        "Đô thị / Ngôn tình",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/PvwBgnHiMMg/hqdefault.jpg",
+      "publishedAt": "2026-12-07T14:41:38+00:00",
+      "updatedAt": "2026-12-07T14:41:38+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "[Full 1] Từ Chối Hoa Khôi Trăm Tỷ Để Giữ Mình Cho Thanh Mai Ai Ngờ Lại Cùng 1 Người! | MyCherrySub",
+          "url": "https://www.youtube.com/watch?v=PvwBgnHiMMg",
+          "id": "PvwBgnHiMMg",
+          "duration": 11923,
+          "durationStr": "3:18:43",
+          "publishedAt": "2026-12-07T14:41:38+00:00",
+          "views": 52,
+          "likes": 6,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
       "id": "film_96",
       "title": "Cao Võ Thức Tỉnh Thiên Phú Vạn Cổ Vô Song, Võ Học Luyện Là Thành!",
       "channelId": "2ksub",
@@ -256,8 +294,8 @@ window.FILMS_DATA = {
       "playlistUrl": null,
       "totalParts": 7,
       "partsStr": "7 phần",
-      "totalDurationSec": 171820,
-      "totalDurationStr": "47 giờ 43 phút",
+      "totalDurationSec": 179214,
+      "totalDurationStr": "49 giờ 46 phút",
       "totalViews": 541700,
       "totalLikes": 0,
       "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : Nhất Giai → Nhị Giai → Tam Giai → Tứ Giai → Ngũ Giai → Lục Giai → Thất Giai → Bát Giai → Cửu Giai → Phong Vương 📌 Tóm Tắt Phim: *THIÊN PHÚ VẠN CỔ VÔ SONG – NGỘ TÍNH NGHỊCH THIÊN, VÕ HỌC TIẾN BỘ THẦN TỐC!* Tô Hồng sống trong thế giới cao võ, nơi hung thú và Vạn Tộc luôn đe dọa sự tồn vong của Nhân...",
@@ -366,8 +404,8 @@ window.FILMS_DATA = {
           "title": "SS8 PART 6 | Cao Võ Thức Tỉnh Thiên Phú Vạn Cổ Vô Song, Võ Học Luyện Là Thành!",
           "url": "https://www.youtube.com/watch?v=YzaiY77bR-w",
           "id": "YzaiY77bR-w",
-          "duration": 0,
-          "durationStr": "",
+          "duration": 7394,
+          "durationStr": "2:03:14",
           "publishedAt": "2026-12-07T14:30:20+00:00",
           "views": 0,
           "likes": 0,
