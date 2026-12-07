@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7267,
+    "totalFilms": 7268,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-07T06:00:46.923205+00:00",
+    "lastUpdated": "2026-12-07T06:15:34.019625+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -130,7 +130,7 @@ window.FILMS_DATA = {
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 749
+      "filmCount": 750
     },
     {
       "id": "naophangtutien",
@@ -244,6 +244,44 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_7270",
+      "title": "10 GIỜ 30 THỎA MÃN | Cao Võ: Người Khác Chọn Nghề Cấp A, Ta Chọn Đạo Sĩ Triệu Hồi Thiên Lôi!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 38188,
+      "totalDurationStr": "10 giờ 36 phút",
+      "totalViews": 283,
+      "totalLikes": 17,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: ⚔️ Hứa Nghĩa sống trong thế giới cương thi hoành hành. Trong lễ thức tỉnh nghề nghiệp, hắn từ bỏ Hỏa Thử cấp A để lựa chọn Đạo Sĩ, nghề bị mọi người coi là phế vật. Không ngờ, ngay tại buổi khảo hạch, hắn thi triển Lôi Chú tiêu diệt cương thi, khiến cả trường kinh ngạc! 🔥 Gia nhập...",
+      "genres": [
+        "Trò chơi / Phó bản",
+        "Tu tiên / Huyền huyễn"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/VPr8xKg6SFU/hqdefault.jpg",
+      "publishedAt": "2026-12-07T06:00:39+00:00",
+      "updatedAt": "2026-12-07T06:00:39+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "10 GIỜ 30 THỎA MÃN | Cao Võ: Người Khác Chọn Nghề Cấp A, Ta Chọn Đạo Sĩ Triệu Hồi Thiên Lôi!",
+          "url": "https://www.youtube.com/watch?v=VPr8xKg6SFU",
+          "id": "VPr8xKg6SFU",
+          "duration": 38188,
+          "durationStr": "10:36:28",
+          "publishedAt": "2026-12-07T06:00:39+00:00",
+          "views": 283,
+          "likes": 17,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7269",
       "title": "Full Phần 1 |【Mỗi Tuần Thức Tỉnh Một Siêu Năng Lực Ngẫu Nhiên: Vừa Bắt Đầu Đã Mất Kiểm Soát!】",
@@ -3133,7 +3171,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i4.ytimg.com/vi/_n2gn_x00Ck/hqdefault.jpg",
       "publishedAt": "2026-12-06T06:05:46+00:00",
       "updatedAt": "2026-12-06T06:05:46+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
