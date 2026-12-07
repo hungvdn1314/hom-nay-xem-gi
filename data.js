@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7276,
+    "totalFilms": 7278,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-07T10:45:37.832739+00:00",
+    "lastUpdated": "2026-12-07T11:00:58.296322+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -130,7 +130,7 @@ window.FILMS_DATA = {
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 754
+      "filmCount": 755
     },
     {
       "id": "naophangtutien",
@@ -154,7 +154,7 @@ window.FILMS_DATA = {
       "id": "daudauvietsub",
       "name": "Đậu Đậu Vietsub",
       "url": "https://www.youtube.com/@daudau.vietsub",
-      "filmCount": 401
+      "filmCount": 402
     },
     {
       "id": "godsub",
@@ -244,6 +244,82 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_7280",
+      "title": "Hệ Thống Tiến Hóa Vô Hạn: Từ Thiếu Niên Bị Coi Thường Thành Võ Hoàng Bá Đạo | Đậu Đậu Vietsub",
+      "channelId": "daudauvietsub",
+      "channelName": "Đậu Đậu Vietsub",
+      "channelUrl": "https://www.youtube.com/@daudau.vietsub",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 9948,
+      "totalDurationStr": "2 giờ 45 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Hệ Thống Tiến Hóa Vô Hạn: Từ Thiếu Niên Bị Coi Thường Thành Võ Hoàng Bá Đạo | Đậu Đậu Vietsub 📋 TÓM TẮT : Nhờ Hệ thống Tiến Hóa Vô Hạn, thiếu niên Đinh Nhất liên tục đột phá thực lực, đánh bại kẻ thù, giành cổ phần, hé lộ thân thế bí ẩn và lên kinh thành thành Võ Hoàng. 📋 THÔNG ĐIỆP TÍCH CỰC * Dù bị người đời gắn mác hay rơi vào nghịch cảnh khắc nghiệt,...",
+      "genres": [
+        "Ngự thú / Tiến hóa",
+        "Đô thị / Ngôn tình"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/-1G14xqMT0w/hqdefault.jpg",
+      "publishedAt": "2026-12-07T11:00:28+00:00",
+      "updatedAt": "2026-12-07T11:00:28+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Hệ Thống Tiến Hóa Vô Hạn: Từ Thiếu Niên Bị Coi Thường Thành Võ Hoàng Bá Đạo | Đậu Đậu Vietsub",
+          "url": "https://www.youtube.com/watch?v=-1G14xqMT0w",
+          "id": "-1G14xqMT0w",
+          "duration": 9948,
+          "durationStr": "2:45:48",
+          "publishedAt": "2026-12-07T11:00:28+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_7279",
+      "title": "8 GIỜ THỎA MÃN | Cao Võ: Thức Tỉnh Võ Học Tự Tu Luyện, Ta Nằm Chơi Vẫn Đột Phá Thành Cao Thủ!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 29898,
+      "totalDurationStr": "8 giờ 18 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: ⚔️ Ninh Xuyên xuyên không đến thế giới cao võ, xuất thân nghèo khó, thực lực ban đầu chỉ đạt Giác Tỉnh tứ đoạn. Không ngờ hắn sở hữu năng lực đặc biệt khiến võ học tự động tu luyện, lĩnh ngộ và đột phá, ngay cả khi bản thân đang nghỉ ngơi! 🔥 Từ Thiểm Lôi Trảm, Tật Phong Bộ đến các...",
+      "genres": [
+        "Cao võ / Dị năng",
+        "Tu tiên / Huyền huyễn"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/ZPvpIGPAEeY/hqdefault.jpg",
+      "publishedAt": "2026-12-07T11:00:03+00:00",
+      "updatedAt": "2026-12-07T11:00:03+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "8 GIỜ THỎA MÃN | Cao Võ: Thức Tỉnh Võ Học Tự Tu Luyện, Ta Nằm Chơi Vẫn Đột Phá Thành Cao Thủ!",
+          "url": "https://www.youtube.com/watch?v=ZPvpIGPAEeY",
+          "id": "ZPvpIGPAEeY",
+          "duration": 29898,
+          "durationStr": "8:18:18",
+          "publishedAt": "2026-12-07T11:00:03+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_995",
       "title": "Sinh Tồn Cùng Gái Xinh Tôi Thức Tỉnh Sức Mạnh Thần Cấp Thành Chúa Tể Rừng Xanh",
@@ -2955,7 +3031,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i1.ytimg.com/vi/hL5YPGJLZU4/hqdefault.jpg",
       "publishedAt": "2026-12-06T11:00:32+00:00",
       "updatedAt": "2026-12-06T11:00:32+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -2993,7 +3069,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i3.ytimg.com/vi/BWjfxySC58Y/hqdefault.jpg",
       "publishedAt": "2026-12-06T11:00:26+00:00",
       "updatedAt": "2026-12-06T11:00:26+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
