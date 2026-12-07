@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7256,
+    "totalFilms": 7257,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-07T01:45:40.956660+00:00",
+    "lastUpdated": "2026-12-07T02:00:59.377590+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -180,7 +180,7 @@ window.FILMS_DATA = {
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 166,
+      "filmCount": 167,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -244,6 +244,43 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_7259",
+      "title": "Full Phần 1 | Những Bé Thú Lông Xù Được Tôi Chữa Trị, Không Ngờ Đều Là Thiên Chi Kiêu Tử!",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 9058,
+      "totalDurationStr": "2 giờ 30 phút",
+      "totalViews": 19,
+      "totalLikes": 0,
+      "review": "🎬 【Những Bé Thú Lông Xù Được Tôi Chữa Trị, Không Ngờ Đều Là Thiên Chi Kiêu Tử!】 🐾💕 Tưởng chừng chỉ là những bé thú lông xù đáng yêu cần được chăm sóc và chữa trị, nào ngờ chúng đều sở hữu thân phận vô cùng kinh người! Bằng sự dịu dàng và khả năng chữa trị của mình, nữ chính từng bước chiếm được lòng tin của những bé thú nhỏ. Điều cô không thể ngờ tới là...",
+      "genres": [
+        "Đô thị / Ngôn tình"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/nKQONCrq_wk/hqdefault.jpg",
+      "publishedAt": "2026-12-07T01:45:22+00:00",
+      "updatedAt": "2026-12-07T01:45:22+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full Phần 1 | Những Bé Thú Lông Xù Được Tôi Chữa Trị, Không Ngờ Đều Là Thiên Chi Kiêu Tử!",
+          "url": "https://www.youtube.com/watch?v=nKQONCrq_wk",
+          "id": "nKQONCrq_wk",
+          "duration": 9058,
+          "durationStr": "2:30:58",
+          "publishedAt": "2026-12-07T01:45:22+00:00",
+          "views": 19,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7091",
       "title": "31 GIỜ 30 THỎA MÃN | Xuyên Không Thành Phản Diện, Ta Dùng Mưu Kế Khuấy Đảo Cả Tu Tiên Giới!",
@@ -3144,7 +3181,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i.ytimg.com/vi/9tueIize9iQ/hqdefault.jpg",
       "publishedAt": "2026-10-28T00:00:00+00:00",
       "updatedAt": "2026-12-06T02:00:19+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
