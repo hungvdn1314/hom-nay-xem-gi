@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 7255,
+    "totalFilms": 7256,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-07T00:30:46.687200+00:00",
+    "lastUpdated": "2026-12-07T00:45:48.771992+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -180,7 +180,7 @@
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 165,
+      "filmCount": 166,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -244,6 +244,43 @@
     }
   ],
   "films": [
+    {
+      "id": "film_7258",
+      "title": "Full Phần 1 | Độc Chiếm Ánh Trăng: Bạn Trai Quái Vật Chỉ Ngoan Ngoãn Với Riêng Tôi!",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 9555,
+      "totalDurationStr": "2 giờ 39 phút",
+      "totalViews": 3,
+      "totalLikes": 0,
+      "review": "🎬 【Độc Chiếm Ánh Trăng: Bạn Trai Quái Vật Chỉ Ngoan Ngoãn Với Riêng Tôi!】 🌙💕 Sở hữu một người bạn trai mang thân phận quái vật bí ẩn, nữ chính bước vào một mối tình khác thường đầy bất ngờ! Trước mặt người ngoài, anh là một tồn tại nguy hiểm khiến mọi người phải dè chừng, nhưng khi ở bên cô, anh lại trở nên dịu dàng, ngoan ngoãn và vô cùng quấn người....",
+      "genres": [
+        "Đô thị / Ngôn tình"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/xbssIGKftU8/hqdefault.jpg",
+      "publishedAt": "2026-12-07T00:32:17+00:00",
+      "updatedAt": "2026-12-07T00:32:17+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full Phần 1 | Độc Chiếm Ánh Trăng: Bạn Trai Quái Vật Chỉ Ngoan Ngoãn Với Riêng Tôi!",
+          "url": "https://www.youtube.com/watch?v=xbssIGKftU8",
+          "id": "xbssIGKftU8",
+          "duration": 9555,
+          "durationStr": "2:39:15",
+          "publishedAt": "2026-12-07T00:32:17+00:00",
+          "views": 3,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_26",
       "title": "Bị Nguyền Chết Tuổi 40, Ta Kết 3 Đan Vượt Tam Sắc Lôi Kiếp",
