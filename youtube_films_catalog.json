@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 7271,
+    "totalFilms": 7272,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-07T07:45:38.840751+00:00",
+    "lastUpdated": "2026-12-07T08:01:51.696791+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -130,7 +130,7 @@
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 751
+      "filmCount": 752
     },
     {
       "id": "naophangtutien",
@@ -244,6 +244,44 @@
     }
   ],
   "films": [
+    {
+      "id": "film_7274",
+      "title": "6 GIỜ | Hệ Thống Cường Hóa Vạn Vật, Ta Từ Võ Giả Yếu Nhất Thành Tinh Không Chí Tôn!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 22093,
+      "totalDurationStr": "6 giờ 08 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: ⚔️ Đông Phương Dạ mang thiên phú cấp F, tu luyện ba năm vẫn bị coi là phế vật. Khi em gái Linh Nhi, thiên tài cấp S, bị nhà họ Triệu bắt đi, hắn bất ngờ thức tỉnh Hệ Thống 10 Lần, có thể cường hóa tu vi, tư chất và võ kỹ gấp 10 lần, mỗi ngày sử dụng tối đa 10 lần. 🔥 Nhờ hệ thống,...",
+      "genres": [
+        "Hệ thống / Thức tỉnh",
+        "Cao võ / Dị năng"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/Lu4jOPmLec8/hqdefault.jpg",
+      "publishedAt": "2026-12-07T08:00:01+00:00",
+      "updatedAt": "2026-12-07T08:00:01+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "6 GIỜ | Hệ Thống Cường Hóa Vạn Vật, Ta Từ Võ Giả Yếu Nhất Thành Tinh Không Chí Tôn!",
+          "url": "https://www.youtube.com/watch?v=Lu4jOPmLec8",
+          "id": "Lu4jOPmLec8",
+          "duration": 22093,
+          "durationStr": "6:08:13",
+          "publishedAt": "2026-12-07T08:00:01+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7273",
       "title": "Full Phần 1 | Vân Tiên Độ: Không Có Đại Phản Diện, Chỉ Toàn Những Nhân Vật Hài Hước Đáng Yêu!",
@@ -3140,7 +3178,7 @@
       "thumbnail": "https://i2.ytimg.com/vi/9-EYwPkwwwI/hqdefault.jpg",
       "publishedAt": "2026-12-06T08:00:31+00:00",
       "updatedAt": "2026-12-06T08:00:31+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
