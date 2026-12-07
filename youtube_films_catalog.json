@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 7275,
+    "totalFilms": 7276,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-07T09:45:46.198515+00:00",
+    "lastUpdated": "2026-12-07T10:01:01.937443+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -130,7 +130,7 @@
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 753
+      "filmCount": 754
     },
     {
       "id": "naophangtutien",
@@ -244,6 +244,101 @@
     }
   ],
   "films": [
+    {
+      "id": "film_995",
+      "title": "Sinh Tồn Cùng Gái Xinh Tôi Thức Tỉnh Sức Mạnh Thần Cấp Thành Chúa Tể Rừng Xanh",
+      "channelId": "daudauvietsub",
+      "channelIds": [
+        "daudauvietsub"
+      ],
+      "channelName": "Đậu Đậu Vietsub",
+      "channelUrl": "https://www.youtube.com/@daudau.vietsub",
+      "playlistUrl": null,
+      "totalParts": 2,
+      "partsStr": "2 phần",
+      "totalDurationSec": 46418,
+      "totalDurationStr": "12 giờ 53 phút",
+      "totalViews": 162000,
+      "totalLikes": 0,
+      "review": "",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/BL_-K9WnzIY/hqdefault.jpg",
+      "publishedAt": "2026-11-07T00:00:00+00:00",
+      "updatedAt": "2026-12-07T10:00:22+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 1+2+3",
+          "title": "Full Mùa 1+ 2+3 | Sinh Tồn Cùng Gái Xinh Tôi Thức Tỉnh Sức Mạnh Thần Cấp Thành Chúa Tể Rừng Xanh",
+          "url": "https://www.youtube.com/watch?v=BL_-K9WnzIY",
+          "id": "BL_-K9WnzIY",
+          "duration": 33238,
+          "durationStr": "9:13:58",
+          "publishedAt": "2026-11-07T00:00:00+00:00",
+          "views": 162000,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "daudauvietsub",
+          "channelName": "Đậu Đậu Vietsub"
+        },
+        {
+          "index": 2,
+          "label": "Mùa 4",
+          "title": "Full Mùa 4 | Sinh Tồn Cùng Gái Xinh Tôi Thức Tỉnh Sức Mạnh Thần Cấp Thành Chúa Tể Rừng Xanh",
+          "url": "https://www.youtube.com/watch?v=6DHXx8Xb6Bo",
+          "id": "6DHXx8Xb6Bo",
+          "duration": 13180,
+          "durationStr": "3:39:40",
+          "publishedAt": "2026-12-07T10:00:22+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "daudauvietsub",
+          "channelName": "Đậu Đậu Vietsub"
+        }
+      ]
+    },
+    {
+      "id": "film_7278",
+      "title": "14 GIỜ 50 THỎA MÃN | Chư Tiên Chi Chủ:Thế Tử Bị Hoàng Thất Hãm Hại, Ta Một Tay Thao Túng Thiên Mệnh!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 53231,
+      "totalDurationStr": "14 giờ 47 phút",
+      "totalViews": 0,
+      "totalLikes": 1,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: ⚔️ Sở Diệp là thế tử nhà họ Sở, có ông nội Sở Khiếu Thiên trấn thủ Bắc Tĩnh. Sau khi bị vu oan liên quan đến Phù Dao công chúa, hắn phát hiện hoàng thất muốn lợi dụng Lăng Tiêu Kiếm Các để trừ khử mình và đoạt lại binh quyền. 🔥 Không cam chịu làm quân cờ, Sở Diệp từng bước bố trí...",
+      "genres": [
+        "Võ hiệp / Cổ trang"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/omJQtClXCnE/hqdefault.jpg",
+      "publishedAt": "2026-12-07T10:00:10+00:00",
+      "updatedAt": "2026-12-07T10:00:10+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "14 GIỜ 50 THỎA MÃN | Chư Tiên Chi Chủ:Thế Tử Bị Hoàng Thất Hãm Hại, Ta Một Tay Thao Túng Thiên Mệnh!",
+          "url": "https://www.youtube.com/watch?v=omJQtClXCnE",
+          "id": "omJQtClXCnE",
+          "duration": 53231,
+          "durationStr": "14:47:11",
+          "publishedAt": "2026-12-07T10:00:10+00:00",
+          "views": 0,
+          "likes": 1,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7277",
       "title": "Full Phần 1 |【Xuyên Không Về Kỷ Jura: Tôi Biến Cả Đàn Khủng Long Thành Huynh Đệ!】",
@@ -2974,7 +3069,7 @@
       "thumbnail": "https://i3.ytimg.com/vi/FBLR4uDtSmE/hqdefault.jpg",
       "publishedAt": "2026-12-06T10:00:37+00:00",
       "updatedAt": "2026-12-06T10:00:37+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3012,7 +3107,7 @@
       "thumbnail": "https://i2.ytimg.com/vi/9HxidAb9RnI/hqdefault.jpg",
       "publishedAt": "2026-12-06T10:00:31+00:00",
       "updatedAt": "2026-12-06T10:00:31+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -89591,49 +89686,6 @@
           "durationStr": "5:16:55",
           "publishedAt": "2026-11-07T00:00:00+00:00",
           "views": 54000,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "daudauvietsub",
-          "channelName": "Đậu Đậu Vietsub"
-        }
-      ]
-    },
-    {
-      "id": "film_995",
-      "title": "Sinh Tồn Cùng Gái Xinh Tôi Thức Tỉnh Sức Mạnh Thần Cấp Thành Chúa Tể Rừng Xanh",
-      "channelId": "daudauvietsub",
-      "channelIds": [
-        "daudauvietsub"
-      ],
-      "channelName": "Đậu Đậu Vietsub",
-      "channelUrl": "https://www.youtube.com/@daudau.vietsub",
-      "playlistUrl": null,
-      "totalParts": 1,
-      "partsStr": "1 phần (Phần 1)",
-      "totalDurationSec": 33238,
-      "totalDurationStr": "9 giờ 13 phút",
-      "totalViews": 162000,
-      "totalLikes": 0,
-      "review": "",
-      "genres": [
-        "Sinh tồn / Mạt thế",
-        "Hệ thống / Thức tỉnh"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/BL_-K9WnzIY/hqdefault.jpg",
-      "publishedAt": "2026-11-07T00:00:00+00:00",
-      "updatedAt": "2026-11-07T00:00:00+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Mùa 1+2+3",
-          "title": "Full Mùa 1+ 2+3 | Sinh Tồn Cùng Gái Xinh Tôi Thức Tỉnh Sức Mạnh Thần Cấp Thành Chúa Tể Rừng Xanh",
-          "url": "https://www.youtube.com/watch?v=BL_-K9WnzIY",
-          "id": "BL_-K9WnzIY",
-          "duration": 33238,
-          "durationStr": "9:13:58",
-          "publishedAt": "2026-11-07T00:00:00+00:00",
-          "views": 162000,
           "likes": 0,
           "isRedundant": false,
           "channelId": "daudauvietsub",
