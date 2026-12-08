@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7324,
+    "totalFilms": 7325,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-08T13:30:42.739492+00:00",
+    "lastUpdated": "2026-12-08T13:45:38.560818+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -130,7 +130,7 @@ window.FILMS_DATA = {
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 769
+      "filmCount": 770
     },
     {
       "id": "naophangtutien",
@@ -244,6 +244,44 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_7327",
+      "title": "8 GIỜ | Cao Võ Trảm Thần - Mỗi Lần Vung Kiếm Đều Tăng Sức Mạnh, Một Kiếm Bảo Vệ Đại Hạ",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 28826,
+      "totalDurationStr": "8 giờ 00 phút",
+      "totalViews": 517,
+      "totalLikes": 26,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: 🔥 Xuyên không suốt 18 năm, Lâm Thiên cuối cùng cũng thức tỉnh Hệ Thống Tuần Dạ Nhân. Tuy nhiên, phần thưởng ban đầu chỉ là một thanh kiếm gỗ cũ kỹ cùng thân phận thành viên dự bị của Tuần Dạ Ty. ⚔️ Mỗi lần vung kiếm đạt chuẩn, hắn sẽ nhận được một sợi kiếm khí, đồng thời cường hóa...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Cao võ / Dị năng"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/CV3WdwQJImM/hqdefault.jpg",
+      "publishedAt": "2026-12-08T13:30:36+00:00",
+      "updatedAt": "2026-12-08T13:30:36+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "8 GIỜ | Cao Võ Trảm Thần - Mỗi Lần Vung Kiếm Đều Tăng Sức Mạnh, Một Kiếm Bảo Vệ Đại Hạ",
+          "url": "https://www.youtube.com/watch?v=CV3WdwQJImM",
+          "id": "CV3WdwQJImM",
+          "duration": 28826,
+          "durationStr": "8:00:26",
+          "publishedAt": "2026-12-08T13:30:36+00:00",
+          "views": 517,
+          "likes": 26,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7326",
       "title": "Full Phần 1 |【Sinh Tồn Trong Sương Đen: Từ Căn Nhà Gỗ Đổ Nát Đến Pháo Đài Tận Thế!】",
