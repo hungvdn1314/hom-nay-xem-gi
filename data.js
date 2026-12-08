@@ -6,7 +6,7 @@ window.FILMS_DATA = {
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-08T00:45:38.633701+00:00",
+    "lastUpdated": "2026-12-08T01:01:18.153823+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -244,6 +244,62 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_6757",
+      "title": "13 GIỜ THỎA MÃN | Mạt Thế Huyết Nguyệt: Dùng Điểm Sát Lục Nâng Cấp Vạn Vật, Chống Quỷ Dị!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 2,
+      "partsStr": "2 phần",
+      "totalDurationSec": 58318,
+      "totalDurationStr": "16 giờ 11 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: **MẠT THẾ HUYẾT NGUYỆT – HỆ THỐNG THĂNG CẤP VẠN VẬT, DÙNG ĐIỂM SÁT LỤC ĐỂ SINH TỒN! | SS1–SS3 | 13 GIỜ** 🌕 Khi **Huyết Nguyệt** xuất hiện, hàng loạt quỷ dị trỗi dậy khiến thế giới rơi vào hỗn loạn. Giữa lúc nguy hiểm, **Trần Dã** bất ngờ kích hoạt **Hệ Thống Thăng Cấp**, có thể...",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Quỷ dị / Linh dị"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/2f8tcGpOF5Q/hqdefault.jpg",
+      "publishedAt": "2026-11-26T05:00:25+00:00",
+      "updatedAt": "2026-12-08T01:00:05+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "13 GIỜ THỎA MÃN | Mạt Thế Huyết Nguyệt: Dùng Điểm Sát Lục Nâng Cấp Vạn Vật, Chống Quỷ Dị!",
+          "url": "https://www.youtube.com/watch?v=2f8tcGpOF5Q",
+          "id": "2f8tcGpOF5Q",
+          "duration": 47543,
+          "durationStr": "13:12:23",
+          "publishedAt": "2026-11-26T05:00:25+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        },
+        {
+          "index": 2,
+          "label": "Mùa 4",
+          "title": "SS4 | Mạt Thế Huyết Nguyệt: Dùng Điểm Sát Lục Nâng Cấp Vạn Vật, Chống Quỷ Dị!",
+          "url": "https://www.youtube.com/watch?v=weBdY0_3Pew",
+          "id": "weBdY0_3Pew",
+          "duration": 10775,
+          "durationStr": "2:59:35",
+          "publishedAt": "2026-12-08T01:00:05+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "2ksub",
+          "channelName": "2K Sub"
+        }
+      ],
+      "channelIds": [
+        "2ksub"
+      ]
+    },
     {
       "id": "film_7198",
       "title": "14 GIỜ THỎA MÃN | Mạt Thế Tột Cùng: Ta Ẩn Mình Sinh Tồn Đến Tận Cùng Thời Gian",
@@ -2819,7 +2875,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i1.ytimg.com/vi/P0qxU_usYjQ/hqdefault.jpg",
       "publishedAt": "2026-12-02T11:00:29+00:00",
       "updatedAt": "2026-12-07T01:00:27+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -32641,44 +32697,6 @@ window.FILMS_DATA = {
           "duration": 13434,
           "durationStr": "3:43:54",
           "publishedAt": "2026-11-26T05:00:32+00:00",
-          "views": 0,
-          "likes": 0,
-          "isRedundant": false
-        }
-      ]
-    },
-    {
-      "id": "film_6757",
-      "title": "13 GIỜ THỎA MÃN | Mạt Thế Huyết Nguyệt: Dùng Điểm Sát Lục Nâng Cấp Vạn Vật, Chống Quỷ Dị!",
-      "channelId": "2ksub",
-      "channelName": "2K Sub",
-      "channelUrl": "https://www.youtube.com/@2KSUB2000",
-      "playlistUrl": null,
-      "totalParts": 1,
-      "partsStr": "1 phần (Phần 1)",
-      "totalDurationSec": 47543,
-      "totalDurationStr": "13 giờ 12 phút",
-      "totalViews": 0,
-      "totalLikes": 0,
-      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: **MẠT THẾ HUYẾT NGUYỆT – HỆ THỐNG THĂNG CẤP VẠN VẬT, DÙNG ĐIỂM SÁT LỤC ĐỂ SINH TỒN! | SS1–SS3 | 13 GIỜ** 🌕 Khi **Huyết Nguyệt** xuất hiện, hàng loạt quỷ dị trỗi dậy khiến thế giới rơi vào hỗn loạn. Giữa lúc nguy hiểm, **Trần Dã** bất ngờ kích hoạt **Hệ Thống Thăng Cấp**, có thể...",
-      "genres": [
-        "Sinh tồn / Mạt thế",
-        "Quỷ dị / Linh dị"
-      ],
-      "thumbnail": "https://i3.ytimg.com/vi/2f8tcGpOF5Q/hqdefault.jpg",
-      "publishedAt": "2026-11-26T05:00:25+00:00",
-      "updatedAt": "2026-11-26T05:00:25+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 1",
-          "title": "13 GIỜ THỎA MÃN | Mạt Thế Huyết Nguyệt: Dùng Điểm Sát Lục Nâng Cấp Vạn Vật, Chống Quỷ Dị!",
-          "url": "https://www.youtube.com/watch?v=2f8tcGpOF5Q",
-          "id": "2f8tcGpOF5Q",
-          "duration": 47543,
-          "durationStr": "13:12:23",
-          "publishedAt": "2026-11-26T05:00:25+00:00",
           "views": 0,
           "likes": 0,
           "isRedundant": false
