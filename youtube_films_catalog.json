@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 7304,
+    "totalFilms": 7305,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-08T06:00:56.031887+00:00",
+    "lastUpdated": "2026-12-08T06:15:47.489459+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -180,7 +180,7 @@
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 183,
+      "filmCount": 184,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -244,6 +244,44 @@
     }
   ],
   "films": [
+    {
+      "id": "film_7307",
+      "title": "【Xuyên Không Vào Trò Chơi: Ta Thức Tỉnh Thân Phận Thần Tuyển, Vị Thần Chọn Ta Lại Muốn Ăn Thịt Ta!】",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 9130,
+      "totalDurationStr": "2 giờ 32 phút",
+      "totalViews": 9,
+      "totalLikes": 0,
+      "review": "🎬 【Xuyên Không Vào Thế Giới Trò Chơi: Ta Thức Tỉnh Thân Phận Thần Tuyển, Nào Ngờ Vị Thần Chọn Ta Lại Muốn Ăn Thịt Ta!】 🎮 Bất ngờ xuyên không vào thế giới trò chơi đầy thần linh và quái vật, nam chính may mắn thức tỉnh thân phận Thần Tuyển Giả, tưởng chừng từ đây sẽ được thần linh che chở! ⚡ Thế nhưng, niềm vui chưa được bao lâu, hắn kinh hoàng phát hiện...",
+      "genres": [
+        "Trò chơi / Phó bản",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/yc3JeK9Uh1E/hqdefault.jpg",
+      "publishedAt": "2026-12-08T06:07:00+00:00",
+      "updatedAt": "2026-12-08T06:07:00+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "【Xuyên Không Vào Trò Chơi: Ta Thức Tỉnh Thân Phận Thần Tuyển, Vị Thần Chọn Ta Lại Muốn Ăn Thịt Ta!】",
+          "url": "https://www.youtube.com/watch?v=yc3JeK9Uh1E",
+          "id": "yc3JeK9Uh1E",
+          "duration": 9130,
+          "durationStr": "2:32:10",
+          "publishedAt": "2026-12-08T06:07:00+00:00",
+          "views": 9,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7306",
       "title": "11GIỜ THỎA MÃN | Kỷ Nguyên Cơ Giáp - Ngũ Đại Thiên Tài Học Viện Lê Minh Tranh Bá Tinh Tế",
