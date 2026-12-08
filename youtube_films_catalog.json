@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 7303,
+    "totalFilms": 7304,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-08T05:45:42.974297+00:00",
+    "lastUpdated": "2026-12-08T06:00:56.031887+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -130,7 +130,7 @@
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 761
+      "filmCount": 762
     },
     {
       "id": "naophangtutien",
@@ -244,6 +244,116 @@
     }
   ],
   "films": [
+    {
+      "id": "film_7306",
+      "title": "11GIỜ THỎA MÃN | Kỷ Nguyên Cơ Giáp - Ngũ Đại Thiên Tài Học Viện Lê Minh Tranh Bá Tinh Tế",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 39553,
+      "totalDurationStr": "10 giờ 59 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: 🌌 Trong thời đại tinh tế, nhân loại sở hữu công nghệ cơ giáp tiên tiến nhưng luôn phải đối mặt với hiểm họa từ những dị biến giả. Một cuộc tấn công bất ngờ tại tinh hệ M417 khiến Giang Lâm gặp được thiếu úy Thẩm Minh Quân và tiếp nhận nhiệm vụ chuyển giao tình báo quan trọng. ⚔️...",
+      "genres": [
+        "Cao võ / Dị năng"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/g8zukX8KZIY/hqdefault.jpg",
+      "publishedAt": "2026-12-08T06:00:24+00:00",
+      "updatedAt": "2026-12-08T06:00:24+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "11GIỜ THỎA MÃN | Kỷ Nguyên Cơ Giáp - Ngũ Đại Thiên Tài Học Viện Lê Minh Tranh Bá Tinh Tế",
+          "url": "https://www.youtube.com/watch?v=g8zukX8KZIY",
+          "id": "g8zukX8KZIY",
+          "duration": 39553,
+          "durationStr": "10:59:13",
+          "publishedAt": "2026-12-08T06:00:24+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_8",
+      "title": "Từ Đống Xác Trở Lại, Cầm Đao Khuấy Động Giang Hồ, Lật Tung Bàn Cờ",
+      "channelId": "naophangtutien",
+      "channelName": "Não Phẳng Tu Tiên",
+      "channelUrl": "https://www.youtube.com/@nao-phang",
+      "playlistUrl": null,
+      "totalParts": 3,
+      "partsStr": "3 phần",
+      "totalDurationSec": 24385,
+      "totalDurationStr": "6 giờ 46 phút",
+      "totalViews": 2912,
+      "totalLikes": 1,
+      "review": "",
+      "genres": [
+        "Võ hiệp / Cổ trang",
+        "Xuyên không / Trọng sinh"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/sByvZZA2Nk4/hqdefault.jpg",
+      "publishedAt": "2026-11-14T10:49:42.537089+00:00",
+      "updatedAt": "2026-12-08T05:59:33+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 12",
+          "title": "Phần 12: Từ Đống Xác Trở Lại, Cầm Đao Khuấy Động Giang Hồ, Lật Tung Bàn Cờ",
+          "url": "https://www.youtube.com/watch?v=sByvZZA2Nk4",
+          "id": "sByvZZA2Nk4",
+          "duration": 7938,
+          "durationStr": "2:12:18",
+          "publishedAt": "2026-11-14T10:49:42.537089+00:00",
+          "views": 2900,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "naophangtutien",
+          "channelName": "Não Phẳng Tu Tiên"
+        },
+        {
+          "index": 2,
+          "label": "Phần 13",
+          "title": "Phần 13: Từ Đống Xác Trở Lại, Cầm Đao Khuấy Động Giang Hồ, Lật Tung Bàn Cờ",
+          "url": "https://www.youtube.com/watch?v=_Q5hiDr7gKE",
+          "id": "_Q5hiDr7gKE",
+          "duration": 8264,
+          "durationStr": "2:17:44",
+          "publishedAt": "2026-11-24T08:08:44+00:00",
+          "views": 12,
+          "likes": 1,
+          "isRedundant": false,
+          "channelId": "naophangtutien",
+          "channelName": "Não Phẳng Tu Tiên"
+        },
+        {
+          "index": 3,
+          "label": "Phần 14",
+          "title": "Phần 14: Từ Đống Xác Trở Lại, Cầm Đao Khuấy Động Giang Hồ, Lật Tung Bàn Cờ",
+          "url": "https://www.youtube.com/watch?v=qpEFEcHMFCg",
+          "id": "qpEFEcHMFCg",
+          "duration": 8183,
+          "durationStr": "2:16:23",
+          "publishedAt": "2026-12-08T05:59:33+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "naophangtutien",
+          "channelName": "Não Phẳng Tu Tiên"
+        }
+      ],
+      "channelIds": [
+        "naophangtutien"
+      ]
+    },
     {
       "id": "film_7305",
       "title": "Trọng Sinh Mạt Thế: Có Hệ Thống Hoàn Trả Trăm Lần Ta Sống Sót Như Thần | Đậu Đậu Vietsub",
@@ -2936,7 +3046,7 @@
       "thumbnail": "https://i3.ytimg.com/vi/VPr8xKg6SFU/hqdefault.jpg",
       "publishedAt": "2026-12-07T06:00:39+00:00",
       "updatedAt": "2026-12-07T06:00:39+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -2974,7 +3084,7 @@
       "thumbnail": "https://i3.ytimg.com/vi/ve7-75Dfv0E/hqdefault.jpg",
       "publishedAt": "2026-12-07T05:56:52+00:00",
       "updatedAt": "2026-12-07T05:56:52+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -38320,64 +38430,6 @@
       ],
       "channelIds": [
         "huyensutieumuoi"
-      ]
-    },
-    {
-      "id": "film_8",
-      "title": "Từ Đống Xác Trở Lại, Cầm Đao Khuấy Động Giang Hồ, Lật Tung Bàn Cờ",
-      "channelId": "naophangtutien",
-      "channelName": "Não Phẳng Tu Tiên",
-      "channelUrl": "https://www.youtube.com/@nao-phang",
-      "playlistUrl": null,
-      "totalParts": 2,
-      "partsStr": "2 phần",
-      "totalDurationSec": 16202,
-      "totalDurationStr": "4 giờ 30 phút",
-      "totalViews": 2912,
-      "totalLikes": 1,
-      "review": "",
-      "genres": [
-        "Võ hiệp / Cổ trang",
-        "Xuyên không / Trọng sinh"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/sByvZZA2Nk4/hqdefault.jpg",
-      "publishedAt": "2026-11-14T10:49:42.537089+00:00",
-      "updatedAt": "2026-11-24T08:08:44+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 12",
-          "title": "Phần 12: Từ Đống Xác Trở Lại, Cầm Đao Khuấy Động Giang Hồ, Lật Tung Bàn Cờ",
-          "url": "https://www.youtube.com/watch?v=sByvZZA2Nk4",
-          "id": "sByvZZA2Nk4",
-          "duration": 7938,
-          "durationStr": "2:12:18",
-          "publishedAt": "2026-11-14T10:49:42.537089+00:00",
-          "views": 2900,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "naophangtutien",
-          "channelName": "Não Phẳng Tu Tiên"
-        },
-        {
-          "index": 2,
-          "label": "Phần 13",
-          "title": "Phần 13: Từ Đống Xác Trở Lại, Cầm Đao Khuấy Động Giang Hồ, Lật Tung Bàn Cờ",
-          "url": "https://www.youtube.com/watch?v=_Q5hiDr7gKE",
-          "id": "_Q5hiDr7gKE",
-          "duration": 8264,
-          "durationStr": "2:17:44",
-          "publishedAt": "2026-11-24T08:08:44+00:00",
-          "views": 12,
-          "likes": 1,
-          "isRedundant": false,
-          "channelId": "naophangtutien",
-          "channelName": "Não Phẳng Tu Tiên"
-        }
-      ],
-      "channelIds": [
-        "naophangtutien"
       ]
     },
     {
