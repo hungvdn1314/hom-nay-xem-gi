@@ -7,7 +7,7 @@
 ---
 
 ## 1. Executive Summary & Design Read
-- **Product Kind**: Curated 3D donghua, anime, and animated series cinema archive (`6,737` pure 3D films across `35` vetted YouTube channels / `27` unified studio entries).
+- **Product Kind**: Curated 3D donghua, anime, and animated series cinema archive (`9,615` pure 3D films across `46` vetted YouTube channels / `38` unified studio entries, organized into 10 canonical genres and 16 searchable sub-genre niches).
 - **Design Read**: `Reading this as: High-contrast dark-room cinema library ("Hôm Nay Xem Gì") for Vietnamese 3D donghua enthusiasts, pairing full-bleed Ambilight editorial spotlighting with a frictionless dual-axis Command Dock + Sticky Sidebar catalog.`
 - **Logo Identity (`logo.svg` & `icons/`)**:
   - Audited `100/100` (`svg_audit.py`) flat architectural 256×256 vector mark (`fill-rule="evenodd"`, zero gradients, `#FFFFFF` primary on dark / `#09090B` primary on light + `#F43F5E` Brand Crimson accent).
@@ -32,7 +32,7 @@
    - **2-Zone Compositor Scroll & Scroll-Revealed Header**: `#siteHeader` & `.mobile-bottom-bar` stay hidden (`is-hero-hidden` + `inert`) while viewing Hero (`scrollY < 0.52 * H`) and slide cleanly into view upon scrolling down into `#browseWorkspace` (`#continueShelf` + `#catalogSection`). Decisive `scrollToCinemaZone` snaps Hero ↔ Browse without getting stuck midway while keeping catalog scrolling 100% free.
    - **Catalog Workspace (`#catalogSection`)**:
      - **Option B Horizontal Sticky Command Dock (`#commandDock`)**: Quick scopes (`Tất Cả`, `Mới 24h`, `Bảng XH`, `Cày Đêm >6h`, `Series Dài`, `Phim 1 Tập`, `Tủ Phim`) + result count + Sort & Timeframe selects.
-     - **Option A Sticky Left Attribute Sidebar (`248px`, `#appSidebar`)**: `Thể Loại 3D` with tabular mono counts + `Bất kỳ`/`Tất cả` multi-genre toggle, `Thời Lượng` chips, `Nguồn Studio` popover trigger. Collapses into native Popover `#mobileFilterDrawer` at `<= 1024px`.
+     - **Option A Sticky Left Attribute Sidebar (`248px`, `#appSidebar`)**: `Thể Loại 3D` with tabular mono counts + `Bất kỳ`/`Tất cả` multi-genre toggle, searchable 16-niche `CHỦ ĐỀ CHI TIẾT` micro-genre chips (`Sinh tồn xa lộ / Xe cộ`, `Đô thị âm nhạc / Showbiz`, etc., floating parent-matching niches to top), `Thời Lượng` chips, `Nguồn Studio` popover trigger. Collapses into native Popover `#mobileFilterDrawer` at `<= 1024px`.
      - **Right 3-Column Cinema Grid (`#cardsWidescreenGrid`)**: Clean 16:9 posters, concise mono metadata, hover-reveal bottom strip (`Xem Tập 1` + `Chi Tiết`), locked `min-height: 780px; overflow-anchor: none;`.
 6. **Component Style**: `10px` card radius, `6px` crisp button radius, `>= 44px` hero CTAs, native `popover="auto"` Studio Directory & Filter Drawers.
 7. **Mood & Vibe**: Obsidian Cinema Screening Room (Apple TV+ / Criterion / MUBI restraint).

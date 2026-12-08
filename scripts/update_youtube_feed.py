@@ -11,6 +11,7 @@ import re
 import sys
 import json
 import hashlib
+import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor, as_completed
@@ -92,7 +93,19 @@ CHANNELS = [
     {"id": "eggvietsub", "name": "Egg Vietsub", "url": "https://www.youtube.com/@EggVietsub", "channel_id": "UCXeIf2LpGOlWpBPkREGqfVg"},
     {"id": "larasub22", "name": "Lara Sub", "url": "https://www.youtube.com/@larasub22", "channel_id": "UC_bkg5xRmFQJz7g6sodwJFQ"},
     {"id": "mycherrysub2", "name": "Bản Tin Cherry", "url": "https://www.youtube.com/@MyCherrySub2", "channel_id": "UCcmWQRyhWaWCagWSKcTPKtw"},
-    {"id": "mycherrysub3", "name": "HiCherrySub", "url": "https://www.youtube.com/@MyCherrySub3", "channel_id": "UCorfR4slA9HETbelKTIJZwg"}
+    {"id": "mycherrysub3", "name": "HiCherrySub", "url": "https://www.youtube.com/@MyCherrySub3", "channel_id": "UCorfR4slA9HETbelKTIJZwg"},
+    # --- 11 New Vetted 3D Channels (Audited 2026-12-08) ---
+    {"id": "mqvvietsub", "name": "MQV Vietsub", "url": "https://www.youtube.com/@MqvVietSub27", "channel_id": "UC63H0hd7TYb0g2-r18O2yRA"},
+    {"id": "bonluvietsub", "name": "Bốn Lù Vietsub", "url": "https://www.youtube.com/@BonLuVietsub", "channel_id": "UCCDau2pXKpK05TaCUVqWP2g"},
+    {"id": "cosiisub", "name": "Cosii Sub", "url": "https://www.youtube.com/@CosiiSub", "channel_id": "UC4vFyF6x5KHwsavzlKLTzGg"},
+    {"id": "bestsub", "name": "Best Sub", "url": "https://www.youtube.com/@BestSub1", "channel_id": "UCzX_Qc8MtIRB_kPGZefr3oA"},
+    {"id": "coitv", "name": "Coi TV", "url": "https://www.youtube.com/@CoiTV.5", "channel_id": "UChsmviQg1Pt07emZp4BL-kQ"},
+    {"id": "tusvietsub", "name": "TusVietsub", "url": "https://www.youtube.com/@tusvietsub514", "channel_id": "UCq0ISxfNXLKHFLHfMrTkOAw"},
+    {"id": "tieuhotutien", "name": "Tiểu Hồ Tu Tiên", "url": "https://www.youtube.com/@tieuhotutien", "channel_id": "UC7MXf45IPJj4wjDOTEsl6cA"},
+    {"id": "konreview", "name": "Kon Review", "url": "https://www.youtube.com/@konrevieww", "channel_id": "UCgRyOKZXjKeSSd8jHoWlTmQ"},
+    {"id": "thosubai", "name": "Thỏ Sub – Phim AI Vietsub", "url": "https://www.youtube.com/@ThoSubAI", "channel_id": "UC4O_QSlWy2sgvAW_XV9WREg"},
+    {"id": "kaokaovietsub", "name": "KaoKao VIETSUB", "url": "https://www.youtube.com/@KaoKaoVIETSUB", "channel_id": "UCOlpx4_lys4WKbtgEpp-XnQ"},
+    {"id": "masterreview", "name": "Master Review", "url": "https://www.youtube.com/@masterreview1st", "channel_id": "UCGA37LHJPHaxmAS0ldUGLqQ"}
 ]
 
 DISCOVERY_QUERIES = [
@@ -131,7 +144,8 @@ GENRE_RULES = [
     ("Sinh tồn / Mạt thế", 3.0, 1.0, [
         "mạt thế", "tận thế", "sinh tồn", "zombie", "thiên tai", "băng hà", "cực hàn",
         "huyết nguyệt", "đại hồng thủy", "sương mù", "biển sâu", "đảo hoang", "sa mạc",
-        "tích trữ vật tư", "nơi trú ẩn", "bè gỗ", "cao tốc", "chết đói", "cứu thế", "phóng xạ"
+        "tích trữ vật tư", "nơi trú ẩn", "bè gỗ", "cao tốc", "chết đói", "cứu thế", "phóng xạ",
+        "xa lộ", "đường bộ", "xe tải", "tàu hỏa", "chuyến tàu", "chiến xa"
     ]),
     ("Ngự thú / Tiến hóa", 3.0, 1.0, [
         "ngự thú", "thần sủng", "linh thú", "thú cưng", "khế ước thú", "triệu hồi thú",
@@ -161,7 +175,8 @@ GENRE_RULES = [
         "bạn trai", "bạn gái", "chia tay", "hẹn hò", "tỷ phú", "triệu phú", "chủ tịch",
         "trưởng khoa", "ảnh đế", "ảnh hậu", "showbiz", "trùm trường", "ở ghép", "phá sản",
         "cưng chiều", "nuông chiều", "nữ chính", "nam chính", "pháo hôi", "thanh xuân",
-        "thế gia", "thiếu gia", "đại thiếu", "nhị thiếu", "đòi nợ", "shipper", "diva"
+        "thế gia", "thiếu gia", "đại thiếu", "nhị thiếu", "đòi nợ", "shipper", "diva",
+        "âm nhạc", "ca sĩ", "ca khúc", "bài hát", "văn sao công", "đạo diễn"
     ]),
     ("Võ hiệp / Cổ trang", 3.0, 1.0, [
         "cổ đại", "cổ trang", "hoàng đế", "vương gia", "thái tử", "hoàng tử", "công chúa",
@@ -183,6 +198,82 @@ GENRE_RULES = [
         "xuyên làm", "xuyên qua", "xuyên tới", "tái sinh", "kiếp trước", "sống lại",
         "xuyên về", "luân hồi", "trở về", "xuyên hai giới", "xuyên tống", "hoán đổi",
         "trở lại", "chuyển thế", "người xuyên việt"
+    ]),
+]
+
+SUB_GENRE_RULES = [
+    ("Sinh tồn xa lộ / Xe cộ", "Sinh tồn / Mạt thế", 3.0, 1.0, [
+        "xa lộ", "đường bộ", "cao tốc", "xe tải", "tàu hỏa", "chuyến tàu", "xe buýt",
+        "chiến xa", "nhà xe", "đoàn tàu", "nâng cấp xe", "lái xe", "sinh tồn trên xe", "tàu điện"
+    ]),
+    ("Sinh tồn biển / Đảo hoang", "Sinh tồn / Mạt thế", 3.0, 1.0, [
+        "đảo hoang", "biển sâu", "đại dương", "bè gỗ", "hồng thủy", "lũ lụt", "thủy tai",
+        "câu cá sinh tồn", "tàu ngầm", "ngư dân", "hải đảo", "biển cả", "sinh tồn trên biển"
+    ]),
+    ("Kỷ băng hà / Thiên tai", "Sinh tồn / Mạt thế", 3.0, 1.0, [
+        "băng hà", "cực hàn", "tuyết trắng", "thiên tai", "tích trữ vật tư", "tích trữ",
+        "nơi trú ẩn", "hầm trú ẩn", "căn cứ sinh tồn", "cực nhiệt", "hạn hán",
+        "mưa axit", "bão mặt trời", "sương mù", "huyết nguyệt"
+    ]),
+    ("Zombie / Tang thi", "Sinh tồn / Mạt thế", 3.0, 1.0, [
+        "zombie", "tang thi", "xác sống", "virus", "đại dịch", "lây nhiễm", "bùng phát dịch"
+    ]),
+    ("Đô thị âm nhạc / Showbiz", "Đô thị / Ngôn tình", 3.0, 1.0, [
+        "âm nhạc", "ca sĩ", "ca khúc", "bài hát", "minh tinh", "showbiz", "giải trí",
+        "ảnh đế", "ảnh hậu", "văn sao công", "đạo diễn", "ca hát", "diva", "nhạc sĩ",
+        "diễn viên", "tài năng âm nhạc", "cầm kỳ", "biểu diễn", "sân khấu"
+    ]),
+    ("Thần hào / Vả mặt", "Đô thị / Ngôn tình", 3.0, 1.0, [
+        "thần hào", "hoàn tiền", "vả mặt", "giả nghèo", "đổi đời", "tỷ phú", "triệu phú",
+        "bạc tỷ", "đòi nợ", "ở rể", "chàng rể", "trà xanh", "đào mỏ", "phá sản",
+        "bạn gái cũ", "vợ cũ", "từ hôn", "hối hận"
+    ]),
+    ("Tổng tài / Hào môn / Học đường", "Đô thị / Ngôn tình", 3.0, 1.0, [
+        "tổng tài", "hào môn", "thiên kim", "tiểu thư", "bá đạo", "thanh mai", "hoa khôi",
+        "đại học", "học đường", "cấp 3", "lớp trưởng", "sủng ngọt", "cưng chiều",
+        "hôn nhân", "ly hôn", "phu nhân", "trùm trường"
+    ]),
+    ("Ẩm thực / Thần y / Nghề nghiệp", "Đô thị / Ngôn tình", 3.0, 1.0, [
+        "ẩm thực", "quán ăn", "đầu bếp", "thần bếp", "nấu ăn", "vỉa hè", "thần y",
+        "bác sĩ", "y thuật", "trồng rau", "làm ruộng", "nông thôn", "shipper",
+        "livestream bán hàng", "giáo viên", "hiệu trưởng", "câu cá", "quán cơm", "mở quán"
+    ]),
+    ("Quy tắc quái đàm / Kinh dị", "Quỷ dị / Linh dị", 3.0, 1.0, [
+        "quy tắc", "quái đàm", "kinh dị", "bệnh viện tâm thần", "ngụy nhân",
+        "trò chơi tử thần", "trò chơi kinh dị", "phó bản kinh dị", "hung trạch",
+        "nhà ma", "chung cư ma", "căn phòng u tối"
+    ]),
+    ("Đạo sĩ / Trừ tà / Đạo mộ", "Quỷ dị / Linh dị", 3.0, 1.0, [
+        "đạo sĩ", "đạo sỹ", "thiên sư", "phong thủy", "xem bói", "bói toán", "bắt quỷ",
+        "cương thi", "đạo mộ", "cổ mộ", "lăng mộ", "minh hôn", "địa phủ", "diêm vương",
+        "diêm quân", "trừ tà", "vớt xác", "huyền học"
+    ]),
+    ("Kiếm tu / Tông môn / Cẩu đạo", "Tu tiên / Huyền huyễn", 3.0, 1.0, [
+        "kiếm tiên", "kiếm thần", "kiếm tôn", "kiếm tông", "kiếm cốt", "tông môn",
+        "thánh địa", "cẩu đạo", "trường sinh", "luyện đan", "độ kiếp", "phi thăng",
+        "lão tổ", "nữ đế", "ma tôn", "sư tôn", "linh căn", "tiên đế", "tu tiên"
+    ]),
+    ("Cung đấu / Triều đình / Cổ đại", "Võ hiệp / Cổ trang", 3.0, 1.0, [
+        "hoàng đế", "vương gia", "thái tử", "hoàng tử", "công chúa", "cung đấu",
+        "hậu cung", "triều đình", "tướng quân", "nhiếp chính", "hầu phủ", "hầu gia",
+        "tam quốc", "đại đường", "đại càn", "lưu đày", "chạy nạn", "cổ đại"
+    ]),
+    ("Phản diện / Đọc tâm / Hài hước", "Xuyên không / Trọng sinh", 3.0, 1.0, [
+        "phản diện", "pháo hôi", "tiếng lòng", "đọc tâm", "tấu hài", "hài hước",
+        "nằm lười", "cá mặn", "nhóc tỳ", "manh bảo", "tiểu sư muội", "đoàn sủng", "giả heo ăn hổ"
+    ]),
+    ("Toàn dân chuyển chức / Lãnh chúa", "Trò chơi / Phó bản", 3.0, 1.0, [
+        "chuyển chức", "lãnh chúa", "lĩnh chủ", "toàn dân", "quân đoàn", "vong linh",
+        "thẻ bài", "top 1 server", "mạnh nhất server", "phó bản", "cày cấp", "chiến đội", "nghề nghiệp"
+    ]),
+    ("Tiến hóa quái thú / Ngự thú", "Ngự thú / Tiến hóa", 3.0, 1.0, [
+        "ngự thú", "thần sủng", "linh thú", "tiến hóa", "thôn phệ", "trùng tộc",
+        "hóa long", "cự long", "bạch xà", "quái thú", "dị thú", "đột biến",
+        "nuốt chửng", "khế ước thú", "cá mập", "rắn nhỏ", "hóa rồng"
+    ]),
+    ("Cơ giáp / Khoa huyễn / Tinh tế", "Cao võ / Dị năng", 3.0, 1.0, [
+        "cơ giáp", "tinh tế", "vũ trụ", "khoa huyễn", "chiến hạm", "ngân hà",
+        "ngoài hành tinh", "robot", "nền văn minh", "học viện võ", "cao võ"
     ]),
 ]
 
@@ -219,9 +310,12 @@ NON_3D_TITLE_REGEX = re.compile(
     r'truyện tranh|review truyện|review manhua|review manga|review manhwa|'
     r'manhua\s*audio|comic\s*audio|audio truyện|đọc truyện|kể truyện|bộ truyện|'
     r'\[phim ngắn\]|\bchap\s*\d+|\bchương\s*\d+|'
-    r'nhạc\s*phim\s*(?:cổ\s*phong|không\s*lời)|nhạc\s*không\s*lời|\bost\b|\bbgm\b',
+    r'nhạc\s*phim\s*(?:cổ\s*phong|không\s*lời)|nhạc\s*không\s*lời|\bost\b|\bbgm\b|'
+    r'bản\s*xem\s*trước|thông\s*báo\s*chuyển|sự\s*kiện\s*trực\s*tiếp|\blive\s+stream\b|omlet\s*arcade|\bdtcl\b|'
+    r'tượng\s*đất|sa\s*điêu|stickman|hoạt\s*hình\s*2d|\btrailer\b|\bteaser\b|\bshorts?\b',
     flags=re.IGNORECASE
 )
+VI_DIACRITIC_RE = re.compile(r'[àáạảãâầấậẩẫăằắặẳẵèéẹẻẽêềếệểễìíịỉĩòóọỏõôồốộổỗơờớợởỡùúụủũưừứựửữỳýỵỷỹđ]', re.IGNORECASE)
 
 PREFIX_PATTERN = re.compile(
     r'^(?:\s*(?:'
@@ -292,7 +386,8 @@ def clean_plot_summary(desc, title="", channel_name=""):
     if not desc:
         return ""
     skip_line_re = re.compile(
-        r'ủng hộ kênh|ngân hàng|số tài khoản|\bstk\b|chủ tài khoản|vietinbank|vietcombank|mbbank|techcombank|momo\b|'
+        r'ủng hộ kênh|ủng hộ ad|tpbank|ghé shopee|donate ủng hộ|nhớ tăng tốc video|'
+        r'ngân hàng|số tài khoản|\bstk\b|chủ tài khoản|vietinbank|vietcombank|mbbank|techcombank|momo\b|'
         r'đăng ký kênh|subscribe|bản quyền|copyright|fair\s*use|liên hệ quảng cáo|tất cả hình ảnh và âm thanh|'
         r'mọi vấn đề|email:|gmail\.com|https?://|^\s*#\w+|zalo:|hagtag|tag:|©|'
         r'chào mừng bạn đến với kênh|tại đây,?\s*bạn sẽ được|tóm tắt nội dung phim hoạt hình 3d|'
@@ -303,13 +398,19 @@ def clean_plot_summary(desc, title="", channel_name=""):
         r'mục đích giải trí|tình tiết và nhân vật trong video không có thật|minh huạ|minh hoạ|không sở hữu hoàn toàn',
         flags=re.IGNORECASE
     )
+    inline_promo_re = re.compile(
+        r'(?:Ủng\s*hộ\s*AD|Donate\s*ủng\s*hộ|Nhớ\s*tăng\s*tốc\s*video)[^.!?\n]*[.!?]?\s*',
+        flags=re.IGNORECASE
+    )
     cleaned_lines = []
     for raw_line in str(desc).splitlines():
         line = raw_line.strip()
         if not line:
             continue
         if skip_line_re.search(line):
-            continue
+            line = inline_promo_re.sub('', line).strip()
+            if not line or skip_line_re.search(line):
+                continue
         # Strip inline URLs or trailing hashtags
         line = re.sub(r'https?://\S+', '', line).strip()
         line = re.sub(r'\s*#[\wÀ-ỹ]+', '', line).strip()
@@ -329,15 +430,19 @@ BANNED_CHANNEL_IDS = {
 }
 
 def is_valid_3d_film_video(title, duration_sec=0, channel_id="", published_at=""):
-    """Filter out 2D Manhua Audio episodes, banned non-3D channels, 5s teasers, and short <20m clips so catalog stays strictly 3D films."""
+    """Filter out 2D Manhua Audio episodes, non-Vietnamese uploads, banned channels, <20m clips, and empty titles."""
     if channel_id in BANNED_CHANNEL_IDS:
         return False
     t = title or ""
+    if not VI_DIACRITIC_RE.search(t):
+        return False
     if duration_sec and 0 < duration_sec < 1200:
         return False
     if channel_id == "chiuchiusubtv" and str(published_at or "").startswith("2025-"):
         return False
     if NON_3D_TITLE_REGEX.search(t):
+        return False
+    if is_generic_title_segment(t):
         return False
     return True
 
@@ -360,6 +465,24 @@ def infer_genres(title, desc=""):
     return matched if matched else ["Hoạt hình 3D Chọn Lọc"]
 
 
+def infer_sub_genres(title, desc=""):
+    """Infer up to 3 fine-grained sub-genre niche tags (e.g. 'Sinh tồn xa lộ / Xe cộ', 'Đô thị âm nhạc / Showbiz')."""
+    t_low = (title or "").lower()
+    d_low = (desc or "").lower()
+    scored = []
+    for sub_name, _parent, w_title, w_desc, kws in SUB_GENRE_RULES:
+        score = 0.0
+        for kw in kws:
+            if kw in t_low:
+                score += w_title
+            elif d_low and kw in d_low:
+                score += w_desc
+        if score > 0:
+            scored.append((score, sub_name))
+    scored.sort(key=lambda item: item[0], reverse=True)
+    return [sg for _, sg in scored[:3]]
+
+
 CHANNEL_SUFFIX_RE = re.compile(
     r'\s*(?:[\|\-]\s*(?:'
     r'Kas\s*Vietsub|MyCherrySub|Sora\s*Dub|CibiiSub|Đậu\s*Đậu\s*Vietsub|GodSub|'
@@ -370,6 +493,8 @@ CHANNEL_SUFFIX_RE = re.compile(
     r'Gia\s*Nhi\s*Review|Phim\s*Zoo\s*AI|Zoo\s*AI\s*phim|Phim\s*Zombie|Akatsuki\s*Review|'
     r'Trùm\s*Phim\s*Sinh\s*Tồn(?:\s*New)?|Sinh\s*Tồn\s*Tận\s*Thế|'
     r'Egg\s*Vietsub|Lara\s*Sub|Bản\s*Tin\s*Cherry|HiCherrySub|'
+    r'Bốn\s*Lù\s*Vietsub|Cosii\s*Sub|Best\s*Sub|Coi\s*TV|TusVietsub|Tiểu\s*Hồ\s*Tu\s*Tiên|'
+    r'Kon\s*Review|Thỏ\s*Sub(?:\s*[–\-]\s*Phim\s*AI\s*Vietsub)?|KaoKao\s*VIETSUB|Master\s*Review|'
     r'Hoạt\s*Hình\s*(?:Kinh\s*Dị|Tận\s*Thế|3D[^|]*)|Phim\s*Hoạt\s*Hình[^|]*'
     r')|#\w+)\s*["\'.]*\s*$',
     re.IGNORECASE
@@ -1308,10 +1433,12 @@ def backfill_catalog_stats(films, refresh_all=False, max_recent=150):
             )
             sorted_recent_ids = {f.get("id") for f in ranked[:max_recent]}
         for f in films:
+            if not is_valid_3d_film_video(f.get("title", ""), f.get("totalDurationSec") or 0, f.get("channelId", ""), f.get("publishedAt") or ""):
+                continue
             is_recent_refresh = f.get("id") in sorted_recent_ids
             for p in f.get("parts", []):
                 vid = p.get("id") or p.get("videoId")
-                if vid and (is_recent_refresh or p.get("views") is None or p.get("likes") is None or not p.get("publishedAt")):
+                if vid and (is_recent_refresh or p.get("views") is None or p.get("views") == 0 or p.get("likes") is None or not p.get("publishedAt") or needs_duration_repair(p)):
                     target_vids.append(vid)
 
     unique_targets = list(dict.fromkeys(target_vids))
@@ -1349,10 +1476,76 @@ def backfill_catalog_stats(films, refresh_all=False, max_recent=150):
     return updated_films
 
 
+def check_video_oembed_alive(video_id):
+    """Return False if YouTube oEmbed definitively returns 401/403/404/410 (deleted/private/blocked embed)."""
+    url = f"https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v={video_id}&format=json"
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": HEADERS["User-Agent"]})
+        with urllib.request.urlopen(req, timeout=8) as resp:
+            return resp.status == 200
+    except urllib.error.HTTPError as e:
+        if e.code in (400, 401, 403, 404, 410):
+            return False
+        return True
+    except Exception:
+        return True
+
+
+def prune_dead_videos(films, max_workers=16):
+    """Check oEmbed availability for suspect (missing date / 0 views / 0 duration) videos and prune dead entries."""
+    suspect_vids = set()
+    for f in films:
+        film_no_date = not (f.get("updatedAt") or f.get("publishedAt"))
+        film_zero_views = (f.get("totalViews") or 0) == 0
+        for p in f.get("parts", []):
+            vid = p.get("id") or p.get("videoId")
+            if not vid:
+                continue
+            if film_no_date or film_zero_views or not p.get("publishedAt") or (p.get("views") or 0) == 0 or (p.get("duration") or 0) == 0:
+                suspect_vids.add(vid)
+
+    if not suspect_vids:
+        return films, 0
+
+    print(f"[Prune-Dead] Checking oEmbed availability for {len(suspect_vids)} suspect video(s)...")
+    dead_vids = set()
+    with ThreadPoolExecutor(max_workers=max_workers) as pool:
+        futs = {pool.submit(check_video_oembed_alive, vid): vid for vid in suspect_vids}
+        for fut in as_completed(futs):
+            vid = futs[fut]
+            try:
+                if not fut.result():
+                    dead_vids.add(vid)
+            except Exception:
+                pass
+
+    if not dead_vids:
+        print("[Prune-Dead] All suspect videos are reachable.")
+        return films, 0
+
+    kept_films = []
+    pruned_count = 0
+    for f in films:
+        parts = f.get("parts", [])
+        alive_parts = [p for p in parts if (p.get("id") or p.get("videoId")) not in dead_vids]
+        if not alive_parts:
+            pruned_count += 1
+            continue
+        if len(alive_parts) != len(parts):
+            f["parts"] = alive_parts
+            _recompute_film_dates_from_parts(f)
+            recalculate_film_summary(f)
+            pruned_count += 1
+        kept_films.append(f)
+
+    print(f"[Prune-Dead] Pruned {len(dead_vids)} unavailable video(s) affecting {pruned_count} film(s).")
+    return kept_films, pruned_count
+
+
 def clean_and_reclassify_catalog(films, fetch_missing_desc=False):
     """
-    Filter catalog strictly to 3D films (removing 2D Manhua Audio series, short clips < 20m,
-    and 2025 chiuchiusubtv 2D uploads), restore film_559, clean plot summaries, and re-infer 10 canonical 3D genres.
+    Filter catalog strictly to 3D films (removing 2D Manhua Audio series, non-Vietnamese uploads,
+    0s / <20m clips, and empty titles), restore film_559, clean plot summaries, and infer canonical genres + subGenres.
     """
     # Step A: Fix film_559 which had 91 2D audio parts ('NGỰ THÚ SƯ MẠNH NHẤT') attached under a 3D Part 1 ('KẺ LÀM MÀU MẠNH NHẤT')
     for f in films:
@@ -1363,7 +1556,7 @@ def clean_and_reclassify_catalog(films, fetch_missing_desc=False):
                 f["parts"] = kept_parts
                 recalculate_film_summary(f)
 
-    # Step B: Remove non-3D films and filter out any non-3D short parts inside series
+    # Step B: Remove non-3D films and filter out any non-3D / 0s / short parts inside series
     cleaned_films = []
     removed_films = 0
     for f in films:
@@ -1376,11 +1569,11 @@ def clean_and_reclassify_catalog(films, fetch_missing_desc=False):
             p_dur = p.get("duration") or 0
             p_title = p.get("title") or ""
             p_pub = p.get("publishedAt") or f.get("publishedAt") or ""
-            if p_dur > 0 and p_dur < 600:
+            if p_dur <= 0 or p_dur < 600:
                 continue
             if ch_id == "chiuchiusubtv" and str(p_pub).startswith("2025-"):
                 continue
-            if NON_3D_TITLE_REGEX.search(p_title):
+            if not VI_DIACRITIC_RE.search(p_title) or NON_3D_TITLE_REGEX.search(p_title):
                 continue
             valid_parts.append(p)
 
@@ -1389,10 +1582,11 @@ def clean_and_reclassify_catalog(films, fetch_missing_desc=False):
             continue
 
         f["parts"] = valid_parts
+        _recompute_film_dates_from_parts(f)
         recalculate_film_summary(f)
         total_dur = f.get("totalDurationSec") or 0
         film_pub = f.get("publishedAt") or f.get("updatedAt") or ""
-        if not is_valid_3d_film_video(f.get("title", ""), total_dur, channel_id=ch_id, published_at=film_pub):
+        if total_dur < 1200 or not is_valid_3d_film_video(f.get("title", ""), total_dur, channel_id=ch_id, published_at=film_pub):
             removed_films += 1
             continue
         cleaned_films.append(f)
@@ -1435,19 +1629,21 @@ def clean_and_reclassify_catalog(films, fetch_missing_desc=False):
                     except Exception:
                         pass
 
-    # Step D: Strip boilerplate from all reviews and re-classify all 10 canonical 3D genres
+    # Step D: Strip boilerplate from all reviews and re-classify canonical 3D genres + subGenres
     reclassified = 0
     for f in cleaned_films:
         rev = f.get("review") or ""
         cleaned_rev = clean_plot_summary(rev, f.get("title", ""), f.get("channelName", ""))
         if cleaned_rev:
             f["review"] = cleaned_rev
-        elif not rev or re.search(r'ngân hàng|số tài khoản|tất cả hình ảnh và âm thanh|phim hoạt hình mới tuyển chọn', rev, re.I):
+        elif not rev or re.search(r'ngân hàng|số tài khoản|tất cả hình ảnh và âm thanh|phim hoạt hình mới tuyển chọn|tpbank|ủng hộ ad|ghé shopee', rev, re.I):
             f["review"] = f"{clean_core_title(f.get('title', ''))} — Tuyển tập hoạt hình 3D đặc sắc từ kênh {f.get('channelName', '')}."
 
         new_genres = infer_genres(f.get("title", ""), f.get("review", ""))
-        if f.get("genres") != new_genres:
+        new_sub_genres = infer_sub_genres(f.get("title", ""), f.get("review", ""))
+        if f.get("genres") != new_genres or f.get("subGenres") != new_sub_genres:
             f["genres"] = new_genres
+            f["subGenres"] = new_sub_genres
             reclassified += 1
 
     print(f"[Clean-3D] Removed {removed_films} 2D/short films ({len(cleaned_films)} 3D films kept). Reclassified {reclassified} films.")
@@ -1906,14 +2102,17 @@ def main():
     do_backfill = "--backfill" in sys.argv
     do_backfill_stats = "--backfill-stats" in sys.argv
     do_clean_3d = "--clean-3d" in sys.argv
+    do_prune_dead = "--prune-dead" in sys.argv
     do_sync_groups = "--sync-groups" in sys.argv
     do_repair_dates = "--repair-dates" in sys.argv
+    do_fast = "--fast" in sys.argv
+    do_full_scan = "--full-scan" in sys.argv
     do_repair_parts = "--repair-parts" in sys.argv or do_backfill or do_backfill_stats or do_clean_3d
     base_dir = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
     data_js_path = os.path.join(base_dir, "data.js")
     catalog_json_path = os.path.join(base_dir, "youtube_films_catalog.json")
 
-    print(f"[{datetime.now().strftime('%Y-%m-%d %H:%M:%S')}] Starting YouTube Auto-Update (backfill={do_backfill}, backfill_stats={do_backfill_stats}, clean_3d={do_clean_3d}, sync_groups={do_sync_groups}, repair_dates={do_repair_dates}, repair_parts={do_repair_parts})...")
+    print(f"[{datetime.now().strftime('%Y-%m-%d %H:%M:%S')}] Starting YouTube Auto-Update (backfill={do_backfill}, backfill_stats={do_backfill_stats}, clean_3d={do_clean_3d}, prune_dead={do_prune_dead}, sync_groups={do_sync_groups}, repair_dates={do_repair_dates}, repair_parts={do_repair_parts})...")
 
     if not os.path.exists(data_js_path):
         print(f"[Error] data.js not found at {data_js_path}")
@@ -1932,13 +2131,13 @@ def main():
     films = data.get("films", [])
     stats = data.get("stats", {})
 
-    # Pre-fetch duration map and latest upload fallback map across all 8 channels via Innertube browse
-    browse_durations, browse_videos_map = fetch_all_channel_durations(max_workers=8)
-    print(f"[Browse] Collected {len(browse_durations)} video durations across 8 channels.")
+    # Pre-fetch duration map and latest upload fallback map across all tracked channels via Innertube browse
+    browse_durations, browse_videos_map = fetch_all_channel_durations(max_workers=10)
+    print(f"[Browse] Collected {len(browse_durations)} video durations across {len(CHANNELS)} channels.")
 
-    cleaned_changes = 0
-    if do_clean_3d:
-        films, cleaned_changes = clean_and_reclassify_catalog(films, fetch_missing_desc=True)
+    pruned_count = 0
+    if do_prune_dead:
+        films, pruned_count = prune_dead_videos(films)
 
     repaired_count = repair_existing_catalog(
         films,
@@ -1947,6 +2146,10 @@ def main():
         repair_parts=do_repair_parts
     )
     stats_updated_count = backfill_catalog_stats(films, refresh_all=do_backfill_stats)
+
+    cleaned_changes = 0
+    if do_clean_3d:
+        films, cleaned_changes = clean_and_reclassify_catalog(films, fetch_missing_desc=not do_fast)
 
     # Build lookup index of all known video IDs
     existing_video_ids = set()
@@ -1968,8 +2171,8 @@ def main():
     rss_exact_pub_by_vid = {}
     for ch in CHANNELS:
         ch_vids = browse_videos_map.get(ch["channel_id"])
-        if not any(f.get("channelId") == ch["id"] for f in films) and ch_vids:
-            # Brand-new channel: full historical backfill overlaid with exact second-precision RSS timestamps
+        if (do_full_scan or not any(f.get("channelId") == ch["id"] for f in films)) and ch_vids:
+            # Historical backfill overlaid with exact second-precision RSS timestamps
             print(f"  [New Channel] Backfilling '{ch['name']}' with {len(ch_vids)} uploads.")
             videos = [dict(v) for v in ch_vids]
             rss_vids = fetch_channel_videos(ch["channel_id"], browse_fallback_videos=None)
@@ -2078,8 +2281,8 @@ def main():
             v_desc = clean_plot_summary(raw_desc, v_title, ch_name)
             v_thumb = v["thumbnail"]
 
-            # Enforce strict 3D film filter (skip 2D audio episodes, <20m clips, 5s teasers)
-            if not is_valid_3d_film_video(v_title, real_sec, channel_id=ch_id, published_at=v_pub):
+            # Enforce strict 3D film filter (skip 2D audio episodes, <20m clips, 0s streams/premieres)
+            if real_sec <= 0 or not is_valid_3d_film_video(v_title, real_sec, channel_id=ch_id, published_at=v_pub):
                 print(f"  [Skip 2D/Short] '{v_title}' ({real_sec}s, {vid})")
                 continue
 
@@ -2137,6 +2340,7 @@ def main():
                 max_film_num += 1
                 film_id = f"film_{max_film_num}"
                 genres = infer_genres(v_title, v_desc or raw_desc)
+                sub_genres = infer_sub_genres(v_title, v_desc or raw_desc)
                 total_dur_str = format_total_duration_vi(real_sec)
                 dt_pub = parse_iso_utc(v_pub) if v_pub else None
                 new_film = {
@@ -2154,6 +2358,7 @@ def main():
                     "totalLikes": v_likes,
                     "review": v_desc or f"{clean_core_title(v_title)} — Tuyển tập hoạt hình 3D đặc sắc từ kênh {ch_name}.",
                     "genres": genres,
+                    "subGenres": sub_genres,
                     "thumbnail": v_thumb,
                     "publishedAt": v_pub,
                     "updatedAt": v_pub,
@@ -2196,6 +2401,7 @@ def main():
         + new_parts_count
         + repaired_count
         + date_repaired_count
+        + pruned_count
         + stats_updated_count
         + cleaned_changes
         + merged_group_films
@@ -2217,6 +2423,8 @@ def main():
         ref_ts = f.get("updatedAt") or f.get("publishedAt")
         dt_ref = parse_iso_utc(ref_ts) if ref_ts else None
         f["isRecent24h"] = bool(dt_ref and -3600 <= (now_utc - dt_ref).total_seconds() <= 86400)
+        if "subGenres" not in f:
+            f["subGenres"] = infer_sub_genres(f.get("title", ""), f.get("review", ""))
 
     data["films"] = sorted_films
     sync_channel_meta(data, data["films"], channel_groups=channel_groups, channel_sigs=sigs_by_ch)
@@ -2234,7 +2442,7 @@ def main():
         print(f"[Auto-Update] Saved '{catalog_json_path}'.")
 
     bump_html_cache_version(base_dir)
-    print(f"\n[Summary] Added {new_films_count} films, {new_parts_count} parts, repaired {repaired_count} films ({date_repaired_count} dates), merged {merged_group_films} cross-group films, groups={len(channel_groups)}.")
+    print(f"\n[Summary] Added {new_films_count} films, {new_parts_count} parts, repaired {repaired_count} films ({date_repaired_count} dates, pruned {pruned_count}), merged {merged_group_films} cross-group films, groups={len(channel_groups)}.")
 
 
 if __name__ == "__main__":

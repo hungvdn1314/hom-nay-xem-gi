@@ -21,6 +21,11 @@
     notifications: [],
     activeTab: 'all',
     selectedGenres: new Set(),
+    selectedSubGenres: new Set(),
+    subGenres: [],
+    subGenreQuery: '',
+    showAllSubGenres: false,
+    _subGenreCounts: new Map(),
     selectedChannels: new Set(),
     genreMatchMode: 'or',
     sortBy: 'recent',
@@ -439,16 +444,55 @@
 
   const SCHEMA_VERSION = '20261125_v8_ambient_hybrid';
 
-  const NON_3D_CLIENT_RE = /\b(?:episode|tập)\s*\d{3,}\b|ngự thú sư mạnh nhất|the strongest beast tamer|\b2d\b|\baudio\b|truyện tranh|review truyện|review manhua|review manga|review manhwa|manhua\s*audio|comic\s*audio|audio truyện|đọc truyện|kể truyện|bộ truyện|\[phim ngắn\]|\bchap\s*\d+|\bchương\s*\d+|nhạc\s*phim\s*(?:cổ\s*phong|không\s*lời)|nhạc\s*không\s*lời|\bost\b|\bbgm\b/i;
+  const NON_3D_CLIENT_RE = /\b(?:episode|tập)\s*\d{3,}\b|ngự thú sư mạnh nhất|the strongest beast tamer|\b2d\b|\baudio\b|truyện tranh|review truyện|review manhua|review manga|review manhwa|manhua\s*audio|comic\s*audio|audio truyện|đọc truyện|kể truyện|bộ truyện|\[phim ngắn\]|\bchap\s*\d+|\bchương\s*\d+|nhạc\s*phim\s*(?:cổ\s*phong|không\s*lời)|nhạc\s*không\s*lời|\bost\b|\bbgm\b|bản\s*xem\s*trước|thông\s*báo\s*chuyển|sự\s*kiện\s*trực\s*tiếp|\blive\s+stream\b|omlet\s*arcade|\bdtcl\b|tượng\s*đất|sa\s*điêu|stickman|hoạt\s*hình\s*2d|\btrailer\b|\bteaser\b|\bshorts?\b/i;
+  const VI_DIACRITIC_CLIENT_RE = /[àáạảãâầấậẩẫăằắặẳẵèéẹẻẽêềếệểễìíịỉĩòóọỏõôồốộổỗơờớợởỡùúụủũưừứựửữỳýỵỷỹđ]/i;
   const BANNED_CHANNELS_CLIENT = new Set(['besuastudio', 'gavangtutien', 'thaolac', 'tydemuoi', 'thongocstudio', 'muoimuoilamphim', 'thietreview']);
+
+  const SUB_GENRE_RULES_CLIENT = [
+    ['Sinh tồn xa lộ / Xe cộ', 'Sinh tồn / Mạt thế', 3.0, 1.0, ['xa lộ', 'đường bộ', 'cao tốc', 'xe tải', 'tàu hỏa', 'chuyến tàu', 'xe buýt', 'chiến xa', 'nhà xe', 'đoàn tàu', 'nâng cấp xe', 'lái xe', 'sinh tồn trên xe', 'tàu điện']],
+    ['Sinh tồn biển / Đảo hoang', 'Sinh tồn / Mạt thế', 3.0, 1.0, ['đảo hoang', 'biển sâu', 'đại dương', 'bè gỗ', 'hồng thủy', 'lũ lụt', 'thủy tai', 'câu cá sinh tồn', 'tàu ngầm', 'ngư dân', 'hải đảo', 'biển cả', 'sinh tồn trên biển']],
+    ['Kỷ băng hà / Thiên tai', 'Sinh tồn / Mạt thế', 3.0, 1.0, ['băng hà', 'cực hàn', 'tuyết trắng', 'thiên tai', 'tích trữ vật tư', 'tích trữ', 'nơi trú ẩn', 'hầm trú ẩn', 'căn cứ sinh tồn', 'cực nhiệt', 'hạn hán', 'mưa axit', 'bão mặt trời', 'sương mù', 'huyết nguyệt']],
+    ['Zombie / Tang thi', 'Sinh tồn / Mạt thế', 3.0, 1.0, ['zombie', 'tang thi', 'xác sống', 'virus', 'đại dịch', 'lây nhiễm', 'bùng phát dịch']],
+    ['Đô thị âm nhạc / Showbiz', 'Đô thị / Ngôn tình', 3.0, 1.0, ['âm nhạc', 'ca sĩ', 'ca khúc', 'bài hát', 'minh tinh', 'showbiz', 'giải trí', 'ảnh đế', 'ảnh hậu', 'văn sao công', 'đạo diễn', 'ca hát', 'diva', 'nhạc sĩ', 'diễn viên', 'tài năng âm nhạc', 'cầm kỳ', 'biểu diễn', 'sân khấu']],
+    ['Thần hào / Vả mặt', 'Đô thị / Ngôn tình', 3.0, 1.0, ['thần hào', 'hoàn tiền', 'vả mặt', 'giả nghèo', 'đổi đời', 'tỷ phú', 'triệu phú', 'bạc tỷ', 'đòi nợ', 'ở rể', 'chàng rể', 'trà xanh', 'đào mỏ', 'phá sản', 'bạn gái cũ', 'vợ cũ', 'từ hôn', 'hối hận']],
+    ['Tổng tài / Hào môn / Học đường', 'Đô thị / Ngôn tình', 3.0, 1.0, ['tổng tài', 'hào môn', 'thiên kim', 'tiểu thư', 'bá đạo', 'thanh mai', 'hoa khôi', 'đại học', 'học đường', 'cấp 3', 'lớp trưởng', 'sủng ngọt', 'cưng chiều', 'hôn nhân', 'ly hôn', 'phu nhân', 'trùm trường']],
+    ['Ẩm thực / Thần y / Nghề nghiệp', 'Đô thị / Ngôn tình', 3.0, 1.0, ['ẩm thực', 'quán ăn', 'đầu bếp', 'thần bếp', 'nấu ăn', 'vỉa hè', 'thần y', 'bác sĩ', 'y thuật', 'trồng rau', 'làm ruộng', 'nông thôn', 'shipper', 'livestream bán hàng', 'giáo viên', 'hiệu trưởng', 'câu cá', 'quán cơm', 'mở quán']],
+    ['Quy tắc quái đàm / Kinh dị', 'Quỷ dị / Linh dị', 3.0, 1.0, ['quy tắc', 'quái đàm', 'kinh dị', 'bệnh viện tâm thần', 'ngụy nhân', 'trò chơi tử thần', 'trò chơi kinh dị', 'phó bản kinh dị', 'hung trạch', 'nhà ma', 'chung cư ma', 'căn phòng u tối']],
+    ['Đạo sĩ / Trừ tà / Đạo mộ', 'Quỷ dị / Linh dị', 3.0, 1.0, ['đạo sĩ', 'đạo sỹ', 'thiên sư', 'phong thủy', 'xem bói', 'bói toán', 'bắt quỷ', 'cương thi', 'đạo mộ', 'cổ mộ', 'lăng mộ', 'minh hôn', 'địa phủ', 'diêm vương', 'diêm quân', 'trừ tà', 'vớt xác', 'huyền học']],
+    ['Kiếm tu / Tông môn / Cẩu đạo', 'Tu tiên / Huyền huyễn', 3.0, 1.0, ['kiếm tiên', 'kiếm thần', 'kiếm tôn', 'kiếm tông', 'kiếm cốt', 'tông môn', 'thánh địa', 'cẩu đạo', 'trường sinh', 'luyện đan', 'độ kiếp', 'phi thăng', 'lão tổ', 'nữ đế', 'ma tôn', 'sư tôn', 'linh căn', 'tiên đế', 'tu tiên']],
+    ['Cung đấu / Triều đình / Cổ đại', 'Võ hiệp / Cổ trang', 3.0, 1.0, ['hoàng đế', 'vương gia', 'thái tử', 'hoàng tử', 'công chúa', 'cung đấu', 'hậu cung', 'triều đình', 'tướng quân', 'nhiếp chính', 'hầu phủ', 'hầu gia', 'tam quốc', 'đại đường', 'đại càn', 'lưu đày', 'chạy nạn', 'cổ đại']],
+    ['Phản diện / Đọc tâm / Hài hước', 'Xuyên không / Trọng sinh', 3.0, 1.0, ['phản diện', 'pháo hôi', 'tiếng lòng', 'đọc tâm', 'tấu hài', 'hài hước', 'nằm lười', 'cá mặn', 'nhóc tỳ', 'manh bảo', 'tiểu sư muội', 'đoàn sủng', 'giả heo ăn hổ']],
+    ['Toàn dân chuyển chức / Lãnh chúa', 'Trò chơi / Phó bản', 3.0, 1.0, ['chuyển chức', 'lãnh chúa', 'lĩnh chủ', 'toàn dân', 'quân đoàn', 'vong linh', 'thẻ bài', 'top 1 server', 'mạnh nhất server', 'phó bản', 'cày cấp', 'chiến đội', 'nghề nghiệp']],
+    ['Tiến hóa quái thú / Ngự thú', 'Ngự thú / Tiến hóa', 3.0, 1.0, ['ngự thú', 'thần sủng', 'linh thú', 'tiến hóa', 'thôn phệ', 'trùng tộc', 'hóa long', 'cự long', 'bạch xà', 'quái thú', 'dị thú', 'đột biến', 'nuốt chửng', 'khế ước thú', 'cá mập', 'rắn nhỏ', 'hóa rồng']],
+    ['Cơ giáp / Khoa huyễn / Tinh tế', 'Cao võ / Dị năng', 3.0, 1.0, ['cơ giáp', 'tinh tế', 'vũ trụ', 'khoa huyễn', 'chiến hạm', 'ngân hà', 'ngoài hành tinh', 'robot', 'nền văn minh', 'học viện võ', 'cao võ']]
+  ];
+  const SUB_GENRE_PARENTS = new Map(SUB_GENRE_RULES_CLIENT.map(r => [r[0], r[1]]));
+
+  function inferSubGenresClient(title, desc) {
+    const tLow = (title || '').toLowerCase();
+    const dLow = (desc || '').toLowerCase();
+    const scored = [];
+    for (const [subName, _parent, wTitle, wDesc, kws] of SUB_GENRE_RULES_CLIENT) {
+      let score = 0;
+      for (const kw of kws) {
+        if (tLow.includes(kw)) score += wTitle;
+        else if (dLow && dLow.includes(kw)) score += wDesc;
+      }
+      if (score > 0) scored.push({ subName, score });
+    }
+    scored.sort((a, b) => b.score - a.score);
+    return scored.slice(0, 3).map(x => x.subName);
+  }
 
   function isValid3dFilmClient(film) {
     if (!film) return false;
     if (BANNED_CHANNELS_CLIENT.has(film.channelId)) return false;
+    const t = film.title || '';
+    if (!VI_DIACRITIC_CLIENT_RE.test(t)) return false;
     const dur = Number(film.totalDurationSec) || 0;
-    if (dur > 0 && dur < 1200) return false;
+    if (dur <= 0 || dur < 1200) return false;
     if (film.channelId === 'chiuchiusubtv' && String(film.publishedAt || '').startsWith('2025-')) return false;
-    if (NON_3D_CLIENT_RE.test(film.title || '')) return false;
+    if (NON_3D_CLIENT_RE.test(t)) return false;
     return true;
   }
 
@@ -456,6 +500,32 @@
     if (!genre || genre === 'all') return true;
     if (Array.isArray(film.genres) && film.genres.includes(genre)) return true;
     return film.genre === genre;
+  }
+
+  function filmMatchesSubGenre(film, subGenre) {
+    if (!subGenre || subGenre === 'all') return true;
+    return Array.isArray(film.subGenres) && film.subGenres.includes(subGenre);
+  }
+
+  function filmMatchesSelectedSubGenres(film) {
+    if (state.selectedSubGenres.size === 0) return true;
+    const list = Array.from(state.selectedSubGenres);
+    if (state.genreMatchMode === 'and') {
+      return list.every(sg => filmMatchesSubGenre(film, sg));
+    }
+    return list.some(sg => filmMatchesSubGenre(film, sg));
+  }
+
+  function toggleSelectedSubGenre(subGenre) {
+    if (!subGenre || subGenre === 'all') {
+      state.selectedSubGenres.clear();
+      return;
+    }
+    if (state.selectedSubGenres.has(subGenre)) {
+      state.selectedSubGenres.delete(subGenre);
+    } else {
+      state.selectedSubGenres.add(subGenre);
+    }
   }
 
   function filmMatchesChannel(film, channelId) {
@@ -637,7 +707,7 @@
       .replace(/\[([^\]]*)\]/g, unwrapBracket)
       .replace(/^(?:\s*(?:\((?:Tổng\s*Hợp[^)]*|Trọn\s*Bộ[^)]*|Siêu\s*Hay[^)]*|Siêu\s*Hài[^)]*|FIX|END|Full[^)]*|\d+(?:[.,]\d+)?\s*(?:H|Giờ|Tiếng)[^)]*|(?:Phần|Tập|Mùa)\s*\d+[^)]*)\)|(?:Tổng\s*Hợp|Trọn\s*Bộ|Siêu\s*(?:Hay|Hài|Phẩm)|Ful+l(?:\s*Dài(?:\s*\d+(?:[.,]\d+)?\s*(?:H|Giờ|Tiếng)?)?|\s*Video|\s*Bộ|\s*Kết|\s*END|\s*Version(?:\s*\d+(?:\s*[-–+]\s*\d+)*)?)?)\s*(?:(?:Phần|Tập|Mùa|P|S|SS)\s*\d+(?:\s*[-–+~]\s*(?:P|SS)?\s*\d+)?(?:\s*END)?)?(?:\s*\([^)]*\))?\s*[\|\-:–,]?)\s*)+/i, '')
       .replace(/\s*\((?:Phần|Tập|Mùa)\s*\d+[^)]*\)\s*$/i, '')
-      .replace(/\s*[\|\-]\s*(?:Kas\s*Vietsub|MyCherrySub|Egg\s*Vietsub|Lara\s*Sub|Bản\s*Tin\s*Cherry|HiCherrySub|Sora\s*Dub|CibiiSub|Đậu\s*Đậu\s*Vietsub|GodSub|Win\s*Vietsub|Thế\s*Vietsub|Vietsub\s*Phim|Akatsuki\s*Review|2K\s*Sub|Zzzphim|Não\s*Phẳng\s*Tu\s*Tiên|Thiên\s*Ảnh\s*Studio|Mộng\s*Ảnh\s*Studio|Vân\s*Mộng\s*Studio|Nhật\s*Ảnh\s*Studio|Vạn\s*Ảnh\s*Studio|Mị\s*Ảnh\s*Studio|Trùm\s*Phim\s*Sinh\s*Tồn(?:\s*New)?|Sinh\s*Tồn\s*Tận\s*Thế|ChiuChiuSubTV|Tiểu\s*Hồ\s*Review(?:\s*\(Dorovietsub\))?|Mễ\s*Lạc\s*Review|HHANIME\s*CHANNEL|Hoa\s*Trên\s*Mây|Phim\s*Zoo\s*AI|Nguyễn\s*Tường\s*Vietsub|Huyền\s*Sư\s*Tiểu\s*Muội|Tiểu\s*Muội\s*Ngôn\s*Tình)\s*$/i, '')
+      .replace(/\s*[\|\-]\s*(?:Kas\s*Vietsub|MyCherrySub|Egg\s*Vietsub|Lara\s*Sub|Bản\s*Tin\s*Cherry|HiCherrySub|Bốn\s*Lù\s*Vietsub|Cosii\s*Sub|Best\s*Sub|Coi\s*TV|TusVietsub|Tiểu\s*Hồ\s*Tu\s*Tiên|Kon\s*Review|Thỏ\s*Sub(?:\s*[–\-]\s*Phim\s*AI\s*Vietsub)?|KaoKao\s*VIETSUB|Master\s*Review|Sora\s*Dub|CibiiSub|Đậu\s*Đậu\s*Vietsub|GodSub|Win\s*Vietsub|Thế\s*Vietsub|Vietsub\s*Phim|Akatsuki\s*Review|2K\s*Sub|Zzzphim|Não\s*Phẳng\s*Tu\s*Tiên|Thiên\s*Ảnh\s*Studio|Mộng\s*Ảnh\s*Studio|Vân\s*Mộng\s*Studio|Nhật\s*Ảnh\s*Studio|Vạn\s*Ảnh\s*Studio|Mị\s*Ảnh\s*Studio|Trùm\s*Phim\s*Sinh\s*Tồn(?:\s*New)?|Sinh\s*Tồn\s*Tận\s*Thế|ChiuChiuSubTV|Tiểu\s*Hồ\s*Review(?:\s*\(Dorovietsub\))?|Mễ\s*Lạc\s*Review|HHANIME\s*CHANNEL|Hoa\s*Trên\s*Mây|Phim\s*Zoo\s*AI|Nguyễn\s*Tường\s*Vietsub|Huyền\s*Sư\s*Tiểu\s*Muội|Tiểu\s*Muội\s*Ngôn\s*Tình)\s*$/i, '')
       .replace(/^[\|\-:\s]+|[\|\-:\s]+$/g, '')
       .replace(/\s+/g, ' ')
       .trim();
@@ -929,6 +999,7 @@
           channelName: film.channelName || 'Review Phim',
           genre: genreName,
           genres: film.genres || [genreName],
+          subGenres: Array.isArray(film.subGenres) ? film.subGenres : inferSubGenresClient(film.title, film.review || film.synopsis || ''),
           partsCount: film.totalParts || normalizedParts.length,
           parts: normalizedParts,
           totalDuration: cleanDuration,
@@ -949,15 +1020,21 @@
 
   function rebuildRecentFeedAndGenres() {
     state._spotlightCache = null;
-    // Extract unique genres sorted by prevalence (descending)
+    // Extract unique genres and fine-grained sub-genres sorted by prevalence (descending)
     const genreCounts = new Map();
+    const subCounts = new Map();
     state.allFilms.forEach(f => {
       const list = Array.isArray(f.genres) && f.genres.length > 0 ? f.genres : (f.genre ? [f.genre] : []);
       list.forEach(g => {
         genreCounts.set(g, (genreCounts.get(g) || 0) + 1);
       });
+      (Array.isArray(f.subGenres) ? f.subGenres : []).forEach(sg => {
+        subCounts.set(sg, (subCounts.get(sg) || 0) + 1);
+      });
     });
     state.genres = Array.from(genreCounts.keys()).sort((a, b) => (genreCounts.get(b) - genreCounts.get(a)) || a.localeCompare(b));
+    state._subGenreCounts = subCounts;
+    state.subGenres = Array.from(subCounts.keys()).sort((a, b) => (subCounts.get(b) - subCounts.get(a)) || a.localeCompare(b));
 
     // Build timeline strictly from real YouTube timestamps
     const now = Date.now();
@@ -1153,6 +1230,7 @@
             channelName: v.channelName,
             genre: (v.genres && v.genres[0]) || 'Hoạt hình 2D/3D',
             genres: v.genres || ['Hoạt hình 2D/3D'],
+            subGenres: Array.isArray(v.subGenres) ? v.subGenres : inferSubGenresClient(v.title, v.review || ''),
             partsCount: 1,
             parts: [{
               partNumber: 1,
@@ -1444,6 +1522,69 @@
     el.channelNavList.innerHTML = cHtml;
   }
 
+  function renderSubGenreChips() {
+    const containers = document.querySelectorAll('[data-subgenre-list]');
+    if (!containers.length) return;
+    const rawQ = (state.subGenreQuery || '').trim().toLowerCase();
+    const q = removeVietnameseTones(rawQ);
+    const hasParentSel = state.selectedGenres.size > 0;
+
+    let sorted = [...state.subGenres].sort((a, b) => {
+      const aMatch = hasParentSel && state.selectedGenres.has(SUB_GENRE_PARENTS.get(a)) ? 1 : 0;
+      const bMatch = hasParentSel && state.selectedGenres.has(SUB_GENRE_PARENTS.get(b)) ? 1 : 0;
+      if (aMatch !== bMatch) return bMatch - aMatch;
+      return (state._subGenreCounts.get(b) || 0) - (state._subGenreCounts.get(a) || 0);
+    });
+
+    if (q) {
+      sorted = sorted.filter(sg => {
+        const parent = SUB_GENRE_PARENTS.get(sg) || '';
+        const hay = removeVietnameseTones(`${sg} ${parent}`.toLowerCase());
+        return hay.includes(q);
+      });
+    }
+
+    const forceAll = Boolean(q || state.showAllSubGenres);
+    let visible = forceAll ? sorted : sorted.slice(0, 8);
+    if (!forceAll && state.selectedSubGenres.size > 0) {
+      const visibleSet = new Set(visible);
+      sorted.forEach(sg => {
+        if (state.selectedSubGenres.has(sg) && !visibleSet.has(sg)) {
+          visible.push(sg);
+          visibleSet.add(sg);
+        }
+      });
+    }
+
+    const html = visible.length > 0
+      ? visible.map(sg => {
+          const cnt = state._subGenreCounts.get(sg) || 0;
+          const act = state.selectedSubGenres.has(sg);
+          const pMatch = hasParentSel && state.selectedGenres.has(SUB_GENRE_PARENTS.get(sg));
+          const parentTitle = SUB_GENRE_PARENTS.get(sg) ? ` (${SUB_GENRE_PARENTS.get(sg)})` : '';
+          return `
+            <button type="button" class="subgenre-chip-btn ${act ? 'active' : ''} ${pMatch ? 'is-parent-match' : ''}" data-subgenre="${escapeHtml(sg)}" title="${escapeHtml(sg + parentTitle)}">
+              <span class="subgenre-name">${escapeHtml(sg)}</span>
+              <span class="subgenre-count">${cnt}</span>
+            </button>
+          `;
+        }).join('')
+      : '<span class="side-subgenre-empty">Không tìm thấy chủ đề phù hợp</span>';
+
+    containers.forEach(c => { c.innerHTML = html; });
+
+    const showToggle = !q && sorted.length > 8;
+    document.querySelectorAll('[data-toggle-subgenres]').forEach(btn => {
+      btn.classList.toggle('hidden', !showToggle);
+      if (showToggle) {
+        btn.textContent = state.showAllSubGenres ? 'Thu gọn' : `Xem tất cả ${sorted.length} chủ đề`;
+      }
+    });
+    document.querySelectorAll('[data-clear-subgenres]').forEach(btn => {
+      btn.classList.toggle('hidden', state.selectedSubGenres.size === 0);
+    });
+  }
+
   function renderSidebar() {
     if (el.genreNavList) {
       const allActive = state.selectedGenres.size === 0;
@@ -1472,6 +1613,7 @@
       el.genreNavList.innerHTML = gHtml;
     }
 
+    renderSubGenreChips();
     renderChannelDrawerList();
 
     // Mirror sidebar attribute groups inside Multi-Select Genre & Duration Drawer
@@ -1534,7 +1676,7 @@
   }
 
   function getChannelSummaryLabel(style = 'compact') {
-    const chTotal = state.channels.length || 35;
+    const chTotal = state.channels.length || 46;
     if (state.selectedChannels.size === 0) {
       return style === 'compact' ? `${chTotal} Kênh` : `Tất cả ${chTotal} kênh`;
     }
@@ -1546,9 +1688,13 @@
   }
 
   function getGenreSummaryLabel() {
-    if (state.selectedGenres.size === 0) return 'Tất cả thể loại';
-    if (state.selectedGenres.size === 1) return Array.from(state.selectedGenres)[0];
-    return `${state.selectedGenres.size} thể loại (${state.genreMatchMode === 'and' ? 'Và' : 'Hoặc'})`;
+    const gCount = state.selectedGenres.size;
+    const sgCount = state.selectedSubGenres.size;
+    const total = gCount + sgCount;
+    if (total === 0) return 'Tất cả thể loại';
+    if (gCount === 1 && sgCount === 0) return Array.from(state.selectedGenres)[0];
+    if (gCount === 0 && sgCount === 1) return Array.from(state.selectedSubGenres)[0];
+    return `${total} bộ lọc (${state.genreMatchMode === 'and' ? 'Và' : 'Hoặc'})`;
   }
 
   function renderActiveScopeBadges() {
@@ -1569,6 +1715,14 @@
       pills.push(`
         <button type="button" class="scope-active-chip" data-remove-genre="${escapeHtml(g)}" title="Bấm để bỏ lọc thể loại này">
           <span>Thể loại: ${escapeHtml(g)}</span>
+          <span class="scope-clear-x" aria-hidden="true">×</span>
+        </button>
+      `);
+    });
+    state.selectedSubGenres.forEach(sg => {
+      pills.push(`
+        <button type="button" class="scope-active-chip scope-chip-subgenre" data-remove-subgenre="${escapeHtml(sg)}" title="Bấm để bỏ lọc chủ đề này">
+          <span>Chủ đề: ${escapeHtml(sg)}</span>
           <span class="scope-clear-x" aria-hidden="true">×</span>
         </button>
       `);
@@ -1614,7 +1768,10 @@
       if (state.searchQuery.trim()) {
         const q = removeVietnameseTones(state.searchQuery.toLowerCase().trim());
         const titleMatch = removeVietnameseTones(film.title.toLowerCase()).includes(q);
-        const genresText = (Array.isArray(film.genres) ? film.genres.join(' ') : film.genre).toLowerCase();
+        const genresText = (
+          (Array.isArray(film.genres) ? film.genres.join(' ') : film.genre) +
+          ' ' + (Array.isArray(film.subGenres) ? film.subGenres.join(' ') : '')
+        ).toLowerCase();
         const genreMatch = removeVietnameseTones(genresText).includes(q);
         const resolvedGroup = resolveChannelSelectionId(film.channelId);
         const groupName = resolvedGroup !== film.channelId ? getChannelDisplayName(resolvedGroup) : '';
@@ -1622,8 +1779,9 @@
         if (!titleMatch && !genreMatch && !chMatch) continue;
       }
 
-      // 2. Multi-Select Genre & Channel/Group filters (shared across normal tabs and Leaderboard)
+      // 2. Multi-Select Genre, Sub-Genre & Channel/Group filters (shared across normal tabs and Leaderboard)
       if (!filmMatchesSelectedGenres(film)) continue;
+      if (!filmMatchesSelectedSubGenres(film)) continue;
       if (!filmMatchesSelectedChannels(film)) continue;
 
       // 3. Tab filter
@@ -2119,10 +2277,12 @@
   // ---- Theater extras: tags, synopsis, prev/next, related films ----
   function renderPlayerExtras(film, part, pos) {
     const genres = Array.isArray(film.genres) && film.genres.length ? film.genres : [film.genre];
+    const subGenres = Array.isArray(film.subGenres) ? film.subGenres : [];
     if (el.modalTags) {
       el.modalTags.innerHTML =
         `<button type="button" class="random-tag-pill tag-channel" data-scope-channel="${escapeHtml(film.channelId)}">${escapeHtml(film.channelName)}</button>` +
         genres.map(g => `<button type="button" class="random-tag-pill" data-scope-genre="${escapeHtml(g)}">${escapeHtml(g)}</button>`).join('') +
+        subGenres.map(sg => `<button type="button" class="random-tag-pill tag-subgenre" data-scope-subgenre="${escapeHtml(sg)}">${escapeHtml(sg)}</button>`).join('') +
         `<span class="random-tag-pill tag-date">${escapeHtml(film.totalDuration || '')}</span>`;
     }
     if (el.modalSynopsis) el.modalSynopsis.textContent = formatSpotlightEditorial(film).synopsis;
@@ -2703,7 +2863,8 @@
       genre: null,
       channels: state.selectedChannels.size > 0 ? Array.from(state.selectedChannels).join(',') : null,
       genres: state.selectedGenres.size > 0 ? Array.from(state.selectedGenres).join(',') : null,
-      gmode: state.selectedGenres.size >= 2 && state.genreMatchMode === 'and' ? 'and' : null,
+      subgenres: state.selectedSubGenres.size > 0 ? Array.from(state.selectedSubGenres).join(',') : null,
+      gmode: (state.selectedGenres.size + state.selectedSubGenres.size) >= 2 && state.genreMatchMode === 'and' ? 'and' : null,
       metric: state.activeTab === 'leaderboard' ? state.leaderboardMetric : null,
       range: state.activeTab === 'leaderboard' ? state.leaderboardTime : null
     });
@@ -2733,6 +2894,13 @@
       });
     }
 
+    const rawSubParam = q.get('subgenres') || '';
+    if (rawSubParam) {
+      rawSubParam.split(',').map(s => s.trim()).filter(Boolean).forEach(sg => {
+        if (state.subGenres.includes(sg)) state.selectedSubGenres.add(sg);
+      });
+    }
+
     if (q.get('gmode') === 'and') state.genreMatchMode = 'and';
     if (['views', 'likes'].includes(q.get('metric'))) {
       state.leaderboardMetric = q.get('metric');
@@ -2751,7 +2919,7 @@
     if (film) {
       const epPos = Math.max(0, (parseInt(q.get('ep'), 10) || 1) - 1);
       openPlayer(film, { partPos: Math.min(epPos, film.parts.length - 1) });
-    } else if (state.selectedChannels.size > 0 || state.selectedGenres.size > 0 || state.activeTab !== 'all') {
+    } else if (state.selectedChannels.size > 0 || state.selectedGenres.size > 0 || state.selectedSubGenres.size > 0 || state.activeTab !== 'all') {
       scrollToCinemaZone('browse', { instant: true });
     }
   }
@@ -2852,7 +3020,8 @@
     // Respect current multi-select channel/genre filter if active, otherwise pull high-quality 3D films >= 2h
     let scoped = state.allFilms.filter(f =>
       filmMatchesSelectedChannels(f) &&
-      filmMatchesSelectedGenres(f)
+      filmMatchesSelectedGenres(f) &&
+      filmMatchesSelectedSubGenres(f)
     );
     if (scoped.length === 0) scoped = state.allFilms;
     const longPool = scoped.filter(f => f.totalDurationSec >= 7200);
@@ -2895,12 +3064,16 @@
 
     if (el.randomTagsRow) {
       const genrePills = (Array.isArray(pick.genres) && pick.genres.length > 0 ? pick.genres : [pick.genre])
-        .map(g => `<span class="random-tag-pill">${escapeHtml(g)}</span>`)
+        .map(g => `<button type="button" class="random-tag-pill is-clickable" data-scope-genre="${escapeHtml(g)}">${escapeHtml(g)}</button>`)
+        .join('');
+      const subPills = (Array.isArray(pick.subGenres) ? pick.subGenres : [])
+        .map(sg => `<button type="button" class="random-tag-pill tag-subgenre is-clickable" data-scope-subgenre="${escapeHtml(sg)}">${escapeHtml(sg)}</button>`)
         .join('');
       const dateStr = pick.updatedAt ? formatRealTimeAgo(pick.updatedAt) : '';
       el.randomTagsRow.innerHTML = `
-        <span class="random-tag-pill tag-channel">${escapeHtml(pick.channelName)}</span>
+        <button type="button" class="random-tag-pill tag-channel is-clickable" data-scope-channel="${escapeHtml(pick.channelId)}">${escapeHtml(pick.channelName)}</button>
         ${genrePills}
+        ${subPills}
         ${dateStr ? `<span class="random-tag-pill tag-date">Cập nhật ${escapeHtml(dateStr)}</span>` : ''}
       `;
     }
@@ -3045,9 +3218,17 @@
         applyFiltersAndRender(1);
         return;
       }
+      const rmSub = e.target.closest('[data-remove-subgenre]');
+      if (rmSub) {
+        state.selectedSubGenres.delete(rmSub.dataset.removeSubgenre);
+        syncAllScopeControls();
+        applyFiltersAndRender(1);
+        return;
+      }
       if (e.target.closest('[data-clear-all-scopes]')) {
         state.selectedChannels.clear();
         state.selectedGenres.clear();
+        state.selectedSubGenres.clear();
         state.timeRange = 'all';
         state.durationFilter = 'all';
         if (el.timeRangeSelect) el.timeRangeSelect.value = 'all';
@@ -3101,6 +3282,7 @@
       if (clearScopeBtn) {
         state.selectedChannels.clear();
         state.selectedGenres.clear();
+        state.selectedSubGenres.clear();
         renderChannelDrawerList();
         syncAllScopeControls();
         applyFiltersAndRender(1);
@@ -3108,13 +3290,42 @@
       }
     });
 
-    // Genre multi-select mode toggle (Desktop Sidebar & Mobile Drawer)
+    // Genre multi-select mode toggle + Sub-genre clicks & search (Desktop Sidebar & Mobile Drawer)
     document.addEventListener('click', e => {
       const modeBtn = e.target.closest('[data-genre-mode]');
-      if (!modeBtn) return;
-      state.genreMatchMode = modeBtn.dataset.genreMode === 'and' ? 'and' : 'or';
-      syncAllScopeControls();
-      applyFiltersAndRender(1);
+      if (modeBtn) {
+        state.genreMatchMode = modeBtn.dataset.genreMode === 'and' ? 'and' : 'or';
+        syncAllScopeControls();
+        applyFiltersAndRender(1);
+        return;
+      }
+      const subBtn = e.target.closest('[data-subgenre]');
+      if (subBtn) {
+        toggleSelectedSubGenre(subBtn.dataset.subgenre);
+        syncAllScopeControls();
+        applyFiltersAndRender(1);
+        return;
+      }
+      if (e.target.closest('[data-toggle-subgenres]')) {
+        state.showAllSubGenres = !state.showAllSubGenres;
+        renderSubGenreChips();
+        return;
+      }
+      if (e.target.closest('[data-clear-subgenres]')) {
+        state.selectedSubGenres.clear();
+        syncAllScopeControls();
+        applyFiltersAndRender(1);
+      }
+    });
+
+    document.addEventListener('input', e => {
+      const sgInput = e.target.closest('[data-subgenre-search]');
+      if (!sgInput) return;
+      state.subGenreQuery = sgInput.value || '';
+      document.querySelectorAll('[data-subgenre-search]').forEach(inp => {
+        if (inp !== sgInput && inp.value !== state.subGenreQuery) inp.value = state.subGenreQuery;
+      });
+      renderSubGenreChips();
     });
 
     // Sidebar Genre multi-select click
@@ -3144,6 +3355,7 @@
     });
     el.btnClearGenresDrawer?.addEventListener('click', () => {
       state.selectedGenres.clear();
+      state.selectedSubGenres.clear();
       syncAllScopeControls();
       applyFiltersAndRender(1);
     });
@@ -3191,6 +3403,7 @@
       e.preventDefault();
       state.activeTab = 'all';
       state.selectedGenres.clear();
+      state.selectedSubGenres.clear();
       state.selectedChannels.clear();
       state.durationFilter = 'all';
       state.timeRange = 'all';
@@ -3261,14 +3474,38 @@
     el.modalTags?.addEventListener('click', e => {
       const chBtn = e.target.closest('[data-scope-channel]');
       const gBtn = e.target.closest('[data-scope-genre]');
-      if (!chBtn && !gBtn) return;
+      const sgBtn = e.target.closest('[data-scope-subgenre]');
+      if (!chBtn && !gBtn && !sgBtn) return;
       if (chBtn) {
         state.selectedChannels = new Set([resolveChannelSelectionId(chBtn.dataset.scopeChannel)]);
       }
       if (gBtn) {
         state.selectedGenres = new Set([gBtn.dataset.scopeGenre]);
       }
+      if (sgBtn) {
+        state.selectedSubGenres = new Set([sgBtn.dataset.scopeSubgenre]);
+      }
       closePlayer();
+      renderChannelDrawerList();
+      syncAllScopeControls();
+      applyFiltersAndRender(1);
+      scrollToCinemaZone('browse');
+    });
+    el.randomTagsRow?.addEventListener('click', e => {
+      const chBtn = e.target.closest('[data-scope-channel]');
+      const gBtn = e.target.closest('[data-scope-genre]');
+      const sgBtn = e.target.closest('[data-scope-subgenre]');
+      if (!chBtn && !gBtn && !sgBtn) return;
+      if (chBtn) {
+        state.selectedChannels = new Set([resolveChannelSelectionId(chBtn.dataset.scopeChannel)]);
+      }
+      if (gBtn) {
+        state.selectedGenres = new Set([gBtn.dataset.scopeGenre]);
+      }
+      if (sgBtn) {
+        state.selectedSubGenres = new Set([sgBtn.dataset.scopeSubgenre]);
+      }
+      closeRandomizer();
       renderChannelDrawerList();
       syncAllScopeControls();
       applyFiltersAndRender(1);
@@ -3554,13 +3791,15 @@
     const genFull = getGenreSummaryLabel();
 
     if (el.channelLabel) el.channelLabel.textContent = chCompact;
+    const mobileDockLbl = document.getElementById('mobileDockChannelLabel');
+    if (mobileDockLbl) mobileDockLbl.textContent = chCompact;
     document.querySelectorAll('#sidebarStudioLabel').forEach(node => {
       node.textContent = chFull;
     });
     if (el.lbChannelBtnLabel) el.lbChannelBtnLabel.textContent = chFull;
     if (el.lbGenreBtnLabel) el.lbGenreBtnLabel.textContent = genFull;
     if (el.btnLbChannels) el.btnLbChannels.classList.toggle('is-filtered', state.selectedChannels.size > 0);
-    if (el.btnLbGenres) el.btnLbGenres.classList.toggle('is-filtered', state.selectedGenres.size > 0);
+    if (el.btnLbGenres) el.btnLbGenres.classList.toggle('is-filtered', state.selectedGenres.size > 0 || state.selectedSubGenres.size > 0);
 
     if (el.channelSelectionSummary) {
       el.channelSelectionSummary.textContent = state.selectedChannels.size > 0
@@ -3570,16 +3809,19 @@
     if (el.btnClearChannels) {
       el.btnClearChannels.classList.toggle('hidden', state.selectedChannels.size === 0);
     }
+    const totalGenreFilters = state.selectedGenres.size + state.selectedSubGenres.size;
     if (el.mobileFilterSummary) {
-      el.mobileFilterSummary.textContent = state.selectedGenres.size > 0
-        ? `Đang chọn ${state.selectedGenres.size} thể loại`
+      el.mobileFilterSummary.textContent = totalGenreFilters > 0
+        ? `Đang chọn ${totalGenreFilters} bộ lọc`
         : 'Tích chọn nhiều thể loại cùng lúc';
     }
     if (el.btnClearGenresDrawer) {
-      el.btnClearGenresDrawer.classList.toggle('hidden', state.selectedGenres.size === 0);
+      el.btnClearGenresDrawer.classList.toggle('hidden', totalGenreFilters === 0);
     }
 
-    const showModeToggle = state.selectedGenres.size >= 2;
+    renderSubGenreChips();
+
+    const showModeToggle = totalGenreFilters >= 2;
     document.querySelectorAll('.genre-mode-toggle').forEach(t => {
       t.classList.toggle('hidden', !showModeToggle);
     });

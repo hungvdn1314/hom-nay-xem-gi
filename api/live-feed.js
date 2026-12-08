@@ -41,7 +41,18 @@ const CHANNELS = [
   { id: 'eggvietsub', name: 'Egg Vietsub', url: 'https://www.youtube.com/@EggVietsub', channelId: 'UCXeIf2LpGOlWpBPkREGqfVg' },
   { id: 'larasub22', name: 'Lara Sub', url: 'https://www.youtube.com/@larasub22', channelId: 'UC_bkg5xRmFQJz7g6sodwJFQ' },
   { id: 'mycherrysub2', name: 'Bản Tin Cherry', url: 'https://www.youtube.com/@MyCherrySub2', channelId: 'UCcmWQRyhWaWCagWSKcTPKtw' },
-  { id: 'mycherrysub3', name: 'HiCherrySub', url: 'https://www.youtube.com/@MyCherrySub3', channelId: 'UCorfR4slA9HETbelKTIJZwg' }
+  { id: 'mycherrysub3', name: 'HiCherrySub', url: 'https://www.youtube.com/@MyCherrySub3', channelId: 'UCorfR4slA9HETbelKTIJZwg' },
+  { id: 'mqvvietsub', name: 'MQV Vietsub', url: 'https://www.youtube.com/@MqvVietSub27', channelId: 'UC63H0hd7TYb0g2-r18O2yRA' },
+  { id: 'bonluvietsub', name: 'Bốn Lù Vietsub', url: 'https://www.youtube.com/@BonLuVietsub', channelId: 'UCCDau2pXKpK05TaCUVqWP2g' },
+  { id: 'cosiisub', name: 'Cosii Sub', url: 'https://www.youtube.com/@CosiiSub', channelId: 'UC4vFyF6x5KHwsavzlKLTzGg' },
+  { id: 'bestsub', name: 'Best Sub', url: 'https://www.youtube.com/@BestSub1', channelId: 'UCzX_Qc8MtIRB_kPGZefr3oA' },
+  { id: 'coitv', name: 'Coi TV', url: 'https://www.youtube.com/@CoiTV.5', channelId: 'UChsmviQg1Pt07emZp4BL-kQ' },
+  { id: 'tusvietsub', name: 'TusVietsub', url: 'https://www.youtube.com/@tusvietsub514', channelId: 'UCq0ISxfNXLKHFLHfMrTkOAw' },
+  { id: 'tieuhotutien', name: 'Tiểu Hồ Tu Tiên', url: 'https://www.youtube.com/@tieuhotutien', channelId: 'UC7MXf45IPJj4wjDOTEsl6cA' },
+  { id: 'konreview', name: 'Kon Review', url: 'https://www.youtube.com/@konrevieww', channelId: 'UCgRyOKZXjKeSSd8jHoWlTmQ' },
+  { id: 'thosubai', name: 'Thỏ Sub – Phim AI Vietsub', url: 'https://www.youtube.com/@ThoSubAI', channelId: 'UC4O_QSlWy2sgvAW_XV9WREg' },
+  { id: 'kaokaovietsub', name: 'KaoKao VIETSUB', url: 'https://www.youtube.com/@KaoKaoVIETSUB', channelId: 'UCOlpx4_lys4WKbtgEpp-XnQ' },
+  { id: 'masterreview', name: 'Master Review', url: 'https://www.youtube.com/@masterreview1st', channelId: 'UCGA37LHJPHaxmAS0ldUGLqQ' }
 ];
 
 const GENRE_RULES = [
@@ -71,7 +82,8 @@ const GENRE_RULES = [
   ['Sinh tồn / Mạt thế', 3.0, 1.0, [
     'mạt thế', 'tận thế', 'sinh tồn', 'zombie', 'thiên tai', 'băng hà', 'cực hàn',
     'huyết nguyệt', 'đại hồng thủy', 'sương mù', 'biển sâu', 'đảo hoang', 'sa mạc',
-    'tích trữ vật tư', 'nơi trú ẩn', 'bè gỗ', 'cao tốc', 'chết đói', 'cứu thế', 'phóng xạ'
+    'tích trữ vật tư', 'nơi trú ẩn', 'bè gỗ', 'cao tốc', 'chết đói', 'cứu thế', 'phóng xạ',
+    'xa lộ', 'đường bộ', 'xe tải', 'tàu hỏa', 'chuyến tàu', 'chiến xa'
   ]],
   ['Ngự thú / Tiến hóa', 3.0, 1.0, [
     'ngự thú', 'thần sủng', 'linh thú', 'thú cưng', 'khế ước thú', 'triệu hồi thú',
@@ -101,7 +113,8 @@ const GENRE_RULES = [
     'bạn trai', 'bạn gái', 'chia tay', 'hẹn hò', 'tỷ phú', 'triệu phú', 'chủ tịch',
     'trưởng khoa', 'ảnh đế', 'ảnh hậu', 'showbiz', 'trùm trường', 'ở ghép', 'phá sản',
     'cưng chiều', 'nuông chiều', 'nữ chính', 'nam chính', 'pháo hôi', 'thanh xuân',
-    'thế gia', 'thiếu gia', 'đại thiếu', 'nhị thiếu', 'đòi nợ', 'shipper', 'diva'
+    'thế gia', 'thiếu gia', 'đại thiếu', 'nhị thiếu', 'đòi nợ', 'shipper', 'diva',
+    'âm nhạc', 'ca sĩ', 'ca khúc', 'bài hát', 'văn sao công', 'đạo diễn'
   ]],
   ['Võ hiệp / Cổ trang', 3.0, 1.0, [
     'cổ đại', 'cổ trang', 'hoàng đế', 'vương gia', 'thái tử', 'hoàng tử', 'công chúa',
@@ -158,7 +171,84 @@ function softenCapsTitle(title) {
   return softenedParts.join('');
 }
 
-const NON_3D_TITLE_RE = /\b(?:episode|tập)\s*\d{3,}\b|ngự thú sư mạnh nhất|the strongest beast tamer|\b2d\b|\baudio\b|truyện tranh|review truyện|review manhua|review manga|review manhwa|manhua\s*audio|comic\s*audio|audio truyện|đọc truyện|kể truyện|bộ truyện|\[phim ngắn\]|\bchap\s*\d+|\bchương\s*\d+|nhạc\s*phim\s*(?:cổ\s*phong|không\s*lời)|nhạc\s*không\s*lời|\bost\b|\bbgm\b/i;
+const SUB_GENRE_RULES = [
+  ['Sinh tồn xa lộ / Xe cộ', 'Sinh tồn / Mạt thế', 3.0, 1.0, [
+    'xa lộ', 'đường bộ', 'cao tốc', 'xe tải', 'tàu hỏa', 'chuyến tàu', 'xe buýt',
+    'chiến xa', 'nhà xe', 'đoàn tàu', 'nâng cấp xe', 'lái xe', 'sinh tồn trên xe', 'tàu điện'
+  ]],
+  ['Sinh tồn biển / Đảo hoang', 'Sinh tồn / Mạt thế', 3.0, 1.0, [
+    'đảo hoang', 'biển sâu', 'đại dương', 'bè gỗ', 'hồng thủy', 'lũ lụt', 'thủy tai',
+    'câu cá sinh tồn', 'tàu ngầm', 'ngư dân', 'hải đảo', 'biển cả', 'sinh tồn trên biển'
+  ]],
+  ['Kỷ băng hà / Thiên tai', 'Sinh tồn / Mạt thế', 3.0, 1.0, [
+    'băng hà', 'cực hàn', 'tuyết trắng', 'thiên tai', 'tích trữ vật tư', 'tích trữ',
+    'nơi trú ẩn', 'hầm trú ẩn', 'căn cứ sinh tồn', 'cực nhiệt', 'hạn hán',
+    'mưa axit', 'bão mặt trời', 'sương mù', 'huyết nguyệt'
+  ]],
+  ['Zombie / Tang thi', 'Sinh tồn / Mạt thế', 3.0, 1.0, [
+    'zombie', 'tang thi', 'xác sống', 'virus', 'đại dịch', 'lây nhiễm', 'bùng phát dịch'
+  ]],
+  ['Đô thị âm nhạc / Showbiz', 'Đô thị / Ngôn tình', 3.0, 1.0, [
+    'âm nhạc', 'ca sĩ', 'ca khúc', 'bài hát', 'minh tinh', 'showbiz', 'giải trí',
+    'ảnh đế', 'ảnh hậu', 'văn sao công', 'đạo diễn', 'ca hát', 'diva', 'nhạc sĩ',
+    'diễn viên', 'tài năng âm nhạc', 'cầm kỳ', 'biểu diễn', 'sân khấu'
+  ]],
+  ['Thần hào / Vả mặt', 'Đô thị / Ngôn tình', 3.0, 1.0, [
+    'thần hào', 'hoàn tiền', 'vả mặt', 'giả nghèo', 'đổi đời', 'tỷ phú', 'triệu phú',
+    'bạc tỷ', 'đòi nợ', 'ở rể', 'chàng rể', 'trà xanh', 'đào mỏ', 'phá sản',
+    'bạn gái cũ', 'vợ cũ', 'từ hôn', 'hối hận'
+  ]],
+  ['Tổng tài / Hào môn / Học đường', 'Đô thị / Ngôn tình', 3.0, 1.0, [
+    'tổng tài', 'hào môn', 'thiên kim', 'tiểu thư', 'bá đạo', 'thanh mai', 'hoa khôi',
+    'đại học', 'học đường', 'cấp 3', 'lớp trưởng', 'sủng ngọt', 'cưng chiều',
+    'hôn nhân', 'ly hôn', 'phu nhân', 'trùm trường'
+  ]],
+  ['Ẩm thực / Thần y / Nghề nghiệp', 'Đô thị / Ngôn tình', 3.0, 1.0, [
+    'ẩm thực', 'quán ăn', 'đầu bếp', 'thần bếp', 'nấu ăn', 'vỉa hè', 'thần y',
+    'bác sĩ', 'y thuật', 'trồng rau', 'làm ruộng', 'nông thôn', 'shipper',
+    'livestream bán hàng', 'giáo viên', 'hiệu trưởng', 'câu cá', 'quán cơm', 'mở quán'
+  ]],
+  ['Quy tắc quái đàm / Kinh dị', 'Quỷ dị / Linh dị', 3.0, 1.0, [
+    'quy tắc', 'quái đàm', 'kinh dị', 'bệnh viện tâm thần', 'ngụy nhân',
+    'trò chơi tử thần', 'trò chơi kinh dị', 'phó bản kinh dị', 'hung trạch',
+    'nhà ma', 'chung cư ma', 'căn phòng u tối'
+  ]],
+  ['Đạo sĩ / Trừ tà / Đạo mộ', 'Quỷ dị / Linh dị', 3.0, 1.0, [
+    'đạo sĩ', 'đạo sỹ', 'thiên sư', 'phong thủy', 'xem bói', 'bói toán', 'bắt quỷ',
+    'cương thi', 'đạo mộ', 'cổ mộ', 'lăng mộ', 'minh hôn', 'địa phủ', 'diêm vương',
+    'diêm quân', 'trừ tà', 'vớt xác', 'huyền học'
+  ]],
+  ['Kiếm tu / Tông môn / Cẩu đạo', 'Tu tiên / Huyền huyễn', 3.0, 1.0, [
+    'kiếm tiên', 'kiếm thần', 'kiếm tôn', 'kiếm tông', 'kiếm cốt', 'tông môn',
+    'thánh địa', 'cẩu đạo', 'trường sinh', 'luyện đan', 'độ kiếp', 'phi thăng',
+    'lão tổ', 'nữ đế', 'ma tôn', 'sư tôn', 'linh căn', 'tiên đế', 'tu tiên'
+  ]],
+  ['Cung đấu / Triều đình / Cổ đại', 'Võ hiệp / Cổ trang', 3.0, 1.0, [
+    'hoàng đế', 'vương gia', 'thái tử', 'hoàng tử', 'công chúa', 'cung đấu',
+    'hậu cung', 'triều đình', 'tướng quân', 'nhiếp chính', 'hầu phủ', 'hầu gia',
+    'tam quốc', 'đại đường', 'đại càn', 'lưu đày', 'chạy nạn', 'cổ đại'
+  ]],
+  ['Phản diện / Đọc tâm / Hài hước', 'Xuyên không / Trọng sinh', 3.0, 1.0, [
+    'phản diện', 'pháo hôi', 'tiếng lòng', 'đọc tâm', 'tấu hài', 'hài hước',
+    'nằm lười', 'cá mặn', 'nhóc tỳ', 'manh bảo', 'tiểu sư muội', 'đoàn sủng', 'giả heo ăn hổ'
+  ]],
+  ['Toàn dân chuyển chức / Lãnh chúa', 'Trò chơi / Phó bản', 3.0, 1.0, [
+    'chuyển chức', 'lãnh chúa', 'lĩnh chủ', 'toàn dân', 'quân đoàn', 'vong linh',
+    'thẻ bài', 'top 1 server', 'mạnh nhất server', 'phó bản', 'cày cấp', 'chiến đội', 'nghề nghiệp'
+  ]],
+  ['Tiến hóa quái thú / Ngự thú', 'Ngự thú / Tiến hóa', 3.0, 1.0, [
+    'ngự thú', 'thần sủng', 'linh thú', 'tiến hóa', 'thôn phệ', 'trùng tộc',
+    'hóa long', 'cự long', 'bạch xà', 'quái thú', 'dị thú', 'đột biến',
+    'nuốt chửng', 'khế ước thú', 'cá mập', 'rắn nhỏ', 'hóa rồng'
+  ]],
+  ['Cơ giáp / Khoa huyễn / Tinh tế', 'Cao võ / Dị năng', 3.0, 1.0, [
+    'cơ giáp', 'tinh tế', 'vũ trụ', 'khoa huyễn', 'chiến hạm', 'ngân hà',
+    'ngoài hành tinh', 'robot', 'nền văn minh', 'học viện võ', 'cao võ'
+  ]]
+];
+
+const NON_3D_TITLE_RE = /\b(?:episode|tập)\s*\d{3,}\b|ngự thú sư mạnh nhất|the strongest beast tamer|\b2d\b|\baudio\b|truyện tranh|review truyện|review manhua|review manga|review manhwa|manhua\s*audio|comic\s*audio|audio truyện|đọc truyện|kể truyện|bộ truyện|\[phim ngắn\]|\bchap\s*\d+|\bchương\s*\d+|nhạc\s*phim\s*(?:cổ\s*phong|không\s*lời)|nhạc\s*không\s*lời|\bost\b|\bbgm\b|bản\s*xem\s*trước|thông\s*báo\s*chuyển|sự\s*kiện\s*trực\s*tiếp|\blive\s+stream\b|omlet\s*arcade|\bdtcl\b|tượng\s*đất|sa\s*điêu|stickman|hoạt\s*hình\s*2d|\btrailer\b|\bteaser\b|\bshorts?\b/i;
+const VI_DIACRITIC_RE = /[àáạảãâầấậẩẫăằắặẳẵèéẹẻẽêềếệểễìíịỉĩòóọỏõôồốộổỗơờớợởỡùúụủũưừứựửữỳýỵỷỹđ]/i;
 const BANNED_CHANNEL_IDS = new Set(['besuastudio', 'gavangtutien', 'thaolac', 'tydemuoi', 'thongocstudio', 'muoimuoilamphim', 'thietreview']);
 
 const FETCH_HEADERS = {
@@ -181,11 +271,16 @@ function decodeXmlEntities(str) {
 
 function cleanPlotSummary(desc) {
   if (!desc) return '';
-  const skipLineRe = /ủng hộ kênh|ngân hàng|số tài khoản|\bstk\b|chủ tài khoản|vietinbank|vietcombank|mbbank|techcombank|momo\b|đăng ký kênh|subscribe|bản quyền|copyright|fair\s*use|liên hệ quảng cáo|tất cả hình ảnh và âm thanh|mọi vấn đề|email:|gmail\.com|https?:\/\/|^\s*#\w+|zalo:|hagtag|tag:|©|chào mừng bạn đến với kênh|tại đây,?\s*bạn sẽ được|tóm tắt nội dung phim hoạt hình 3d|review phim hoạt hình 3d trung quốc|cảm ơn các bạn đã xem|nhớ nhấn like|bấm chuông|theo dõi kênh|chúc các bạn xem phim vui vẻ|phim hoạt hình 3d thuyết minh trọn bộ từ kênh|là kênh chuyên review|xem phần mới ở đây|vấn đề bản quyền|giải quyết nhanh nhất|thông số phân loại nội dung|content rating|_{4,}|review và tóm tắt cốt truyện ngắn gọn/i;
+  const skipLineRe = /ủng hộ kênh|ủng hộ ad|tpbank|ghé shopee|donate ủng hộ|nhớ tăng tốc video|ngân hàng|số tài khoản|\bstk\b|chủ tài khoản|vietinbank|vietcombank|mbbank|techcombank|momo\b|đăng ký kênh|subscribe|bản quyền|copyright|fair\s*use|liên hệ quảng cáo|tất cả hình ảnh và âm thanh|mọi vấn đề|email:|gmail\.com|https?:\/\/|^\s*#\w+|zalo:|hagtag|tag:|©|chào mừng bạn đến với kênh|tại đây,?\s*bạn sẽ được|tóm tắt nội dung phim hoạt hình 3d|review phim hoạt hình 3d trung quốc|cảm ơn các bạn đã xem|nhớ nhấn like|bấm chuông|theo dõi kênh|chúc các bạn xem phim vui vẻ|phim hoạt hình 3d thuyết minh trọn bộ từ kênh|là kênh chuyên review|xem phần mới ở đây|vấn đề bản quyền|giải quyết nhanh nhất|thông số phân loại nội dung|content rating|_{4,}|review và tóm tắt cốt truyện ngắn gọn/i;
+  const inlinePromoRe = /(?:Ủng\s*hộ\s*AD|Donate\s*ủng\s*hộ|Nhớ\s*tăng\s*tốc\s*video)[^.!?\n]*[.!?]?\s*/gi;
   const cleanedLines = [];
   for (const rawLine of String(desc).split(/\r?\n/)) {
-    const trimmed = rawLine.trim();
-    if (!trimmed || skipLineRe.test(trimmed)) continue;
+    let trimmed = rawLine.trim();
+    if (!trimmed) continue;
+    if (skipLineRe.test(trimmed)) {
+      trimmed = trimmed.replace(inlinePromoRe, '').trim();
+      if (!trimmed || skipLineRe.test(trimmed)) continue;
+    }
     const noUrl = trimmed.replace(/https?:\/\/\S+/g, '').replace(/\s*#[\wÀ-ỹ]+/g, '').trim();
     if (noUrl) cleanedLines.push(noUrl);
   }
@@ -199,7 +294,8 @@ function cleanPlotSummary(desc) {
 function isValid3dFilmVideo(title, durationSec = 0, channelId = '', publishedAt = '') {
   if (BANNED_CHANNEL_IDS.has(channelId)) return false;
   const t = title || '';
-  if (durationSec > 0 && durationSec < 1200) return false;
+  if (!VI_DIACRITIC_RE.test(t)) return false;
+  if (durationSec <= 0 || durationSec < 1200) return false;
   if (channelId === 'chiuchiusubtv' && String(publishedAt || '').startsWith('2025-')) return false;
   if (NON_3D_TITLE_RE.test(t)) return false;
   return true;
@@ -219,6 +315,22 @@ function inferGenres(title, desc) {
   }
   scored.sort((a, b) => b.score - a.score);
   return scored.length > 0 ? scored.slice(0, 2).map(x => x.genreName) : ['Hoạt hình 3D Chọn Lọc'];
+}
+
+function inferSubGenres(title, desc) {
+  const tLow = (title || '').toLowerCase();
+  const dLow = (desc || '').toLowerCase();
+  const scored = [];
+  for (const [subName, _parent, wTitle, wDesc, kws] of SUB_GENRE_RULES) {
+    let score = 0;
+    for (const kw of kws) {
+      if (tLow.includes(kw)) score += wTitle;
+      else if (dLow && dLow.includes(kw)) score += wDesc;
+    }
+    if (score > 0) scored.push({ subName, score });
+  }
+  scored.sort((a, b) => b.score - a.score);
+  return scored.slice(0, 3).map(x => x.subName);
 }
 
 function formatTotalDurationVi(sec) {
@@ -677,6 +789,7 @@ module.exports = async function handler(req, res) {
           likes,
           thumbnail: v.thumbnail,
           genres: inferGenres(cleanTitle, cleanDesc),
+          subGenres: inferSubGenres(cleanTitle, cleanDesc),
           review: cleanDesc || `${cleanTitle} — Tuyển tập hoạt hình 3D đặc sắc từ kênh ${v.channelName}.`
         };
       })
