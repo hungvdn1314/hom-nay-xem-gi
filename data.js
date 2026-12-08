@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7307,
+    "totalFilms": 7308,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-08T07:45:36.508146+00:00",
+    "lastUpdated": "2026-12-08T08:01:11.224039+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -180,7 +180,7 @@ window.FILMS_DATA = {
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 185,
+      "filmCount": 186,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -244,6 +244,44 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_7310",
+      "title": "Full Phần 1 |【Toàn Dân Ngự Thú: Tôi Thật Sự Không Bật Hack Đâu!】",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 24584,
+      "totalDurationStr": "6 giờ 49 phút",
+      "totalViews": 20,
+      "totalLikes": 0,
+      "review": "🎬 【Toàn Dân Ngự Thú: Tôi Thật Sự Không Bật Hack Đâu!】 🐉 Trong thế giới Toàn Dân Ngự Thú, nơi mọi người đều có thể bồi dưỡng linh thú và không ngừng nâng cao sức mạnh, nam chính bắt đầu hành trình trở thành một Ngự Thú Sư xuất sắc! ⚡ Thế nhưng, những màn thể hiện vượt xa tưởng tượng của hắn lại khiến tất cả kinh ngạc, ai nấy đều nghi ngờ hắn đang sử dụng...",
+      "genres": [
+        "Ngự thú / Tiến hóa",
+        "Trò chơi / Phó bản"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/lxfuGvjVinQ/hqdefault.jpg",
+      "publishedAt": "2026-12-08T07:51:34+00:00",
+      "updatedAt": "2026-12-08T07:51:34+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full Phần 1 |【Toàn Dân Ngự Thú: Tôi Thật Sự Không Bật Hack Đâu!】",
+          "url": "https://www.youtube.com/watch?v=lxfuGvjVinQ",
+          "id": "lxfuGvjVinQ",
+          "duration": 24584,
+          "durationStr": "6:49:44",
+          "publishedAt": "2026-12-08T07:51:34+00:00",
+          "views": 20,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_6930",
       "title": "20 GIỜ 40 THỎA MÃN | Tu Tiên: Hệ Thống Tặng 3 Thiên Phú, Ta Luyện Đan Kiếm Tiền Tu Trường Sinh!",
@@ -3166,7 +3204,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i1.ytimg.com/vi/Lu4jOPmLec8/hqdefault.jpg",
       "publishedAt": "2026-12-07T08:00:01+00:00",
       "updatedAt": "2026-12-07T08:00:01+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
