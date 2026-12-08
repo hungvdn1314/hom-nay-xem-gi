@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 9619,
+    "totalFilms": 9620,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-08T16:01:07.275640+00:00",
+    "lastUpdated": "2026-12-08T16:15:44.656722+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -224,7 +224,7 @@ window.FILMS_DATA = {
       "id": "larasub22",
       "name": "Lara Sub",
       "url": "https://www.youtube.com/@larasub22",
-      "filmCount": 12
+      "filmCount": 13
     },
     {
       "id": "mycherrysub2",
@@ -310,6 +310,210 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_9889",
+      "title": "Full Phần 1 | Trước Khi Ký Ức Của Em Quay Về, Anh Chỉ Muốn Cùng Em Đi Qua Những Ngày Quên Lãng",
+      "channelId": "larasub22",
+      "channelName": "Lara Sub",
+      "channelUrl": "https://www.youtube.com/@larasub22",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 8760,
+      "totalDurationStr": "2 giờ 26 phút",
+      "totalViews": 1,
+      "totalLikes": 0,
+      "review": "Trước Khi Ký Ức Của Em Quay Về, Anh Chỉ Muốn Cùng Em Đi Qua Những Ngày Quên Lãng — Tuyển tập hoạt hình 3D đặc sắc từ kênh Lara Sub.",
+      "genres": [
+        "Hoạt hình 3D Chọn Lọc"
+      ],
+      "subGenres": [],
+      "thumbnail": "https://i1.ytimg.com/vi/4XFosbIZASA/hqdefault.jpg",
+      "publishedAt": "2026-12-08T16:08:57+00:00",
+      "updatedAt": "2026-12-08T16:08:57+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full Phần 1 | Trước Khi Ký Ức Của Em Quay Về, Anh Chỉ Muốn Cùng Em Đi Qua Những Ngày Quên Lãng",
+          "url": "https://www.youtube.com/watch?v=4XFosbIZASA",
+          "id": "4XFosbIZASA",
+          "duration": 8760,
+          "durationStr": "2:26:00",
+          "publishedAt": "2026-12-08T16:08:57+00:00",
+          "views": 1,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_1953",
+      "title": "Xuyên Thành Thế Tử Vô Dụng, Ta Chỉ Muốn Từ Hôn Lại Khiến Vương Triều Hưng Thịnh",
+      "channelId": "naophangtutien",
+      "channelIds": [
+        "naophangtutien"
+      ],
+      "channelName": "Não Phẳng Tu Tiên",
+      "channelUrl": "https://www.youtube.com/@nao-phang",
+      "playlistUrl": null,
+      "totalParts": 9,
+      "partsStr": "9 phần",
+      "totalDurationSec": 147562,
+      "totalDurationStr": "40 giờ 59 phút",
+      "totalViews": 74010,
+      "totalLikes": 0,
+      "review": "Tên Phim: Xuyên Thành Thế Tử Vô Dụng, Ta Chỉ Muốn Từ Hôn Lại Khiến Vương Triều Hưng Thịnh 👉 “Video này chạy bằng cơm với niềm đam mê 🥲 Ai thương thì donate cho ad có động lực tiếp tục nha! Không có gì ngoài lòng biết ơn 🚀” Từ khoá: ✔ Phàm Nhân Bách Thế Thư ✔ Phim Hoạt Hình Trung Quốc ✔ Hoạt Hình 3D ✔ Hoạt Hình Xuyên Không ✔ Hoạt Hình Cổ Trang ✔ Hoạt Hình...",
+      "genres": [
+        "Võ hiệp / Cổ trang",
+        "Tu tiên / Huyền huyễn"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/mAT1xH7EGTU/hqdefault.jpg",
+      "publishedAt": "2026-09-28T00:00:00+00:00",
+      "updatedAt": "2026-12-08T16:05:27+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Phần 1: Xuyên Thành Thế Tử Vô Dụng, Ta Chỉ Muốn Từ Hôn Lại Khiến Vương Triều Hưng Thịnh",
+          "url": "https://www.youtube.com/watch?v=7up66lkLyus",
+          "id": "7up66lkLyus",
+          "duration": 15279,
+          "durationStr": "4:14:39",
+          "publishedAt": "2026-09-28T00:00:00+00:00",
+          "views": 11000,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "naophangtutien",
+          "channelName": "Não Phẳng Tu Tiên"
+        },
+        {
+          "index": 2,
+          "label": "Phần 2",
+          "title": "Phần 2: Xuyên Thành Thế Tử Vô Dụng, Ta Chỉ Muốn Từ Hôn Lại Khiến Vương Triều Hưng Thịnh",
+          "url": "https://www.youtube.com/watch?v=tAsQxXUF6-M",
+          "id": "tAsQxXUF6-M",
+          "duration": 17183,
+          "durationStr": "4:46:23",
+          "publishedAt": "2026-09-28T00:00:00+00:00",
+          "views": 5100,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "naophangtutien",
+          "channelName": "Não Phẳng Tu Tiên"
+        },
+        {
+          "index": 3,
+          "label": "Phần 3",
+          "title": "Phần 3: Xuyên Thành Thế Tử Vô Dụng, Ta Chỉ Muốn Từ Hôn Lại Khiến Vương Triều Hưng Thịnh",
+          "url": "https://www.youtube.com/watch?v=sR9GNG5IWl8",
+          "id": "sR9GNG5IWl8",
+          "duration": 13492,
+          "durationStr": "3:44:52",
+          "publishedAt": "2026-09-28T00:00:00+00:00",
+          "views": 4400,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "naophangtutien",
+          "channelName": "Não Phẳng Tu Tiên"
+        },
+        {
+          "index": 4,
+          "label": "Phần 4",
+          "title": "Phần 4: Xuyên Thành Thế Tử Vô Dụng, Ta Chỉ Muốn Từ Hôn Lại Khiến Vương Triều Hưng Thịnh",
+          "url": "https://www.youtube.com/watch?v=QcO1ZfTHwiA",
+          "id": "QcO1ZfTHwiA",
+          "duration": 14284,
+          "durationStr": "3:58:04",
+          "publishedAt": "2026-09-28T00:00:00+00:00",
+          "views": 6100,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "naophangtutien",
+          "channelName": "Não Phẳng Tu Tiên"
+        },
+        {
+          "index": 5,
+          "label": "Phần 6",
+          "title": "Phần 6: Xuyên Thành Thế Tử Vô Dụng, Ta Chỉ Muốn Từ Hôn Lại Khiến Vương Triều Hưng Thịnh",
+          "url": "https://www.youtube.com/watch?v=z7sZviVo4H8",
+          "id": "z7sZviVo4H8",
+          "duration": 20787,
+          "durationStr": "5:46:27",
+          "publishedAt": "2026-09-28T00:00:00+00:00",
+          "views": 15000,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "naophangtutien",
+          "channelName": "Não Phẳng Tu Tiên"
+        },
+        {
+          "index": 6,
+          "label": "Phần 7",
+          "title": "Phần 7: Xuyên Thành Thế Tử Vô Dụng, Ta Chỉ Muốn Từ Hôn Lại Khiến Vương Triều Hưng Thịnh",
+          "url": "https://www.youtube.com/watch?v=xNAhMSmcRvI",
+          "id": "xNAhMSmcRvI",
+          "duration": 22235,
+          "durationStr": "6:10:35",
+          "publishedAt": "2026-10-14T00:00:00+00:00",
+          "views": 8400,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "naophangtutien",
+          "channelName": "Não Phẳng Tu Tiên"
+        },
+        {
+          "index": 7,
+          "label": "Phần 8",
+          "title": "Phần 8: Xuyên Thành Thế Tử Vô Dụng, Ta Chỉ Muốn Từ Hôn Lại Khiến Vương Triều Hưng Thịnh",
+          "url": "https://www.youtube.com/watch?v=BO9j8JNF9RI",
+          "id": "BO9j8JNF9RI",
+          "duration": 18101,
+          "durationStr": "5:01:41",
+          "publishedAt": "2026-10-20T00:00:00+00:00",
+          "views": 13000,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "naophangtutien",
+          "channelName": "Não Phẳng Tu Tiên"
+        },
+        {
+          "index": 8,
+          "label": "Phần 9",
+          "title": "Phần 9: Xuyên Thành Thế Tử Vô Dụng, Ta Chỉ Muốn Từ Hôn Lại Khiến Vương Triều Hưng Thịnh",
+          "url": "https://www.youtube.com/watch?v=mAT1xH7EGTU",
+          "id": "mAT1xH7EGTU",
+          "duration": 15759,
+          "durationStr": "4:22:39",
+          "publishedAt": "2026-10-21T00:00:00+00:00",
+          "views": 11000,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "naophangtutien",
+          "channelName": "Não Phẳng Tu Tiên"
+        },
+        {
+          "index": 9,
+          "label": "Phần 10",
+          "title": "Phần 10: Xuyên Thành Thế Tử Vô Dụng, Ta Chỉ Muốn Từ Hôn Lại Khiến Vương Triều Hưng Thịnh",
+          "url": "https://www.youtube.com/watch?v=wYRR9BeNIZI",
+          "id": "wYRR9BeNIZI",
+          "duration": 10442,
+          "durationStr": "2:54:02",
+          "publishedAt": "2026-12-08T16:05:27+00:00",
+          "views": 10,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "naophangtutien",
+          "channelName": "Não Phẳng Tu Tiên"
+        }
+      ],
+      "subGenres": [
+        "Thần hào / Vả mặt"
+      ]
+    },
     {
       "id": "film_7031",
       "title": "Phần 12: Phù Tiên Nhân-Phù Đạo Tổ Sư",
@@ -143564,7 +143768,7 @@ window.FILMS_DATA = {
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 7200,
       "totalDurationStr": "2 giờ 00 phút",
-      "totalViews": 5495,
+      "totalViews": 5497,
       "totalLikes": 82,
       "review": "Today, let's explore the episode | Transmigrating to the Beast Taming World, Possessing an SSSS-Level God-Level Evolution System",
       "genres": [
@@ -143588,7 +143792,7 @@ window.FILMS_DATA = {
           "duration": 7200,
           "durationStr": "2:00:00",
           "publishedAt": "2026-11-02T00:00:00+00:00",
-          "views": 5495,
+          "views": 5497,
           "likes": 82,
           "isRedundant": false
         }
@@ -181879,157 +182083,6 @@ window.FILMS_DATA = {
         "Sinh tồn biển / Đảo hoang",
         "Tổng tài / Hào môn / Học đường",
         "Phản diện / Đọc tâm / Hài hước"
-      ]
-    },
-    {
-      "id": "film_1953",
-      "title": "Xuyên Thành Thế Tử Vô Dụng, Ta Chỉ Muốn Từ Hôn Lại Khiến Vương Triều Hưng Thịnh",
-      "channelId": "naophangtutien",
-      "channelIds": [
-        "naophangtutien"
-      ],
-      "channelName": "Não Phẳng Tu Tiên",
-      "channelUrl": "https://www.youtube.com/@nao-phang",
-      "playlistUrl": null,
-      "totalParts": 8,
-      "partsStr": "8 phần",
-      "totalDurationSec": 137120,
-      "totalDurationStr": "38 giờ 05 phút",
-      "totalViews": 74000,
-      "totalLikes": 0,
-      "review": "Tên Phim: Xuyên Thành Thế Tử Vô Dụng, Ta Chỉ Muốn Từ Hôn Lại Khiến Vương Triều Hưng Thịnh 👉 “Video này chạy bằng cơm với niềm đam mê 🥲 Ai thương thì donate cho ad có động lực tiếp tục nha! Không có gì ngoài lòng biết ơn 🚀” Từ khoá: ✔ Phàm Nhân Bách Thế Thư ✔ Phim Hoạt Hình Trung Quốc ✔ Hoạt Hình 3D ✔ Hoạt Hình Xuyên Không ✔ Hoạt Hình Cổ Trang ✔ Hoạt Hình...",
-      "genres": [
-        "Võ hiệp / Cổ trang",
-        "Tu tiên / Huyền huyễn"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/mAT1xH7EGTU/hqdefault.jpg",
-      "publishedAt": "2026-09-28T00:00:00+00:00",
-      "updatedAt": "2026-10-21T00:00:00+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 1",
-          "title": "Phần 1: Xuyên Thành Thế Tử Vô Dụng, Ta Chỉ Muốn Từ Hôn Lại Khiến Vương Triều Hưng Thịnh",
-          "url": "https://www.youtube.com/watch?v=7up66lkLyus",
-          "id": "7up66lkLyus",
-          "duration": 15279,
-          "durationStr": "4:14:39",
-          "publishedAt": "2026-09-28T00:00:00+00:00",
-          "views": 11000,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "naophangtutien",
-          "channelName": "Não Phẳng Tu Tiên"
-        },
-        {
-          "index": 2,
-          "label": "Phần 2",
-          "title": "Phần 2: Xuyên Thành Thế Tử Vô Dụng, Ta Chỉ Muốn Từ Hôn Lại Khiến Vương Triều Hưng Thịnh",
-          "url": "https://www.youtube.com/watch?v=tAsQxXUF6-M",
-          "id": "tAsQxXUF6-M",
-          "duration": 17183,
-          "durationStr": "4:46:23",
-          "publishedAt": "2026-09-28T00:00:00+00:00",
-          "views": 5100,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "naophangtutien",
-          "channelName": "Não Phẳng Tu Tiên"
-        },
-        {
-          "index": 3,
-          "label": "Phần 3",
-          "title": "Phần 3: Xuyên Thành Thế Tử Vô Dụng, Ta Chỉ Muốn Từ Hôn Lại Khiến Vương Triều Hưng Thịnh",
-          "url": "https://www.youtube.com/watch?v=sR9GNG5IWl8",
-          "id": "sR9GNG5IWl8",
-          "duration": 13492,
-          "durationStr": "3:44:52",
-          "publishedAt": "2026-09-28T00:00:00+00:00",
-          "views": 4400,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "naophangtutien",
-          "channelName": "Não Phẳng Tu Tiên"
-        },
-        {
-          "index": 4,
-          "label": "Phần 4",
-          "title": "Phần 4: Xuyên Thành Thế Tử Vô Dụng, Ta Chỉ Muốn Từ Hôn Lại Khiến Vương Triều Hưng Thịnh",
-          "url": "https://www.youtube.com/watch?v=QcO1ZfTHwiA",
-          "id": "QcO1ZfTHwiA",
-          "duration": 14284,
-          "durationStr": "3:58:04",
-          "publishedAt": "2026-09-28T00:00:00+00:00",
-          "views": 6100,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "naophangtutien",
-          "channelName": "Não Phẳng Tu Tiên"
-        },
-        {
-          "index": 5,
-          "label": "Phần 6",
-          "title": "Phần 6: Xuyên Thành Thế Tử Vô Dụng, Ta Chỉ Muốn Từ Hôn Lại Khiến Vương Triều Hưng Thịnh",
-          "url": "https://www.youtube.com/watch?v=z7sZviVo4H8",
-          "id": "z7sZviVo4H8",
-          "duration": 20787,
-          "durationStr": "5:46:27",
-          "publishedAt": "2026-09-28T00:00:00+00:00",
-          "views": 15000,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "naophangtutien",
-          "channelName": "Não Phẳng Tu Tiên"
-        },
-        {
-          "index": 6,
-          "label": "Phần 7",
-          "title": "Phần 7: Xuyên Thành Thế Tử Vô Dụng, Ta Chỉ Muốn Từ Hôn Lại Khiến Vương Triều Hưng Thịnh",
-          "url": "https://www.youtube.com/watch?v=xNAhMSmcRvI",
-          "id": "xNAhMSmcRvI",
-          "duration": 22235,
-          "durationStr": "6:10:35",
-          "publishedAt": "2026-10-14T00:00:00+00:00",
-          "views": 8400,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "naophangtutien",
-          "channelName": "Não Phẳng Tu Tiên"
-        },
-        {
-          "index": 7,
-          "label": "Phần 8",
-          "title": "Phần 8: Xuyên Thành Thế Tử Vô Dụng, Ta Chỉ Muốn Từ Hôn Lại Khiến Vương Triều Hưng Thịnh",
-          "url": "https://www.youtube.com/watch?v=BO9j8JNF9RI",
-          "id": "BO9j8JNF9RI",
-          "duration": 18101,
-          "durationStr": "5:01:41",
-          "publishedAt": "2026-10-20T00:00:00+00:00",
-          "views": 13000,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "naophangtutien",
-          "channelName": "Não Phẳng Tu Tiên"
-        },
-        {
-          "index": 8,
-          "label": "Phần 9",
-          "title": "Phần 9: Xuyên Thành Thế Tử Vô Dụng, Ta Chỉ Muốn Từ Hôn Lại Khiến Vương Triều Hưng Thịnh",
-          "url": "https://www.youtube.com/watch?v=mAT1xH7EGTU",
-          "id": "mAT1xH7EGTU",
-          "duration": 15759,
-          "durationStr": "4:22:39",
-          "publishedAt": "2026-10-21T00:00:00+00:00",
-          "views": 11000,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "naophangtutien",
-          "channelName": "Não Phẳng Tu Tiên"
-        }
-      ],
-      "subGenres": [
-        "Thần hào / Vả mặt"
       ]
     },
     {
