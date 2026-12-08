@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 7292,
+    "totalFilms": 7293,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-08T02:40:15.006663+00:00",
+    "lastUpdated": "2026-12-08T02:45:35.997736+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -180,7 +180,7 @@
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 180,
+      "filmCount": 181,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -244,6 +244,43 @@
     }
   ],
   "films": [
+    {
+      "id": "film_7295",
+      "title": "【Mùa 1–2】Hóa Thân Thành Mèo Đen: Ta Từ Chối Bị Cục 749 Thu Dung!",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 21406,
+      "totalDurationStr": "5 giờ 56 phút",
+      "totalViews": 10,
+      "totalLikes": 2,
+      "review": "🎬 【Mùa 1–2】Hóa Thân Thành Mèo Đen: Ta Từ Chối Bị Cục 749 Thu Dung! 🐈‍⬛👁️ Bất ngờ hóa thân thành một chú mèo đen, nhân vật chính bị cuốn vào thế giới đầy rẫy những hiện tượng siêu nhiên và tồn tại bí ẩn. Thân phận đặc biệt của hắn nhanh chóng thu hút sự chú ý của Cục 749, một tổ chức chuyên xử lý những sự kiện dị thường. Thế nhưng, thay vì ngoan ngoãn...",
+      "genres": [
+        "Hoạt hình 3D Chọn Lọc"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/KGAABwuNunM/hqdefault.jpg",
+      "publishedAt": "2026-12-08T02:40:33+00:00",
+      "updatedAt": "2026-12-08T02:40:33+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 1-2",
+          "title": "【Mùa 1–2】Hóa Thân Thành Mèo Đen: Ta Từ Chối Bị Cục 749 Thu Dung!",
+          "url": "https://www.youtube.com/watch?v=KGAABwuNunM",
+          "id": "KGAABwuNunM",
+          "duration": 21406,
+          "durationStr": "5:56:46",
+          "publishedAt": "2026-12-08T02:40:33+00:00",
+          "views": 10,
+          "likes": 2,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_1026",
       "title": "Mạt Thế Quỷ Dị: Ta Dùng Điểm Quỷ Dị Cường Hóa Đồ Thường Thành Kỳ Vật Bá Đạo!",
@@ -2784,7 +2821,7 @@
       "thumbnail": "https://i2.ytimg.com/vi/iz2exhZ6DSo/hqdefault.jpg",
       "publishedAt": "2026-12-07T02:43:55+00:00",
       "updatedAt": "2026-12-07T02:43:55+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
