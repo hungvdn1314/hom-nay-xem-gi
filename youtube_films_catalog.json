@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 7299,
+    "totalFilms": 7302,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-08T04:45:42.362543+00:00",
+    "lastUpdated": "2026-12-08T05:00:50.316226+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -92,7 +92,7 @@
       "id": "mycherrysub",
       "name": "MyCherrySub",
       "url": "https://www.youtube.com/@MyCherrySub",
-      "filmCount": 517,
+      "filmCount": 518,
       "groupId": "group_mycherrysub",
       "groupName": "Hệ Thống MyCherrySub"
     },
@@ -130,7 +130,7 @@
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 760
+      "filmCount": 761
     },
     {
       "id": "naophangtutien",
@@ -180,7 +180,7 @@
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 182,
+      "filmCount": 183,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -244,6 +244,120 @@
     }
   ],
   "films": [
+    {
+      "id": "film_7303",
+      "title": "10H40 THỎA MÃN | Xuyên Sách Thành Thiếu Gia Phản Diện, Thức Tỉnh Hệ Thống Chính Nghĩa Đổi Thiên Mệnh",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 38452,
+      "totalDurationStr": "10 giờ 40 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: 🔥 Từ Mục bất ngờ xuyên vào một cuốn tiểu thuyết đô thị, trở thành thiếu gia giàu có mang Thiên Sinh Phản Phái Thánh Thể. Theo nguyên tác, hắn sẽ bị nam chính Long Vương tiêu diệt vì những tội lỗi mà thân thể cũ gây ra. 💎 Đúng lúc tuyệt vọng, Từ Mục thức tỉnh Hệ Thống Chính Nghĩa....",
+      "genres": [
+        "Đô thị / Ngôn tình",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/DKf9Qdbx_wg/hqdefault.jpg",
+      "publishedAt": "2026-12-08T05:00:17+00:00",
+      "updatedAt": "2026-12-08T05:00:17+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "10H40 THỎA MÃN | Xuyên Sách Thành Thiếu Gia Phản Diện, Thức Tỉnh Hệ Thống Chính Nghĩa Đổi Thiên Mệnh",
+          "url": "https://www.youtube.com/watch?v=DKf9Qdbx_wg",
+          "id": "DKf9Qdbx_wg",
+          "duration": 38452,
+          "durationStr": "10:40:52",
+          "publishedAt": "2026-12-08T05:00:17+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_7302",
+      "title": "[Full] Trọng Sinh Trở Về Tôi Dứt Khoát Hủy Hôn Với Tổng Tài Máu Lạnh Lặng Lẽ Biến Mất! | MyCherrySub",
+      "channelId": "mycherrysub",
+      "channelName": "MyCherrySub",
+      "channelUrl": "https://www.youtube.com/@MyCherrySub",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 4099,
+      "totalDurationStr": "1 giờ 08 phút",
+      "totalViews": 2,
+      "totalLikes": 5,
+      "review": "📽Phim: [Full] Trọng Sinh Trở Về Tôi Dứt Khoát Hủy Hôn Với Tổng Tài Máu Lạnh Lặng Lẽ Biến Mất! | MyCherrySub Tóm tắt: Kiếp trước, Lâm Xuyên vì tình cờ chăm sóc Tạ Linh Nguyệt trong một đêm say rượu mà bước vào cuộc hôn nhân kéo dài 20 năm đầy lạnh nhạt với nữ tổng tài. Yêu cô đến mù quáng, anh chấp nhận từ bỏ sự nghiệp, dốc sạch gia sản nhà họ Lâm để cứu...",
+      "genres": [
+        "Đô thị / Ngôn tình",
+        "Xuyên không / Trọng sinh"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/P8uykatkteg/hqdefault.jpg",
+      "publishedAt": "2026-12-08T04:59:07+00:00",
+      "updatedAt": "2026-12-08T04:59:07+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "[Full] Trọng Sinh Trở Về Tôi Dứt Khoát Hủy Hôn Với Tổng Tài Máu Lạnh Lặng Lẽ Biến Mất! | MyCherrySub",
+          "url": "https://www.youtube.com/watch?v=P8uykatkteg",
+          "id": "P8uykatkteg",
+          "duration": 4099,
+          "durationStr": "1:08:19",
+          "publishedAt": "2026-12-08T04:59:07+00:00",
+          "views": 2,
+          "likes": 5,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_7304",
+      "title": "【Vừa Tốt Nghiệp Đại Học, Tôi Thức Tỉnh Hệ Thống Trù Thần, Cứu Nhà Hàng Gia Đình Khỏi Cảnh Đóng Cửa!】",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 8737,
+      "totalDurationStr": "2 giờ 25 phút",
+      "totalViews": 4,
+      "totalLikes": 1,
+      "review": "🎬 【Vừa Tốt Nghiệp Đại Học, Tôi Thức Tỉnh Hệ Thống Trù Thần, Cứu Nhà Hàng Gia Đình Khỏi Cảnh Đóng Cửa!】 👨‍🍳 Vừa tốt nghiệp đại học, nam chính đã phải đối mặt với khó khăn lớn khi nhà hàng gia đình đứng trước nguy cơ đóng cửa, công việc kinh doanh ngày càng sa sút! ⚡ Giữa lúc tưởng chừng không còn hy vọng, anh bất ngờ thức tỉnh Hệ Thống Trù Thần, mở ra con...",
+      "genres": [
+        "Đô thị / Ngôn tình",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/3dyvoYAP5aw/hqdefault.jpg",
+      "publishedAt": "2026-12-08T04:57:52+00:00",
+      "updatedAt": "2026-12-08T04:57:52+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "【Vừa Tốt Nghiệp Đại Học, Tôi Thức Tỉnh Hệ Thống Trù Thần, Cứu Nhà Hàng Gia Đình Khỏi Cảnh Đóng Cửa!】",
+          "url": "https://www.youtube.com/watch?v=3dyvoYAP5aw",
+          "id": "3dyvoYAP5aw",
+          "duration": 8737,
+          "durationStr": "2:25:37",
+          "publishedAt": "2026-12-08T04:57:52+00:00",
+          "views": 4,
+          "likes": 1,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7301",
       "title": "Được Tiểu Long Nữ Ban Mắt Thần Chàng Trai Nghèo Săn Hải Sản Đổi Đời | Đậu Đậu Vietsub",
@@ -2860,7 +2974,7 @@
       "thumbnail": "https://i1.ytimg.com/vi/XYXfyhC2UzQ/hqdefault.jpg",
       "publishedAt": "2026-12-07T05:00:37+00:00",
       "updatedAt": "2026-12-07T05:00:37+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -2898,7 +3012,7 @@
       "thumbnail": "https://i3.ytimg.com/vi/2KVJlKOsua0/hqdefault.jpg",
       "publishedAt": "2026-12-07T05:00:17+00:00",
       "updatedAt": "2026-12-07T05:00:17+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -2935,7 +3049,7 @@
       "thumbnail": "https://i3.ytimg.com/vi/VsfmZf99kAs/hqdefault.jpg",
       "publishedAt": "2026-12-07T04:57:14+00:00",
       "updatedAt": "2026-12-07T04:57:14+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
