@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 7293,
+    "totalFilms": 7296,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-08T02:45:35.997736+00:00",
+    "lastUpdated": "2026-12-08T03:00:53.448198+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -106,7 +106,7 @@
       "id": "tieumuoingontinh",
       "name": "Tiểu Muội Ngôn Tình",
       "url": "https://www.youtube.com/@TieuMuoiNgonTinh",
-      "filmCount": 99
+      "filmCount": 100
     },
     {
       "id": "cibiisub",
@@ -130,7 +130,7 @@
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 758
+      "filmCount": 759
     },
     {
       "id": "naophangtutien",
@@ -154,7 +154,7 @@
       "id": "daudauvietsub",
       "name": "Đậu Đậu Vietsub",
       "url": "https://www.youtube.com/@daudau.vietsub",
-      "filmCount": 404
+      "filmCount": 405
     },
     {
       "id": "godsub",
@@ -244,6 +244,120 @@
     }
   ],
   "films": [
+    {
+      "id": "film_7298",
+      "title": "Sinh Tồn Trên Đường Cao Tốc: Lách Luật Để Sống Sót | Đậu Đậu Vietsub",
+      "channelId": "daudauvietsub",
+      "channelName": "Đậu Đậu Vietsub",
+      "channelUrl": "https://www.youtube.com/@daudau.vietsub",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 10222,
+      "totalDurationStr": "2 giờ 50 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Sinh Tồn Trên Đường Cao Tốc: Lách Luật Để Sống Sót | Đậu Đậu Vietsub 📋 TÓM TẮT : Khương Mạt cùng hồn ma Trần Tiếu lái xe vượt phó bản sinh tồn trên đường cao tốc, liên tục lách luật, cướp vật tư và tích lũy tinh nguyên trước sóng gió ngày càng khốc liệt. 📋 THÔNG ĐIỆP TÍCH CỰC * Dù bị người đời gắn mác hay rơi vào nghịch cảnh khắc nghiệt, giá trị của bạn...",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Quỷ dị / Linh dị"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/mOJA5vzx244/hqdefault.jpg",
+      "publishedAt": "2026-12-08T03:00:10+00:00",
+      "updatedAt": "2026-12-08T03:00:10+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Sinh Tồn Trên Đường Cao Tốc: Lách Luật Để Sống Sót | Đậu Đậu Vietsub",
+          "url": "https://www.youtube.com/watch?v=mOJA5vzx244",
+          "id": "mOJA5vzx244",
+          "duration": 10222,
+          "durationStr": "2:50:22",
+          "publishedAt": "2026-12-08T03:00:10+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_7297",
+      "title": "8 GIỜ 23 | Thức Tỉnh Hệ Thống Hải Thần, Từ Ngư Dân Nghèo Nghịch Tập, Một Mẻ Lưới Kiếm 54.000 Tệ!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 30230,
+      "totalDurationStr": "8 giờ 23 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: 🌊 Lâm Hải vốn là một ngư dân nghèo, cha mẹ qua đời trong một chuyến ra khơi, em gái mắc bệnh bạch cầu, bà nội tuổi cao sức yếu. Vì hoàn cảnh khó khăn, hắn còn bị vị hôn thê Tô Vãn Thanh công khai hủy hôn và chế giễu. 🐚 Giữa lúc cuộc sống rơi vào bế tắc, Lâm Hải vô tình tiếp xúc...",
+      "genres": [
+        "Đô thị / Ngôn tình",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/_SkbLzn7u7U/hqdefault.jpg",
+      "publishedAt": "2026-12-08T03:00:02+00:00",
+      "updatedAt": "2026-12-08T03:00:02+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "8 GIỜ 23 | Thức Tỉnh Hệ Thống Hải Thần, Từ Ngư Dân Nghèo Nghịch Tập, Một Mẻ Lưới Kiếm 54.000 Tệ!",
+          "url": "https://www.youtube.com/watch?v=_SkbLzn7u7U",
+          "id": "_SkbLzn7u7U",
+          "duration": 30230,
+          "durationStr": "8:23:50",
+          "publishedAt": "2026-12-08T03:00:02+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_7296",
+      "title": "Full P4 01~275 | Trọng Sinh Có Hệ Thống Bái Kim, Mỹ Nhân Khiến 5 Đại Lão Kinh Thành Mất Kiểm Soát",
+      "channelId": "tieumuoingontinh",
+      "channelName": "Tiểu Muội Ngôn Tình",
+      "channelUrl": "https://www.youtube.com/@TieuMuoiNgonTinh",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 15056,
+      "totalDurationStr": "4 giờ 10 phút",
+      "totalViews": 36,
+      "totalLikes": 10,
+      "review": "Bị gán mác ác nữ kiếp trước, Thẩm Niệm Hòa trọng sinh mang theo Hệ thống Công lược Khí vận. Từ sào huyệt đất khách đến thượng lưu Kinh Thành, cô dùng trí tuệ khuất phục trùm ngầm Tần Tẫn cùng dàn đại lão quyền thế, khiến tất cả phải mất kiểm soát vì mình. ❖ Thể loại: Phim Hoạt Hình 3D, Donghua Thuyết Minh, Tiên Tôn Trùng Sinh Đô Thị, Cơ Giáp Mạt Nhật,...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Võ hiệp / Cổ trang"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/AxJNVEygHuY/hqdefault.jpg",
+      "publishedAt": "2026-12-08T02:49:36+00:00",
+      "updatedAt": "2026-12-08T02:49:36+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 4",
+          "title": "Full P4 01~275 | Trọng Sinh Có Hệ Thống Bái Kim, Mỹ Nhân Khiến 5 Đại Lão Kinh Thành Mất Kiểm Soát",
+          "url": "https://www.youtube.com/watch?v=AxJNVEygHuY",
+          "id": "AxJNVEygHuY",
+          "duration": 15056,
+          "durationStr": "4:10:56",
+          "publishedAt": "2026-12-08T02:49:36+00:00",
+          "views": 36,
+          "likes": 10,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7295",
       "title": "【Mùa 1–2】Hóa Thân Thành Mèo Đen: Ta Từ Chối Bị Cục 749 Thu Dung!",
@@ -2712,7 +2826,7 @@
       "thumbnail": "https://i3.ytimg.com/vi/6l-sTqUKQzY/hqdefault.jpg",
       "publishedAt": "2026-11-26T09:00:10+00:00",
       "updatedAt": "2026-12-07T03:00:32+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -2783,7 +2897,7 @@
       "thumbnail": "https://i2.ytimg.com/vi/a-bs7QYrSqE/hqdefault.jpg",
       "publishedAt": "2026-12-07T03:00:19+00:00",
       "updatedAt": "2026-12-07T03:00:19+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
