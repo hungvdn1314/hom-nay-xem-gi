@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7311,
+    "totalFilms": 7313,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-08T09:45:37.469549+00:00",
+    "lastUpdated": "2026-12-08T10:01:02.070575+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -130,7 +130,7 @@ window.FILMS_DATA = {
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 765
+      "filmCount": 766
     },
     {
       "id": "naophangtutien",
@@ -230,7 +230,7 @@ window.FILMS_DATA = {
       "id": "mycherrysub2",
       "name": "Bản Tin Cherry",
       "url": "https://www.youtube.com/@MyCherrySub2",
-      "filmCount": 193,
+      "filmCount": 194,
       "groupId": "group_mycherrysub",
       "groupName": "Hệ Thống MyCherrySub"
     },
@@ -244,6 +244,138 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_7314",
+      "title": "16H24 THỎA MÃN (KẾT) | Võng Du Nạp Tiền Vô Hạn, Từ Game Thủ Nghèo Trở Thành Chúa Tể Hai Giới",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 59043,
+      "totalDurationStr": "16 giờ 24 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: 🎮 Tần Triết là một game thủ dành suốt hai năm theo đuổi đam mê. Trước áp lực nợ nần và yêu cầu phải kiếm được 100.000 tệ mỗi tháng từ cha mình, hắn buộc phải bán tháo trang bị, chuẩn bị từ bỏ trò chơi. 💰 Nào ngờ, lần quay thưởng cuối cùng lại mang đến cơ hội nạp tiền vô hạn, hoàn...",
+      "genres": [
+        "Trò chơi / Phó bản",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/Zp2tEu85hx8/hqdefault.jpg",
+      "publishedAt": "2026-12-08T10:00:16+00:00",
+      "updatedAt": "2026-12-08T10:00:16+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "16H24 THỎA MÃN (KẾT) | Võng Du Nạp Tiền Vô Hạn, Từ Game Thủ Nghèo Trở Thành Chúa Tể Hai Giới",
+          "url": "https://www.youtube.com/watch?v=Zp2tEu85hx8",
+          "id": "Zp2tEu85hx8",
+          "duration": 59043,
+          "durationStr": "16:24:03",
+          "publishedAt": "2026-12-08T10:00:16+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_7048",
+      "title": "Full Mùa 1-3 | Tận Thế Trăng Máu Ta Nâng Cấp Xe Bán Tải Thành Di Vật | Đậu Đậu Vietsub",
+      "channelId": "daudauvietsub",
+      "channelName": "Đậu Đậu Vietsub",
+      "channelUrl": "https://www.youtube.com/@daudau.vietsub",
+      "playlistUrl": null,
+      "totalParts": 2,
+      "partsStr": "2 phần",
+      "totalDurationSec": 58118,
+      "totalDurationStr": "16 giờ 08 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Full Mùa 1-3 | Tận Thế Trăng Máu Ta Nâng Cấp Xe Bán Tải Thành Di Vật | Đậu Đậu Vietsub 📋 THÔNG ĐIỆP TÍCH CỰC * Dù bị người đời gắn mác hay rơi vào nghịch cảnh khắc nghiệt, giá trị của bạn vẫn do chính bạn định nghĩa. Giữ vững bản lĩnh, tinh thần đồng đội và chút lạc quan hài hước sẽ giúp bạn biến thử thách thành bàn đạp để vươn lên và bảo vệ những điều...",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/RDGnUU0Qpp8/hqdefault.jpg",
+      "publishedAt": "2026-12-01T10:00:39+00:00",
+      "updatedAt": "2026-12-08T10:00:09+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 1-3",
+          "title": "Full Mùa 1-3 | Tận Thế Trăng Máu Ta Nâng Cấp Xe Bán Tải Thành Di Vật | Đậu Đậu Vietsub",
+          "url": "https://www.youtube.com/watch?v=RDGnUU0Qpp8",
+          "id": "RDGnUU0Qpp8",
+          "duration": 47419,
+          "durationStr": "13:10:19",
+          "publishedAt": "2026-12-01T10:00:39+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        },
+        {
+          "index": 2,
+          "label": "Mùa 4",
+          "title": "Full Mùa 4 | Tận Thế Trăng Máu Ta Nâng Cấp Xe Bán Tải Thành Di Vật | Đậu Đậu Vietsub",
+          "url": "https://www.youtube.com/watch?v=HtGpp9n3LxA",
+          "id": "HtGpp9n3LxA",
+          "duration": 10699,
+          "durationStr": "2:58:19",
+          "publishedAt": "2026-12-08T10:00:09+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "daudauvietsub",
+          "channelName": "Đậu Đậu Vietsub"
+        }
+      ],
+      "channelIds": [
+        "daudauvietsub"
+      ]
+    },
+    {
+      "id": "film_7315",
+      "title": "[Full] Bỏ Làm Chó Liếm Tôi Phát Hiện Bạn Game 3 Năm Ngoài Đời Lại Là Hoa Khôi Lạnh Lùng| MyCherrySub",
+      "channelId": "mycherrysub2",
+      "channelName": "Bản Tin Cherry",
+      "channelUrl": "https://www.youtube.com/@MyCherrySub2",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 8137,
+      "totalDurationStr": "2 giờ 15 phút",
+      "totalViews": 30,
+      "totalLikes": 3,
+      "review": "📽Phim: [Full] Bỏ Làm Chó Liếm Tôi Phát Hiện Bạn Game 3 Năm Ngoài Đời Lại Là Hoa Khôi Lạnh Lùng! | MyCherrySub Tóm tắt: Ba năm cấp ba tận tụy làm \"chó liếm\" cho Tô Vũ Tình, Lâm Triệt lại chỉ nhận về một câu \"đồng hương không thân\" phũ phàng ngay ngày đầu nhập học Đại học Giang. Tỉnh ngộ sau cú sốc, cậu dứt khoát cắt đứt, bỏ mặc cô ta tự xoay xở để bắt đầu...",
+      "genres": [
+        "Đô thị / Ngôn tình",
+        "Trò chơi / Phó bản"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/fKA_c6oEBGc/hqdefault.jpg",
+      "publishedAt": "2026-12-08T09:56:06+00:00",
+      "updatedAt": "2026-12-08T09:56:06+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "[Full] Bỏ Làm Chó Liếm Tôi Phát Hiện Bạn Game 3 Năm Ngoài Đời Lại Là Hoa Khôi Lạnh Lùng| MyCherrySub",
+          "url": "https://www.youtube.com/watch?v=fKA_c6oEBGc",
+          "id": "fKA_c6oEBGc",
+          "duration": 8137,
+          "durationStr": "2:15:37",
+          "publishedAt": "2026-12-08T09:56:06+00:00",
+          "views": 30,
+          "likes": 3,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_324",
       "title": "Phần 1: Một Giây Tu Luyện Vạn Năm, Phế Vật Nghịch Thiên Thành Võ Đế",
@@ -3568,7 +3700,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i.ytimg.com/vi/BL_-K9WnzIY/hqdefault.jpg",
       "publishedAt": "2026-11-07T00:00:00+00:00",
       "updatedAt": "2026-12-07T10:00:22+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3622,7 +3754,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i4.ytimg.com/vi/omJQtClXCnE/hqdefault.jpg",
       "publishedAt": "2026-12-07T10:00:10+00:00",
       "updatedAt": "2026-12-07T10:00:10+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -18754,44 +18886,6 @@ window.FILMS_DATA = {
           "isRedundant": false,
           "channelId": "naophangtutien",
           "channelName": "Não Phẳng Tu Tiên"
-        }
-      ]
-    },
-    {
-      "id": "film_7048",
-      "title": "Full Mùa 1-3 | Tận Thế Trăng Máu Ta Nâng Cấp Xe Bán Tải Thành Di Vật | Đậu Đậu Vietsub",
-      "channelId": "daudauvietsub",
-      "channelName": "Đậu Đậu Vietsub",
-      "channelUrl": "https://www.youtube.com/@daudau.vietsub",
-      "playlistUrl": null,
-      "totalParts": 1,
-      "partsStr": "1 phần (Phần 1)",
-      "totalDurationSec": 47419,
-      "totalDurationStr": "13 giờ 10 phút",
-      "totalViews": 0,
-      "totalLikes": 0,
-      "review": "Full Mùa 1-3 | Tận Thế Trăng Máu Ta Nâng Cấp Xe Bán Tải Thành Di Vật | Đậu Đậu Vietsub 📋 THÔNG ĐIỆP TÍCH CỰC * Dù bị người đời gắn mác hay rơi vào nghịch cảnh khắc nghiệt, giá trị của bạn vẫn do chính bạn định nghĩa. Giữ vững bản lĩnh, tinh thần đồng đội và chút lạc quan hài hước sẽ giúp bạn biến thử thách thành bàn đạp để vươn lên và bảo vệ những điều...",
-      "genres": [
-        "Sinh tồn / Mạt thế",
-        "Hệ thống / Thức tỉnh"
-      ],
-      "thumbnail": "https://i3.ytimg.com/vi/RDGnUU0Qpp8/hqdefault.jpg",
-      "publishedAt": "2026-12-01T10:00:39+00:00",
-      "updatedAt": "2026-12-01T10:00:39+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Mùa 1-3",
-          "title": "Full Mùa 1-3 | Tận Thế Trăng Máu Ta Nâng Cấp Xe Bán Tải Thành Di Vật | Đậu Đậu Vietsub",
-          "url": "https://www.youtube.com/watch?v=RDGnUU0Qpp8",
-          "id": "RDGnUU0Qpp8",
-          "duration": 47419,
-          "durationStr": "13:10:19",
-          "publishedAt": "2026-12-01T10:00:39+00:00",
-          "views": 0,
-          "likes": 0,
-          "isRedundant": false
         }
       ]
     },
