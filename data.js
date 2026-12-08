@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7305,
+    "totalFilms": 7306,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-08T06:15:47.489459+00:00",
+    "lastUpdated": "2026-12-08T06:30:43.270436+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -180,7 +180,7 @@ window.FILMS_DATA = {
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 184,
+      "filmCount": 185,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -244,6 +244,44 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_7308",
+      "title": "P1|【Thời Đại Toàn Dân Thức Tỉnh: Tôi Thức Tỉnh Nghề Đầu Bếp Cấp F Ư? Sai Rồi, Đó Chính Là Trù Thần!】",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 8398,
+      "totalDurationStr": "2 giờ 19 phút",
+      "totalViews": 12,
+      "totalLikes": 0,
+      "review": "🎬 【Thời Đại Toàn Dân Thức Tỉnh: Tôi Thức Tỉnh Nghề Đầu Bếp Cấp F Ư? Sai Rồi, Đó Chính Là Trù Thần!】 👨‍🍳 Trong thời đại toàn dân thức tỉnh nghề nghiệp, khi ai cũng mong sở hữu chức nghiệp chiến đấu mạnh mẽ, nam chính lại chỉ thức tỉnh nghề Đầu Bếp cấp F, bị mọi người xem thường! ⚡ Thế nhưng, chẳng ai ngờ rằng nghề nghiệp tưởng chừng yếu kém ấy lại ẩn chứa...",
+      "genres": [
+        "Trò chơi / Phó bản",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/WzzuG8mZN8o/hqdefault.jpg",
+      "publishedAt": "2026-12-08T06:19:40+00:00",
+      "updatedAt": "2026-12-08T06:19:40+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "P1|【Thời Đại Toàn Dân Thức Tỉnh: Tôi Thức Tỉnh Nghề Đầu Bếp Cấp F Ư? Sai Rồi, Đó Chính Là Trù Thần!】",
+          "url": "https://www.youtube.com/watch?v=WzzuG8mZN8o",
+          "id": "WzzuG8mZN8o",
+          "duration": 8398,
+          "durationStr": "2:19:58",
+          "publishedAt": "2026-12-08T06:19:40+00:00",
+          "views": 12,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7307",
       "title": "【Xuyên Không Vào Trò Chơi: Ta Thức Tỉnh Thân Phận Thần Tuyển, Vị Thần Chọn Ta Lại Muốn Ăn Thịt Ta!】",
