@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 9621,
+    "totalFilms": 9622,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-08T23:15:38.687696+00:00",
+    "lastUpdated": "2026-12-08T23:31:10.958086+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -282,7 +282,7 @@
       "id": "tieuhotutien",
       "name": "Tiểu Hồ Tu Tiên",
       "url": "https://www.youtube.com/@tieuhotutien",
-      "filmCount": 349
+      "filmCount": 350
     },
     {
       "id": "konreview",
@@ -310,6 +310,47 @@
     }
   ],
   "films": [
+    {
+      "id": "film_9891",
+      "title": "Mùa 1 | Tuyệt Thế Trùng Tiên: Lấy Linh Trùng Làm Đạo, Bước Lên Đỉnh Phong Tu Tiên!",
+      "channelId": "tieuhotutien",
+      "channelName": "Tiểu Hồ Tu Tiên",
+      "channelUrl": "https://www.youtube.com/@tieuhotutien",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 6761,
+      "totalDurationStr": "1 giờ 52 phút",
+      "totalViews": 15,
+      "totalLikes": 3,
+      "review": "Tuyệt Thế Trùng Tiên 3D – FULL Mùa 1 kể về hành trình ngự trùng tu tiên, nghịch thiên cải mệnh và khám phá những bí ẩn của thế giới tu chân. Giữa tu tiên giới đầy rẫy hiểm nguy, nhân vật chính lựa chọn con đường tu luyện khác biệt, lấy linh trùng làm nền tảng, tranh đoạt cơ duyên, đột phá cảnh giới và từng bước tiến tới đỉnh phong tiên đạo. Kênh chuyên...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Cao võ / Dị năng"
+      ],
+      "subGenres": [
+        "Kiếm tu / Tông môn / Cẩu đạo"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/dB7V58umeKM/hqdefault.jpg",
+      "publishedAt": "2026-12-08T23:23:52+00:00",
+      "updatedAt": "2026-12-08T23:23:52+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 1",
+          "title": "Mùa 1 | Tuyệt Thế Trùng Tiên: Lấy Linh Trùng Làm Đạo, Bước Lên Đỉnh Phong Tu Tiên!",
+          "url": "https://www.youtube.com/watch?v=dB7V58umeKM",
+          "id": "dB7V58umeKM",
+          "duration": 6761,
+          "durationStr": "1:52:41",
+          "publishedAt": "2026-12-08T23:23:52+00:00",
+          "views": 15,
+          "likes": 3,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_9890",
       "title": "MÙA 1– 3 | Chỉ Đi Xem Mắt, Không Ngờ Sư Phụ Thủy Thần Của Ta Lại Bị Lộ Thân Phận!",
@@ -4492,7 +4533,7 @@
       "thumbnail": "https://i2.ytimg.com/vi/-v_ltTvNMvQ/hqdefault.jpg",
       "publishedAt": "2026-12-07T23:19:19+00:00",
       "updatedAt": "2026-12-07T23:19:19+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
