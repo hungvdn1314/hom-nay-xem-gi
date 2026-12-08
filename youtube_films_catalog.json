@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 7291,
+    "totalFilms": 7292,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-08T01:31:10.643936+00:00",
+    "lastUpdated": "2026-12-08T01:45:40.021230+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -180,7 +180,7 @@
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 179,
+      "filmCount": 180,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -244,6 +244,43 @@
     }
   ],
   "films": [
+    {
+      "id": "film_7294",
+      "title": "Full Phần 1 | Xuyên Không Về Năm Đói Kém: Tôi Chống Đỡ Cả Bầu Trời Cho Ba Cô Bé Nhỏ!",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 15143,
+      "totalDurationStr": "4 giờ 12 phút",
+      "totalViews": 3,
+      "totalLikes": 2,
+      "review": "🎬 【Xuyên Không Về Năm Đói Kém: Tôi Chống Đỡ Cả Bầu Trời Cho Ba Cô Bé Nhỏ!】 🌾👧 Bất ngờ xuyên không về thời kỳ đói kém, nhân vật chính phải đối mặt với cuộc sống thiếu thốn, lương thực khan hiếm và vô vàn khó khăn. Thế nhưng, trước ba cô bé nhỏ cần được yêu thương và che chở, nhân vật chính quyết tâm không đầu hàng số phận. Từng bước tìm kiếm lương thực,...",
+      "genres": [
+        "Xuyên không / Trọng sinh"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/eZeDljogDbw/hqdefault.jpg",
+      "publishedAt": "2026-12-08T01:43:00+00:00",
+      "updatedAt": "2026-12-08T01:43:00+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full Phần 1 | Xuyên Không Về Năm Đói Kém: Tôi Chống Đỡ Cả Bầu Trời Cho Ba Cô Bé Nhỏ!",
+          "url": "https://www.youtube.com/watch?v=eZeDljogDbw",
+          "id": "eZeDljogDbw",
+          "duration": 15143,
+          "durationStr": "4:12:23",
+          "publishedAt": "2026-12-08T01:43:00+00:00",
+          "views": 3,
+          "likes": 2,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_6757",
       "title": "13 GIỜ THỎA MÃN | Mạt Thế Huyết Nguyệt: Dùng Điểm Sát Lục Nâng Cấp Vạn Vật, Chống Quỷ Dị!",
@@ -2837,7 +2874,7 @@
       "thumbnail": "https://i3.ytimg.com/vi/nKQONCrq_wk/hqdefault.jpg",
       "publishedAt": "2026-12-07T01:45:22+00:00",
       "updatedAt": "2026-12-07T01:45:22+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
