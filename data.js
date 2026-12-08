@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7296,
+    "totalFilms": 7297,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-08T03:31:00.104448+00:00",
+    "lastUpdated": "2026-12-08T03:45:37.828275+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -180,7 +180,7 @@ window.FILMS_DATA = {
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 181,
+      "filmCount": 182,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -244,6 +244,44 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_7299",
+      "title": "Full Phần 1 |【Chí Cao Sáng Thế Thần: Tôi Sở Hữu Trò Chơi Bồi Dưỡng Văn Minh!】",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 23837,
+      "totalDurationStr": "6 giờ 37 phút",
+      "totalViews": 5,
+      "totalLikes": 2,
+      "review": "🎬 【Chí Cao Sáng Thế Thần: Tôi Sở Hữu Trò Chơi Bồi Dưỡng Văn Minh!】 🌌👑 Nhân vật chính bất ngờ sở hữu một trò chơi bồi dưỡng văn minh vô cùng thần kỳ, mở ra con đường trở thành Chí Cao Sáng Thế Thần! Từ những nền văn minh sơ khai, hắn có thể từng bước thúc đẩy sự tiến hóa của sinh linh, phát triển các chủng tộc và kiến tạo thế giới của riêng mình. Mỗi...",
+      "genres": [
+        "Trò chơi / Phó bản",
+        "Ngự thú / Tiến hóa"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/OtUcWwVJbv0/hqdefault.jpg",
+      "publishedAt": "2026-12-08T03:42:10+00:00",
+      "updatedAt": "2026-12-08T03:42:10+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full Phần 1 |【Chí Cao Sáng Thế Thần: Tôi Sở Hữu Trò Chơi Bồi Dưỡng Văn Minh!】",
+          "url": "https://www.youtube.com/watch?v=OtUcWwVJbv0",
+          "id": "OtUcWwVJbv0",
+          "duration": 23837,
+          "durationStr": "6:37:17",
+          "publishedAt": "2026-12-08T03:42:10+00:00",
+          "views": 5,
+          "likes": 2,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_185",
       "title": "Ai Nói Công Tử Ăn Chơi Không Thể Làm Trạng Nguyên",
