@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 9615,
+    "totalFilms": 9617,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-08T13:58:47.106088+00:00",
+    "lastUpdated": "2026-12-08T14:30:54.633801+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -130,7 +130,7 @@ window.FILMS_DATA = {
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 770
+      "filmCount": 771
     },
     {
       "id": "naophangtutien",
@@ -282,7 +282,7 @@ window.FILMS_DATA = {
       "id": "tieuhotutien",
       "name": "Tiểu Hồ Tu Tiên",
       "url": "https://www.youtube.com/@tieuhotutien",
-      "filmCount": 346
+      "filmCount": 347
     },
     {
       "id": "konreview",
@@ -310,6 +310,84 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_9885",
+      "title": "12H42 THỎA MÃN | Xuyên Không Thành Ác Thiếu Đại Tống, Dùng Trí Tuệ Hiện Đại Khiến Bá Quan Khiếp Sợ",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 45720,
+      "totalDurationStr": "12 giờ 42 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "( Cảnh giới : 📌 Tóm Tắt Phim: 😂 Thạch Tiểu Phàm bất ngờ xuyên không về thời Đại Tống, vừa tỉnh lại đã phát hiện mình đang nằm trong quan tài. Thân phận mới của hắn lại là một thiếu gia ăn chơi, ngang ngược, nổi tiếng phá gia tại kinh thành. 💰 Mang theo kiến thức và tư duy hiện đại, hắn tận dụng danh tiếng phá gia chi tử để làm những việc không ai ngờ...",
+      "genres": [
+        "Xuyên không / Trọng sinh",
+        "Đô thị / Ngôn tình"
+      ],
+      "subGenres": [],
+      "thumbnail": "https://i1.ytimg.com/vi/4ZOhIWbfknU/hqdefault.jpg",
+      "publishedAt": "2026-12-08T14:30:13+00:00",
+      "updatedAt": "2026-12-08T14:30:13+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "12H42 THỎA MÃN | Xuyên Không Thành Ác Thiếu Đại Tống, Dùng Trí Tuệ Hiện Đại Khiến Bá Quan Khiếp Sợ",
+          "url": "https://www.youtube.com/watch?v=4ZOhIWbfknU",
+          "id": "4ZOhIWbfknU",
+          "duration": 45720,
+          "durationStr": "12:42:00",
+          "publishedAt": "2026-12-08T14:30:13+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_9886",
+      "title": "Thức Tỉnh Hệ Thống Tiền Thưởng: Mỗi Lần Truy Bắt Tội Phạm, Công Lực Lại Tăng Vọt!",
+      "channelId": "tieuhotutien",
+      "channelName": "Tiểu Hồ Tu Tiên",
+      "channelUrl": "https://www.youtube.com/@tieuhotutien",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 15440,
+      "totalDurationStr": "4 giờ 17 phút",
+      "totalViews": 419,
+      "totalLikes": 21,
+      "review": "Khởi đầu với hệ thống tiền thưởng thần bí, nam chính sở hữu khả năng tăng trưởng công lực thông qua những nhiệm vụ truy bắt tội phạm truy nã. Mỗi nhiệm vụ hoàn thành lại mở ra cơ hội nâng cao tu vi và khám phá sức mạnh mới. Hành trình nghịch thiên cải mệnh chính thức bắt đầu, với hàng loạt tình tiết bất ngờ, những màn đối đầu kịch tính và những thử thách...",
+      "genres": [
+        "Hệ thống / Thức tỉnh",
+        "Tu tiên / Huyền huyễn"
+      ],
+      "subGenres": [],
+      "thumbnail": "https://i4.ytimg.com/vi/OxTk7x4Ft-U/hqdefault.jpg",
+      "publishedAt": "2026-12-08T13:57:18+00:00",
+      "updatedAt": "2026-12-08T13:57:18+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Thức Tỉnh Hệ Thống Tiền Thưởng: Mỗi Lần Truy Bắt Tội Phạm, Công Lực Lại Tăng Vọt!",
+          "url": "https://www.youtube.com/watch?v=OxTk7x4Ft-U",
+          "id": "OxTk7x4Ft-U",
+          "duration": 15440,
+          "durationStr": "4:17:20",
+          "publishedAt": "2026-12-08T13:57:18+00:00",
+          "views": 419,
+          "likes": 21,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_9803",
       "title": "8 GIỜ | Cao Võ Trảm Thần - Mỗi Lần Vung Kiếm Đều Tăng Sức Mạnh, Một Kiếm Bảo Vệ Đại Hạ",
@@ -3883,7 +3961,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i.ytimg.com/vi/p2hD_9DFxVc/hqdefault.jpg",
       "publishedAt": "2026-11-09T00:00:00+00:00",
       "updatedAt": "2026-12-07T14:30:20+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -4016,7 +4094,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i1.ytimg.com/vi/dAIUAOU5AZE/hqdefault.jpg",
       "publishedAt": "2026-12-07T14:10:27+00:00",
       "updatedAt": "2026-12-07T14:10:38+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -4105,7 +4183,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i2.ytimg.com/vi/UYypCgtqz7Q/hqdefault.jpg",
       "publishedAt": "2026-12-07T14:08:31+00:00",
       "updatedAt": "2026-12-07T14:08:31+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -4146,7 +4224,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i1.ytimg.com/vi/hgOXddpltq0/hqdefault.jpg",
       "publishedAt": "2026-12-07T14:00:16+00:00",
       "updatedAt": "2026-12-07T14:00:16+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
