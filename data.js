@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7297,
+    "totalFilms": 7299,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-08T03:45:37.828275+00:00",
+    "lastUpdated": "2026-12-08T04:00:46.327793+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -130,7 +130,7 @@ window.FILMS_DATA = {
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 759
+      "filmCount": 760
     },
     {
       "id": "naophangtutien",
@@ -154,7 +154,7 @@ window.FILMS_DATA = {
       "id": "daudauvietsub",
       "name": "Đậu Đậu Vietsub",
       "url": "https://www.youtube.com/@daudau.vietsub",
-      "filmCount": 405
+      "filmCount": 406
     },
     {
       "id": "godsub",
@@ -244,6 +244,80 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_7301",
+      "title": "Được Tiểu Long Nữ Ban Mắt Thần Chàng Trai Nghèo Săn Hải Sản Đổi Đời | Đậu Đậu Vietsub",
+      "channelId": "daudauvietsub",
+      "channelName": "Đậu Đậu Vietsub",
+      "channelUrl": "https://www.youtube.com/@daudau.vietsub",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 8527,
+      "totalDurationStr": "2 giờ 22 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Được Tiểu Long Nữ Ban Mắt Thần Chàng Trai Nghèo Săn Hải Sản Đổi Đời | Đậu Đậu Vietsub 📋 TÓM TẮT : Long Kiến Xuyên cứu người nhận Thần Long Nhãn từ Tiểu Long Nữ, về quê săn hải sản đổi đời, tậu tàu cá, giúp đỡ người thân rồi chạm trán cá mập trắng 📋 THÔNG ĐIỆP TÍCH CỰC * Dù bị người đời gắn mác hay rơi vào nghịch cảnh khắc nghiệt, giá trị của bạn vẫn do...",
+      "genres": [
+        "Đô thị / Ngôn tình"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/QFopb_MS714/hqdefault.jpg",
+      "publishedAt": "2026-12-08T04:00:16+00:00",
+      "updatedAt": "2026-12-08T04:00:16+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Được Tiểu Long Nữ Ban Mắt Thần Chàng Trai Nghèo Săn Hải Sản Đổi Đời | Đậu Đậu Vietsub",
+          "url": "https://www.youtube.com/watch?v=QFopb_MS714",
+          "id": "QFopb_MS714",
+          "duration": 8527,
+          "durationStr": "2:22:07",
+          "publishedAt": "2026-12-08T04:00:16+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_7300",
+      "title": "10 GIỜ THỎA MÃN | Xuyên Thành Lãnh Chúa Thực Vật, Ta Biến Dị Giới Thành Game Cho Vạn Người Cày Cuốc",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 36438,
+      "totalDurationStr": "10 giờ 07 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: 🌿 Ngải Đức Adrian bất ngờ tỉnh dậy tại một thế giới xa lạ với cơ thể thực vật kỳ dị, đồng thời phát hiện bản thân đang cộng sinh với một sinh vật có ý thức tên là Tiểu Lục. 🎮 Đối mặt với tình trạng thiếu nhân lực và tài nguyên, hắn nảy ra một ý tưởng táo bạo: biến dị giới thành...",
+      "genres": [
+        "Trò chơi / Phó bản"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/Ed5d8e1ZBjc/hqdefault.jpg",
+      "publishedAt": "2026-12-08T04:00:14+00:00",
+      "updatedAt": "2026-12-08T04:00:14+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "10 GIỜ THỎA MÃN | Xuyên Thành Lãnh Chúa Thực Vật, Ta Biến Dị Giới Thành Game Cho Vạn Người Cày Cuốc",
+          "url": "https://www.youtube.com/watch?v=Ed5d8e1ZBjc",
+          "id": "Ed5d8e1ZBjc",
+          "duration": 36438,
+          "durationStr": "10:07:18",
+          "publishedAt": "2026-12-08T04:00:14+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7299",
       "title": "Full Phần 1 |【Chí Cao Sáng Thế Thần: Tôi Sở Hữu Trò Chơi Bồi Dưỡng Văn Minh!】",
@@ -2899,7 +2973,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i4.ytimg.com/vi/sAHwC04MKLs/hqdefault.jpg",
       "publishedAt": "2026-12-07T04:00:19+00:00",
       "updatedAt": "2026-12-07T04:00:19+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -2937,7 +3011,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i4.ytimg.com/vi/gUM6UJakSsI/hqdefault.jpg",
       "publishedAt": "2026-12-07T04:00:09+00:00",
       "updatedAt": "2026-12-07T04:00:09+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -2974,7 +3048,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i1.ytimg.com/vi/Psuk6gBe0gM/hqdefault.jpg",
       "publishedAt": "2026-12-07T03:46:33+00:00",
       "updatedAt": "2026-12-07T03:46:33+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
