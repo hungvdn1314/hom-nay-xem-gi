@@ -6,7 +6,7 @@
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-08T12:15:32.632495+00:00",
+    "lastUpdated": "2026-12-08T12:31:02.339597+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -3519,7 +3519,7 @@
       "totalLikes": 865,
       "publishedAt": "2026-10-05T00:00:00+00:00",
       "updatedAt": "2026-12-07T12:17:31+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "channelIds": [
         "thienanhstudio9",
         "vananhstudio"
