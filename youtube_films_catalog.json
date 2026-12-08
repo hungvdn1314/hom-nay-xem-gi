@@ -6,7 +6,7 @@
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-08T21:15:53.702347+00:00",
+    "lastUpdated": "2026-12-08T21:29:34.654913+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -310,6 +310,142 @@
     }
   ],
   "films": [
+    {
+      "id": "film_1955",
+      "title": "Sư Thúc Luyện Pháp Bảo Kỳ Quái, Vô Tình Khiến Cả Tu Tiên Giới Khiếp Sợ",
+      "channelId": "naophangtutien",
+      "channelIds": [
+        "naophangtutien"
+      ],
+      "channelName": "Não Phẳng Tu Tiên",
+      "channelUrl": "https://www.youtube.com/@nao-phang",
+      "playlistUrl": null,
+      "totalParts": 7,
+      "partsStr": "7 phần",
+      "totalDurationSec": 79873,
+      "totalDurationStr": "22 giờ 11 phút",
+      "totalViews": 44402,
+      "totalLikes": 0,
+      "review": "Tên Phim: Sư Thúc Luyện Pháp Bảo Kỳ Quái, Vô Tình Khiến Cả Tu Tiên Giới Khiếp Sợ 👉 “Video này chạy bằng cơm với niềm đam mê 🥲 Ai thương thì donate cho ad có động lực tiếp tục nha! Không có gì ngoài lòng biết ơn 🚀” Từ khoá: ✔ Phàm Nhân Bách Thế Thư ✔ Phim Hoạt Hình Trung Quốc ✔ Hoạt Hình 3D ✔ Hoạt Hình Xuyên Không ✔ Hoạt Hình Cổ Trang ✔ Hoạt Hình TQ ✔...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Võ hiệp / Cổ trang"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/j9hdKSE7yDs/hqdefault.jpg",
+      "publishedAt": "2026-10-13T00:00:00+00:00",
+      "updatedAt": "2026-12-08T21:26:25+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1-5",
+          "title": "Phần 1- 5(P2): Sư Thúc Luyện Pháp Bảo Kỳ Quái, Vô Tình Khiến Cả Tu Tiên Giới Khiếp Sợ",
+          "url": "https://www.youtube.com/watch?v=mrlaGzkZE_g",
+          "id": "mrlaGzkZE_g",
+          "duration": 16784,
+          "durationStr": "4:39:44",
+          "publishedAt": "2026-10-13T00:00:00+00:00",
+          "views": 6200,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "naophangtutien",
+          "channelName": "Não Phẳng Tu Tiên"
+        },
+        {
+          "index": 2,
+          "label": "Phần 1-5",
+          "title": "Phần 1- 5(P1):  Sư Thúc Luyện Pháp Bảo Kỳ Quái, Vô Tình Khiến Cả Tu Tiên Giới Khiếp Sợ",
+          "url": "https://www.youtube.com/watch?v=dkD8PulFb9g",
+          "id": "dkD8PulFb9g",
+          "duration": 16769,
+          "durationStr": "4:39:29",
+          "publishedAt": "2026-10-13T00:00:00+00:00",
+          "views": 10000,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "naophangtutien",
+          "channelName": "Não Phẳng Tu Tiên"
+        },
+        {
+          "index": 3,
+          "label": "Phần 6",
+          "title": "Phần 6: Sư Thúc Luyện Pháp Bảo Kỳ Quái, Vô Tình Khiến Cả Tu Tiên Giới Khiếp Sợ",
+          "url": "https://www.youtube.com/watch?v=cVkMN9_W_q0",
+          "id": "cVkMN9_W_q0",
+          "duration": 7844,
+          "durationStr": "2:10:44",
+          "publishedAt": "2026-10-13T00:00:00+00:00",
+          "views": 4500,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "naophangtutien",
+          "channelName": "Não Phẳng Tu Tiên"
+        },
+        {
+          "index": 4,
+          "label": "Phần 7",
+          "title": "Phần 7: Sư Thúc Luyện Pháp Bảo Kỳ Quái, Vô Tình Khiến Cả Tu Tiên Giới Khiếp Sợ",
+          "url": "https://www.youtube.com/watch?v=F9Jm7w0bu-M",
+          "id": "F9Jm7w0bu-M",
+          "duration": 9396,
+          "durationStr": "2:36:36",
+          "publishedAt": "2026-10-13T00:00:00+00:00",
+          "views": 4900,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "naophangtutien",
+          "channelName": "Não Phẳng Tu Tiên"
+        },
+        {
+          "index": 5,
+          "label": "Phần 8",
+          "title": "Phần 8: Sư Thúc Luyện Pháp Bảo Kỳ Quái, Vô Tình Khiến Cả Tu Tiên Giới Khiếp Sợ",
+          "url": "https://www.youtube.com/watch?v=NGmG0GZM7ZU",
+          "id": "NGmG0GZM7ZU",
+          "duration": 10839,
+          "durationStr": "3:00:39",
+          "publishedAt": "2026-10-13T00:00:00+00:00",
+          "views": 7800,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "naophangtutien",
+          "channelName": "Não Phẳng Tu Tiên"
+        },
+        {
+          "index": 6,
+          "label": "Phần 9",
+          "title": "Phần 9: Sư Thúc Luyện Pháp Bảo Kỳ Quái, Vô Tình Khiến Cả Tu Tiên Giới Khiếp Sợ",
+          "url": "https://www.youtube.com/watch?v=j9hdKSE7yDs",
+          "id": "j9hdKSE7yDs",
+          "duration": 10217,
+          "durationStr": "2:50:17",
+          "publishedAt": "2026-10-19T00:00:00+00:00",
+          "views": 11000,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "naophangtutien",
+          "channelName": "Não Phẳng Tu Tiên"
+        },
+        {
+          "index": 7,
+          "label": "Phần 11",
+          "title": "Phần 11: Sư Thúc Luyện Pháp Bảo Kỳ Quái, Vô Tình Khiến Cả Tu Tiên Giới Khiếp Sợ",
+          "url": "https://www.youtube.com/watch?v=aK2TdJLZge8",
+          "id": "aK2TdJLZge8",
+          "duration": 8024,
+          "durationStr": "2:13:44",
+          "publishedAt": "2026-12-08T21:26:25+00:00",
+          "views": 2,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "naophangtutien",
+          "channelName": "Não Phẳng Tu Tiên"
+        }
+      ],
+      "subGenres": [
+        "Kiếm tu / Tông môn / Cẩu đạo"
+      ]
+    },
     {
       "id": "film_557",
       "title": "Ngũ Linh Căn Tu Tiên, Ta Có Một Không Gian Thôn Phệ",
@@ -188468,127 +188604,6 @@
         "Sinh tồn biển / Đảo hoang",
         "Tổng tài / Hào môn / Học đường",
         "Phản diện / Đọc tâm / Hài hước"
-      ]
-    },
-    {
-      "id": "film_1955",
-      "title": "Sư Thúc Luyện Pháp Bảo Kỳ Quái, Vô Tình Khiến Cả Tu Tiên Giới Khiếp Sợ",
-      "channelId": "naophangtutien",
-      "channelIds": [
-        "naophangtutien"
-      ],
-      "channelName": "Não Phẳng Tu Tiên",
-      "channelUrl": "https://www.youtube.com/@nao-phang",
-      "playlistUrl": null,
-      "totalParts": 6,
-      "partsStr": "6 phần",
-      "totalDurationSec": 71849,
-      "totalDurationStr": "19 giờ 57 phút",
-      "totalViews": 44400,
-      "totalLikes": 0,
-      "review": "Tên Phim: Sư Thúc Luyện Pháp Bảo Kỳ Quái, Vô Tình Khiến Cả Tu Tiên Giới Khiếp Sợ 👉 “Video này chạy bằng cơm với niềm đam mê 🥲 Ai thương thì donate cho ad có động lực tiếp tục nha! Không có gì ngoài lòng biết ơn 🚀” Từ khoá: ✔ Phàm Nhân Bách Thế Thư ✔ Phim Hoạt Hình Trung Quốc ✔ Hoạt Hình 3D ✔ Hoạt Hình Xuyên Không ✔ Hoạt Hình Cổ Trang ✔ Hoạt Hình TQ ✔...",
-      "genres": [
-        "Tu tiên / Huyền huyễn",
-        "Võ hiệp / Cổ trang"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/j9hdKSE7yDs/hqdefault.jpg",
-      "publishedAt": "2026-10-13T00:00:00+00:00",
-      "updatedAt": "2026-10-19T00:00:00+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 1-5",
-          "title": "Phần 1- 5(P2): Sư Thúc Luyện Pháp Bảo Kỳ Quái, Vô Tình Khiến Cả Tu Tiên Giới Khiếp Sợ",
-          "url": "https://www.youtube.com/watch?v=mrlaGzkZE_g",
-          "id": "mrlaGzkZE_g",
-          "duration": 16784,
-          "durationStr": "4:39:44",
-          "publishedAt": "2026-10-13T00:00:00+00:00",
-          "views": 6200,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "naophangtutien",
-          "channelName": "Não Phẳng Tu Tiên"
-        },
-        {
-          "index": 2,
-          "label": "Phần 1-5",
-          "title": "Phần 1- 5(P1):  Sư Thúc Luyện Pháp Bảo Kỳ Quái, Vô Tình Khiến Cả Tu Tiên Giới Khiếp Sợ",
-          "url": "https://www.youtube.com/watch?v=dkD8PulFb9g",
-          "id": "dkD8PulFb9g",
-          "duration": 16769,
-          "durationStr": "4:39:29",
-          "publishedAt": "2026-10-13T00:00:00+00:00",
-          "views": 10000,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "naophangtutien",
-          "channelName": "Não Phẳng Tu Tiên"
-        },
-        {
-          "index": 3,
-          "label": "Phần 6",
-          "title": "Phần 6: Sư Thúc Luyện Pháp Bảo Kỳ Quái, Vô Tình Khiến Cả Tu Tiên Giới Khiếp Sợ",
-          "url": "https://www.youtube.com/watch?v=cVkMN9_W_q0",
-          "id": "cVkMN9_W_q0",
-          "duration": 7844,
-          "durationStr": "2:10:44",
-          "publishedAt": "2026-10-13T00:00:00+00:00",
-          "views": 4500,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "naophangtutien",
-          "channelName": "Não Phẳng Tu Tiên"
-        },
-        {
-          "index": 4,
-          "label": "Phần 7",
-          "title": "Phần 7: Sư Thúc Luyện Pháp Bảo Kỳ Quái, Vô Tình Khiến Cả Tu Tiên Giới Khiếp Sợ",
-          "url": "https://www.youtube.com/watch?v=F9Jm7w0bu-M",
-          "id": "F9Jm7w0bu-M",
-          "duration": 9396,
-          "durationStr": "2:36:36",
-          "publishedAt": "2026-10-13T00:00:00+00:00",
-          "views": 4900,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "naophangtutien",
-          "channelName": "Não Phẳng Tu Tiên"
-        },
-        {
-          "index": 5,
-          "label": "Phần 8",
-          "title": "Phần 8: Sư Thúc Luyện Pháp Bảo Kỳ Quái, Vô Tình Khiến Cả Tu Tiên Giới Khiếp Sợ",
-          "url": "https://www.youtube.com/watch?v=NGmG0GZM7ZU",
-          "id": "NGmG0GZM7ZU",
-          "duration": 10839,
-          "durationStr": "3:00:39",
-          "publishedAt": "2026-10-13T00:00:00+00:00",
-          "views": 7800,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "naophangtutien",
-          "channelName": "Não Phẳng Tu Tiên"
-        },
-        {
-          "index": 6,
-          "label": "Phần 9",
-          "title": "Phần 9: Sư Thúc Luyện Pháp Bảo Kỳ Quái, Vô Tình Khiến Cả Tu Tiên Giới Khiếp Sợ",
-          "url": "https://www.youtube.com/watch?v=j9hdKSE7yDs",
-          "id": "j9hdKSE7yDs",
-          "duration": 10217,
-          "durationStr": "2:50:17",
-          "publishedAt": "2026-10-19T00:00:00+00:00",
-          "views": 11000,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "naophangtutien",
-          "channelName": "Não Phẳng Tu Tiên"
-        }
-      ],
-      "subGenres": [
-        "Kiếm tu / Tông môn / Cẩu đạo"
       ]
     },
     {
