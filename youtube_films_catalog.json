@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 7314,
+    "totalFilms": 7317,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-08T10:45:33.011964+00:00",
+    "lastUpdated": "2026-12-08T11:01:00.915533+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -106,7 +106,7 @@
       "id": "tieumuoingontinh",
       "name": "Tiểu Muội Ngôn Tình",
       "url": "https://www.youtube.com/@TieuMuoiNgonTinh",
-      "filmCount": 100
+      "filmCount": 101
     },
     {
       "id": "cibiisub",
@@ -180,7 +180,7 @@
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 187,
+      "filmCount": 188,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -188,7 +188,7 @@
       "id": "akatsukireview",
       "name": "Akatsuki Review",
       "url": "https://www.youtube.com/@Akatsuki-KT",
-      "filmCount": 132
+      "filmCount": 133
     },
     {
       "id": "mianhstudio",
@@ -244,6 +244,118 @@
     }
   ],
   "films": [
+    {
+      "id": "film_7317",
+      "title": "Full 01~249 | Xuyên Thành Hai Pháo Hôi Nợ 1 Tỷ Tệ, Đôi Bạn Thân Bắt Tay Vả Mặt Tiểu Thư Trà Xanh!",
+      "channelId": "tieumuoingontinh",
+      "channelName": "Tiểu Muội Ngôn Tình",
+      "channelUrl": "https://www.youtube.com/@TieuMuoiNgonTinh",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 11971,
+      "totalDurationStr": "3 giờ 19 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Tác giả Sở Minh Yểu cùng bạn thân Thẩm Dữu Bạch bất ngờ xuyên sách, hóa thành em nuôi trà xanh và thiên kim giả phá sản, gánh nợ một tỷ tệ. Nhờ sự ăn ý lầy lội, cả hai liên tiếp vả mặt kẻ thù, lật tẩy Hệ Thống hắc ám và đổi đời rực rỡ. ❖ Thể loại: Phim Hoạt Hình 3D, Donghua Thuyết Minh, Tiên Tôn Trùng Sinh Đô Thị, Cơ Giáp Mạt Nhật, Phim Ngôn Tình Tổng...",
+      "genres": [
+        "Đô thị / Ngôn tình",
+        "Tu tiên / Huyền huyễn"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/zV8FQYmHSYM/hqdefault.jpg",
+      "publishedAt": "2026-12-08T11:00:27+00:00",
+      "updatedAt": "2026-12-08T11:00:27+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full 01~249 | Xuyên Thành Hai Pháo Hôi Nợ 1 Tỷ Tệ, Đôi Bạn Thân Bắt Tay Vả Mặt Tiểu Thư Trà Xanh!",
+          "url": "https://www.youtube.com/watch?v=zV8FQYmHSYM",
+          "id": "zV8FQYmHSYM",
+          "duration": 11971,
+          "durationStr": "3:19:31",
+          "publishedAt": "2026-12-08T11:00:27+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_7319",
+      "title": "Full SS1 | Dẫu Lệch Nhịp Thời Gian, Trái Tim Vẫn Hướng Về Em | Akatsuki Review",
+      "channelId": "akatsukireview",
+      "channelName": "Akatsuki Review",
+      "channelUrl": "https://www.youtube.com/@Akatsuki-KT",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 11933,
+      "totalDurationStr": "3 giờ 18 phút",
+      "totalViews": 3,
+      "totalLikes": 1,
+      "review": "Chúc mọi người có những phút giây xem phim vui vẻ, nhớ để lại bình luận và cho mình một like + subcribe nhé Mọi Người Ủng Hộ Mình 1 Ly Cafe☕ Để Mình Có Động Lực Làm Video Với Nha🥰🥰🥰 VCB:1026377599",
+      "genres": [
+        "Hoạt hình 3D Chọn Lọc"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/YGHy2Q6y_Ws/hqdefault.jpg",
+      "publishedAt": "2026-12-08T10:59:41+00:00",
+      "updatedAt": "2026-12-08T10:59:41+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 1",
+          "title": "Full SS1 | Dẫu Lệch Nhịp Thời Gian, Trái Tim Vẫn Hướng Về Em | Akatsuki Review",
+          "url": "https://www.youtube.com/watch?v=YGHy2Q6y_Ws",
+          "id": "YGHy2Q6y_Ws",
+          "duration": 11933,
+          "durationStr": "3:18:53",
+          "publishedAt": "2026-12-08T10:59:41+00:00",
+          "views": 3,
+          "likes": 1,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_7318",
+      "title": "Cửa Kho Lạnh Thông Với Đại Minh: Tôi Buôn Bán Xuyên Thời Không, Dựa Vào Hàng Hóa Hiện Đại Để Đổi Đời",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 8566,
+      "totalDurationStr": "2 giờ 22 phút",
+      "totalViews": 14,
+      "totalLikes": 0,
+      "review": "🎬 【Cửa Kho Lạnh Thông Với Đại Minh: Tôi Buôn Bán Xuyên Thời Không, Dựa Vào Hàng Hóa Hiện Đại Để Đổi Đời!】 🚪 Nam chính bất ngờ phát hiện cánh cửa kho lạnh của mình có thể kết nối trực tiếp với thời Đại Minh, mở ra cơ hội buôn bán xuyên thời không chưa từng có! 📦 Những món hàng hiện đại tưởng chừng bình thường lại trở thành bảo vật quý giá trong mắt người...",
+      "genres": [
+        "Đô thị / Ngôn tình"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/5m2nK_NJT6o/hqdefault.jpg",
+      "publishedAt": "2026-12-08T10:51:06+00:00",
+      "updatedAt": "2026-12-08T10:51:06+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Cửa Kho Lạnh Thông Với Đại Minh: Tôi Buôn Bán Xuyên Thời Không, Dựa Vào Hàng Hóa Hiện Đại Để Đổi Đời",
+          "url": "https://www.youtube.com/watch?v=5m2nK_NJT6o",
+          "id": "5m2nK_NJT6o",
+          "duration": 8566,
+          "durationStr": "2:22:46",
+          "publishedAt": "2026-12-08T10:51:06+00:00",
+          "views": 14,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7316",
       "title": "8 GIỜ 50 | Mạt Thế Khoa Huyễn - Ta Tạo Game Triệu Hồi Người Chơi, Xây Dựng Đế Chế Phế Thổ",
@@ -3659,7 +3771,7 @@
       "thumbnail": "https://i2.ytimg.com/vi/-1G14xqMT0w/hqdefault.jpg",
       "publishedAt": "2026-12-07T11:00:28+00:00",
       "updatedAt": "2026-12-07T11:00:28+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3697,7 +3809,7 @@
       "thumbnail": "https://i3.ytimg.com/vi/ZPvpIGPAEeY/hqdefault.jpg",
       "publishedAt": "2026-12-07T11:00:03+00:00",
       "updatedAt": "2026-12-07T11:00:03+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
