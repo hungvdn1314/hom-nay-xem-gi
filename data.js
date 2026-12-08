@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 9620,
+    "totalFilms": 9621,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-08T22:30:53.122475+00:00",
+    "lastUpdated": "2026-12-08T22:45:46.132181+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -282,7 +282,7 @@ window.FILMS_DATA = {
       "id": "tieuhotutien",
       "name": "Tiểu Hồ Tu Tiên",
       "url": "https://www.youtube.com/@tieuhotutien",
-      "filmCount": 348
+      "filmCount": 349
     },
     {
       "id": "konreview",
@@ -310,6 +310,44 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_9890",
+      "title": "MÙA 1– 3 | Chỉ Đi Xem Mắt, Không Ngờ Sư Phụ Thủy Thần Của Ta Lại Bị Lộ Thân Phận!",
+      "channelId": "tieuhotutien",
+      "channelName": "Tiểu Hồ Tu Tiên",
+      "channelUrl": "https://www.youtube.com/@tieuhotutien",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 18840,
+      "totalDurationStr": "5 giờ 14 phút",
+      "totalViews": 4,
+      "totalLikes": 2,
+      "review": "Chỉ định tham gia một buổi xem mắt bình thường, nào ngờ bí mật về vị sư phụ Thủy Thần lại bất ngờ bị tiết lộ! Từ đây, cuộc sống tưởng chừng yên bình bắt đầu xuất hiện những biến cố khó lường. Liệu thân phận đặc biệt này còn ẩn giấu những bí mật gì? Cùng theo dõi trọn bộ mùa 1–3 để khám phá câu chuyện huyền huyễn đầy bất ngờ và thú vị! Kênh chuyên chia sẻ...",
+      "genres": [
+        "Tu tiên / Huyền huyễn"
+      ],
+      "subGenres": [],
+      "thumbnail": "https://i4.ytimg.com/vi/s0_RjCctBBA/hqdefault.jpg",
+      "publishedAt": "2026-12-08T22:42:53+00:00",
+      "updatedAt": "2026-12-08T22:42:53+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 1-3",
+          "title": "MÙA 1– 3 | Chỉ Đi Xem Mắt, Không Ngờ Sư Phụ Thủy Thần Của Ta Lại Bị Lộ Thân Phận!",
+          "url": "https://www.youtube.com/watch?v=s0_RjCctBBA",
+          "id": "s0_RjCctBBA",
+          "duration": 18840,
+          "durationStr": "5:14:00",
+          "publishedAt": "2026-12-08T22:42:53+00:00",
+          "views": 4,
+          "likes": 2,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_1955",
       "title": "Sư Thúc Luyện Pháp Bảo Kỳ Quái, Vô Tình Khiến Cả Tu Tiên Giới Khiếp Sợ",
