@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7317,
+    "totalFilms": 7319,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-08T11:01:00.915533+00:00",
+    "lastUpdated": "2026-12-08T11:15:38.840484+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -130,7 +130,7 @@ window.FILMS_DATA = {
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 767
+      "filmCount": 768
     },
     {
       "id": "naophangtutien",
@@ -154,7 +154,7 @@ window.FILMS_DATA = {
       "id": "daudauvietsub",
       "name": "Đậu Đậu Vietsub",
       "url": "https://www.youtube.com/@daudau.vietsub",
-      "filmCount": 407
+      "filmCount": 408
     },
     {
       "id": "godsub",
@@ -244,6 +244,82 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_7321",
+      "title": "Đầu Bếp SSS Giữa Bầy Yêu Thú Dùng Đồ Ăn Gánh Cả Quốc Gia! | Đậu Đậu Vietsub",
+      "channelId": "daudauvietsub",
+      "channelName": "Đậu Đậu Vietsub",
+      "channelUrl": "https://www.youtube.com/@daudau.vietsub",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 9163,
+      "totalDurationStr": "2 giờ 32 phút",
+      "totalViews": 35,
+      "totalLikes": 2,
+      "review": "Đầu Bếp SSS Giữa Bầy Yêu Thú Dùng Đồ Ăn Gánh Cả Quốc Gia! | Đậu Đậu Vietsub 📋 TÓM TẮT : Xuyên thành thiên tuyển giả yếu Đại Hạ, Lục Nhân dùng đầu bếp SSS, mưu kế sinh tồn, nấu ăn tăng chỉ số, săn quái cống hiến, đưa nước nhà lên top một 📋 THÔNG ĐIỆP TÍCH CỰC * Dù bị người đời gắn mác hay rơi vào nghịch cảnh khắc nghiệt, giá trị của bạn vẫn do chính bạn...",
+      "genres": [
+        "Hệ thống / Thức tỉnh",
+        "Sinh tồn / Mạt thế"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/TSoVsqj0sws/hqdefault.jpg",
+      "publishedAt": "2026-12-08T11:00:38+00:00",
+      "updatedAt": "2026-12-08T11:00:38+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Đầu Bếp SSS Giữa Bầy Yêu Thú Dùng Đồ Ăn Gánh Cả Quốc Gia! | Đậu Đậu Vietsub",
+          "url": "https://www.youtube.com/watch?v=TSoVsqj0sws",
+          "id": "TSoVsqj0sws",
+          "duration": 9163,
+          "durationStr": "2:32:43",
+          "publishedAt": "2026-12-08T11:00:38+00:00",
+          "views": 35,
+          "likes": 2,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_7320",
+      "title": "11H02 THỎA MÃN | Game Sinh Tồn Kinh Dị - Đọc Lén Tin Nhắn Quản Trị Viên, Biết Trước Mọi Nguy Hiểm",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 39758,
+      "totalDurationStr": "11 giờ 02 phút",
+      "totalViews": 272,
+      "totalLikes": 26,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: 🔥 Linh Độ bất ngờ bị kéo vào trò chơi sinh tồn kinh dị, nơi người chơi phải sống sót trong ký túc xá suốt bốn ngày trước sự tấn công của xác sống và những hiểm họa bí ẩn. 💎 Trong khi những người chơi khác vẫn đang hoang mang, hắn lại được gia nhập nhóm chat quản trị viên với thân...",
+      "genres": [
+        "Trò chơi / Phó bản",
+        "Quỷ dị / Linh dị"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/4VrooT7hX70/hqdefault.jpg",
+      "publishedAt": "2026-12-08T11:00:34+00:00",
+      "updatedAt": "2026-12-08T11:00:34+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "11H02 THỎA MÃN | Game Sinh Tồn Kinh Dị - Đọc Lén Tin Nhắn Quản Trị Viên, Biết Trước Mọi Nguy Hiểm",
+          "url": "https://www.youtube.com/watch?v=4VrooT7hX70",
+          "id": "4VrooT7hX70",
+          "duration": 39758,
+          "durationStr": "11:02:38",
+          "publishedAt": "2026-12-08T11:00:34+00:00",
+          "views": 272,
+          "likes": 26,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7317",
       "title": "Full 01~249 | Xuyên Thành Hai Pháo Hôi Nợ 1 Tỷ Tệ, Đôi Bạn Thân Bắt Tay Vả Mặt Tiểu Thư Trà Xanh!",
@@ -3704,7 +3780,7 @@ window.FILMS_DATA = {
         }
       ],
       "updatedAt": "2026-12-07T11:15:02+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "publishedAt": "2026-10-28T00:00:00+00:00",
       "totalViews": 6089,
       "totalLikes": 127,
@@ -3733,7 +3809,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i4.ytimg.com/vi/w9nXDuJpfUE/hqdefault.jpg",
       "publishedAt": "2026-12-07T11:11:10+00:00",
       "updatedAt": "2026-12-07T11:11:10+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
