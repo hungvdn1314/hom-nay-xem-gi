@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7322,
+    "totalFilms": 7323,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-08T13:01:05.929487+00:00",
+    "lastUpdated": "2026-12-08T13:15:39.899915+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -154,7 +154,7 @@ window.FILMS_DATA = {
       "id": "daudauvietsub",
       "name": "Đậu Đậu Vietsub",
       "url": "https://www.youtube.com/@daudau.vietsub",
-      "filmCount": 409
+      "filmCount": 410
     },
     {
       "id": "godsub",
@@ -244,6 +244,44 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_7325",
+      "title": "Tận Thế Cực Hàn Tích Trữ Sinh Tồn & Tiến Hóa Không Gian Để Đại Chiến Dị Chủng | Đậu Đậu Vietsub",
+      "channelId": "daudauvietsub",
+      "channelName": "Đậu Đậu Vietsub",
+      "channelUrl": "https://www.youtube.com/@daudau.vietsub",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 9822,
+      "totalDurationStr": "2 giờ 43 phút",
+      "totalViews": 24,
+      "totalLikes": 1,
+      "review": "Tận Thế Cực Hàn Tích Trữ Sinh Tồn & Tiến Hóa Không Gian Để Đại Chiến Dị Chủng | Đậu Đậu Vietsub 📋 TÓM TẮT : Lý Chiêu Ninh thức tỉnh không gian sinh tồn giữa chuỗi thiên tai cực đoan, cùng gia đình xây boong-ke, chống kẻ cướp và chiến đấu chống dị chủng quái vật để bảo vệ thôn Nam Loan 📋 THÔNG ĐIỆP TÍCH CỰC * Dù bị người đời gắn mác hay rơi vào nghịch...",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Ngự thú / Tiến hóa"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/Snoe4i7ZvVI/hqdefault.jpg",
+      "publishedAt": "2026-12-08T13:00:16+00:00",
+      "updatedAt": "2026-12-08T13:00:16+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Tận Thế Cực Hàn Tích Trữ Sinh Tồn & Tiến Hóa Không Gian Để Đại Chiến Dị Chủng | Đậu Đậu Vietsub",
+          "url": "https://www.youtube.com/watch?v=Snoe4i7ZvVI",
+          "id": "Snoe4i7ZvVI",
+          "duration": 9822,
+          "durationStr": "2:43:42",
+          "publishedAt": "2026-12-08T13:00:16+00:00",
+          "views": 24,
+          "likes": 1,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7324",
       "title": "[Full 3] Tưởng Cô Hàng Xóm Là Học Sinh Cấp 3, Ai Ngờ Lại Là Nữ Giáo Sư Đại Học! | MyCherrySub",
@@ -3362,7 +3400,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i4.ytimg.com/vi/7oq3GxpJK-c/hqdefault.jpg",
       "publishedAt": "2026-12-07T13:14:21+00:00",
       "updatedAt": "2026-12-07T13:14:21+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
