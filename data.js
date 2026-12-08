@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7319,
+    "totalFilms": 7320,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-08T12:00:48.060502+00:00",
+    "lastUpdated": "2026-12-08T12:15:32.632495+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -154,7 +154,7 @@ window.FILMS_DATA = {
       "id": "daudauvietsub",
       "name": "Đậu Đậu Vietsub",
       "url": "https://www.youtube.com/@daudau.vietsub",
-      "filmCount": 408
+      "filmCount": 409
     },
     {
       "id": "godsub",
@@ -244,6 +244,43 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_7322",
+      "title": "Từ Kẻ Thợ Rèn Vô Danh Đến Tân Sinh Viên Bị Cả Thế Giới Dòm Ngó! | Đậu Đậu Vietsub",
+      "channelId": "daudauvietsub",
+      "channelName": "Đậu Đậu Vietsub",
+      "channelUrl": "https://www.youtube.com/@daudau.vietsub",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 9249,
+      "totalDurationStr": "2 giờ 34 phút",
+      "totalViews": 26,
+      "totalLikes": 2,
+      "review": "Từ Kẻ Thợ Rèn Vô Danh Đến Tân Sinh Viên Bị Cả Thế Giới Dòm Ngó! | Đậu Đậu Vietsub 📋 TÓM TẮT : Phương Bạch từ Cựu Châu lên Tân Thị học tập, cùng điều tra viên phá âm mưu ô nhiễm, rồi khám phá bí mật bản thân bị Oán Hải chiếm hữu và chiến đấu giành lại bản ngã 📋 THÔNG ĐIỆP TÍCH CỰC * Dù bị người đời gắn mác hay rơi vào nghịch cảnh khắc nghiệt, giá trị của...",
+      "genres": [
+        "Hoạt hình 3D Chọn Lọc"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/WxBIa4DY23g/hqdefault.jpg",
+      "publishedAt": "2026-12-08T12:00:38+00:00",
+      "updatedAt": "2026-12-08T12:00:38+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Từ Kẻ Thợ Rèn Vô Danh Đến Tân Sinh Viên Bị Cả Thế Giới Dòm Ngó! | Đậu Đậu Vietsub",
+          "url": "https://www.youtube.com/watch?v=WxBIa4DY23g",
+          "id": "WxBIa4DY23g",
+          "duration": 9249,
+          "durationStr": "2:34:09",
+          "publishedAt": "2026-12-08T12:00:38+00:00",
+          "views": 26,
+          "likes": 2,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7321",
       "title": "Đầu Bếp SSS Giữa Bầy Yêu Thú Dùng Đồ Ăn Gánh Cả Quốc Gia! | Đậu Đậu Vietsub",
