@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 9617,
+    "totalFilms": 9619,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-08T14:30:54.633801+00:00",
+    "lastUpdated": "2026-12-08T14:45:59.659289+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -180,7 +180,7 @@ window.FILMS_DATA = {
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 187,
+      "filmCount": 188,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -282,7 +282,7 @@ window.FILMS_DATA = {
       "id": "tieuhotutien",
       "name": "Tiểu Hồ Tu Tiên",
       "url": "https://www.youtube.com/@tieuhotutien",
-      "filmCount": 347
+      "filmCount": 348
     },
     {
       "id": "konreview",
@@ -311,6 +311,85 @@ window.FILMS_DATA = {
   ],
   "films": [
     {
+      "id": "film_9888",
+      "title": "Vừa Bái Sư Đã Náo Loạn Tông Môn, Sư Tôn Cầu Xin Ta Đừng Thể Hiện!",
+      "channelId": "tieuhotutien",
+      "channelName": "Tiểu Hồ Tu Tiên",
+      "channelUrl": "https://www.youtube.com/@tieuhotutien",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 8010,
+      "totalDurationStr": "2 giờ 13 phút",
+      "totalViews": 31,
+      "totalLikes": 3,
+      "review": "Vừa được sư tôn thu nhận làm đệ tử, hắn quyết tâm thể hiện tài năng để khiến sư môn tự hào. Thế nhưng luyện đan thì nổ lò, luyện khí cũng nổ lò, ngay cả bố trí trận pháp cũng khiến cả đỉnh núi rung chuyển! Trước một đồ đệ chuyên gây họa, sư tôn chỉ biết bất lực thốt lên: “Đồ nhi, đừng thể hiện nữa, vi sư thực sự chịu hết nổi rồi!” Hành trình tu tiên đầy...",
+      "genres": [
+        "Tu tiên / Huyền huyễn"
+      ],
+      "subGenres": [
+        "Kiếm tu / Tông môn / Cẩu đạo"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/g2yYRECvir8/hqdefault.jpg",
+      "publishedAt": "2026-12-08T14:36:20+00:00",
+      "updatedAt": "2026-12-08T14:36:20+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Vừa Bái Sư Đã Náo Loạn Tông Môn, Sư Tôn Cầu Xin Ta Đừng Thể Hiện!",
+          "url": "https://www.youtube.com/watch?v=g2yYRECvir8",
+          "id": "g2yYRECvir8",
+          "duration": 8010,
+          "durationStr": "2:13:30",
+          "publishedAt": "2026-12-08T14:36:20+00:00",
+          "views": 31,
+          "likes": 3,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_9887",
+      "title": "Full Phần 1 | Hệ Thống Bày Hàng Vô Địch!",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 8353,
+      "totalDurationStr": "2 giờ 19 phút",
+      "totalViews": 36,
+      "totalLikes": 0,
+      "review": "🎬 【Hệ Thống Bày Hàng Vô Địch!】 🍜💰 Cuộc sống của nhân vật chính bất ngờ thay đổi khi kích hoạt được Hệ Thống Bày Hàng Vô Địch! Từ một người bán hàng bình thường, anh bắt đầu hành trình kinh doanh đầy thú vị, biến những món ăn dân dã thành tuyệt phẩm khiến thực khách mê mẩn. Những địa điểm bày hàng bất ngờ cùng các thử thách của hệ thống mở ra vô số cơ hội...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "subGenres": [],
+      "thumbnail": "https://i1.ytimg.com/vi/X0cz13zgI74/hqdefault.jpg",
+      "publishedAt": "2026-12-08T14:32:13+00:00",
+      "updatedAt": "2026-12-08T14:32:13+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full Phần 1 | Hệ Thống Bày Hàng Vô Địch!",
+          "url": "https://www.youtube.com/watch?v=X0cz13zgI74",
+          "id": "X0cz13zgI74",
+          "duration": 8353,
+          "durationStr": "2:19:13",
+          "publishedAt": "2026-12-08T14:32:13+00:00",
+          "views": 36,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
       "id": "film_9885",
       "title": "12H42 THỎA MÃN | Xuyên Không Thành Ác Thiếu Đại Tống, Dùng Trí Tuệ Hiện Đại Khiến Bá Quan Khiếp Sợ",
       "channelId": "2ksub",
@@ -321,8 +400,8 @@ window.FILMS_DATA = {
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 45720,
       "totalDurationStr": "12 giờ 42 phút",
-      "totalViews": 0,
-      "totalLikes": 0,
+      "totalViews": 269,
+      "totalLikes": 19,
       "review": "( Cảnh giới : 📌 Tóm Tắt Phim: 😂 Thạch Tiểu Phàm bất ngờ xuyên không về thời Đại Tống, vừa tỉnh lại đã phát hiện mình đang nằm trong quan tài. Thân phận mới của hắn lại là một thiếu gia ăn chơi, ngang ngược, nổi tiếng phá gia tại kinh thành. 💰 Mang theo kiến thức và tư duy hiện đại, hắn tận dụng danh tiếng phá gia chi tử để làm những việc không ai ngờ...",
       "genres": [
         "Xuyên không / Trọng sinh",
@@ -343,8 +422,8 @@ window.FILMS_DATA = {
           "duration": 45720,
           "durationStr": "12:42:00",
           "publishedAt": "2026-12-08T14:30:13+00:00",
-          "views": 0,
-          "likes": 0,
+          "views": 269,
+          "likes": 19,
           "isRedundant": false
         }
       ]
@@ -3916,7 +3995,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i1.ytimg.com/vi/PvwBgnHiMMg/hqdefault.jpg",
       "publishedAt": "2026-12-07T14:41:38+00:00",
       "updatedAt": "2026-12-07T14:41:38+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
