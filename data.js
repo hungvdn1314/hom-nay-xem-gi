@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7313,
+    "totalFilms": 7314,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-08T10:15:32.814210+00:00",
+    "lastUpdated": "2026-12-08T10:30:42.897493+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -130,7 +130,7 @@ window.FILMS_DATA = {
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 766
+      "filmCount": 767
     },
     {
       "id": "naophangtutien",
@@ -244,6 +244,44 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_7316",
+      "title": "8 GIỜ 50 | Mạt Thế Khoa Huyễn - Ta Tạo Game Triệu Hồi Người Chơi, Xây Dựng Đế Chế Phế Thổ",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 31734,
+      "totalDurationStr": "8 giờ 48 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: PC-9527 được giao nhiệm vụ khai thác tài nguyên trên hành tinh phế tích UX-829, nơi có khí hậu khắc nghiệt, sinh vật biến dị và tàn dư của nền văn minh đã sụp đổ. Tuy nhiên, nguồn ngân sách ít ỏi khiến hắn không thể thuê đủ nhân lực. 🎮 Để giải quyết vấn đề, hắn tạo ra trò chơi...",
+      "genres": [
+        "Trò chơi / Phó bản",
+        "Sinh tồn / Mạt thế"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/GE-wJZhkLeU/hqdefault.jpg",
+      "publishedAt": "2026-12-08T10:30:18+00:00",
+      "updatedAt": "2026-12-08T10:30:18+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "8 GIỜ 50 | Mạt Thế Khoa Huyễn - Ta Tạo Game Triệu Hồi Người Chơi, Xây Dựng Đế Chế Phế Thổ",
+          "url": "https://www.youtube.com/watch?v=GE-wJZhkLeU",
+          "id": "GE-wJZhkLeU",
+          "duration": 31734,
+          "durationStr": "8:48:54",
+          "publishedAt": "2026-12-08T10:30:18+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7314",
       "title": "16H24 THỎA MÃN (KẾT) | Võng Du Nạp Tiền Vô Hạn, Từ Game Thủ Nghèo Trở Thành Chúa Tể Hai Giới",
