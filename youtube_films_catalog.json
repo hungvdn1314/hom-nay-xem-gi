@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 7302,
+    "totalFilms": 7303,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-08T05:30:44.936703+00:00",
+    "lastUpdated": "2026-12-08T05:45:42.974297+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -154,7 +154,7 @@
       "id": "daudauvietsub",
       "name": "Đậu Đậu Vietsub",
       "url": "https://www.youtube.com/@daudau.vietsub",
-      "filmCount": 406
+      "filmCount": 407
     },
     {
       "id": "godsub",
@@ -244,6 +244,44 @@
     }
   ],
   "films": [
+    {
+      "id": "film_7305",
+      "title": "Trọng Sinh Mạt Thế: Có Hệ Thống Hoàn Trả Trăm Lần Ta Sống Sót Như Thần | Đậu Đậu Vietsub",
+      "channelId": "daudauvietsub",
+      "channelName": "Đậu Đậu Vietsub",
+      "channelUrl": "https://www.youtube.com/@daudau.vietsub",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 9042,
+      "totalDurationStr": "2 giờ 30 phút",
+      "totalViews": 74,
+      "totalLikes": 8,
+      "review": "Trọng Sinh Mạt Thế: Có Hệ Thống Hoàn Trả Trăm Lần Ta Sống Sót Như Thần | Đậu Đậu Vietsub 📋 TÓM TẮT : Bị phản bội giết hại ở kiếp trước, Lâm Mặc trọng sinh trước đại dịch mưa đỏ, dùng hệ thống hoàn trả trăm lần tích trữ vật tư vô hạn, củng cố căn cứ và phản công phe phái 📋 THÔNG ĐIỆP TÍCH CỰC * Dù bị người đời gắn mác hay rơi vào nghịch cảnh khắc nghiệt,...",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Xuyên không / Trọng sinh"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/pUW9qqdh4kY/hqdefault.jpg",
+      "publishedAt": "2026-12-08T05:31:22+00:00",
+      "updatedAt": "2026-12-08T05:31:22+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Trọng Sinh Mạt Thế: Có Hệ Thống Hoàn Trả Trăm Lần Ta Sống Sót Như Thần | Đậu Đậu Vietsub",
+          "url": "https://www.youtube.com/watch?v=pUW9qqdh4kY",
+          "id": "pUW9qqdh4kY",
+          "duration": 9042,
+          "durationStr": "2:30:42",
+          "publishedAt": "2026-12-08T05:31:22+00:00",
+          "views": 74,
+          "likes": 8,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7303",
       "title": "10H40 THỎA MÃN | Xuyên Sách Thành Thiếu Gia Phản Diện, Thức Tỉnh Hệ Thống Chính Nghĩa Đổi Thiên Mệnh",
