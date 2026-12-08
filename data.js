@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7310,
+    "totalFilms": 7311,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-08T09:30:37.365028+00:00",
+    "lastUpdated": "2026-12-08T09:45:37.469549+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -180,7 +180,7 @@ window.FILMS_DATA = {
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 186,
+      "filmCount": 187,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -244,6 +244,132 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_324",
+      "title": "Phần 1: Một Giây Tu Luyện Vạn Năm, Phế Vật Nghịch Thiên Thành Võ Đế",
+      "channelId": "naophangtutien",
+      "channelName": "Não Phẳng Tu Tiên",
+      "channelUrl": "https://www.youtube.com/@nao-phang",
+      "playlistUrl": null,
+      "totalParts": 4,
+      "partsStr": "4 phần",
+      "totalDurationSec": 53812,
+      "totalDurationStr": "14 giờ 56 phút",
+      "totalViews": 11067,
+      "totalLikes": 6,
+      "review": "",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Cao võ / Dị năng"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/3z-X85A0meo/hqdefault.jpg",
+      "publishedAt": "2026-11-18T10:49:42.537089+00:00",
+      "updatedAt": "2026-12-08T09:43:13+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Phần 1: Một Giây Tu Luyện Vạn Năm, Phế Vật Nghịch Thiên Thành Võ Đế",
+          "url": "https://www.youtube.com/watch?v=3z-X85A0meo",
+          "id": "3z-X85A0meo",
+          "duration": 28801,
+          "durationStr": "8:00:01",
+          "publishedAt": "2026-11-18T10:49:42.537089+00:00",
+          "views": 11000,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "naophangtutien",
+          "channelName": "Não Phẳng Tu Tiên"
+        },
+        {
+          "index": 2,
+          "label": "Phần 2",
+          "title": "Phần 2(1-136): Một Giây Tu Luyện Vạn Năm, Phế Vật Nghịch Thiên Thành Võ Đế",
+          "url": "https://www.youtube.com/watch?v=hFvHGjBwdRM",
+          "id": "hFvHGjBwdRM",
+          "duration": 8848,
+          "durationStr": "2:27:28",
+          "publishedAt": "2026-11-29T10:01:43+00:00",
+          "views": 34,
+          "likes": 3,
+          "isRedundant": false,
+          "channelId": "naophangtutien",
+          "channelName": "Não Phẳng Tu Tiên"
+        },
+        {
+          "index": 3,
+          "label": "Phần 3",
+          "title": "Phần 3: Một Giây Tu Luyện Vạn Năm, Phế Vật Nghịch Thiên Thành Võ Đế",
+          "url": "https://www.youtube.com/watch?v=JyI3ogaok7U",
+          "id": "JyI3ogaok7U",
+          "duration": 7779,
+          "durationStr": "2:09:39",
+          "publishedAt": "2026-12-05T01:52:24+00:00",
+          "views": 33,
+          "likes": 3,
+          "isRedundant": false,
+          "channelId": "naophangtutien",
+          "channelName": "Não Phẳng Tu Tiên"
+        },
+        {
+          "index": 4,
+          "label": "Phần 4",
+          "title": "Phần 4: Một Giây Tu Luyện Vạn Năm, Phế Vật Nghịch Thiên Thành Võ Đế",
+          "url": "https://www.youtube.com/watch?v=Trm2JRVZIxs",
+          "id": "Trm2JRVZIxs",
+          "duration": 8384,
+          "durationStr": "2:19:44",
+          "publishedAt": "2026-12-08T09:43:13+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "naophangtutien",
+          "channelName": "Não Phẳng Tu Tiên"
+        }
+      ],
+      "channelIds": [
+        "naophangtutien"
+      ]
+    },
+    {
+      "id": "film_7313",
+      "title": "Full Phần 1 |【Thời Gian Ngừng Trôi 500 Năm: Tôi Dựa Vào Lỗi Game Để Thành Thần!】",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 8182,
+      "totalDurationStr": "2 giờ 16 phút",
+      "totalViews": 50,
+      "totalLikes": 7,
+      "review": "🎬 【Thời Gian Ngừng Trôi 500 Năm: Tôi Dựa Vào Lỗi Game Để Thành Thần!】 ⏳ Thời gian bất ngờ ngừng trôi suốt 500 năm, mở ra một cơ hội không tưởng để nam chính thay đổi vận mệnh của mình! 🎮 Trong thế giới vận hành theo những quy tắc trò chơi kỳ lạ, hắn phát hiện một lỗ hổng game đặc biệt, có thể trở thành chìa khóa giúp bản thân sở hữu sức mạnh vượt xa...",
+      "genres": [
+        "Trò chơi / Phó bản",
+        "Quỷ dị / Linh dị"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/hOrrYcStc_I/hqdefault.jpg",
+      "publishedAt": "2026-12-08T09:29:01+00:00",
+      "updatedAt": "2026-12-08T09:29:01+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full Phần 1 |【Thời Gian Ngừng Trôi 500 Năm: Tôi Dựa Vào Lỗi Game Để Thành Thần!】",
+          "url": "https://www.youtube.com/watch?v=hOrrYcStc_I",
+          "id": "hOrrYcStc_I",
+          "duration": 8182,
+          "durationStr": "2:16:22",
+          "publishedAt": "2026-12-08T09:29:01+00:00",
+          "views": 50,
+          "likes": 7,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7312",
       "title": "14H54 THỎA MÃN | Xuyên Không Thành Thế Tử Trấn Bắc, Một Mình Chống Gian Thần, Trấn Thủ Biên Cương",
@@ -3534,7 +3660,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i4.ytimg.com/vi/_PRqgiWdMnA/hqdefault.jpg",
       "publishedAt": "2026-12-07T09:42:10+00:00",
       "updatedAt": "2026-12-07T09:42:10+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -9888,79 +10014,6 @@ window.FILMS_DATA = {
           "likes": 3,
           "isRedundant": false
         }
-      ]
-    },
-    {
-      "id": "film_324",
-      "title": "Phần 1: Một Giây Tu Luyện Vạn Năm, Phế Vật Nghịch Thiên Thành Võ Đế",
-      "channelId": "naophangtutien",
-      "channelName": "Não Phẳng Tu Tiên",
-      "channelUrl": "https://www.youtube.com/@nao-phang",
-      "playlistUrl": null,
-      "totalParts": 3,
-      "partsStr": "3 phần",
-      "totalDurationSec": 45428,
-      "totalDurationStr": "12 giờ 37 phút",
-      "totalViews": 11067,
-      "totalLikes": 6,
-      "review": "",
-      "genres": [
-        "Tu tiên / Huyền huyễn",
-        "Cao võ / Dị năng"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/3z-X85A0meo/hqdefault.jpg",
-      "publishedAt": "2026-11-18T10:49:42.537089+00:00",
-      "updatedAt": "2026-12-05T01:52:24+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 1",
-          "title": "Phần 1: Một Giây Tu Luyện Vạn Năm, Phế Vật Nghịch Thiên Thành Võ Đế",
-          "url": "https://www.youtube.com/watch?v=3z-X85A0meo",
-          "id": "3z-X85A0meo",
-          "duration": 28801,
-          "durationStr": "8:00:01",
-          "publishedAt": "2026-11-18T10:49:42.537089+00:00",
-          "views": 11000,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "naophangtutien",
-          "channelName": "Não Phẳng Tu Tiên"
-        },
-        {
-          "index": 2,
-          "label": "Phần 2",
-          "title": "Phần 2(1-136): Một Giây Tu Luyện Vạn Năm, Phế Vật Nghịch Thiên Thành Võ Đế",
-          "url": "https://www.youtube.com/watch?v=hFvHGjBwdRM",
-          "id": "hFvHGjBwdRM",
-          "duration": 8848,
-          "durationStr": "2:27:28",
-          "publishedAt": "2026-11-29T10:01:43+00:00",
-          "views": 34,
-          "likes": 3,
-          "isRedundant": false,
-          "channelId": "naophangtutien",
-          "channelName": "Não Phẳng Tu Tiên"
-        },
-        {
-          "index": 3,
-          "label": "Phần 3",
-          "title": "Phần 3: Một Giây Tu Luyện Vạn Năm, Phế Vật Nghịch Thiên Thành Võ Đế",
-          "url": "https://www.youtube.com/watch?v=JyI3ogaok7U",
-          "id": "JyI3ogaok7U",
-          "duration": 7779,
-          "durationStr": "2:09:39",
-          "publishedAt": "2026-12-05T01:52:24+00:00",
-          "views": 33,
-          "likes": 3,
-          "isRedundant": false,
-          "channelId": "naophangtutien",
-          "channelName": "Não Phẳng Tu Tiên"
-        }
-      ],
-      "channelIds": [
-        "naophangtutien"
       ]
     },
     {
