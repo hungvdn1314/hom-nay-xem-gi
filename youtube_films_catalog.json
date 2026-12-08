@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 7308,
+    "totalFilms": 7309,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-08T08:01:11.224039+00:00",
+    "lastUpdated": "2026-12-08T08:15:41.574290+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -130,7 +130,7 @@
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 763
+      "filmCount": 764
     },
     {
       "id": "naophangtutien",
@@ -244,6 +244,132 @@
     }
   ],
   "films": [
+    {
+      "id": "film_670",
+      "title": "Thiên Tài Kỹ Thuật Chế Tạo Chiến Cơ Giáp, Từ Phế Vật Thành Cấp SSS",
+      "channelId": "hh3dtrungquoc",
+      "channelIds": [
+        "hh3dtrungquoc"
+      ],
+      "channelName": "Anime 3D Trung Quốc",
+      "channelUrl": "https://www.youtube.com/@HH3dTrungQuocAI",
+      "playlistUrl": null,
+      "totalParts": 4,
+      "partsStr": "4 phần",
+      "totalDurationSec": 33005,
+      "totalDurationStr": "9 giờ 10 phút",
+      "totalViews": 127045,
+      "totalLikes": 345,
+      "review": "[ Full ] Thiên Tài Kỹ Thuật Chế Tạo Chiến Cơ Giáp, Từ Phế Vật Thành Cấp SSS Cập nhật Anime, Hoạt Hình Trung Quốc Hay Và Hấp Dẫn Hằng Ngày ! Video được dịch và thuyết minh bởi Anime 3D Trung Quốc",
+      "genres": [
+        "Cao võ / Dị năng",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/lBypwzZFtL0/hqdefault.jpg",
+      "publishedAt": "2026-09-14T00:00:00+00:00",
+      "updatedAt": "2026-12-08T08:02:26+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Thiên Tài Kỹ Thuật Chế Tạo Chiến Cơ Giáp, Từ Phế Vật Thành Cấp SSS",
+          "url": "https://www.youtube.com/watch?v=_uz2USZm5o0",
+          "id": "_uz2USZm5o0",
+          "duration": 7700,
+          "durationStr": "2:08:20",
+          "publishedAt": "2026-09-14T00:00:00+00:00",
+          "views": 73000,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "hh3dtrungquoc",
+          "channelName": "Anime 3D Trung Quốc"
+        },
+        {
+          "index": 2,
+          "label": "Phần 2",
+          "title": "Phần 2 - Thiên Tài Kỹ Thuật Chế Tạo Chiến Cơ Giáp, Từ Phế Vật Thành Cấp SSS",
+          "url": "https://www.youtube.com/watch?v=lBypwzZFtL0",
+          "id": "lBypwzZFtL0",
+          "duration": 5630,
+          "durationStr": "1:33:50",
+          "publishedAt": "2026-09-14T00:00:00+00:00",
+          "views": 43000,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "hh3dtrungquoc",
+          "channelName": "Anime 3D Trung Quốc"
+        },
+        {
+          "index": 3,
+          "label": "Phần 4",
+          "title": "Phần 4 - Thiên Tài Kỹ Thuật Chế Tạo Chiến Cơ Giáp, Từ Phế Vật Thành Cấp SSS",
+          "url": "https://www.youtube.com/watch?v=d9gFZcsCTvQ",
+          "id": "d9gFZcsCTvQ",
+          "duration": 10773,
+          "durationStr": "2:59:33",
+          "publishedAt": "2026-11-13T00:00:00+00:00",
+          "views": 10953,
+          "likes": 338,
+          "isRedundant": false,
+          "channelId": "hh3dtrungquoc",
+          "channelName": "Anime 3D Trung Quốc"
+        },
+        {
+          "index": 4,
+          "label": "Phần 5",
+          "title": "Phần 5 - Thiên Tài Kỹ Thuật Chế Tạo Chiến Cơ Giáp, Từ Phế Vật Thành Cấp SSS",
+          "url": "https://www.youtube.com/watch?v=NgC0mxrxt4E",
+          "id": "NgC0mxrxt4E",
+          "duration": 8902,
+          "durationStr": "2:28:22",
+          "publishedAt": "2026-12-08T08:02:26+00:00",
+          "views": 92,
+          "likes": 7,
+          "isRedundant": false,
+          "channelId": "hh3dtrungquoc",
+          "channelName": "Anime 3D Trung Quốc"
+        }
+      ]
+    },
+    {
+      "id": "film_7311",
+      "title": "12H38 THỎA MÃN | Xuyên Không Thành Ngục Tốt, Thức Tỉnh Hệ Thống Biến Yêu Ma Thành Máy Cày Thuộc Tính",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 45520,
+      "totalDurationStr": "12 giờ 38 phút",
+      "totalViews": 220,
+      "totalLikes": 14,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: 🔥 Cố Thanh Phong bất ngờ xuyên không đến thế giới tu luyện, trở thành một ngục tốt chuyên canh giữ yêu ma tại Trấn Ma Tự. Tưởng rằng bản thân khó lòng sống sót, hắn lại thức tỉnh hệ thống Bị Yêu Ma Tấn Công Liền Mạnh Lên. ⚡ Yêu ma không những không thể gây sát thương cho hắn mà...",
+      "genres": [
+        "Quỷ dị / Linh dị",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/qtyD_vBZqFM/hqdefault.jpg",
+      "publishedAt": "2026-12-08T08:00:09+00:00",
+      "updatedAt": "2026-12-08T08:00:09+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "12H38 THỎA MÃN | Xuyên Không Thành Ngục Tốt, Thức Tỉnh Hệ Thống Biến Yêu Ma Thành Máy Cày Thuộc Tính",
+          "url": "https://www.youtube.com/watch?v=qtyD_vBZqFM",
+          "id": "qtyD_vBZqFM",
+          "duration": 45520,
+          "durationStr": "12:38:40",
+          "publishedAt": "2026-12-08T08:00:09+00:00",
+          "views": 220,
+          "likes": 14,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7310",
       "title": "Full Phần 1 |【Toàn Dân Ngự Thú: Tôi Thật Sự Không Bật Hack Đâu!】",
@@ -74260,79 +74386,6 @@
       ],
       "channelIds": [
         "zzzphim"
-      ]
-    },
-    {
-      "id": "film_670",
-      "title": "Thiên Tài Kỹ Thuật Chế Tạo Chiến Cơ Giáp, Từ Phế Vật Thành Cấp SSS",
-      "channelId": "hh3dtrungquoc",
-      "channelIds": [
-        "hh3dtrungquoc"
-      ],
-      "channelName": "Anime 3D Trung Quốc",
-      "channelUrl": "https://www.youtube.com/@HH3dTrungQuocAI",
-      "playlistUrl": null,
-      "totalParts": 3,
-      "partsStr": "3 phần",
-      "totalDurationSec": 24103,
-      "totalDurationStr": "6 giờ 41 phút",
-      "totalViews": 126953,
-      "totalLikes": 338,
-      "review": "[ Full ] Thiên Tài Kỹ Thuật Chế Tạo Chiến Cơ Giáp, Từ Phế Vật Thành Cấp SSS Cập nhật Anime, Hoạt Hình Trung Quốc Hay Và Hấp Dẫn Hằng Ngày ! Video được dịch và thuyết minh bởi Anime 3D Trung Quốc",
-      "genres": [
-        "Cao võ / Dị năng",
-        "Hệ thống / Thức tỉnh"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/lBypwzZFtL0/hqdefault.jpg",
-      "publishedAt": "2026-09-14T00:00:00+00:00",
-      "updatedAt": "2026-11-13T00:00:00+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 1",
-          "title": "Thiên Tài Kỹ Thuật Chế Tạo Chiến Cơ Giáp, Từ Phế Vật Thành Cấp SSS",
-          "url": "https://www.youtube.com/watch?v=_uz2USZm5o0",
-          "id": "_uz2USZm5o0",
-          "duration": 7700,
-          "durationStr": "2:08:20",
-          "publishedAt": "2026-09-14T00:00:00+00:00",
-          "views": 73000,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "hh3dtrungquoc",
-          "channelName": "Anime 3D Trung Quốc"
-        },
-        {
-          "index": 2,
-          "label": "Phần 2",
-          "title": "Phần 2 - Thiên Tài Kỹ Thuật Chế Tạo Chiến Cơ Giáp, Từ Phế Vật Thành Cấp SSS",
-          "url": "https://www.youtube.com/watch?v=lBypwzZFtL0",
-          "id": "lBypwzZFtL0",
-          "duration": 5630,
-          "durationStr": "1:33:50",
-          "publishedAt": "2026-09-14T00:00:00+00:00",
-          "views": 43000,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "hh3dtrungquoc",
-          "channelName": "Anime 3D Trung Quốc"
-        },
-        {
-          "index": 3,
-          "label": "Phần 4",
-          "title": "Phần 4 - Thiên Tài Kỹ Thuật Chế Tạo Chiến Cơ Giáp, Từ Phế Vật Thành Cấp SSS",
-          "url": "https://www.youtube.com/watch?v=d9gFZcsCTvQ",
-          "id": "d9gFZcsCTvQ",
-          "duration": 10773,
-          "durationStr": "2:59:33",
-          "publishedAt": "2026-11-13T00:00:00+00:00",
-          "views": 10953,
-          "likes": 338,
-          "isRedundant": false,
-          "channelId": "hh3dtrungquoc",
-          "channelName": "Anime 3D Trung Quốc"
-        }
       ]
     },
     {
