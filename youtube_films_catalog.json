@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 7309,
+    "totalFilms": 7310,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-08T08:45:42.795990+00:00",
+    "lastUpdated": "2026-12-08T09:00:46.918934+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -130,7 +130,7 @@
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 764
+      "filmCount": 765
     },
     {
       "id": "naophangtutien",
@@ -244,6 +244,132 @@
     }
   ],
   "films": [
+    {
+      "id": "film_7312",
+      "title": "14H54 THỎA MÃN | Xuyên Không Thành Thế Tử Trấn Bắc, Một Mình Chống Gian Thần, Trấn Thủ Biên Cương",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 53684,
+      "totalDurationStr": "14 giờ 54 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: 🔥 Tiêu Thần bất ngờ xuyên không thành Cửu công tử của Trấn Bắc Vương phủ. Phụ thân cùng tám vị ca ca đều tử trận, để lại hắn là nam đinh duy nhất còn sống của Tiêu gia trung liệt. ⚔️ Thi thể người thân còn chưa lạnh, triều đình đã ban thánh chỉ thu hồi binh quyền, đồng thời muốn...",
+      "genres": [
+        "Võ hiệp / Cổ trang",
+        "Xuyên không / Trọng sinh"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/r_dno5tWLu8/hqdefault.jpg",
+      "publishedAt": "2026-12-08T09:00:04+00:00",
+      "updatedAt": "2026-12-08T09:00:04+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "14H54 THỎA MÃN | Xuyên Không Thành Thế Tử Trấn Bắc, Một Mình Chống Gian Thần, Trấn Thủ Biên Cương",
+          "url": "https://www.youtube.com/watch?v=r_dno5tWLu8",
+          "id": "r_dno5tWLu8",
+          "duration": 53684,
+          "durationStr": "14:54:44",
+          "publishedAt": "2026-12-08T09:00:04+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_127",
+      "title": "Mạt Thế Tinh Chủ: Tất Cả Bắt Đầu Từ Con Số Không",
+      "channelId": "melacreview",
+      "channelName": "Mễ Lạc Review",
+      "channelUrl": "https://www.youtube.com/@M%E1%BB%85L%E1%BA%A1cReview",
+      "playlistUrl": null,
+      "totalParts": 4,
+      "partsStr": "4 phần",
+      "totalDurationSec": 57653,
+      "totalDurationStr": "16 giờ 00 phút",
+      "totalViews": 5697,
+      "totalLikes": 125,
+      "review": "Ủng hộ AD qua Tpbank 0396 0012 601 (NTL) or ghé shopee dưới cmt Mạt Thế Tinh Chủ: Tất Cả Bắt Đầu Từ Con Số Không Trần Bình Uyên trải qua hai mươi năm vùng vẫy nơi mạt thế, ngã xuống trong bước đường cùng, nhưng ngoài ý muốn lại trọng sinh trở về ngay trước thời khắc tai biến giáng lâm. Nắm rõ diễn biến tương lai trong lòng bàn tay, hắn sớm tích trữ vật.",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Xuyên không / Trọng sinh"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/H4w5p5BEzL4/hqdefault.jpg",
+      "publishedAt": "2026-11-15T00:00:00+00:00",
+      "updatedAt": "2026-12-08T08:43:37+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 1-3",
+          "title": "Mùa 1 - Mùa 3 | Mạt Thế Tinh Chủ: Tất Cả Bắt Đầu Từ Con Số Không",
+          "url": "https://www.youtube.com/watch?v=H4w5p5BEzL4",
+          "id": "H4w5p5BEzL4",
+          "duration": 28942,
+          "durationStr": "8:02:22",
+          "publishedAt": "2026-11-15T00:00:00+00:00",
+          "views": 5397,
+          "likes": 106,
+          "isRedundant": false,
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        },
+        {
+          "index": 2,
+          "label": "Mùa 4",
+          "title": "Mùa 4 | Mạt Thế Tinh Chủ: Tất Cả Bắt Đầu Từ Con Số Không",
+          "url": "https://www.youtube.com/watch?v=p39f-Pt4zBU",
+          "id": "p39f-Pt4zBU",
+          "duration": 9544,
+          "durationStr": "2:39:04",
+          "publishedAt": "2026-11-22T03:21:35+00:00",
+          "views": 153,
+          "likes": 10,
+          "isRedundant": false,
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        },
+        {
+          "index": 3,
+          "label": "Mùa 5",
+          "title": "Mùa 5 | Mạt Thế Tinh Chủ: Tất Cả Bắt Đầu Từ Con Số Không",
+          "url": "https://www.youtube.com/watch?v=VFh5s_DislA",
+          "id": "VFh5s_DislA",
+          "duration": 9055,
+          "durationStr": "2:30:55",
+          "publishedAt": "2026-11-28T18:48:55+00:00",
+          "views": 28,
+          "likes": 2,
+          "isRedundant": false,
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        },
+        {
+          "index": 4,
+          "label": "Mùa 6",
+          "title": "Mùa 6 | Mạt Thế Tinh Chủ: Tất Cả Bắt Đầu Từ Con Số Không",
+          "url": "https://www.youtube.com/watch?v=qmh5Ssrqo3A",
+          "id": "qmh5Ssrqo3A",
+          "duration": 10112,
+          "durationStr": "2:48:32",
+          "publishedAt": "2026-12-08T08:43:37+00:00",
+          "views": 119,
+          "likes": 7,
+          "isRedundant": false,
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        }
+      ],
+      "channelIds": [
+        "melacreview"
+      ]
+    },
     {
       "id": "film_7143",
       "title": "Phần 2- 1: Trảm Thần Quan Thân Thể Mang Thần Tai",
@@ -3446,7 +3572,7 @@
       "thumbnail": "https://i2.ytimg.com/vi/U9K8GzeishQ/hqdefault.jpg",
       "publishedAt": "2026-12-07T09:00:36+00:00",
       "updatedAt": "2026-12-07T09:00:36+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -26357,79 +26483,6 @@
           "likes": 0,
           "isRedundant": false
         }
-      ]
-    },
-    {
-      "id": "film_127",
-      "title": "Mạt Thế Tinh Chủ: Tất Cả Bắt Đầu Từ Con Số Không",
-      "channelId": "melacreview",
-      "channelName": "Mễ Lạc Review",
-      "channelUrl": "https://www.youtube.com/@M%E1%BB%85L%E1%BA%A1cReview",
-      "playlistUrl": null,
-      "totalParts": 3,
-      "partsStr": "3 phần",
-      "totalDurationSec": 47541,
-      "totalDurationStr": "13 giờ 12 phút",
-      "totalViews": 5578,
-      "totalLikes": 118,
-      "review": "Ủng hộ AD qua Tpbank 0396 0012 601 (NTL) or ghé shopee dưới cmt Mạt Thế Tinh Chủ: Tất Cả Bắt Đầu Từ Con Số Không Trần Bình Uyên trải qua hai mươi năm vùng vẫy nơi mạt thế, ngã xuống trong bước đường cùng, nhưng ngoài ý muốn lại trọng sinh trở về ngay trước thời khắc tai biến giáng lâm. Nắm rõ diễn biến tương lai trong lòng bàn tay, hắn sớm tích trữ vật.",
-      "genres": [
-        "Sinh tồn / Mạt thế",
-        "Xuyên không / Trọng sinh"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/H4w5p5BEzL4/hqdefault.jpg",
-      "publishedAt": "2026-11-15T00:00:00+00:00",
-      "updatedAt": "2026-11-28T18:48:55+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Mùa 1-3",
-          "title": "Mùa 1 - Mùa 3 | Mạt Thế Tinh Chủ: Tất Cả Bắt Đầu Từ Con Số Không",
-          "url": "https://www.youtube.com/watch?v=H4w5p5BEzL4",
-          "id": "H4w5p5BEzL4",
-          "duration": 28942,
-          "durationStr": "8:02:22",
-          "publishedAt": "2026-11-15T00:00:00+00:00",
-          "views": 5397,
-          "likes": 106,
-          "isRedundant": false,
-          "channelId": "melacreview",
-          "channelName": "Mễ Lạc Review"
-        },
-        {
-          "index": 2,
-          "label": "Mùa 4",
-          "title": "Mùa 4 | Mạt Thế Tinh Chủ: Tất Cả Bắt Đầu Từ Con Số Không",
-          "url": "https://www.youtube.com/watch?v=p39f-Pt4zBU",
-          "id": "p39f-Pt4zBU",
-          "duration": 9544,
-          "durationStr": "2:39:04",
-          "publishedAt": "2026-11-22T03:21:35+00:00",
-          "views": 153,
-          "likes": 10,
-          "isRedundant": false,
-          "channelId": "melacreview",
-          "channelName": "Mễ Lạc Review"
-        },
-        {
-          "index": 3,
-          "label": "Mùa 5",
-          "title": "Mùa 5 | Mạt Thế Tinh Chủ: Tất Cả Bắt Đầu Từ Con Số Không",
-          "url": "https://www.youtube.com/watch?v=VFh5s_DislA",
-          "id": "VFh5s_DislA",
-          "duration": 9055,
-          "durationStr": "2:30:55",
-          "publishedAt": "2026-11-28T18:48:55+00:00",
-          "views": 28,
-          "likes": 2,
-          "isRedundant": false,
-          "channelId": "melacreview",
-          "channelName": "Mễ Lạc Review"
-        }
-      ],
-      "channelIds": [
-        "melacreview"
       ]
     },
     {
