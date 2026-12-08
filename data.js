@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 7306,
+    "totalFilms": 7307,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-08T07:00:42.186960+00:00",
+    "lastUpdated": "2026-12-08T07:15:36.623698+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -130,7 +130,7 @@ window.FILMS_DATA = {
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 762
+      "filmCount": 763
     },
     {
       "id": "naophangtutien",
@@ -244,6 +244,202 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_6930",
+      "title": "20 GIỜ 40 THỎA MÃN | Tu Tiên: Hệ Thống Tặng 3 Thiên Phú, Ta Luyện Đan Kiếm Tiền Tu Trường Sinh!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 2,
+      "partsStr": "2 phần",
+      "totalDurationSec": 93906,
+      "totalDurationStr": "26 giờ 05 phút",
+      "totalViews": 0,
+      "totalLikes": 1,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: **TU TIÊN TRƯỜNG SINH – HỆ THỐNG TẶNG 3 THIÊN PHÚ, TA LUYỆN ĐAN KIẾM TIỀN NGHỊCH THIÊN ĐỔI MỆNH! | 20H44** ⚔️ **Tô Mộc Tiên** xuyên không thành một tán tu 70 tuổi, sở hữu Ngũ Hành Tạp Linh Căn và vừa đột phá Trúc Cơ. Không ngờ huyết mạch thiên tài vốn thuộc về hắn lại bị tiên tộc...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/qU1UMMFaGFc/hqdefault.jpg",
+      "publishedAt": "2026-11-29T10:00:01+00:00",
+      "updatedAt": "2026-12-08T07:15:05+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "20 GIỜ 40 THỎA MÃN | Tu Tiên: Hệ Thống Tặng 3 Thiên Phú, Ta Luyện Đan Kiếm Tiền Tu Trường Sinh!",
+          "url": "https://www.youtube.com/watch?v=qU1UMMFaGFc",
+          "id": "qU1UMMFaGFc",
+          "duration": 74644,
+          "durationStr": "20:44:04",
+          "publishedAt": "2026-11-29T10:00:01+00:00",
+          "views": 0,
+          "likes": 1,
+          "isRedundant": false
+        },
+        {
+          "index": 2,
+          "label": "Mùa 2",
+          "title": "SS2 | Tu Tiên: Hệ Thống Tặng 3 Thiên Phú, Ta Luyện Đan Kiếm Tiền Tu Trường Sinh!",
+          "url": "https://www.youtube.com/watch?v=DS3QFU9WDtU",
+          "id": "DS3QFU9WDtU",
+          "duration": 19262,
+          "durationStr": "5:21:02",
+          "publishedAt": "2026-12-08T07:15:05+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "2ksub",
+          "channelName": "2K Sub"
+        }
+      ],
+      "channelIds": [
+        "2ksub"
+      ]
+    },
+    {
+      "id": "film_1950",
+      "title": "Bị Cướp Về Làm Lô Đỉnh, Ta Còn Chưa Ra Tay Sư Tôn Đã Tự Ngã Vào Lòng",
+      "channelId": "naophangtutien",
+      "channelIds": [
+        "naophangtutien"
+      ],
+      "channelName": "Não Phẳng Tu Tiên",
+      "channelUrl": "https://www.youtube.com/@nao-phang",
+      "playlistUrl": null,
+      "totalParts": 5,
+      "partsStr": "5 phần",
+      "totalDurationSec": 53537,
+      "totalDurationStr": "14 giờ 52 phút",
+      "totalViews": 43312,
+      "totalLikes": 1,
+      "review": "",
+      "genres": [
+        "Tu tiên / Huyền huyễn"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/Dp4SoFYEMic/hqdefault.jpg",
+      "publishedAt": "2026-08-28T00:00:00+00:00",
+      "updatedAt": "2026-12-08T07:01:53+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1-2",
+          "title": "Phần 1-2: Bị Cướp Về Làm Lô Đỉnh, Ta Còn Chưa Ra Tay Sư Tôn Đã Tự Ngã Vào Lòng",
+          "url": "https://www.youtube.com/watch?v=lFmLeGYUkmU",
+          "id": "lFmLeGYUkmU",
+          "duration": 18556,
+          "durationStr": "5:09:16",
+          "publishedAt": "2026-08-28T00:00:00+00:00",
+          "views": 18000,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "naophangtutien",
+          "channelName": "Não Phẳng Tu Tiên"
+        },
+        {
+          "index": 2,
+          "label": "Phần 3",
+          "title": "Phần 3: Bị Cướp Về Làm Lô Đỉnh, Ta Còn Chưa Ra Tay Sư Tôn Đã Tự Ngã Vào Lòng",
+          "url": "https://www.youtube.com/watch?v=Dp4SoFYEMic",
+          "id": "Dp4SoFYEMic",
+          "duration": 9178,
+          "durationStr": "2:32:58",
+          "publishedAt": "2026-08-30T00:00:00+00:00",
+          "views": 15000,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "naophangtutien",
+          "channelName": "Não Phẳng Tu Tiên"
+        },
+        {
+          "index": 3,
+          "label": "Phần 4",
+          "title": "Phần 4: Bị Cướp Về Làm Lô Đỉnh, Ta Còn Chưa Ra Tay Sư Tôn Đã Tự Ngã Vào Lòng",
+          "url": "https://www.youtube.com/watch?v=ebM310-Tpe8",
+          "id": "ebM310-Tpe8",
+          "duration": 7464,
+          "durationStr": "2:04:24",
+          "publishedAt": "2026-10-05T00:00:00+00:00",
+          "views": 4300,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "naophangtutien",
+          "channelName": "Não Phẳng Tu Tiên"
+        },
+        {
+          "index": 4,
+          "label": "Phần 5",
+          "title": "Phần 5: Bị Cướp Về Làm Lô Đỉnh, Ta Còn Chưa Ra Tay Sư Tôn Đã Tự Ngã Vào Lòng",
+          "url": "https://www.youtube.com/watch?v=QETc0ZQHB7M",
+          "id": "QETc0ZQHB7M",
+          "duration": 10404,
+          "durationStr": "2:53:24",
+          "publishedAt": "2026-10-05T00:00:00+00:00",
+          "views": 6000,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "naophangtutien",
+          "channelName": "Não Phẳng Tu Tiên"
+        },
+        {
+          "index": 5,
+          "label": "Phần 6",
+          "title": "Phần 6: Bị Cướp Về Làm Lô Đỉnh, Ta Còn Chưa Ra Tay Sư Tôn Đã Tự Ngã Vào Lòng",
+          "url": "https://www.youtube.com/watch?v=aMraemFXvTE",
+          "id": "aMraemFXvTE",
+          "duration": 7935,
+          "durationStr": "2:12:15",
+          "publishedAt": "2026-12-08T07:01:53+00:00",
+          "views": 12,
+          "likes": 1,
+          "isRedundant": false,
+          "channelId": "naophangtutien",
+          "channelName": "Não Phẳng Tu Tiên"
+        }
+      ]
+    },
+    {
+      "id": "film_7309",
+      "title": "9 GIỜ 15 THỎA MÃN | Từ Kỵ Sĩ Khai Hoang Thành Lãnh Chúa, Thức Tỉnh Thiên Phú Biết Trước Tương Lai",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 33328,
+      "totalDurationStr": "9 giờ 15 phút",
+      "totalViews": 193,
+      "totalLikes": 11,
+      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: 🔥 Sinh ra trong một gia tộc quý tộc, Vi Luân không lựa chọn cuộc sống an nhàn mà quyết định trở thành Khai Thác Kỵ Sĩ, tự mình khai phá vùng đất mới và xây dựng lãnh địa riêng. 💎 Trong lễ trưởng thành, hắn thức tỉnh năng lực đặc biệt Vận Mệnh Chi Dực. Vào 8 giờ tối ngày mùng một...",
+      "genres": [
+        "Trò chơi / Phó bản",
+        "Võ hiệp / Cổ trang"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/NG0oE_YLEzM/hqdefault.jpg",
+      "publishedAt": "2026-12-08T07:00:38+00:00",
+      "updatedAt": "2026-12-08T07:00:38+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "9 GIỜ 15 THỎA MÃN | Từ Kỵ Sĩ Khai Hoang Thành Lãnh Chúa, Thức Tỉnh Thiên Phú Biết Trước Tương Lai",
+          "url": "https://www.youtube.com/watch?v=NG0oE_YLEzM",
+          "id": "NG0oE_YLEzM",
+          "duration": 33328,
+          "durationStr": "9:15:28",
+          "publishedAt": "2026-12-08T07:00:38+00:00",
+          "views": 193,
+          "likes": 11,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7308",
       "title": "P1|【Thời Đại Toàn Dân Thức Tỉnh: Tôi Thức Tỉnh Nghề Đầu Bếp Cấp F Ư? Sai Rồi, Đó Chính Là Trù Thần!】",
@@ -24318,44 +24514,6 @@ window.FILMS_DATA = {
           "publishedAt": "2026-11-29T10:00:25+00:00",
           "views": 0,
           "likes": 0,
-          "isRedundant": false
-        }
-      ]
-    },
-    {
-      "id": "film_6930",
-      "title": "20 GIỜ 40 THỎA MÃN | Tu Tiên: Hệ Thống Tặng 3 Thiên Phú, Ta Luyện Đan Kiếm Tiền Tu Trường Sinh!",
-      "channelId": "2ksub",
-      "channelName": "2K Sub",
-      "channelUrl": "https://www.youtube.com/@2KSUB2000",
-      "playlistUrl": null,
-      "totalParts": 1,
-      "partsStr": "1 phần (Phần 1)",
-      "totalDurationSec": 74644,
-      "totalDurationStr": "20 giờ 44 phút",
-      "totalViews": 0,
-      "totalLikes": 1,
-      "review": "Nhớ tăng tốc video 1,25 - 1,5 coi cho đã nhé ! Cảnh giới : 📌 Tóm Tắt Phim: **TU TIÊN TRƯỜNG SINH – HỆ THỐNG TẶNG 3 THIÊN PHÚ, TA LUYỆN ĐAN KIẾM TIỀN NGHỊCH THIÊN ĐỔI MỆNH! | 20H44** ⚔️ **Tô Mộc Tiên** xuyên không thành một tán tu 70 tuổi, sở hữu Ngũ Hành Tạp Linh Căn và vừa đột phá Trúc Cơ. Không ngờ huyết mạch thiên tài vốn thuộc về hắn lại bị tiên tộc...",
-      "genres": [
-        "Tu tiên / Huyền huyễn",
-        "Hệ thống / Thức tỉnh"
-      ],
-      "thumbnail": "https://i2.ytimg.com/vi/qU1UMMFaGFc/hqdefault.jpg",
-      "publishedAt": "2026-11-29T10:00:01+00:00",
-      "updatedAt": "2026-11-29T10:00:01+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 1",
-          "title": "20 GIỜ 40 THỎA MÃN | Tu Tiên: Hệ Thống Tặng 3 Thiên Phú, Ta Luyện Đan Kiếm Tiền Tu Trường Sinh!",
-          "url": "https://www.youtube.com/watch?v=qU1UMMFaGFc",
-          "id": "qU1UMMFaGFc",
-          "duration": 74644,
-          "durationStr": "20:44:04",
-          "publishedAt": "2026-11-29T10:00:01+00:00",
-          "views": 0,
-          "likes": 1,
           "isRedundant": false
         }
       ]
@@ -161184,93 +161342,6 @@ window.FILMS_DATA = {
           "isRedundant": false,
           "channelId": "akatsukireview",
           "channelName": "Akatsuki Review"
-        }
-      ]
-    },
-    {
-      "id": "film_1950",
-      "title": "Bị Cướp Về Làm Lô Đỉnh, Ta Còn Chưa Ra Tay Sư Tôn Đã Tự Ngã Vào Lòng",
-      "channelId": "naophangtutien",
-      "channelIds": [
-        "naophangtutien"
-      ],
-      "channelName": "Não Phẳng Tu Tiên",
-      "channelUrl": "https://www.youtube.com/@nao-phang",
-      "playlistUrl": null,
-      "totalParts": 4,
-      "partsStr": "4 phần",
-      "totalDurationSec": 45602,
-      "totalDurationStr": "12 giờ 40 phút",
-      "totalViews": 43300,
-      "totalLikes": 0,
-      "review": "",
-      "genres": [
-        "Tu tiên / Huyền huyễn"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/Dp4SoFYEMic/hqdefault.jpg",
-      "publishedAt": "2026-08-28T00:00:00+00:00",
-      "updatedAt": "2026-10-05T00:00:00+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 1-2",
-          "title": "Phần 1-2: Bị Cướp Về Làm Lô Đỉnh, Ta Còn Chưa Ra Tay Sư Tôn Đã Tự Ngã Vào Lòng",
-          "url": "https://www.youtube.com/watch?v=lFmLeGYUkmU",
-          "id": "lFmLeGYUkmU",
-          "duration": 18556,
-          "durationStr": "5:09:16",
-          "publishedAt": "2026-08-28T00:00:00+00:00",
-          "views": 18000,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "naophangtutien",
-          "channelName": "Não Phẳng Tu Tiên"
-        },
-        {
-          "index": 2,
-          "label": "Phần 3",
-          "title": "Phần 3: Bị Cướp Về Làm Lô Đỉnh, Ta Còn Chưa Ra Tay Sư Tôn Đã Tự Ngã Vào Lòng",
-          "url": "https://www.youtube.com/watch?v=Dp4SoFYEMic",
-          "id": "Dp4SoFYEMic",
-          "duration": 9178,
-          "durationStr": "2:32:58",
-          "publishedAt": "2026-08-30T00:00:00+00:00",
-          "views": 15000,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "naophangtutien",
-          "channelName": "Não Phẳng Tu Tiên"
-        },
-        {
-          "index": 3,
-          "label": "Phần 4",
-          "title": "Phần 4: Bị Cướp Về Làm Lô Đỉnh, Ta Còn Chưa Ra Tay Sư Tôn Đã Tự Ngã Vào Lòng",
-          "url": "https://www.youtube.com/watch?v=ebM310-Tpe8",
-          "id": "ebM310-Tpe8",
-          "duration": 7464,
-          "durationStr": "2:04:24",
-          "publishedAt": "2026-10-05T00:00:00+00:00",
-          "views": 4300,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "naophangtutien",
-          "channelName": "Não Phẳng Tu Tiên"
-        },
-        {
-          "index": 4,
-          "label": "Phần 5",
-          "title": "Phần 5: Bị Cướp Về Làm Lô Đỉnh, Ta Còn Chưa Ra Tay Sư Tôn Đã Tự Ngã Vào Lòng",
-          "url": "https://www.youtube.com/watch?v=QETc0ZQHB7M",
-          "id": "QETc0ZQHB7M",
-          "duration": 10404,
-          "durationStr": "2:53:24",
-          "publishedAt": "2026-10-05T00:00:00+00:00",
-          "views": 6000,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "naophangtutien",
-          "channelName": "Não Phẳng Tu Tiên"
         }
       ]
     },
