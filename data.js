@@ -6,7 +6,7 @@ window.FILMS_DATA = {
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 35,
-    "lastUpdated": "2026-12-07T23:55:45.135390+00:00",
+    "lastUpdated": "2026-12-08T00:01:19.929146+00:00",
     "totalChannelGroups": 27
   },
   "channels": [
@@ -2888,7 +2888,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i.ytimg.com/vi/8P-VpGtBPXM/hqdefault.jpg",
       "publishedAt": "2026-10-29T00:00:00+00:00",
       "updatedAt": "2026-12-07T00:00:02+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
