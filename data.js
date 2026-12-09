@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 9645,
+    "totalFilms": 9646,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-09T10:15:50.574679+00:00",
+    "lastUpdated": "2026-12-09T10:30:57.362041+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -180,7 +180,7 @@ window.FILMS_DATA = {
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 194,
+      "filmCount": 195,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -310,6 +310,46 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_9915",
+      "title": "Ngày Em Chia Tay, Tôi Hát Một Khúc Khiến Cả Mạng Xót Xa! Muốn Quay Lại, Tôi Lại Dùng Âm Nhạc Đáp Trả",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 8212,
+      "totalDurationStr": "2 giờ 16 phút",
+      "totalViews": 2,
+      "totalLikes": 0,
+      "review": "🎬 【Ngày Em Nói Chia Tay, Tôi Hát Một Khúc Khiến Cả Mạng Xót Xa! Ngày Em Muốn Quay Lại, Tôi Lại Dùng Âm Nhạc Đáp Trả!】 🎤💔 Ngày người con gái mình yêu nói lời chia tay, nhân vật chính lựa chọn gửi gắm mọi nỗi đau vào âm nhạc. Một ca khúc chất chứa tâm sự bất ngờ lay động hàng triệu trái tim, khiến cả cộng đồng mạng không khỏi xót xa. Thay vì chìm đắm trong...",
+      "genres": [
+        "Đô thị / Ngôn tình"
+      ],
+      "subGenres": [
+        "Đô thị âm nhạc / Showbiz"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/MbqkCU3RrOI/hqdefault.jpg",
+      "publishedAt": "2026-12-09T10:28:34+00:00",
+      "updatedAt": "2026-12-09T10:28:34+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Ngày Em Chia Tay, Tôi Hát Một Khúc Khiến Cả Mạng Xót Xa! Muốn Quay Lại, Tôi Lại Dùng Âm Nhạc Đáp Trả",
+          "url": "https://www.youtube.com/watch?v=MbqkCU3RrOI",
+          "id": "MbqkCU3RrOI",
+          "duration": 8212,
+          "durationStr": "2:16:52",
+          "publishedAt": "2026-12-09T10:28:34+00:00",
+          "views": 2,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_9914",
       "title": "Dị Năng Cấp F Lật Kèo Đoạt Thủ Khoa Nhờ Triệu Hồi Kiếm Tiên Truyền Thuyết | Đậu Đậu Vietsub",
@@ -3861,7 +3901,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i4.ytimg.com/vi/GE-wJZhkLeU/hqdefault.jpg",
       "publishedAt": "2026-12-08T10:30:18+00:00",
       "updatedAt": "2026-12-08T10:30:18+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -145082,7 +145122,7 @@ window.FILMS_DATA = {
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 7200,
       "totalDurationStr": "2 giờ 00 phút",
-      "totalViews": 5503,
+      "totalViews": 5504,
       "totalLikes": 82,
       "review": "Today, let's explore the episode | Transmigrating to the Beast Taming World, Possessing an SSSS-Level God-Level Evolution System",
       "genres": [
@@ -145106,7 +145146,7 @@ window.FILMS_DATA = {
           "duration": 7200,
           "durationStr": "2:00:00",
           "publishedAt": "2026-11-02T00:00:00+00:00",
-          "views": 5503,
+          "views": 5504,
           "likes": 82,
           "isRedundant": false
         }
