@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 9643,
+    "totalFilms": 9644,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-09T09:45:37.249343+00:00",
+    "lastUpdated": "2026-12-09T10:00:48.367805+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -130,7 +130,7 @@
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 777
+      "filmCount": 778
     },
     {
       "id": "naophangtutien",
@@ -310,6 +310,46 @@
     }
   ],
   "films": [
+    {
+      "id": "film_9913",
+      "title": "12 GIỜ 43 THỎA MÃN | Chán Cảnh Làm Thuê - Bán Cánh Gà Nướng Nhận Thưởng 50 Vạn, Khách Xếp Hàng Dài",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 45829,
+      "totalDurationStr": "12 giờ 43 phút",
+      "totalViews": 0,
+      "totalLikes": 1,
+      "review": "( Cảnh giới : 📌 Tóm Tắt Phim: 🔥 Chán ngán cuộc sống làm thuê, mức lương ít ỏi và những ngày tăng ca không lương, nhân vật chính bất ngờ thức tỉnh Hệ Thống Ẩm Thực, mở ra cơ hội thoát khỏi kiếp sống của một nhân viên công sở. 🍗 Nhiệm vụ đầu tiên của hệ thống là bán cánh gà nướng cay địa ngục trước cổng bệnh viện vào mỗi buổi tối. Chỉ cần hoàn thành nhiệm...",
+      "genres": [
+        "Hệ thống / Thức tỉnh"
+      ],
+      "subGenres": [
+        "Ẩm thực / Thần y / Nghề nghiệp"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/nf0yQtG7zJQ/hqdefault.jpg",
+      "publishedAt": "2026-12-09T10:00:05+00:00",
+      "updatedAt": "2026-12-09T10:00:05+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "12 GIỜ 43 THỎA MÃN | Chán Cảnh Làm Thuê - Bán Cánh Gà Nướng Nhận Thưởng 50 Vạn, Khách Xếp Hàng Dài",
+          "url": "https://www.youtube.com/watch?v=nf0yQtG7zJQ",
+          "id": "nf0yQtG7zJQ",
+          "duration": 45829,
+          "durationStr": "12:43:49",
+          "publishedAt": "2026-12-09T10:00:05+00:00",
+          "views": 0,
+          "likes": 1,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_9912",
       "title": "MÙA 1–3 | Toàn Dân Sinh Tồn: Chư Thần Mở Trò Chơi Sinh Tử, Ta Thức Tỉnh Thiên Phú Cấp Thần!",
@@ -3821,7 +3861,7 @@
       "thumbnail": "https://i3.ytimg.com/vi/Zp2tEu85hx8/hqdefault.jpg",
       "publishedAt": "2026-12-08T10:00:16+00:00",
       "updatedAt": "2026-12-08T10:00:16+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3860,7 +3900,7 @@
       "thumbnail": "https://i3.ytimg.com/vi/RDGnUU0Qpp8/hqdefault.jpg",
       "publishedAt": "2026-12-01T10:00:39+00:00",
       "updatedAt": "2026-12-08T10:00:09+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3920,7 +3960,7 @@
       "thumbnail": "https://i3.ytimg.com/vi/fKA_c6oEBGc/hqdefault.jpg",
       "publishedAt": "2026-12-08T09:56:06+00:00",
       "updatedAt": "2026-12-08T09:56:06+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3965,7 +4005,7 @@
       "thumbnail": "https://i4.ytimg.com/vi/3fEOKEP2E7E/hqdefault.jpg",
       "publishedAt": "2026-12-08T09:48:25+00:00",
       "updatedAt": "2026-12-08T09:48:25+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
