@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 9634,
+    "totalFilms": 9635,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-09T06:00:48.008255+00:00",
+    "lastUpdated": "2026-12-09T06:15:36.777985+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -180,7 +180,7 @@ window.FILMS_DATA = {
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 191,
+      "filmCount": 192,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -311,6 +311,47 @@ window.FILMS_DATA = {
   ],
   "films": [
     {
+      "id": "film_9904",
+      "title": "Miên Du Tinh Hải: Xuyên Không Đến Thế Giới Thú Nhân, Tạo Ra Những Trò Chơi Gây Sốt Toàn Liên Tinh",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 12811,
+      "totalDurationStr": "3 giờ 33 phút",
+      "totalViews": 8,
+      "totalLikes": 1,
+      "review": "🎬 【Miên Du Tinh Hải: Xuyên Không Đến Thế Giới Thú Nhân, Tôi Tạo Ra Những Trò Chơi Gây Sốt Toàn Liên Tinh!】 🎮🌌 Bất ngờ xuyên không đến thế giới thú nhân với nền văn minh liên tinh phát triển vượt bậc, nhân vật chính lựa chọn một con đường nghịch tập độc đáo: sáng tạo trò chơi! Bằng những ý tưởng mới lạ và khả năng sáng tạo của mình, nhân vật chính từng...",
+      "genres": [
+        "Trò chơi / Phó bản",
+        "Xuyên không / Trọng sinh"
+      ],
+      "subGenres": [
+        "Cơ giáp / Khoa huyễn / Tinh tế"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/D5xNkh6D68I/hqdefault.jpg",
+      "publishedAt": "2026-12-09T06:12:20.735509+00:00",
+      "updatedAt": "2026-12-09T06:12:20.735509+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Miên Du Tinh Hải: Xuyên Không Đến Thế Giới Thú Nhân, Tạo Ra Những Trò Chơi Gây Sốt Toàn Liên Tinh",
+          "url": "https://www.youtube.com/watch?v=D5xNkh6D68I",
+          "id": "D5xNkh6D68I",
+          "duration": 12811,
+          "durationStr": "3:33:31",
+          "publishedAt": "2026-12-09T06:12:20.735509+00:00",
+          "views": 8,
+          "likes": 1,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
       "id": "film_9903",
       "title": "15 GIỜ 16 THỎA MÃN | Hoàng Tử Thất Sủng - Càng Muốn Bị Ghét, Càng Được Triều Đình Trọng Dụng",
       "channelId": "2ksub",
@@ -321,8 +362,8 @@ window.FILMS_DATA = {
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 54981,
       "totalDurationStr": "15 giờ 16 phút",
-      "totalViews": 0,
-      "totalLikes": 0,
+      "totalViews": 245,
+      "totalLikes": 16,
       "review": "( Cảnh giới : 📌 Tóm Tắt Phim: 📌 Tóm Tắt Phim: 🔥 Xuyên không về thời cổ đại, Sở Phàm trở thành Lục hoàng tử không được sủng ái. Nguyên chủ vốn hiền lành, luôn nhẫn nhịn và giúp đỡ người khác, nhưng cuối cùng lại bị chính người thân lợi dụng, ép nhận tội thay huynh trưởng và mất đi vương vị. 💎 Sau khi xuyên không, Sở Phàm thức tỉnh Hệ Thống Hiền Vương. Mỗi...",
       "genres": [
         "Võ hiệp / Cổ trang",
@@ -332,8 +373,8 @@ window.FILMS_DATA = {
         "Cung đấu / Triều đình / Cổ đại"
       ],
       "thumbnail": "https://i.ytimg.com/vi/blfpFOLLj34/hqdefault.jpg",
-      "publishedAt": "2026-12-09T06:00:10.791024+00:00",
-      "updatedAt": "2026-12-09T06:00:10.791024+00:00",
+      "publishedAt": "2026-12-09T06:00:11+00:00",
+      "updatedAt": "2026-12-09T06:00:11+00:00",
       "isRecent24h": true,
       "parts": [
         {
@@ -344,9 +385,9 @@ window.FILMS_DATA = {
           "id": "blfpFOLLj34",
           "duration": 54981,
           "durationStr": "15:16:21",
-          "publishedAt": "2026-12-09T06:00:10.791024+00:00",
-          "views": 0,
-          "likes": 0,
+          "publishedAt": "2026-12-09T06:00:11+00:00",
+          "views": 245,
+          "likes": 16,
           "isRedundant": false
         }
       ]
@@ -4556,7 +4597,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i2.ytimg.com/vi/yc3JeK9Uh1E/hqdefault.jpg",
       "publishedAt": "2026-12-08T06:07:00+00:00",
       "updatedAt": "2026-12-08T06:07:00+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
