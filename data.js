@@ -6,7 +6,7 @@ window.FILMS_DATA = {
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-09T02:15:42.173760+00:00",
+    "lastUpdated": "2026-12-09T02:30:56.652913+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -180,7 +180,7 @@ window.FILMS_DATA = {
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 189,
+      "filmCount": 190,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -310,6 +310,247 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_611",
+      "title": "Cùng Xuyên Thành Vai Ở Rể Pháo Hôi Tôi Và Huynh Đệ Bắt Tay Lập Đế Chế Trăm Tỷ!",
+      "channelId": "mycherrysub",
+      "channelName": "MyCherrySub",
+      "channelUrl": "https://www.youtube.com/@MyCherrySub",
+      "playlistUrl": null,
+      "totalParts": 2,
+      "partsStr": "2 phần",
+      "totalDurationSec": 18194,
+      "totalDurationStr": "5 giờ 03 phút",
+      "totalViews": 96017,
+      "totalLikes": 4,
+      "review": "Cùng Xuyên Thành Vai Ở Rể Pháo Hôi Tôi Và Huynh Đệ Bắt Tay Lập Đế Chế Trăm Tỷ! — Tuyển tập hoạt hình 3D đặc sắc từ kênh MyCherrySub.",
+      "genres": [
+        "Đô thị / Ngôn tình"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/QyWN2xLhiR4/hqdefault.jpg",
+      "publishedAt": "2026-11-13T00:00:00+00:00",
+      "updatedAt": "2026-12-09T02:25:36+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "[Full] Cùng Xuyên Thành Vai Ở Rể Pháo Hôi Tôi Và Huynh Đệ Bắt Tay Lập Đế Chế Trăm Tỷ! | MyCherrySub",
+          "url": "https://www.youtube.com/watch?v=QyWN2xLhiR4",
+          "id": "QyWN2xLhiR4",
+          "duration": 9685,
+          "durationStr": "2:41:25",
+          "publishedAt": "2026-11-13T00:00:00+00:00",
+          "views": 96000,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "mycherrysub",
+          "channelName": "MyCherrySub"
+        },
+        {
+          "index": 2,
+          "label": "Phần 2",
+          "title": "[Full 2] Cùng Xuyên Thành Vai Ở Rể Pháo Hôi Tôi Và Huynh Đệ Bắt Tay Lập Đế Chế Trăm Tỷ | MyCherrySub",
+          "url": "https://www.youtube.com/watch?v=VpFKm70oM_w",
+          "id": "VpFKm70oM_w",
+          "duration": 8509,
+          "durationStr": "2:21:49",
+          "publishedAt": "2026-12-09T02:25:36+00:00",
+          "views": 17,
+          "likes": 4,
+          "isRedundant": false,
+          "channelId": "mycherrysub",
+          "channelName": "MyCherrySub"
+        }
+      ],
+      "channelIds": [
+        "mycherrysub"
+      ],
+      "subGenres": [
+        "Thần hào / Vả mặt",
+        "Phản diện / Đọc tâm / Hài hước"
+      ]
+    },
+    {
+      "id": "film_373",
+      "title": "Bị Cướp Mất Thiên Phú Cốt, Tôi Thức Tỉnh 10 Ô Trang Bị!",
+      "channelId": "vanmonggiao",
+      "channelName": "Vân Mộng Studio",
+      "channelUrl": "https://www.youtube.com/@vanmonggiao",
+      "playlistUrl": null,
+      "totalParts": 3,
+      "partsStr": "3 phần",
+      "totalDurationSec": 37017,
+      "totalDurationStr": "10 giờ 16 phút",
+      "review": "Bị Cướp Mất Thiên Phú Cốt, Tôi Thức Tỉnh 10 Ô Trang Bị!",
+      "genres": [
+        "Hệ thống / Thức tỉnh"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/weV-iKyJaPM/hqdefault.jpg",
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full Phần 1 |【Bị Cướp Mất Thiên Phú Cốt, Tôi Thức Tỉnh 10 Ô Trang Bị!】",
+          "url": "https://www.youtube.com/watch?v=weV-iKyJaPM",
+          "id": "weV-iKyJaPM",
+          "duration": 13601,
+          "durationStr": "3:46:41",
+          "isRedundant": false,
+          "views": 4410,
+          "likes": 64,
+          "publishedAt": "2026-11-05T00:00:00+00:00",
+          "channelId": "vanmonggiao",
+          "channelName": "Vân Mộng Studio"
+        },
+        {
+          "index": 2,
+          "label": "Phần 2",
+          "title": "Full Phần 2 |【Bị Cướp Mất Thiên Phú Cốt, Tôi Thức Tỉnh 10 Ô Trang Bị!】",
+          "url": "https://www.youtube.com/watch?v=q39xhBTEqkc",
+          "id": "q39xhBTEqkc",
+          "duration": 11857,
+          "durationStr": "3:17:37",
+          "publishedAt": "2026-11-17T13:15:50+00:00",
+          "views": 22,
+          "likes": 3,
+          "isRedundant": false,
+          "channelId": "vanmonggiao",
+          "channelName": "Vân Mộng Studio"
+        },
+        {
+          "index": 3,
+          "label": "Phần 3",
+          "title": "Full Phần 3 |【Bị Cướp Mất Thiên Phú Cốt, Tôi Thức Tỉnh 10 Ô Trang Bị!】",
+          "url": "https://www.youtube.com/watch?v=iyIy7QwUNcw",
+          "id": "iyIy7QwUNcw",
+          "duration": 11559,
+          "durationStr": "3:12:39",
+          "publishedAt": "2026-12-09T02:17:36+00:00",
+          "views": 13,
+          "likes": 1,
+          "isRedundant": false,
+          "channelId": "vananhstudio",
+          "channelName": "Vạn Ảnh Studio"
+        }
+      ],
+      "totalViews": 4445,
+      "totalLikes": 68,
+      "publishedAt": "2026-11-05T00:00:00+00:00",
+      "updatedAt": "2026-12-09T02:17:36+00:00",
+      "isRecent24h": true,
+      "channelIds": [
+        "vanmonggiao",
+        "vananhstudio"
+      ],
+      "subGenres": []
+    },
+    {
+      "id": "film_107",
+      "title": "Phế Vật Huyết Mạch Thức Tỉnh Công Pháp Thôn Thiên, Từng Bước Nghịch Mệnh Thành Võ Đế",
+      "channelId": "naophangtutien",
+      "channelName": "Não Phẳng Tu Tiên",
+      "channelUrl": "https://www.youtube.com/@nao-phang",
+      "playlistUrl": null,
+      "totalParts": 5,
+      "partsStr": "5 phần",
+      "totalDurationSec": 62932,
+      "totalDurationStr": "17 giờ 28 phút",
+      "totalViews": 27823,
+      "totalLikes": 2,
+      "review": "Phế Vật Huyết Mạch Thức Tỉnh Công Pháp Thôn Thiên, Từng Bước Nghịch Mệnh Thành Võ Đế — Tuyển tập hoạt hình 3D đặc sắc từ kênh Não Phẳng Tu Tiên.",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Cao võ / Dị năng"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/Wb9jDnSvvZI/hqdefault.jpg",
+      "publishedAt": "2026-11-02T10:49:42.537089+00:00",
+      "updatedAt": "2026-12-09T02:16:47+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Phần 1(Part 3): Phế Vật Huyết Mạch Thức Tỉnh Công Pháp Thôn Thiên, Từng Bước Nghịch Mệnh Thành Võ Đế",
+          "url": "https://www.youtube.com/watch?v=Wb9jDnSvvZI",
+          "id": "Wb9jDnSvvZI",
+          "duration": 13194,
+          "durationStr": "3:39:54",
+          "publishedAt": "2026-11-02T10:49:42.537089+00:00",
+          "views": 8000,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "naophangtutien",
+          "channelName": "Não Phẳng Tu Tiên"
+        },
+        {
+          "index": 2,
+          "label": "Phần 2",
+          "title": "Phần 2: Phế Vật Huyết Mạch Thức Tỉnh Công Pháp Thôn Thiên, Từng Bước Nghịch Mệnh Thành Võ Đế",
+          "url": "https://www.youtube.com/watch?v=Uaq8D1NYfZM",
+          "id": "Uaq8D1NYfZM",
+          "duration": 22516,
+          "durationStr": "6:15:16",
+          "publishedAt": "2026-11-11T10:49:42.537089+00:00",
+          "views": 7400,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "naophangtutien",
+          "channelName": "Não Phẳng Tu Tiên"
+        },
+        {
+          "index": 3,
+          "label": "Phần 2",
+          "title": "Phần 2- P2: Phế Vật Huyết Mạch Thức Tỉnh Công Pháp Thôn Thiên, Từng Bước Nghịch Mệnh Thành Võ Đế",
+          "url": "https://www.youtube.com/watch?v=q1qWd23p16w",
+          "id": "q1qWd23p16w",
+          "duration": 7919,
+          "durationStr": "2:11:59",
+          "publishedAt": "2026-11-15T10:49:42.537089+00:00",
+          "views": 8800,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "naophangtutien",
+          "channelName": "Não Phẳng Tu Tiên"
+        },
+        {
+          "index": 4,
+          "label": "Phần 2-3",
+          "title": "Phần 2-P3: Phế Vật Huyết Mạch Thức Tỉnh Công Pháp Thôn Thiên, Từng Bước Nghịch Mệnh Thành Võ Đế",
+          "url": "https://www.youtube.com/watch?v=gfgxKvgn5Kc",
+          "id": "gfgxKvgn5Kc",
+          "duration": 8243,
+          "durationStr": "2:17:23",
+          "publishedAt": "2026-11-22T10:49:42.537089+00:00",
+          "views": 3600,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "naophangtutien",
+          "channelName": "Não Phẳng Tu Tiên"
+        },
+        {
+          "index": 5,
+          "label": "Phần 2-4",
+          "title": "Phần 2-P4: Phế Vật Huyết Mạch Thức Tỉnh Công Pháp Thôn Thiên, Từng Bước Nghịch Mệnh Thành Võ Đế",
+          "url": "https://www.youtube.com/watch?v=jZnH5IlDQJM",
+          "id": "jZnH5IlDQJM",
+          "duration": 11060,
+          "durationStr": "3:04:20",
+          "publishedAt": "2026-12-09T02:16:47+00:00",
+          "views": 23,
+          "likes": 2,
+          "isRedundant": false,
+          "channelId": "naophangtutien",
+          "channelName": "Não Phẳng Tu Tiên"
+        }
+      ],
+      "channelIds": [
+        "naophangtutien"
+      ],
+      "subGenres": [
+        "Kiếm tu / Tông môn / Cẩu đạo"
+      ]
+    },
     {
       "id": "film_26",
       "title": "Bị Nguyền Chết Tuổi 40, Ta Kết 3 Đan Vượt Tam Sắc Lôi Kiếp",
@@ -56227,97 +56468,6 @@ window.FILMS_DATA = {
       ]
     },
     {
-      "id": "film_107",
-      "title": "Phế Vật Huyết Mạch Thức Tỉnh Công Pháp Thôn Thiên, Từng Bước Nghịch Mệnh Thành Võ Đế",
-      "channelId": "naophangtutien",
-      "channelName": "Não Phẳng Tu Tiên",
-      "channelUrl": "https://www.youtube.com/@nao-phang",
-      "playlistUrl": null,
-      "totalParts": 4,
-      "partsStr": "4 phần",
-      "totalDurationSec": 51872,
-      "totalDurationStr": "14 giờ 24 phút",
-      "totalViews": 27800,
-      "totalLikes": 0,
-      "review": "Phế Vật Huyết Mạch Thức Tỉnh Công Pháp Thôn Thiên, Từng Bước Nghịch Mệnh Thành Võ Đế — Tuyển tập hoạt hình 3D đặc sắc từ kênh Não Phẳng Tu Tiên.",
-      "genres": [
-        "Tu tiên / Huyền huyễn",
-        "Cao võ / Dị năng"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/Wb9jDnSvvZI/hqdefault.jpg",
-      "publishedAt": "2026-11-02T10:49:42.537089+00:00",
-      "updatedAt": "2026-11-22T10:49:42.537089+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 1",
-          "title": "Phần 1(Part 3): Phế Vật Huyết Mạch Thức Tỉnh Công Pháp Thôn Thiên, Từng Bước Nghịch Mệnh Thành Võ Đế",
-          "url": "https://www.youtube.com/watch?v=Wb9jDnSvvZI",
-          "id": "Wb9jDnSvvZI",
-          "duration": 13194,
-          "durationStr": "3:39:54",
-          "publishedAt": "2026-11-02T10:49:42.537089+00:00",
-          "views": 8000,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "naophangtutien",
-          "channelName": "Não Phẳng Tu Tiên"
-        },
-        {
-          "index": 2,
-          "label": "Phần 2",
-          "title": "Phần 2: Phế Vật Huyết Mạch Thức Tỉnh Công Pháp Thôn Thiên, Từng Bước Nghịch Mệnh Thành Võ Đế",
-          "url": "https://www.youtube.com/watch?v=Uaq8D1NYfZM",
-          "id": "Uaq8D1NYfZM",
-          "duration": 22516,
-          "durationStr": "6:15:16",
-          "publishedAt": "2026-11-11T10:49:42.537089+00:00",
-          "views": 7400,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "naophangtutien",
-          "channelName": "Não Phẳng Tu Tiên"
-        },
-        {
-          "index": 3,
-          "label": "Phần 2",
-          "title": "Phần 2- P2: Phế Vật Huyết Mạch Thức Tỉnh Công Pháp Thôn Thiên, Từng Bước Nghịch Mệnh Thành Võ Đế",
-          "url": "https://www.youtube.com/watch?v=q1qWd23p16w",
-          "id": "q1qWd23p16w",
-          "duration": 7919,
-          "durationStr": "2:11:59",
-          "publishedAt": "2026-11-15T10:49:42.537089+00:00",
-          "views": 8800,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "naophangtutien",
-          "channelName": "Não Phẳng Tu Tiên"
-        },
-        {
-          "index": 4,
-          "label": "Phần 2-3",
-          "title": "Phần 2-P3: Phế Vật Huyết Mạch Thức Tỉnh Công Pháp Thôn Thiên, Từng Bước Nghịch Mệnh Thành Võ Đế",
-          "url": "https://www.youtube.com/watch?v=gfgxKvgn5Kc",
-          "id": "gfgxKvgn5Kc",
-          "duration": 8243,
-          "durationStr": "2:17:23",
-          "publishedAt": "2026-11-22T10:49:42.537089+00:00",
-          "views": 3600,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "naophangtutien",
-          "channelName": "Não Phẳng Tu Tiên"
-        }
-      ],
-      "channelIds": [
-        "naophangtutien"
-      ],
-      "subGenres": [
-        "Kiếm tu / Tông môn / Cẩu đạo"
-      ]
-    },
-    {
       "id": "film_120",
       "title": "TRỌNG SINH Mang Thai 6 Tháng, Nàng Quyết Hòa Ly Với Hầu Phủ, Nào Ngờ Được Ban Hôn Cho Thái Tử!",
       "channelId": "zzzphim",
@@ -75858,64 +76008,6 @@ window.FILMS_DATA = {
       ],
       "channelIds": [
         "hoathinhmonganh"
-      ],
-      "subGenres": []
-    },
-    {
-      "id": "film_373",
-      "title": "Bị Cướp Mất Thiên Phú Cốt, Tôi Thức Tỉnh 10 Ô Trang Bị!",
-      "channelId": "vanmonggiao",
-      "channelName": "Vân Mộng Studio",
-      "channelUrl": "https://www.youtube.com/@vanmonggiao",
-      "playlistUrl": null,
-      "totalParts": 2,
-      "partsStr": "2 phần",
-      "totalDurationSec": 25458,
-      "totalDurationStr": "7 giờ 04 phút",
-      "review": "Bị Cướp Mất Thiên Phú Cốt, Tôi Thức Tỉnh 10 Ô Trang Bị!",
-      "genres": [
-        "Hệ thống / Thức tỉnh"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/weV-iKyJaPM/hqdefault.jpg",
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 1",
-          "title": "Full Phần 1 |【Bị Cướp Mất Thiên Phú Cốt, Tôi Thức Tỉnh 10 Ô Trang Bị!】",
-          "url": "https://www.youtube.com/watch?v=weV-iKyJaPM",
-          "id": "weV-iKyJaPM",
-          "duration": 13601,
-          "durationStr": "3:46:41",
-          "isRedundant": false,
-          "views": 4410,
-          "likes": 64,
-          "publishedAt": "2026-11-05T00:00:00+00:00",
-          "channelId": "vanmonggiao",
-          "channelName": "Vân Mộng Studio"
-        },
-        {
-          "index": 2,
-          "label": "Phần 2",
-          "title": "Full Phần 2 |【Bị Cướp Mất Thiên Phú Cốt, Tôi Thức Tỉnh 10 Ô Trang Bị!】",
-          "url": "https://www.youtube.com/watch?v=q39xhBTEqkc",
-          "id": "q39xhBTEqkc",
-          "duration": 11857,
-          "durationStr": "3:17:37",
-          "publishedAt": "2026-11-17T13:15:50+00:00",
-          "views": 22,
-          "likes": 3,
-          "isRedundant": false,
-          "channelId": "vanmonggiao",
-          "channelName": "Vân Mộng Studio"
-        }
-      ],
-      "totalViews": 4432,
-      "totalLikes": 67,
-      "publishedAt": "2026-11-05T00:00:00+00:00",
-      "updatedAt": "2026-11-17T13:15:50+00:00",
-      "isRecent24h": false,
-      "channelIds": [
-        "vanmonggiao"
       ],
       "subGenres": []
     },
@@ -98399,52 +98491,6 @@ window.FILMS_DATA = {
         "mycherrysub"
       ],
       "subGenres": []
-    },
-    {
-      "id": "film_611",
-      "title": "Cùng Xuyên Thành Vai Ở Rể Pháo Hôi Tôi Và Huynh Đệ Bắt Tay Lập Đế Chế Trăm Tỷ!",
-      "channelId": "mycherrysub",
-      "channelName": "MyCherrySub",
-      "channelUrl": "https://www.youtube.com/@MyCherrySub",
-      "playlistUrl": null,
-      "totalParts": 1,
-      "partsStr": "1 phần (Phần 1)",
-      "totalDurationSec": 9685,
-      "totalDurationStr": "2 giờ 41 phút",
-      "totalViews": 96000,
-      "totalLikes": 0,
-      "review": "Cùng Xuyên Thành Vai Ở Rể Pháo Hôi Tôi Và Huynh Đệ Bắt Tay Lập Đế Chế Trăm Tỷ! — Tuyển tập hoạt hình 3D đặc sắc từ kênh MyCherrySub.",
-      "genres": [
-        "Đô thị / Ngôn tình"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/QyWN2xLhiR4/hqdefault.jpg",
-      "publishedAt": "2026-11-13T00:00:00+00:00",
-      "updatedAt": "2026-11-13T00:00:00+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 1",
-          "title": "[Full] Cùng Xuyên Thành Vai Ở Rể Pháo Hôi Tôi Và Huynh Đệ Bắt Tay Lập Đế Chế Trăm Tỷ! | MyCherrySub",
-          "url": "https://www.youtube.com/watch?v=QyWN2xLhiR4",
-          "id": "QyWN2xLhiR4",
-          "duration": 9685,
-          "durationStr": "2:41:25",
-          "publishedAt": "2026-11-13T00:00:00+00:00",
-          "views": 96000,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "mycherrysub",
-          "channelName": "MyCherrySub"
-        }
-      ],
-      "channelIds": [
-        "mycherrysub"
-      ],
-      "subGenres": [
-        "Thần hào / Vả mặt",
-        "Phản diện / Đọc tâm / Hài hước"
-      ]
     },
     {
       "id": "film_612",
