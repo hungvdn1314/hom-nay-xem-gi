@@ -6,7 +6,7 @@ window.FILMS_DATA = {
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-09T04:45:47.133278+00:00",
+    "lastUpdated": "2026-12-09T05:00:48.443062+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -4633,7 +4633,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i3.ytimg.com/vi/JZm6qu2Mr4g/hqdefault.jpg",
       "publishedAt": "2026-12-08T05:00:31+00:00",
       "updatedAt": "2026-12-08T05:00:31+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -4671,7 +4671,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i1.ytimg.com/vi/DKf9Qdbx_wg/hqdefault.jpg",
       "publishedAt": "2026-12-08T05:00:17+00:00",
       "updatedAt": "2026-12-08T05:00:17+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -4712,7 +4712,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i1.ytimg.com/vi/P8uykatkteg/hqdefault.jpg",
       "publishedAt": "2026-12-08T04:59:07+00:00",
       "updatedAt": "2026-12-08T04:59:07+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -4753,7 +4753,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i4.ytimg.com/vi/3dyvoYAP5aw/hqdefault.jpg",
       "publishedAt": "2026-12-08T04:57:52+00:00",
       "updatedAt": "2026-12-08T04:57:52+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -4799,7 +4799,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i1.ytimg.com/vi/lQBT_3soVys/hqdefault.jpg",
       "publishedAt": "2026-12-08T04:51:32+00:00",
       "updatedAt": "2026-12-08T04:51:32+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -144476,7 +144476,7 @@ window.FILMS_DATA = {
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 7200,
       "totalDurationStr": "2 giờ 00 phút",
-      "totalViews": 5502,
+      "totalViews": 5501,
       "totalLikes": 82,
       "review": "Today, let's explore the episode | Transmigrating to the Beast Taming World, Possessing an SSSS-Level God-Level Evolution System",
       "genres": [
@@ -144500,7 +144500,7 @@ window.FILMS_DATA = {
           "duration": 7200,
           "durationStr": "2:00:00",
           "publishedAt": "2026-11-02T00:00:00+00:00",
-          "views": 5502,
+          "views": 5501,
           "likes": 82,
           "isRedundant": false
         }
