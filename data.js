@@ -6,7 +6,7 @@ window.FILMS_DATA = {
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-08T23:45:46.250089+00:00",
+    "lastUpdated": "2026-12-09T00:01:03.497507+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -310,6 +310,65 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_9002",
+      "title": "FULL MÙA 1–4 | Toàn Dân Sinh Tồn Trên Cáp Treo, Mỗi Lần Thăng Cấp Ta Chọn 1 Trong 3 Thiên Phú!",
+      "channelId": "tieuhotutien",
+      "channelName": "Tiểu Hồ Tu Tiên",
+      "channelUrl": "https://www.youtube.com/@tieuhotutien",
+      "playlistUrl": null,
+      "totalParts": 2,
+      "partsStr": "2 phần",
+      "totalDurationSec": 51586,
+      "totalDurationStr": "14 giờ 19 phút",
+      "totalViews": 19929,
+      "totalLikes": 313,
+      "review": "Toàn dân bước vào thế giới sinh tồn trên cáp treo đầy nguy hiểm. Giữa vô vàn thử thách, nam chính sở hữu năng lực đặc biệt: mỗi lần thăng cấp đều được lựa chọn một trong ba thiên phú! Liên tục nâng cao thực lực, lựa chọn thiên phú và vượt qua những thử thách sinh tồn khắc nghiệt. Liệu hắn có thể trở thành người mạnh nhất trong thế giới cáp treo? Trọn bộ...",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Trò chơi / Phó bản"
+      ],
+      "subGenres": [
+        "Toàn dân chuyển chức / Lãnh chúa"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/E9Z6k1jsxT8/hqdefault.jpg",
+      "publishedAt": "2026-12-03T00:00:00+00:00",
+      "updatedAt": "2026-12-08T23:59:24+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 1-4",
+          "title": "FULL MÙA 1–4 | Toàn Dân Sinh Tồn Trên Cáp Treo, Mỗi Lần Thăng Cấp Ta Chọn 1 Trong 3 Thiên Phú!",
+          "url": "https://www.youtube.com/watch?v=E9Z6k1jsxT8",
+          "id": "E9Z6k1jsxT8",
+          "duration": 35723,
+          "durationStr": "9:55:23",
+          "publishedAt": "2026-12-03T00:00:00+00:00",
+          "views": 19926,
+          "likes": 312,
+          "isRedundant": false
+        },
+        {
+          "index": 2,
+          "label": "Mùa 5-6",
+          "title": "MÙA 5–6 | Toàn Dân Sinh Tồn Trên Cáp Treo, Mỗi Lần Thăng Cấp Ta Chọn 1 Trong 3 Thiên Phú!",
+          "url": "https://www.youtube.com/watch?v=vAq2tQ0eMu8",
+          "id": "vAq2tQ0eMu8",
+          "duration": 15863,
+          "durationStr": "4:24:23",
+          "publishedAt": "2026-12-08T23:59:24+00:00",
+          "views": 3,
+          "likes": 1,
+          "isRedundant": false,
+          "channelId": "tieuhotutien",
+          "channelName": "Tiểu Hồ Tu Tiên"
+        }
+      ],
+      "channelIds": [
+        "tieuhotutien"
+      ]
+    },
     {
       "id": "film_9891",
       "title": "Mùa 1 | Tuyệt Thế Trùng Tiên: Lấy Linh Trùng Làm Đạo, Bước Lên Đỉnh Phong Tu Tiên!",
@@ -4436,7 +4495,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i4.ytimg.com/vi/SZQfBouPSqo/hqdefault.jpg",
       "publishedAt": "2026-12-05T07:00:23+00:00",
       "updatedAt": "2026-12-08T00:00:17+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -20580,47 +20639,6 @@ window.FILMS_DATA = {
           "publishedAt": "2026-12-03T00:00:00+00:00",
           "views": 8049,
           "likes": 118,
-          "isRedundant": false
-        }
-      ]
-    },
-    {
-      "id": "film_9002",
-      "title": "FULL MÙA 1–4 | Toàn Dân Sinh Tồn Trên Cáp Treo, Mỗi Lần Thăng Cấp Ta Chọn 1 Trong 3 Thiên Phú!",
-      "channelId": "tieuhotutien",
-      "channelName": "Tiểu Hồ Tu Tiên",
-      "channelUrl": "https://www.youtube.com/@tieuhotutien",
-      "playlistUrl": null,
-      "totalParts": 1,
-      "partsStr": "1 phần (Phần 1)",
-      "totalDurationSec": 35723,
-      "totalDurationStr": "9 giờ 55 phút",
-      "totalViews": 19926,
-      "totalLikes": 312,
-      "review": "Toàn dân bước vào thế giới sinh tồn trên cáp treo đầy nguy hiểm. Giữa vô vàn thử thách, nam chính sở hữu năng lực đặc biệt: mỗi lần thăng cấp đều được lựa chọn một trong ba thiên phú! Liên tục nâng cao thực lực, lựa chọn thiên phú và vượt qua những thử thách sinh tồn khắc nghiệt. Liệu hắn có thể trở thành người mạnh nhất trong thế giới cáp treo? Trọn bộ...",
-      "genres": [
-        "Sinh tồn / Mạt thế",
-        "Trò chơi / Phó bản"
-      ],
-      "subGenres": [
-        "Toàn dân chuyển chức / Lãnh chúa"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/E9Z6k1jsxT8/hqdefault.jpg",
-      "publishedAt": "2026-12-03T00:00:00+00:00",
-      "updatedAt": "2026-12-03T00:00:00+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Mùa 1-4",
-          "title": "FULL MÙA 1–4 | Toàn Dân Sinh Tồn Trên Cáp Treo, Mỗi Lần Thăng Cấp Ta Chọn 1 Trong 3 Thiên Phú!",
-          "url": "https://www.youtube.com/watch?v=E9Z6k1jsxT8",
-          "id": "E9Z6k1jsxT8",
-          "duration": 35723,
-          "durationStr": "9:55:23",
-          "publishedAt": "2026-12-03T00:00:00+00:00",
-          "views": 19926,
-          "likes": 312,
           "isRedundant": false
         }
       ]
