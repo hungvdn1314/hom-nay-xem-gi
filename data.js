@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 9657,
+    "totalFilms": 9659,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-09T14:45:39.329977+00:00",
+    "lastUpdated": "2026-12-09T15:01:04.908987+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -130,7 +130,7 @@ window.FILMS_DATA = {
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 781
+      "filmCount": 782
     },
     {
       "id": "naophangtutien",
@@ -180,7 +180,7 @@ window.FILMS_DATA = {
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 196,
+      "filmCount": 197,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -310,6 +310,86 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_9927",
+      "title": "7 GIỜ 46 | Xuyên Không Thành Huyện Lệnh Nghèo - Dùng Kiến Thức Hiện Đại Xây Dựng Cơ Nghiệp",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 27982,
+      "totalDurationStr": "7 giờ 46 phút",
+      "totalViews": 0,
+      "totalLikes": 1,
+      "review": "( Cảnh giới : 📌 Tóm Tắt Phim: 🔥 Xuyên không về nước Đại Cảnh giữa thời kỳ loạn lạc, nhân vật chính trở thành huyện lệnh huyện Bình An. Tưởng rằng có thể tận hưởng cuộc sống làm quan, nào ngờ nơi hắn tiếp quản lại là một huyện thành nghèo nàn, dân chúng đói khổ, nha môn hoang tàn. 💰 Những huyện lệnh tiền nhiệm đã bóc lột bá tánh, thu thuế trước cả trăm...",
+      "genres": [
+        "Xuyên không / Trọng sinh",
+        "Võ hiệp / Cổ trang"
+      ],
+      "subGenres": [],
+      "thumbnail": "https://i1.ytimg.com/vi/LdI6_0iOrrM/hqdefault.jpg",
+      "publishedAt": "2026-12-09T15:00:00+00:00",
+      "updatedAt": "2026-12-09T15:00:00+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "7 GIỜ 46 | Xuyên Không Thành Huyện Lệnh Nghèo - Dùng Kiến Thức Hiện Đại Xây Dựng Cơ Nghiệp",
+          "url": "https://www.youtube.com/watch?v=LdI6_0iOrrM",
+          "id": "LdI6_0iOrrM",
+          "duration": 27982,
+          "durationStr": "7:46:22",
+          "publishedAt": "2026-12-09T15:00:00+00:00",
+          "views": 0,
+          "likes": 1,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_9928",
+      "title": "Trọng Sinh Thành Thái Tử Ngay Từ Trong Tã Lót: Bé Con Phúc Hắc Bắt Đầu Cuộc Chiến Tranh Đoạt Ngôi Vị",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 8060,
+      "totalDurationStr": "2 giờ 14 phút",
+      "totalViews": 15,
+      "totalLikes": 3,
+      "review": "🎬 【Trọng Sinh Thành Thái Tử Ngay Từ Trong Tã Lót: Bé Con Phúc Hắc Bắt Đầu Cuộc Chiến Tranh Đoạt Ngôi Vị!】 👶👑 Bất ngờ trọng sinh thành Thái Tử ngay từ khi còn nằm trong tã lót, nhân vật chính đã phải đối mặt với những âm mưu chốn hoàng cung và cuộc tranh đoạt quyền lực đầy khốc liệt! Đằng sau vẻ ngoài ngây thơ, đáng yêu của một đứa trẻ lại là trí tuệ...",
+      "genres": [
+        "Võ hiệp / Cổ trang",
+        "Xuyên không / Trọng sinh"
+      ],
+      "subGenres": [
+        "Cung đấu / Triều đình / Cổ đại"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/WksWO6t_PDo/hqdefault.jpg",
+      "publishedAt": "2026-12-09T14:53:39+00:00",
+      "updatedAt": "2026-12-09T14:53:39+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Trọng Sinh Thành Thái Tử Ngay Từ Trong Tã Lót: Bé Con Phúc Hắc Bắt Đầu Cuộc Chiến Tranh Đoạt Ngôi Vị",
+          "url": "https://www.youtube.com/watch?v=WksWO6t_PDo",
+          "id": "WksWO6t_PDo",
+          "duration": 8060,
+          "durationStr": "2:14:20",
+          "publishedAt": "2026-12-09T14:53:39+00:00",
+          "views": 15,
+          "likes": 3,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_9926",
       "title": "[Full] Từ Bỏ Trà Xanh Tôi Quay Xe Sống Chung Với Cô Nàng Hoa Khôi Thanh Mai Trúc Mã! | MyCherrySub",
