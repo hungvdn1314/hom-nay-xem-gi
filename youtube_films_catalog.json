@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 9655,
+    "totalFilms": 9656,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-09T13:45:39.361014+00:00",
+    "lastUpdated": "2026-12-09T14:00:59.504938+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -130,7 +130,7 @@
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 780
+      "filmCount": 781
     },
     {
       "id": "naophangtutien",
@@ -310,6 +310,166 @@
     }
   ],
   "films": [
+    {
+      "id": "film_9925",
+      "title": "14 GIỜ 39 THỎA MÃN | Xuyên Về Cuối Thời Bắc Tống - Từ Võ Quan Nhỏ Bé Gây Dựng Cơ Đồ Giữa Loạn Thế",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 52757,
+      "totalDurationStr": "14 giờ 39 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "( Cảnh giới : 📌 Tóm Tắt Phim: 🔥 Xuyên không về cuối thời Bắc Tống, nhân vật chính trở thành một đô đầu họ Lưu vào năm Tuyên Hòa thứ bảy. Trong khi khắp Đại Tống đang vui mừng vì thu hồi Yên Vân Thập Lục Châu, hắn lại biết trước chỉ còn vài tháng nữa quân Kim sẽ nam hạ. ⚔️ Đối mặt với triều đình mục nát, quan lại tham nhũng và quân đội suy yếu, hắn nhận...",
+      "genres": [
+        "Xuyên không / Trọng sinh",
+        "Võ hiệp / Cổ trang"
+      ],
+      "subGenres": [
+        "Cung đấu / Triều đình / Cổ đại"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/oYElUVJeY7s/hqdefault.jpg",
+      "publishedAt": "2026-12-09T14:00:16+00:00",
+      "updatedAt": "2026-12-09T14:00:16+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "14 GIỜ 39 THỎA MÃN | Xuyên Về Cuối Thời Bắc Tống - Từ Võ Quan Nhỏ Bé Gây Dựng Cơ Đồ Giữa Loạn Thế",
+          "url": "https://www.youtube.com/watch?v=oYElUVJeY7s",
+          "id": "oYElUVJeY7s",
+          "duration": 52757,
+          "durationStr": "14:39:17",
+          "publishedAt": "2026-12-09T14:00:16+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_140",
+      "title": "Từ Nhỏ Được Lệ Quỷ Nuôi Lớn, Cứ Tưởng Mình Cũng Là Quỷ!",
+      "channelId": "hoathinhmonganh",
+      "channelName": "Mộng Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@HoatHinhMongAnh",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLAU6nEL_jxJY",
+      "totalParts": 6,
+      "partsStr": "6 phần",
+      "totalDurationSec": 59693,
+      "totalDurationStr": "16 giờ 34 phút",
+      "review": "Từ Nhỏ Được Lệ Quỷ Nuôi Lớn, Cứ Tưởng Mình Cũng Là Quỷ!",
+      "genres": [
+        "Quỷ dị / Linh dị"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/UY9PZnOP26Y/hqdefault.jpg",
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full Phần 1 | 【Từ Nhỏ Được Lệ Quỷ Nuôi Lớn, Cứ Tưởng Mình Cũng Là Quỷ!】",
+          "url": "https://www.youtube.com/watch?v=UY9PZnOP26Y",
+          "id": "UY9PZnOP26Y",
+          "duration": 16893,
+          "durationStr": "4:41:33",
+          "isRedundant": false,
+          "views": 15343,
+          "likes": 515,
+          "publishedAt": "2026-10-29T00:00:00+00:00",
+          "channelId": "hoathinhmonganh",
+          "channelName": "Mộng Ảnh Studio"
+        },
+        {
+          "index": 2,
+          "label": "Phần 2",
+          "title": "Full Phần 2 | 【Từ Nhỏ Được Lệ Quỷ Nuôi Lớn, Cứ Tưởng Mình Cũng Là Quỷ!】",
+          "url": "https://www.youtube.com/watch?v=md4YQ6DPl_E",
+          "id": "md4YQ6DPl_E",
+          "duration": 8042,
+          "durationStr": "2:14:02",
+          "isRedundant": false,
+          "views": 6674,
+          "likes": 186,
+          "publishedAt": "2026-11-04T00:00:00+00:00",
+          "channelId": "hoathinhmonganh",
+          "channelName": "Mộng Ảnh Studio"
+        },
+        {
+          "index": 3,
+          "label": "Phần 3",
+          "title": "Full Phần 3 | 【Từ Nhỏ Được Lệ Quỷ Nuôi Lớn, Cứ Tưởng Mình Cũng Là Quỷ!】",
+          "url": "https://www.youtube.com/watch?v=G9HgC9rwrOw",
+          "id": "G9HgC9rwrOw",
+          "duration": 7205,
+          "durationStr": "2:00:05",
+          "publishedAt": "2026-11-14T00:00:00+00:00",
+          "views": 1812,
+          "likes": 59,
+          "isRedundant": false,
+          "channelId": "hoathinhmonganh",
+          "channelName": "Mộng Ảnh Studio"
+        },
+        {
+          "index": 4,
+          "label": "Phần 4",
+          "title": "Full Phần 4 | 【Từ Nhỏ Được Lệ Quỷ Nuôi Lớn, Cứ Tưởng Mình Cũng Là Quỷ!】",
+          "url": "https://www.youtube.com/watch?v=dmFFDXQg4Dc",
+          "id": "dmFFDXQg4Dc",
+          "duration": 6806,
+          "durationStr": "1:53:26",
+          "publishedAt": "2026-11-20T00:00:00+00:00",
+          "views": 277,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "vananhstudio",
+          "channelName": "Vạn Ảnh Studio"
+        },
+        {
+          "index": 5,
+          "label": "Phần 5",
+          "title": "Full Phần 5 | 【Từ Nhỏ Được Lệ Quỷ Nuôi Lớn, Cứ Tưởng Mình Cũng Là Quỷ!】",
+          "url": "https://www.youtube.com/watch?v=_L8Cmc8MC38",
+          "id": "_L8Cmc8MC38",
+          "duration": 10184,
+          "durationStr": "2:49:44",
+          "publishedAt": "2026-12-01T14:17:57+00:00",
+          "views": 22,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "vananhstudio",
+          "channelName": "Vạn Ảnh Studio"
+        },
+        {
+          "index": 6,
+          "label": "Phần 6",
+          "title": "Full Phần 6 | 【Từ Nhỏ Được Lệ Quỷ Nuôi Lớn, Cứ Tưởng Mình Cũng Là Quỷ!】",
+          "url": "https://www.youtube.com/watch?v=HmeYtBMNjA0",
+          "id": "HmeYtBMNjA0",
+          "duration": 10563,
+          "durationStr": "2:56:03",
+          "publishedAt": "2026-12-09T13:58:39+00:00",
+          "views": 2,
+          "likes": 1,
+          "isRedundant": false,
+          "channelId": "vananhstudio",
+          "channelName": "Vạn Ảnh Studio"
+        }
+      ],
+      "totalViews": 24130,
+      "totalLikes": 761,
+      "publishedAt": "2026-10-29T00:00:00+00:00",
+      "updatedAt": "2026-12-09T13:58:39+00:00",
+      "isRecent24h": true,
+      "channelIds": [
+        "hoathinhmonganh",
+        "vananhstudio"
+      ],
+      "subGenres": []
+    },
     {
       "id": "film_9924",
       "title": "Bị Phản Bội Đuổi Khỏi Xe Buýt Từ Xe RV Lên Tàu Chiến 4 Toa Thống Trị Ngày Tận Thế | Đậu Đậu Vietsub",
@@ -3461,7 +3621,7 @@
       "thumbnail": "https://i4.ytimg.com/vi/OxTk7x4Ft-U/hqdefault.jpg",
       "publishedAt": "2026-12-08T13:57:18+00:00",
       "updatedAt": "2026-12-08T13:57:18+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -26320,110 +26480,6 @@
       "subGenres": [
         "Kiếm tu / Tông môn / Cẩu đạo"
       ]
-    },
-    {
-      "id": "film_140",
-      "title": "Từ Nhỏ Được Lệ Quỷ Nuôi Lớn, Cứ Tưởng Mình Cũng Là Quỷ!",
-      "channelId": "hoathinhmonganh",
-      "channelName": "Mộng Ảnh Studio",
-      "channelUrl": "https://www.youtube.com/@HoatHinhMongAnh",
-      "playlistUrl": "https://www.youtube.com/playlist?list=PLAU6nEL_jxJY",
-      "totalParts": 5,
-      "partsStr": "5 phần",
-      "totalDurationSec": 49130,
-      "totalDurationStr": "13 giờ 38 phút",
-      "review": "Từ Nhỏ Được Lệ Quỷ Nuôi Lớn, Cứ Tưởng Mình Cũng Là Quỷ!",
-      "genres": [
-        "Quỷ dị / Linh dị"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/UY9PZnOP26Y/hqdefault.jpg",
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 1",
-          "title": "Full Phần 1 | 【Từ Nhỏ Được Lệ Quỷ Nuôi Lớn, Cứ Tưởng Mình Cũng Là Quỷ!】",
-          "url": "https://www.youtube.com/watch?v=UY9PZnOP26Y",
-          "id": "UY9PZnOP26Y",
-          "duration": 16893,
-          "durationStr": "4:41:33",
-          "isRedundant": false,
-          "views": 15343,
-          "likes": 515,
-          "publishedAt": "2026-10-29T00:00:00+00:00",
-          "channelId": "hoathinhmonganh",
-          "channelName": "Mộng Ảnh Studio"
-        },
-        {
-          "index": 2,
-          "label": "Phần 2",
-          "title": "Full Phần 2 | 【Từ Nhỏ Được Lệ Quỷ Nuôi Lớn, Cứ Tưởng Mình Cũng Là Quỷ!】",
-          "url": "https://www.youtube.com/watch?v=md4YQ6DPl_E",
-          "id": "md4YQ6DPl_E",
-          "duration": 8042,
-          "durationStr": "2:14:02",
-          "isRedundant": false,
-          "views": 6674,
-          "likes": 186,
-          "publishedAt": "2026-11-04T00:00:00+00:00",
-          "channelId": "hoathinhmonganh",
-          "channelName": "Mộng Ảnh Studio"
-        },
-        {
-          "index": 3,
-          "label": "Phần 3",
-          "title": "Full Phần 3 | 【Từ Nhỏ Được Lệ Quỷ Nuôi Lớn, Cứ Tưởng Mình Cũng Là Quỷ!】",
-          "url": "https://www.youtube.com/watch?v=G9HgC9rwrOw",
-          "id": "G9HgC9rwrOw",
-          "duration": 7205,
-          "durationStr": "2:00:05",
-          "publishedAt": "2026-11-14T00:00:00+00:00",
-          "views": 1812,
-          "likes": 59,
-          "isRedundant": false,
-          "channelId": "hoathinhmonganh",
-          "channelName": "Mộng Ảnh Studio"
-        },
-        {
-          "index": 4,
-          "label": "Phần 4",
-          "title": "Full Phần 4 | 【Từ Nhỏ Được Lệ Quỷ Nuôi Lớn, Cứ Tưởng Mình Cũng Là Quỷ!】",
-          "url": "https://www.youtube.com/watch?v=dmFFDXQg4Dc",
-          "id": "dmFFDXQg4Dc",
-          "duration": 6806,
-          "durationStr": "1:53:26",
-          "publishedAt": "2026-11-20T00:00:00+00:00",
-          "views": 277,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "vananhstudio",
-          "channelName": "Vạn Ảnh Studio"
-        },
-        {
-          "index": 5,
-          "label": "Phần 5",
-          "title": "Full Phần 5 | 【Từ Nhỏ Được Lệ Quỷ Nuôi Lớn, Cứ Tưởng Mình Cũng Là Quỷ!】",
-          "url": "https://www.youtube.com/watch?v=_L8Cmc8MC38",
-          "id": "_L8Cmc8MC38",
-          "duration": 10184,
-          "durationStr": "2:49:44",
-          "publishedAt": "2026-12-01T14:17:57+00:00",
-          "views": 22,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "vananhstudio",
-          "channelName": "Vạn Ảnh Studio"
-        }
-      ],
-      "totalViews": 24128,
-      "totalLikes": 760,
-      "publishedAt": "2026-10-29T00:00:00+00:00",
-      "updatedAt": "2026-12-01T14:17:57+00:00",
-      "isRecent24h": false,
-      "channelIds": [
-        "hoathinhmonganh",
-        "vananhstudio"
-      ],
-      "subGenres": []
     },
     {
       "id": "film_1696",
