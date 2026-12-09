@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 9636,
+    "totalFilms": 9638,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-09T07:45:35.978525+00:00",
+    "lastUpdated": "2026-12-09T08:00:56.901767+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -130,7 +130,7 @@
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 775
+      "filmCount": 776
     },
     {
       "id": "naophangtutien",
@@ -180,7 +180,7 @@
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 192,
+      "filmCount": 193,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -311,6 +311,90 @@
   ],
   "films": [
     {
+      "id": "film_9906",
+      "title": "12 GIỜ 17 THỎA MÃN | Xuyên Không Thành Nữ Trừ Yêu Sư - Sư Phụ Bỏ Trốn, Gánh Nợ Hành Tẩu Sơn Hải",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 44233,
+      "totalDurationStr": "12 giờ 17 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "( Cảnh giới : 📌 Tóm Tắt Phim: 🔥 Xuyên không đến một thế giới đầy sương mù và yêu khí, Tang Khúc trở thành một nữ trừ yêu sư nửa mùa. Không những sở hữu thể chất đặc biệt khiến yêu quái thèm muốn, nàng còn bị sư phụ bỏ lại cùng một đống nợ, buộc phải hành tẩu khắp nơi nhận việc kiếm tiền. 🐾 Đồng hành cùng yêu miêu Kim Hoa, Tang Khúc tận dụng thuật pháp và...",
+      "genres": [
+        "Xuyên không / Trọng sinh",
+        "Tu tiên / Huyền huyễn"
+      ],
+      "subGenres": [
+        "Kỷ băng hà / Thiên tai"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/rze8swgKyuM/hqdefault.jpg",
+      "publishedAt": "2026-12-09T08:00:10+00:00",
+      "updatedAt": "2026-12-09T08:00:10+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "12 GIỜ 17 THỎA MÃN | Xuyên Không Thành Nữ Trừ Yêu Sư - Sư Phụ Bỏ Trốn, Gánh Nợ Hành Tẩu Sơn Hải",
+          "url": "https://www.youtube.com/watch?v=rze8swgKyuM",
+          "id": "rze8swgKyuM",
+          "duration": 44233,
+          "durationStr": "12:17:13",
+          "publishedAt": "2026-12-09T08:00:10+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_9907",
+      "title": "Toàn Dân Lãnh Chúa: Quyến Thuộc Của Ta Là Nhân Tộc, Nhưng Tất Cả Đều Đến Từ Vũ Trụ Warhammer",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 18370,
+      "totalDurationStr": "5 giờ 06 phút",
+      "totalViews": 25,
+      "totalLikes": 2,
+      "review": "🎬 【Thời Đại Toàn Dân Lãnh Chúa: Quyến Thuộc Của Ta Là Nhân Tộc, Nhưng Tất Cả Đều Đến Từ Vũ Trụ Warhammer!】 ⚔️🌌 Khi thời đại toàn dân lãnh chúa mở ra, mỗi người đều sở hữu những quyến thuộc riêng để xây dựng lãnh địa và tranh bá vạn tộc. Trong khi người khác sở hữu Cự Long, Tinh Linh hay những chủng tộc hùng mạnh, nhân vật chính lại nhận được quyến thuộc...",
+      "genres": [
+        "Trò chơi / Phó bản",
+        "Cao võ / Dị năng"
+      ],
+      "subGenres": [
+        "Toàn dân chuyển chức / Lãnh chúa",
+        "Cơ giáp / Khoa huyễn / Tinh tế",
+        "Tiến hóa quái thú / Ngự thú"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/f-ho67kRyFI/hqdefault.jpg",
+      "publishedAt": "2026-12-09T07:52:32+00:00",
+      "updatedAt": "2026-12-09T07:52:32+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Toàn Dân Lãnh Chúa: Quyến Thuộc Của Ta Là Nhân Tộc, Nhưng Tất Cả Đều Đến Từ Vũ Trụ Warhammer",
+          "url": "https://www.youtube.com/watch?v=f-ho67kRyFI",
+          "id": "f-ho67kRyFI",
+          "duration": 18370,
+          "durationStr": "5:06:10",
+          "publishedAt": "2026-12-09T07:52:32+00:00",
+          "views": 25,
+          "likes": 2,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
       "id": "film_9905",
       "title": "11 GIỜ 23 THỎA MÃN | Cựu Quân Nhân Mở Di Vật Ông Nội - Nhận Truyền Thừa Võ Đạo Tông Sư",
       "channelId": "2ksub",
@@ -329,8 +413,8 @@
       ],
       "subGenres": [],
       "thumbnail": "https://i.ytimg.com/vi/LSjlbJDZOv8/hqdefault.jpg",
-      "publishedAt": "2026-12-09T07:00:19.673404+00:00",
-      "updatedAt": "2026-12-09T07:00:19.673404+00:00",
+      "publishedAt": "2026-12-09T07:00:19+00:00",
+      "updatedAt": "2026-12-09T07:00:19+00:00",
       "isRecent24h": true,
       "parts": [
         {
@@ -341,7 +425,7 @@
           "id": "LSjlbJDZOv8",
           "duration": 41021,
           "durationStr": "11:23:41",
-          "publishedAt": "2026-12-09T07:00:19.673404+00:00",
+          "publishedAt": "2026-12-09T07:00:19+00:00",
           "views": 286,
           "likes": 27,
           "isRedundant": false
@@ -4240,7 +4324,7 @@
       "thumbnail": "https://i2.ytimg.com/vi/qtyD_vBZqFM/hqdefault.jpg",
       "publishedAt": "2026-12-08T08:00:09+00:00",
       "updatedAt": "2026-12-08T08:00:09+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -4279,7 +4363,7 @@
       "thumbnail": "https://i1.ytimg.com/vi/lxfuGvjVinQ/hqdefault.jpg",
       "publishedAt": "2026-12-08T07:51:34+00:00",
       "updatedAt": "2026-12-08T07:51:34+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
