@@ -6,7 +6,7 @@
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-09T08:00:56.901767+00:00",
+    "lastUpdated": "2026-12-09T08:15:35.257829+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -321,8 +321,8 @@
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 44233,
       "totalDurationStr": "12 giờ 17 phút",
-      "totalViews": 0,
-      "totalLikes": 0,
+      "totalViews": 59,
+      "totalLikes": 2,
       "review": "( Cảnh giới : 📌 Tóm Tắt Phim: 🔥 Xuyên không đến một thế giới đầy sương mù và yêu khí, Tang Khúc trở thành một nữ trừ yêu sư nửa mùa. Không những sở hữu thể chất đặc biệt khiến yêu quái thèm muốn, nàng còn bị sư phụ bỏ lại cùng một đống nợ, buộc phải hành tẩu khắp nơi nhận việc kiếm tiền. 🐾 Đồng hành cùng yêu miêu Kim Hoa, Tang Khúc tận dụng thuật pháp và...",
       "genres": [
         "Xuyên không / Trọng sinh",
@@ -345,8 +345,8 @@
           "duration": 44233,
           "durationStr": "12:17:13",
           "publishedAt": "2026-12-09T08:00:10+00:00",
-          "views": 0,
-          "likes": 0,
+          "views": 59,
+          "likes": 2,
           "isRedundant": false
         }
       ]
@@ -4236,7 +4236,7 @@
       "thumbnail": "https://i.ytimg.com/vi/lBypwzZFtL0/hqdefault.jpg",
       "publishedAt": "2026-09-14T00:00:00+00:00",
       "updatedAt": "2026-12-08T08:02:26+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
