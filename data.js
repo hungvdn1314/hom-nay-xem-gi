@@ -6,7 +6,7 @@ window.FILMS_DATA = {
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-09T17:30:58.822303+00:00",
+    "lastUpdated": "2026-12-09T17:45:40.325997+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -310,6 +310,64 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_978",
+      "title": "Ngự Hồ",
+      "channelId": "melacreview",
+      "channelName": "Mễ Lạc Review",
+      "channelUrl": "https://www.youtube.com/@M%E1%BB%85L%E1%BA%A1cReview",
+      "playlistUrl": null,
+      "totalParts": 2,
+      "partsStr": "2 phần",
+      "totalDurationSec": 26313,
+      "totalDurationStr": "7 giờ 18 phút",
+      "review": "Ngự Hồ — Tuyển tập hoạt hình 3D đặc sắc từ kênh Mễ Lạc Review.",
+      "genres": [
+        "Hoạt hình 3D Chọn Lọc"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/CWSoiMjSv5o/hqdefault.jpg",
+      "publishedAt": "2026-11-09T19:39:58+00:00",
+      "updatedAt": "2026-12-09T17:36:51+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 4",
+          "title": "Mùa 4 | Ngự Hồ",
+          "url": "https://www.youtube.com/watch?v=CWSoiMjSv5o",
+          "id": "CWSoiMjSv5o",
+          "duration": 14425,
+          "durationStr": "4:00:25",
+          "isRedundant": false,
+          "publishedAt": "2026-11-09T19:39:58+00:00",
+          "views": 28796,
+          "likes": 274,
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        },
+        {
+          "index": 2,
+          "label": "Mùa 5",
+          "title": "Mùa 5 | Ngự Hồ",
+          "url": "https://www.youtube.com/watch?v=EzDdAKD5HI0",
+          "id": "EzDdAKD5HI0",
+          "duration": 11888,
+          "durationStr": "3:18:08",
+          "publishedAt": "2026-12-09T17:36:51+00:00",
+          "views": 71,
+          "likes": 14,
+          "isRedundant": false,
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        }
+      ],
+      "totalViews": 28867,
+      "totalLikes": 288,
+      "channelIds": [
+        "melacreview"
+      ],
+      "subGenres": []
+    },
     {
       "id": "film_9929",
       "title": "FULL 7H | Mô Phỏng Nhân Sinh: Luân Hồi Vạn Kiếp, Trải Nghiệm Trăm Đời, Tu Luyện Khắp Chư Thiên!",
@@ -114584,49 +114642,6 @@ window.FILMS_DATA = {
         "Ẩm thực / Thần y / Nghề nghiệp",
         "Cung đấu / Triều đình / Cổ đại"
       ]
-    },
-    {
-      "id": "film_978",
-      "title": "Ngự Hồ",
-      "channelId": "melacreview",
-      "channelName": "Mễ Lạc Review",
-      "channelUrl": "https://www.youtube.com/@M%E1%BB%85L%E1%BA%A1cReview",
-      "playlistUrl": null,
-      "totalParts": 1,
-      "partsStr": "1 phần (Phần 1)",
-      "totalDurationSec": 14425,
-      "totalDurationStr": "4 giờ 00 phút",
-      "review": "Ngự Hồ — Tuyển tập hoạt hình 3D đặc sắc từ kênh Mễ Lạc Review.",
-      "genres": [
-        "Hoạt hình 3D Chọn Lọc"
-      ],
-      "thumbnail": "https://i4.ytimg.com/vi/CWSoiMjSv5o/hqdefault.jpg",
-      "publishedAt": "2026-11-09T19:39:58+00:00",
-      "updatedAt": "2026-11-09T19:39:58+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Mùa 4",
-          "title": "Mùa 4 | Ngự Hồ",
-          "url": "https://www.youtube.com/watch?v=CWSoiMjSv5o",
-          "id": "CWSoiMjSv5o",
-          "duration": 14425,
-          "durationStr": "4:00:25",
-          "isRedundant": false,
-          "publishedAt": "2026-11-09T19:39:58+00:00",
-          "views": 28796,
-          "likes": 274,
-          "channelId": "melacreview",
-          "channelName": "Mễ Lạc Review"
-        }
-      ],
-      "totalViews": 28796,
-      "totalLikes": 274,
-      "channelIds": [
-        "melacreview"
-      ],
-      "subGenres": []
     },
     {
       "id": "film_979",
