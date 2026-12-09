@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 9647,
+    "totalFilms": 9650,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-09T11:01:05.673345+00:00",
+    "lastUpdated": "2026-12-09T11:15:42.492245+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -130,7 +130,7 @@ window.FILMS_DATA = {
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 778
+      "filmCount": 779
     },
     {
       "id": "naophangtutien",
@@ -154,7 +154,7 @@ window.FILMS_DATA = {
       "id": "daudauvietsub",
       "name": "Đậu Đậu Vietsub",
       "url": "https://www.youtube.com/@daudau.vietsub",
-      "filmCount": 415
+      "filmCount": 416
     },
     {
       "id": "godsub",
@@ -282,7 +282,7 @@ window.FILMS_DATA = {
       "id": "tieuhotutien",
       "name": "Tiểu Hồ Tu Tiên",
       "url": "https://www.youtube.com/@tieuhotutien",
-      "filmCount": 355
+      "filmCount": 356
     },
     {
       "id": "konreview",
@@ -310,6 +310,126 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_9919",
+      "title": "FULL 8H | Hoàng Hậu Trọng Sinh: Bề Ngoài Hiền Đức, Âm Thầm Lật Đổ Cả Hậu Cung!",
+      "channelId": "tieuhotutien",
+      "channelName": "Tiểu Hồ Tu Tiên",
+      "channelUrl": "https://www.youtube.com/@tieuhotutien",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 29777,
+      "totalDurationStr": "8 giờ 16 phút",
+      "totalViews": 9,
+      "totalLikes": 1,
+      "review": "Phượng Quy: Quả Là Một Vị Hoàng Hậu Hiền Đức! Hoàng hậu Đại Yến An Lâm Chiêu sống nửa đời hiền lương đức độ, lại bị sủng phi Thích Dao cùng phe cánh hãm hại, đẩy vào lãnh cung. Trọng sinh trở về ngày thứ hai sau lễ sắc phong hoàng hậu, nàng vẫn giữ vẻ ngoài dịu dàng, đoan trang, từng lời nói đều hợp tình hợp lý. Thế nhưng lần này, nàng từng bước tính sổ...",
+      "genres": [
+        "Xuyên không / Trọng sinh",
+        "Đô thị / Ngôn tình"
+      ],
+      "subGenres": [
+        "Cung đấu / Triều đình / Cổ đại"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/ct_8gUnENlU/hqdefault.jpg",
+      "publishedAt": "2026-12-09T11:07:55+00:00",
+      "updatedAt": "2026-12-09T11:07:55+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "FULL 8H | Hoàng Hậu Trọng Sinh: Bề Ngoài Hiền Đức, Âm Thầm Lật Đổ Cả Hậu Cung!",
+          "url": "https://www.youtube.com/watch?v=ct_8gUnENlU",
+          "id": "ct_8gUnENlU",
+          "duration": 29777,
+          "durationStr": "8:16:17",
+          "publishedAt": "2026-12-09T11:07:55+00:00",
+          "views": 9,
+          "likes": 1,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_9918",
+      "title": "Sinh Tồn Ở Trường Học Quái Vật | Đậu Đậu Vietsub",
+      "channelId": "daudauvietsub",
+      "channelName": "Đậu Đậu Vietsub",
+      "channelUrl": "https://www.youtube.com/@daudau.vietsub",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 5952,
+      "totalDurationStr": "1 giờ 39 phút",
+      "totalViews": 46,
+      "totalLikes": 3,
+      "review": "Sinh Tồn Ở Trường Học Quái Vật | Đậu Đậu Vietsub 📋 TÓM TẮT : Xuyên không vào trường học quái vật đầy quy tắc tử thần, nhân vật chính dùng mưu mẹo sinh tồn, lập căn cứ và lần ra bí mật ẩn giấu sau ngôi trường 📋 THÔNG ĐIỆP TÍCH CỰC * Dù bị người đời gắn mác hay rơi vào nghịch cảnh khắc nghiệt, giá trị của bạn vẫn do chính bạn định nghĩa. Giữ vững bản lĩnh,...",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Đô thị / Ngôn tình"
+      ],
+      "subGenres": [
+        "Quy tắc quái đàm / Kinh dị"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/wg3wQmtHdyg/hqdefault.jpg",
+      "publishedAt": "2026-12-09T11:00:35+00:00",
+      "updatedAt": "2026-12-09T11:00:35+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Sinh Tồn Ở Trường Học Quái Vật | Đậu Đậu Vietsub",
+          "url": "https://www.youtube.com/watch?v=wg3wQmtHdyg",
+          "id": "wg3wQmtHdyg",
+          "duration": 5952,
+          "durationStr": "1:39:12",
+          "publishedAt": "2026-12-09T11:00:35+00:00",
+          "views": 46,
+          "likes": 3,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_9917",
+      "title": "10 GIỜ 09 THỎA MÃN | Xuyên Không Bị Ép Tòng Quân - Dùng Kiến Thức Hiện Đại Lập Quốc Đại Tần",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 36583,
+      "totalDurationStr": "10 giờ 09 phút",
+      "totalViews": 232,
+      "totalLikes": 15,
+      "review": "( Cảnh giới : 📌 Tóm Tắt Phim: 🔥 Sau một vụ tai nạn, Tần Mục bất ngờ xuyên không đến thời đại mười nước Trung Nguyên tranh bá. Ngay ngày hôm sau, hắn bị ép tòng quân, phải đối mặt với chiến trường khốc liệt và cuộc sống nay sống mai chết. ⚔️ Sau ba năm chinh chiến, nhờ võ nghệ và tài năng quân sự, Tần Mục từ một tên lính quèn được phong làm Đốc Trưởng...",
+      "genres": [
+        "Xuyên không / Trọng sinh"
+      ],
+      "subGenres": [],
+      "thumbnail": "https://i1.ytimg.com/vi/DI53B40URUM/hqdefault.jpg",
+      "publishedAt": "2026-12-09T11:00:27+00:00",
+      "updatedAt": "2026-12-09T11:00:27+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "10 GIỜ 09 THỎA MÃN | Xuyên Không Bị Ép Tòng Quân - Dùng Kiến Thức Hiện Đại Lập Quốc Đại Tần",
+          "url": "https://www.youtube.com/watch?v=DI53B40URUM",
+          "id": "DI53B40URUM",
+          "duration": 36583,
+          "durationStr": "10:09:43",
+          "publishedAt": "2026-12-09T11:00:27+00:00",
+          "views": 232,
+          "likes": 15,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_9916",
       "title": "Full Tập 01~115 | Tài Khoản Còn 80 Tệ Đi Quay Show, Cô Gái Nghèo Lại Là Thiên Sư Cấp Thần",
