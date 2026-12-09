@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 9625,
+    "totalFilms": 9626,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-09T03:15:39.731225+00:00",
+    "lastUpdated": "2026-12-09T03:30:41.748472+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -154,7 +154,7 @@ window.FILMS_DATA = {
       "id": "daudauvietsub",
       "name": "Đậu Đậu Vietsub",
       "url": "https://www.youtube.com/@daudau.vietsub",
-      "filmCount": 411
+      "filmCount": 412
     },
     {
       "id": "godsub",
@@ -4406,6 +4406,48 @@ window.FILMS_DATA = {
       ]
     },
     {
+      "id": "film_9895",
+      "title": "Đắc Tội Tam Đại Thế Lực Phá Nát Tiệc Xem Mắt Vì Bảo Vệ Mỹ Nhân | Đậu Đậu Vietsub",
+      "channelId": "daudauvietsub",
+      "channelName": "Đậu Đậu Vietsub",
+      "channelUrl": "https://www.youtube.com/@daudau.vietsub",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 38734,
+      "totalDurationStr": "10 giờ 45 phút",
+      "totalViews": 55,
+      "totalLikes": 1,
+      "review": "Đắc Tội Tam Đại Thế Lực Phá Nát Tiệc Xem Mắt Vì Bảo Vệ Mỹ Nhân | Đậu Đậu Vietsub 📋 TÓM TẮT : Tần Quan ở rể nhà họ Nam, giải độc cho Nam Nhu, thức tỉnh Hỗn Độn Thể, đại náo bí cảnh, áp đảo các tông môn và phá tiệc xem mắt ở Đế Đô 📋 THÔNG ĐIỆP TÍCH CỰC * Dù bị người đời gắn mác hay rơi vào nghịch cảnh khắc nghiệt, giá trị của bạn vẫn do chính bạn định...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Đô thị / Ngôn tình"
+      ],
+      "subGenres": [
+        "Thần hào / Vả mặt",
+        "Kiếm tu / Tông môn / Cẩu đạo"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/JZm6qu2Mr4g/hqdefault.jpg",
+      "publishedAt": "2026-12-08T05:00:31+00:00",
+      "updatedAt": "2026-12-08T05:00:31+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Đắc Tội Tam Đại Thế Lực Phá Nát Tiệc Xem Mắt Vì Bảo Vệ Mỹ Nhân | Đậu Đậu Vietsub",
+          "url": "https://www.youtube.com/watch?v=JZm6qu2Mr4g",
+          "id": "JZm6qu2Mr4g",
+          "duration": 38734,
+          "durationStr": "10:45:34",
+          "publishedAt": "2026-12-08T05:00:31+00:00",
+          "views": 55,
+          "likes": 1,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
       "id": "film_7303",
       "title": "10H40 THỎA MÃN | Xuyên Sách Thành Thiếu Gia Phản Diện, Thức Tỉnh Hệ Thống Chính Nghĩa Đổi Thiên Mệnh",
       "channelId": "2ksub",
@@ -4878,7 +4920,7 @@ window.FILMS_DATA = {
       "totalLikes": 2001,
       "publishedAt": "2026-08-27T00:00:00+00:00",
       "updatedAt": "2026-12-08T03:27:26+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "channelIds": [
         "melacreview"
       ],
