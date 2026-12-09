@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 9654,
+    "totalFilms": 9655,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-09T12:45:44.381431+00:00",
+    "lastUpdated": "2026-12-09T13:01:01.344455+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -154,7 +154,7 @@
       "id": "daudauvietsub",
       "name": "Đậu Đậu Vietsub",
       "url": "https://www.youtube.com/@daudau.vietsub",
-      "filmCount": 417
+      "filmCount": 418
     },
     {
       "id": "godsub",
@@ -180,7 +180,7 @@
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 195,
+      "filmCount": 196,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -310,6 +310,121 @@
     }
   ],
   "films": [
+    {
+      "id": "film_9924",
+      "title": "Bị Phản Bội Đuổi Khỏi Xe Buýt Từ Xe RV Lên Tàu Chiến 4 Toa Thống Trị Ngày Tận Thế | Đậu Đậu Vietsub",
+      "channelId": "daudauvietsub",
+      "channelName": "Đậu Đậu Vietsub",
+      "channelUrl": "https://www.youtube.com/@daudau.vietsub",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 9970,
+      "totalDurationStr": "2 giờ 46 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Bị Phản Bội Đuổi Khỏi Xe Buýt Từ Xe RV Lên Tàu Chiến 4 Toa Thống Trị Ngày Tận Thế | Đậu Đậu Vietsub 📋 TÓM TẮT : Bị đuổi khỏi xe buýt tận thế, Trần Chính thức tỉnh thiên phú, nâng xe lên tàu chiến 4 toa, hạ kẻ phản bội và tiến vào đại khu mới 📋 THÔNG ĐIỆP TÍCH CỰC * Dù bị người đời gắn mác hay rơi vào nghịch cảnh khắc nghiệt, giá trị của bạn vẫn do chính...",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "subGenres": [
+        "Sinh tồn xa lộ / Xe cộ"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/Et_inNmKyFk/hqdefault.jpg",
+      "publishedAt": "2026-12-09T13:00:29+00:00",
+      "updatedAt": "2026-12-09T13:00:29+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Bị Phản Bội Đuổi Khỏi Xe Buýt Từ Xe RV Lên Tàu Chiến 4 Toa Thống Trị Ngày Tận Thế | Đậu Đậu Vietsub",
+          "url": "https://www.youtube.com/watch?v=Et_inNmKyFk",
+          "id": "Et_inNmKyFk",
+          "duration": 9970,
+          "durationStr": "2:46:10",
+          "publishedAt": "2026-12-09T13:00:29+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_800",
+      "title": "Nhà Tư Bản Có Lương Tâm Nhất! Mua Xe Sang Cho Nhân Viên, Còn Cho Ở Biệt Thự",
+      "channelId": "thienanhstudio9",
+      "channelName": "Thiên Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@thienanhstudio9",
+      "playlistUrl": null,
+      "totalParts": 3,
+      "partsStr": "3 phần",
+      "totalDurationSec": 39088,
+      "totalDurationStr": "10 giờ 51 phút",
+      "review": "Nhà Tư Bản Có Lương Tâm Nhất! Mua Xe Sang Cho Nhân Viên, Còn Cho Ở Biệt Thự. (Đã hoàn (Full/End))",
+      "genres": [
+        "Hoạt hình 3D Chọn Lọc"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/vRk_F7T322o/hqdefault.jpg",
+      "parts": [
+        {
+          "index": 1,
+          "label": "Full (END)",
+          "title": "Full END | Nhà Tư Bản Có Lương Tâm Nhất! Mua Xe Sang Cho Nhân Viên, Còn Cho Ở Biệt Thự",
+          "url": "https://www.youtube.com/watch?v=vRk_F7T322o",
+          "id": "vRk_F7T322o",
+          "duration": 22858,
+          "durationStr": "6:20:58",
+          "isRedundant": false,
+          "views": 52393,
+          "likes": 674,
+          "publishedAt": "2026-11-01T00:00:00+00:00",
+          "channelId": "thienanhstudio9",
+          "channelName": "Thiên Ảnh Studio"
+        },
+        {
+          "index": 2,
+          "label": "Phần 3",
+          "title": "Full Phần 3 | Nhà Tư Bản Có Lương Tâm Nhất! Mua Xe Sang Cho Nhân Viên, Còn Cho Ở Biệt Thự",
+          "url": "https://www.youtube.com/watch?v=uoRhsZoW-cs",
+          "id": "uoRhsZoW-cs",
+          "duration": 8491,
+          "durationStr": "2:21:31",
+          "publishedAt": "2026-11-12T05:54:57+00:00",
+          "isRedundant": false,
+          "views": 8715,
+          "likes": 231,
+          "channelId": "thienanhstudio9",
+          "channelName": "Thiên Ảnh Studio"
+        },
+        {
+          "index": 3,
+          "label": "Phần 4",
+          "title": "Full Phần 4 | Nhà Tư Bản Có Lương Tâm Nhất! Mua Xe Sang Cho Nhân Viên, Còn Cho Ở Biệt Thự",
+          "url": "https://www.youtube.com/watch?v=7aDHp1u5ENQ",
+          "id": "7aDHp1u5ENQ",
+          "duration": 7739,
+          "durationStr": "2:08:59",
+          "publishedAt": "2026-12-09T12:58:03+00:00",
+          "views": 4,
+          "likes": 1,
+          "isRedundant": false,
+          "channelId": "vananhstudio",
+          "channelName": "Vạn Ảnh Studio"
+        }
+      ],
+      "updatedAt": "2026-12-09T12:58:03+00:00",
+      "isRecent24h": true,
+      "publishedAt": "2026-11-01T00:00:00+00:00",
+      "totalViews": 61112,
+      "totalLikes": 906,
+      "channelIds": [
+        "thienanhstudio9",
+        "vananhstudio"
+      ],
+      "subGenres": []
+    },
     {
       "id": "film_9921",
       "title": "Nữ Cao Thủ Giang Hồ Giả Làm Nha Hoàn, Cùng Quan Lạnh Lùng Lật Tẩy Âm Mưu Chấn Động Kinh Thành",
@@ -3466,7 +3581,7 @@
       "thumbnail": "https://i4.ytimg.com/vi/Snoe4i7ZvVI/hqdefault.jpg",
       "publishedAt": "2026-12-08T13:00:16+00:00",
       "updatedAt": "2026-12-08T13:00:16+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3507,7 +3622,7 @@
       "thumbnail": "https://i1.ytimg.com/vi/hrNXScKpdQc/hqdefault.jpg",
       "publishedAt": "2026-12-08T12:48:58+00:00",
       "updatedAt": "2026-12-08T12:48:58+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3551,7 +3666,7 @@
       "thumbnail": "https://i.ytimg.com/vi/4Cu6dbZ0ifY/hqdefault.jpg",
       "publishedAt": "2026-09-25T00:00:00+00:00",
       "updatedAt": "2026-12-08T12:48:01+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -102532,64 +102647,6 @@
       "subGenres": [
         "Kỷ băng hà / Thiên tai"
       ]
-    },
-    {
-      "id": "film_800",
-      "title": "Nhà Tư Bản Có Lương Tâm Nhất! Mua Xe Sang Cho Nhân Viên, Còn Cho Ở Biệt Thự",
-      "channelId": "thienanhstudio9",
-      "channelName": "Thiên Ảnh Studio",
-      "channelUrl": "https://www.youtube.com/@thienanhstudio9",
-      "playlistUrl": null,
-      "totalParts": 2,
-      "partsStr": "2 phần",
-      "totalDurationSec": 31349,
-      "totalDurationStr": "8 giờ 42 phút",
-      "review": "Nhà Tư Bản Có Lương Tâm Nhất! Mua Xe Sang Cho Nhân Viên, Còn Cho Ở Biệt Thự. (Đã hoàn (Full/End))",
-      "genres": [
-        "Hoạt hình 3D Chọn Lọc"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/vRk_F7T322o/hqdefault.jpg",
-      "parts": [
-        {
-          "index": 1,
-          "label": "Full (END)",
-          "title": "Full END | Nhà Tư Bản Có Lương Tâm Nhất! Mua Xe Sang Cho Nhân Viên, Còn Cho Ở Biệt Thự",
-          "url": "https://www.youtube.com/watch?v=vRk_F7T322o",
-          "id": "vRk_F7T322o",
-          "duration": 22858,
-          "durationStr": "6:20:58",
-          "isRedundant": false,
-          "views": 52393,
-          "likes": 674,
-          "publishedAt": "2026-11-01T00:00:00+00:00",
-          "channelId": "thienanhstudio9",
-          "channelName": "Thiên Ảnh Studio"
-        },
-        {
-          "index": 2,
-          "label": "Phần 3",
-          "title": "Full Phần 3 | Nhà Tư Bản Có Lương Tâm Nhất! Mua Xe Sang Cho Nhân Viên, Còn Cho Ở Biệt Thự",
-          "url": "https://www.youtube.com/watch?v=uoRhsZoW-cs",
-          "id": "uoRhsZoW-cs",
-          "duration": 8491,
-          "durationStr": "2:21:31",
-          "publishedAt": "2026-11-12T05:54:57+00:00",
-          "isRedundant": false,
-          "views": 8715,
-          "likes": 231,
-          "channelId": "thienanhstudio9",
-          "channelName": "Thiên Ảnh Studio"
-        }
-      ],
-      "updatedAt": "2026-11-12T05:54:57+00:00",
-      "isRecent24h": false,
-      "publishedAt": "2026-11-01T00:00:00+00:00",
-      "totalViews": 61108,
-      "totalLikes": 905,
-      "channelIds": [
-        "thienanhstudio9"
-      ],
-      "subGenres": []
     },
     {
       "id": "film_808",
