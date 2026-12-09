@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 9631,
+    "totalFilms": 9633,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-09T05:00:48.443062+00:00",
+    "lastUpdated": "2026-12-09T05:15:47.415786+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -130,7 +130,7 @@ window.FILMS_DATA = {
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 772
+      "filmCount": 773
     },
     {
       "id": "naophangtutien",
@@ -154,7 +154,7 @@ window.FILMS_DATA = {
       "id": "daudauvietsub",
       "name": "Đậu Đậu Vietsub",
       "url": "https://www.youtube.com/@daudau.vietsub",
-      "filmCount": 413
+      "filmCount": 414
     },
     {
       "id": "godsub",
@@ -310,6 +310,89 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_9902",
+      "title": "Xuyên Không Thành Bọ Ngựa Thăng Cấp Như Ăn Cơm Càn Quét Từ Rừng Sâu Tới Thảo Nguyên| Đậu Đậu Vietsub",
+      "channelId": "daudauvietsub",
+      "channelName": "Đậu Đậu Vietsub",
+      "channelUrl": "https://www.youtube.com/@daudau.vietsub",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 44239,
+      "totalDurationStr": "12 giờ 17 phút",
+      "totalViews": 38,
+      "totalLikes": 6,
+      "review": "Xuyên Không Thành Bọ Ngựa Thăng Cấp Như Ăn Cơm Càn Quét Từ Rừng Sâu Tới Thảo Nguyên| Đậu Đậu Vietsub 📋 TÓM TẮT : Tiểu Đao xuyên không thành bọ ngựa thực dụng, săn mồi hấp thụ năng lượng để thăng cấp thần tốc, càn quét rừng sâu, thảo nguyên đến Thánh địa Cửu Vực và hạ gục cường giả 📋 THÔNG ĐIỆP TÍCH CỰC * Dù bị người đời gắn mác hay rơi vào nghịch cảnh...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Xuyên không / Trọng sinh"
+      ],
+      "subGenres": [
+        "Kiếm tu / Tông môn / Cẩu đạo"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/OnztU52cNtw/hqdefault.jpg",
+      "publishedAt": "2026-12-09T05:00:38+00:00",
+      "updatedAt": "2026-12-09T05:00:38+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Xuyên Không Thành Bọ Ngựa Thăng Cấp Như Ăn Cơm Càn Quét Từ Rừng Sâu Tới Thảo Nguyên| Đậu Đậu Vietsub",
+          "url": "https://www.youtube.com/watch?v=OnztU52cNtw",
+          "id": "OnztU52cNtw",
+          "duration": 44239,
+          "durationStr": "12:17:19",
+          "publishedAt": "2026-12-09T05:00:38+00:00",
+          "views": 38,
+          "likes": 6,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_9901",
+      "title": "11 GIỜ THỎA MÃN | Toàn Dân Lãnh Chúa - Trọng Sinh Khởi Đầu Pháo Đài Cấp A, Xây Dựng Đế Quốc Sắt Thép",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 39600,
+      "totalDurationStr": "11 giờ 00 phút",
+      "totalViews": 510,
+      "totalLikes": 30,
+      "review": "( Cảnh giới : 📌 Tóm Tắt Phim: 🔥 Trọng sinh trở về ngày đầu tiên trò chơi Ngân Hà mở máy chủ, Lý Vũ quyết tâm thay đổi vận mệnh. Kiếp trước, vì bán đi doanh trại cấp A, hắn đánh mất tư cách lãnh chúa và trở thành người bình thường khi thế giới trò chơi dung hợp với hiện thực. ⚔️ Tận dụng kinh nghiệm kiếp trước, Lý Vũ khởi đầu với doanh trại cấp A và bất...",
+      "genres": [
+        "Trò chơi / Phó bản",
+        "Xuyên không / Trọng sinh"
+      ],
+      "subGenres": [
+        "Toàn dân chuyển chức / Lãnh chúa",
+        "Cơ giáp / Khoa huyễn / Tinh tế"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/oOcCWRUWDDg/hqdefault.jpg",
+      "publishedAt": "2026-12-09T05:00:31+00:00",
+      "updatedAt": "2026-12-09T05:00:31+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "11 GIỜ THỎA MÃN | Toàn Dân Lãnh Chúa - Trọng Sinh Khởi Đầu Pháo Đài Cấp A, Xây Dựng Đế Quốc Sắt Thép",
+          "url": "https://www.youtube.com/watch?v=oOcCWRUWDDg",
+          "id": "oOcCWRUWDDg",
+          "duration": 39600,
+          "durationStr": "11:00:00",
+          "publishedAt": "2026-12-09T05:00:31+00:00",
+          "views": 510,
+          "likes": 30,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_9899",
       "title": "Tận Thế Xa Chiến: Từ Kẻ Bị Bỏ Rơi Thành Bạo Chúa Chiến Xa Nuốt Chửng Vạn Vật | Đậu Đậu Vietsub",
