@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 9627,
+    "totalFilms": 9631,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-09T03:45:38.468510+00:00",
+    "lastUpdated": "2026-12-09T04:00:48.604438+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -130,7 +130,7 @@
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 771
+      "filmCount": 772
     },
     {
       "id": "naophangtutien",
@@ -142,7 +142,7 @@
       "id": "hoatrenmay3d",
       "name": "Hoa Trên Mây",
       "url": "https://www.youtube.com/@hoatrenmay3D",
-      "filmCount": 25
+      "filmCount": 26
     },
     {
       "id": "hhanime",
@@ -154,7 +154,7 @@
       "id": "daudauvietsub",
       "name": "Đậu Đậu Vietsub",
       "url": "https://www.youtube.com/@daudau.vietsub",
-      "filmCount": 412
+      "filmCount": 413
     },
     {
       "id": "godsub",
@@ -282,7 +282,7 @@
       "id": "tieuhotutien",
       "name": "Tiểu Hồ Tu Tiên",
       "url": "https://www.youtube.com/@tieuhotutien",
-      "filmCount": 351
+      "filmCount": 352
     },
     {
       "id": "konreview",
@@ -310,6 +310,127 @@
     }
   ],
   "films": [
+    {
+      "id": "film_9899",
+      "title": "Tận Thế Xa Chiến: Từ Kẻ Bị Bỏ Rơi Thành Bạo Chúa Chiến Xa Nuốt Chửng Vạn Vật | Đậu Đậu Vietsub",
+      "channelId": "daudauvietsub",
+      "channelName": "Đậu Đậu Vietsub",
+      "channelUrl": "https://www.youtube.com/@daudau.vietsub",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 11815,
+      "totalDurationStr": "3 giờ 16 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Tận Thế Xa Chiến: Từ Kẻ Bị Bỏ Rơi Thành Bạo Chúa Chiến Xa Nuốt Chửng Vạn Vật | Đậu Đậu Vietsub 📋 TÓM TẮT : Bị phản bội giữa tận thế, Lục Viễn thức tỉnh chiến xa lò luyện huyết nhục, vượt băng giá và sa mạc, dùng độc quyền tài nguyên để thống trị cuộc chơi 📋 THÔNG ĐIỆP TÍCH CỰC * Dù bị người đời gắn mác hay rơi vào nghịch cảnh khắc nghiệt, giá trị của bạn...",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Ngự thú / Tiến hóa"
+      ],
+      "subGenres": [
+        "Sinh tồn xa lộ / Xe cộ",
+        "Tiến hóa quái thú / Ngự thú"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/ahL4G0tqymI/hqdefault.jpg",
+      "publishedAt": "2026-12-09T04:00:24+00:00",
+      "updatedAt": "2026-12-09T04:00:24+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Tận Thế Xa Chiến: Từ Kẻ Bị Bỏ Rơi Thành Bạo Chúa Chiến Xa Nuốt Chửng Vạn Vật | Đậu Đậu Vietsub",
+          "url": "https://www.youtube.com/watch?v=ahL4G0tqymI",
+          "id": "ahL4G0tqymI",
+          "duration": 11815,
+          "durationStr": "3:16:55",
+          "publishedAt": "2026-12-09T04:00:24+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_9897",
+      "title": "4 GIỜ | Xuyên Không Thành Nô Lệ - Mỗi Ngày Tích Lũy 60 Giây, Thu Dung Cấm Kỵ Vật Nghịch Tập",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 14868,
+      "totalDurationStr": "4 giờ 07 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "( Cảnh giới : 📌 Tóm Tắt Phim: 📌 Tóm Tắt Phim: 🔥 Xuyên không đến thế giới hậu đại tai biến, Bạch Dã bất ngờ phát hiện bản thân sở hữu năng lực ngưng đọng thời gian. Do thời gian của thế giới này ngắn hơn thế giới cũ một phút mỗi ngày, hắn có được 60 giây thuộc về riêng mình. ⏱️ Không chỉ có thể khiến mọi thứ xung quanh ngừng chuyển động, Bạch Dã còn có...",
+      "genres": [
+        "Đô thị / Ngôn tình",
+        "Xuyên không / Trọng sinh"
+      ],
+      "subGenres": [],
+      "thumbnail": "https://i2.ytimg.com/vi/9AP208oEfx0/hqdefault.jpg",
+      "publishedAt": "2026-12-09T04:00:13+00:00",
+      "updatedAt": "2026-12-09T04:00:13+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "4 GIỜ | Xuyên Không Thành Nô Lệ - Mỗi Ngày Tích Lũy 60 Giây, Thu Dung Cấm Kỵ Vật Nghịch Tập",
+          "url": "https://www.youtube.com/watch?v=9AP208oEfx0",
+          "id": "9AP208oEfx0",
+          "duration": 14868,
+          "durationStr": "4:07:48",
+          "publishedAt": "2026-12-09T04:00:13+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_9898",
+      "title": "Từ 1 Phàm Nhân Hắn Thận Trọng Thông Minh Tu Tiên Đến Cảnh Giới Đạo Tổ Được Gọi Là Hàn Lão Ma",
+      "channelId": "hoatrenmay3d",
+      "channelName": "Hoa Trên Mây",
+      "channelUrl": "https://www.youtube.com/@hoatrenmay3D",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 22572,
+      "totalDurationStr": "6 giờ 16 phút",
+      "totalViews": 1,
+      "totalLikes": 0,
+      "review": "Từ 1 Phàm Nhân Hắn Thận Trọng Thông Minh Tu Tiên Đến Cảnh Giới Đạo Tổ Được Gọi Là Hàn Lão Ma — Tuyển tập hoạt hình 3D đặc sắc từ kênh Hoa Trên Mây.",
+      "genres": [
+        "Tu tiên / Huyền huyễn"
+      ],
+      "subGenres": [
+        "Kiếm tu / Tông môn / Cẩu đạo"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/lwY5-6dIHLo/hqdefault.jpg",
+      "publishedAt": "2026-12-09T04:00:06+00:00",
+      "updatedAt": "2026-12-09T04:00:06+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Từ 1 Phàm Nhân Hắn Thận Trọng Thông Minh Tu Tiên Đến Cảnh Giới Đạo Tổ Được Gọi Là Hàn Lão Ma",
+          "url": "https://www.youtube.com/watch?v=lwY5-6dIHLo",
+          "id": "lwY5-6dIHLo",
+          "duration": 22572,
+          "durationStr": "6:16:12",
+          "publishedAt": "2026-12-09T04:00:06+00:00",
+          "views": 1,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_9896",
       "title": "Xuyên Không Thế Giới Ngự Thú: Người Khác Dùng Ngự Thú Chiến Đấu, Còn Tôi Lại Dùng Ngự Thú Làm Nông",
@@ -347,6 +468,47 @@
           "publishedAt": "2026-12-09T03:36:19+00:00",
           "views": 19,
           "likes": 4,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_9900",
+      "title": "Mạt Thế Giáng Lâm: Khởi Đầu Thức Tỉnh Năng Lực Dừng Thời Gian, Ta Trở Thành Tân Thần!",
+      "channelId": "tieuhotutien",
+      "channelName": "Tiểu Hồ Tu Tiên",
+      "channelUrl": "https://www.youtube.com/@tieuhotutien",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 12022,
+      "totalDurationStr": "3 giờ 20 phút",
+      "totalViews": 128,
+      "totalLikes": 9,
+      "review": "Khởi Đầu Với Năng Lực Dừng Thời Gian, Ta Chính Là Vị Thần Của Kỷ Nguyên Mới! Sau đại thảm họa, thế giới xảy ra biến đổi kinh hoàng, dị thú nguy hiểm xuất hiện khắp vùng hoang dã, nhân loại phải chật vật sinh tồn. Hắn thức tỉnh một năng lực đặc biệt, mỗi ngày đều có thể ngưng đọng thời gian trong chốc lát. Đặc biệt, thời lượng sử dụng năng lực này còn có...",
+      "genres": [
+        "Cao võ / Dị năng",
+        "Sinh tồn / Mạt thế"
+      ],
+      "subGenres": [
+        "Tiến hóa quái thú / Ngự thú"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/URyjdkP6QbU/hqdefault.jpg",
+      "publishedAt": "2026-12-09T03:35:34+00:00",
+      "updatedAt": "2026-12-09T03:35:34+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Mạt Thế Giáng Lâm: Khởi Đầu Thức Tỉnh Năng Lực Dừng Thời Gian, Ta Trở Thành Tân Thần!",
+          "url": "https://www.youtube.com/watch?v=URyjdkP6QbU",
+          "id": "URyjdkP6QbU",
+          "duration": 12022,
+          "durationStr": "3:20:22",
+          "publishedAt": "2026-12-09T03:35:34+00:00",
+          "views": 128,
+          "likes": 9,
           "isRedundant": false
         }
       ]
@@ -4716,7 +4878,7 @@
       "thumbnail": "https://i2.ytimg.com/vi/QFopb_MS714/hqdefault.jpg",
       "publishedAt": "2026-12-08T04:00:16+00:00",
       "updatedAt": "2026-12-08T04:00:16+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -4757,7 +4919,7 @@
       "thumbnail": "https://i2.ytimg.com/vi/Ed5d8e1ZBjc/hqdefault.jpg",
       "publishedAt": "2026-12-08T04:00:14+00:00",
       "updatedAt": "2026-12-08T04:00:14+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
