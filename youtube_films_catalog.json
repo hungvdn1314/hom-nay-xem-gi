@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 9659,
+    "totalFilms": 9660,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-09T15:15:39.127603+00:00",
+    "lastUpdated": "2026-12-09T15:30:55.157825+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -282,7 +282,7 @@
       "id": "tieuhotutien",
       "name": "Tiểu Hồ Tu Tiên",
       "url": "https://www.youtube.com/@tieuhotutien",
-      "filmCount": 356
+      "filmCount": 357
     },
     {
       "id": "konreview",
@@ -310,6 +310,47 @@
     }
   ],
   "films": [
+    {
+      "id": "film_9929",
+      "title": "FULL 7H | Mô Phỏng Nhân Sinh: Luân Hồi Vạn Kiếp, Trải Nghiệm Trăm Đời, Tu Luyện Khắp Chư Thiên!",
+      "channelId": "tieuhotutien",
+      "channelName": "Tiểu Hồ Tu Tiên",
+      "channelUrl": "https://www.youtube.com/@tieuhotutien",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 27738,
+      "totalDurationStr": "7 giờ 42 phút",
+      "totalViews": 116,
+      "totalLikes": 17,
+      "review": "Mô Phỏng Nhân Sinh: Luân Hồi Vạn Kiếp, Kiếp Này Sống Trọn Hiện Tại! Một lần mô phỏng nhân sinh đã đưa Hứa Hệ bước vào chư thiên vạn giới. Từ thế giới tu tiên đến đại lục ma pháp, rồi tới thiên địa võ đạo, hắn trải nghiệm muôn vàn cuộc đời với những thân phận khác nhau, học được vô số bản lĩnh. Trong đó còn có người muội muội từng được hắn tận tình chăm...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "subGenres": [
+        "Kiếm tu / Tông môn / Cẩu đạo"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/jIkKKYRABNo/hqdefault.jpg",
+      "publishedAt": "2026-12-09T15:17:16+00:00",
+      "updatedAt": "2026-12-09T15:17:16+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "FULL 7H | Mô Phỏng Nhân Sinh: Luân Hồi Vạn Kiếp, Trải Nghiệm Trăm Đời, Tu Luyện Khắp Chư Thiên!",
+          "url": "https://www.youtube.com/watch?v=jIkKKYRABNo",
+          "id": "jIkKKYRABNo",
+          "duration": 27738,
+          "durationStr": "7:42:18",
+          "publishedAt": "2026-12-09T15:17:16+00:00",
+          "views": 116,
+          "likes": 17,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_9927",
       "title": "7 GIỜ 46 | Xuyên Không Thành Huyện Lệnh Nghèo - Dùng Kiến Thức Hiện Đại Xây Dựng Cơ Nghiệp",
