@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 9650,
+    "totalFilms": 9654,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-09T12:00:49.102423+00:00",
+    "lastUpdated": "2026-12-09T12:15:48.827544+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -32,7 +32,7 @@
       "id": "melacreview",
       "name": "Mễ Lạc Review",
       "url": "https://www.youtube.com/@M%E1%BB%85L%E1%BA%A1cReview",
-      "filmCount": 170
+      "filmCount": 171
     },
     {
       "id": "thienanhstudio9",
@@ -74,7 +74,7 @@
       "id": "zzzphim",
       "name": "Zzzphim",
       "url": "https://www.youtube.com/@Zzzphim",
-      "filmCount": 359
+      "filmCount": 360
     },
     {
       "id": "gianhireview",
@@ -130,7 +130,7 @@
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 779
+      "filmCount": 780
     },
     {
       "id": "naophangtutien",
@@ -154,7 +154,7 @@
       "id": "daudauvietsub",
       "name": "Đậu Đậu Vietsub",
       "url": "https://www.youtube.com/@daudau.vietsub",
-      "filmCount": 416
+      "filmCount": 417
     },
     {
       "id": "godsub",
@@ -310,6 +310,185 @@
     }
   ],
   "films": [
+    {
+      "id": "film_9921",
+      "title": "Nữ Cao Thủ Giang Hồ Giả Làm Nha Hoàn, Cùng Quan Lạnh Lùng Lật Tẩy Âm Mưu Chấn Động Kinh Thành",
+      "channelId": "zzzphim",
+      "channelName": "Zzzphim",
+      "channelUrl": "https://www.youtube.com/@Zzzphim",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 7996,
+      "totalDurationStr": "2 giờ 13 phút",
+      "totalViews": 2,
+      "totalLikes": 0,
+      "review": "Nữ Cao Thủ Giang Hồ Giả Làm Nha Hoàn, Cùng Quan Lạnh Lùng Lật Tẩy Âm Mưu Chấn Động Kinh Thành",
+      "genres": [
+        "Võ hiệp / Cổ trang",
+        "Cao võ / Dị năng"
+      ],
+      "subGenres": [],
+      "thumbnail": "https://i3.ytimg.com/vi/nswws8mHeck/hqdefault.jpg",
+      "publishedAt": "2026-12-09T12:14:16+00:00",
+      "updatedAt": "2026-12-09T12:14:16+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Nữ Cao Thủ Giang Hồ Giả Làm Nha Hoàn, Cùng Quan Lạnh Lùng Lật Tẩy Âm Mưu Chấn Động Kinh Thành",
+          "url": "https://www.youtube.com/watch?v=nswws8mHeck",
+          "id": "nswws8mHeck",
+          "duration": 7996,
+          "durationStr": "2:13:16",
+          "publishedAt": "2026-12-09T12:14:16+00:00",
+          "views": 2,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_9920",
+      "title": "Mùa 2 - P1 | Manh thú nghịch thiên: Yêu nữ tuyệt thế khuynh đảo thiên hạ rồi",
+      "channelId": "melacreview",
+      "channelName": "Mễ Lạc Review",
+      "channelUrl": "https://www.youtube.com/@M%E1%BB%85L%E1%BA%A1cReview",
+      "playlistUrl": null,
+      "totalParts": 2,
+      "partsStr": "2 phần",
+      "totalDurationSec": 56912,
+      "totalDurationStr": "15 giờ 48 phút",
+      "totalViews": 110,
+      "totalLikes": 7,
+      "review": "Mùa 2 - P1 | Manh thú nghịch thiên: Yêu nữ tuyệt thế khuynh đảo thiên hạ rồiNàng bị chính tỷ tỷ ruột đoạt mất thiên phú! Nhưng vạn lần không ngờ nàng chẳng những không chết, mà còn trở thành tiểu yêu nữ được đám quái vật ở Ma Giản nâng niu trong lòng bàn tay!Đám quái vật Ma Giản gào lên: \"Kẻ nào dám động vào Niệm Niệm, chính là tuyên chiến với toàn bộ Ma...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Cao võ / Dị năng"
+      ],
+      "subGenres": [],
+      "thumbnail": "https://i3.ytimg.com/vi/bzrRGhJ0jJc/hqdefault.jpg",
+      "publishedAt": "2026-12-09T12:09:28+00:00",
+      "updatedAt": "2026-12-09T12:09:31+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 2 - P1",
+          "title": "Mùa 2 - P1 | Manh thú nghịch thiên: Yêu nữ tuyệt thế khuynh đảo thiên hạ rồi",
+          "url": "https://www.youtube.com/watch?v=bzrRGhJ0jJc",
+          "id": "bzrRGhJ0jJc",
+          "duration": 29055,
+          "durationStr": "8:04:15",
+          "publishedAt": "2026-12-09T12:09:28+00:00",
+          "views": 92,
+          "likes": 6,
+          "isRedundant": false
+        },
+        {
+          "index": 2,
+          "label": "Mùa 2 - P2",
+          "title": "Mùa 2 - P2 | Manh thú nghịch thiên: Yêu nữ tuyệt thế khuynh đảo thiên hạ rồi",
+          "url": "https://www.youtube.com/watch?v=cKUKFxOMYXk",
+          "id": "cKUKFxOMYXk",
+          "duration": 27857,
+          "durationStr": "7:44:17",
+          "publishedAt": "2026-12-09T12:09:31+00:00",
+          "views": 18,
+          "likes": 1,
+          "isRedundant": false,
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        }
+      ],
+      "channelIds": [
+        "melacreview"
+      ]
+    },
+    {
+      "id": "film_9923",
+      "title": "Trùng Sinh 15 Lần Trước Tận Thế: Tôi Dẫn Vợ Mở Hack Càn Quét Trường Học | Đậu Đậu Vietsub",
+      "channelId": "daudauvietsub",
+      "channelName": "Đậu Đậu Vietsub",
+      "channelUrl": "https://www.youtube.com/@daudau.vietsub",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 8075,
+      "totalDurationStr": "2 giờ 14 phút",
+      "totalViews": 84,
+      "totalLikes": 8,
+      "review": "Trùng Sinh 15 Lần Trước Tận Thế: Tôi Dẫn Vợ Mở Hack Càn Quét Trường Học | Đậu Đậu Vietsub 📋 TÓM TẮT : Kẻ trùng sinh Tình Không biết trước tận thế, cùng Đoạn Giác và Tô Tuyết tích trữ đồ, lập căn cứ, diệt quái thăng cấp sinh tồn giữa mạt thế 📋 THÔNG ĐIỆP TÍCH CỰC * Dù bị người đời gắn mác hay rơi vào nghịch cảnh khắc nghiệt, giá trị của bạn vẫn do chính...",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Đô thị / Ngôn tình"
+      ],
+      "subGenres": [
+        "Kỷ băng hà / Thiên tai"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/9WVzOysVTnU/hqdefault.jpg",
+      "publishedAt": "2026-12-09T12:00:28+00:00",
+      "updatedAt": "2026-12-09T12:00:28+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Trùng Sinh 15 Lần Trước Tận Thế: Tôi Dẫn Vợ Mở Hack Càn Quét Trường Học | Đậu Đậu Vietsub",
+          "url": "https://www.youtube.com/watch?v=9WVzOysVTnU",
+          "id": "9WVzOysVTnU",
+          "duration": 8075,
+          "durationStr": "2:14:35",
+          "publishedAt": "2026-12-09T12:00:28+00:00",
+          "views": 84,
+          "likes": 8,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_9922",
+      "title": "6 GIỜ 37 | Xuyên Không Thành Nông Dân Nghèo - Tích Trữ Lương Thực, Khai Hoang Giữa Thời Loạn",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 23834,
+      "totalDurationStr": "6 giờ 37 phút",
+      "totalViews": 196,
+      "totalLikes": 23,
+      "review": "( Cảnh giới : 📌 Tóm Tắt Phim: 🔥 Sau khi tỉnh lại trong thân phận Lâm Tứ Lang, Lâm Bắc phát hiện mình đã trở thành một người nông dân nghèo khổ thời cổ đại. Gia đình vì chữa bệnh cho hắn mà gần như tiêu hết tài sản, cuộc sống vô cùng khó khăn. 🌿 Dựa vào kiến thức nhận biết thảo dược và nấm học được từ ông nội, Lâm Bắc bắt đầu lên núi tìm kiếm tài nguyên....",
+      "genres": [
+        "Võ hiệp / Cổ trang",
+        "Xuyên không / Trọng sinh"
+      ],
+      "subGenres": [
+        "Kỷ băng hà / Thiên tai",
+        "Cung đấu / Triều đình / Cổ đại"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/_8va7YvdJCw/hqdefault.jpg",
+      "publishedAt": "2026-12-09T12:00:12+00:00",
+      "updatedAt": "2026-12-09T12:00:12+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "6 GIỜ 37 | Xuyên Không Thành Nông Dân Nghèo - Tích Trữ Lương Thực, Khai Hoang Giữa Thời Loạn",
+          "url": "https://www.youtube.com/watch?v=_8va7YvdJCw",
+          "id": "_8va7YvdJCw",
+          "duration": 23834,
+          "durationStr": "6:37:14",
+          "publishedAt": "2026-12-09T12:00:12+00:00",
+          "views": 196,
+          "likes": 23,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_9919",
       "title": "FULL 8H | Hoàng Hậu Trọng Sinh: Bề Ngoài Hiền Đức, Âm Thầm Lật Đổ Cả Hậu Cung!",
@@ -145300,7 +145479,7 @@
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 7200,
       "totalDurationStr": "2 giờ 00 phút",
-      "totalViews": 5506,
+      "totalViews": 5504,
       "totalLikes": 82,
       "review": "Today, let's explore the episode | Transmigrating to the Beast Taming World, Possessing an SSSS-Level God-Level Evolution System",
       "genres": [
@@ -145324,7 +145503,7 @@
           "duration": 7200,
           "durationStr": "2:00:00",
           "publishedAt": "2026-11-02T00:00:00+00:00",
-          "views": 5506,
+          "views": 5504,
           "likes": 82,
           "isRedundant": false
         }
