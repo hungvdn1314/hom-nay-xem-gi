@@ -6,7 +6,7 @@ window.FILMS_DATA = {
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-09T12:15:48.827544+00:00",
+    "lastUpdated": "2026-12-09T12:30:52.352656+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -3937,7 +3937,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i2.ytimg.com/vi/10xQiT__PX8/hqdefault.jpg",
       "publishedAt": "2026-12-08T12:30:18+00:00",
       "updatedAt": "2026-12-08T12:30:18+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -145479,7 +145479,7 @@ window.FILMS_DATA = {
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 7200,
       "totalDurationStr": "2 giờ 00 phút",
-      "totalViews": 5504,
+      "totalViews": 5503,
       "totalLikes": 82,
       "review": "Today, let's explore the episode | Transmigrating to the Beast Taming World, Possessing an SSSS-Level God-Level Evolution System",
       "genres": [
@@ -145503,7 +145503,7 @@ window.FILMS_DATA = {
           "duration": 7200,
           "durationStr": "2:00:00",
           "publishedAt": "2026-11-02T00:00:00+00:00",
-          "views": 5504,
+          "views": 5503,
           "likes": 82,
           "isRedundant": false
         }
