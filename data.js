@@ -6,7 +6,7 @@ window.FILMS_DATA = {
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-09T02:01:02.162884+00:00",
+    "lastUpdated": "2026-12-09T02:15:42.173760+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -324,8 +324,8 @@ window.FILMS_DATA = {
       "partsStr": "26 phần",
       "totalDurationSec": 467910,
       "totalDurationStr": "129 giờ 58 phút",
-      "totalViews": 497584,
-      "totalLikes": 1004,
+      "totalViews": 497641,
+      "totalLikes": 1012,
       "review": "( Cảnh giới : Luyện Khí → Trúc Cơ → Kết Đan (Kim Đan) → Nguyên Anh → Hóa Thần. 📌 Tóm Tắt Phim: *TÓM TẮT – VÔ TÀ TU TIÊN KÝ* Lâm Phàm sinh ra tại Lâm Gia thôn, nơi suốt 300 năm không ai sống quá 40 tuổi vì lời nguyền đoản mệnh bí ẩn. Không cam chịu số phận, hắn rời làng bước lên con đường tu tiên, tình cờ nhận được **bình đồng thần bí có khả năng cường...",
       "genres": [
         "Tu tiên / Huyền huyễn"
@@ -719,8 +719,8 @@ window.FILMS_DATA = {
           "duration": 4306,
           "durationStr": "1:11:46",
           "publishedAt": "2026-12-09T02:00:15+00:00",
-          "views": 0,
-          "likes": 0,
+          "views": 57,
+          "likes": 8,
           "isRedundant": false,
           "channelId": "2ksub",
           "channelName": "2K Sub"
