@@ -6,7 +6,7 @@ window.FILMS_DATA = {
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-09T13:01:01.344455+00:00",
+    "lastUpdated": "2026-12-09T13:15:46.975045+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -321,8 +321,8 @@ window.FILMS_DATA = {
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 9970,
       "totalDurationStr": "2 giờ 46 phút",
-      "totalViews": 0,
-      "totalLikes": 0,
+      "totalViews": 102,
+      "totalLikes": 9,
       "review": "Bị Phản Bội Đuổi Khỏi Xe Buýt Từ Xe RV Lên Tàu Chiến 4 Toa Thống Trị Ngày Tận Thế | Đậu Đậu Vietsub 📋 TÓM TẮT : Bị đuổi khỏi xe buýt tận thế, Trần Chính thức tỉnh thiên phú, nâng xe lên tàu chiến 4 toa, hạ kẻ phản bội và tiến vào đại khu mới 📋 THÔNG ĐIỆP TÍCH CỰC * Dù bị người đời gắn mác hay rơi vào nghịch cảnh khắc nghiệt, giá trị của bạn vẫn do chính...",
       "genres": [
         "Sinh tồn / Mạt thế",
@@ -345,8 +345,8 @@ window.FILMS_DATA = {
           "duration": 9970,
           "durationStr": "2:46:10",
           "publishedAt": "2026-12-09T13:00:29+00:00",
-          "views": 0,
-          "likes": 0,
+          "views": 102,
+          "likes": 9,
           "isRedundant": false
         }
       ]
