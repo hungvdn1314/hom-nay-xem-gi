@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 9644,
+    "totalFilms": 9645,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-09T10:00:48.367805+00:00",
+    "lastUpdated": "2026-12-09T10:15:50.574679+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -154,7 +154,7 @@
       "id": "daudauvietsub",
       "name": "Đậu Đậu Vietsub",
       "url": "https://www.youtube.com/@daudau.vietsub",
-      "filmCount": 414
+      "filmCount": 415
     },
     {
       "id": "godsub",
@@ -311,6 +311,47 @@
   ],
   "films": [
     {
+      "id": "film_9914",
+      "title": "Dị Năng Cấp F Lật Kèo Đoạt Thủ Khoa Nhờ Triệu Hồi Kiếm Tiên Truyền Thuyết | Đậu Đậu Vietsub",
+      "channelId": "daudauvietsub",
+      "channelName": "Đậu Đậu Vietsub",
+      "channelUrl": "https://www.youtube.com/@daudau.vietsub",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 12470,
+      "totalDurationStr": "3 giờ 27 phút",
+      "totalViews": 9,
+      "totalLikes": 1,
+      "review": "Dị Năng Cấp F Lật Kèo Đoạt Thủ Khoa Nhờ Triệu Hồi Kiếm Tiên Truyền Thuyết | Đậu Đậu Vietsub 📋 TÓM TẮT : Khương Nghị xuyên không thức tỉnh dị năng cấp F nhưng nhận hệ thống, triệu hồi Kiếm Tiên Liễu Hồng Oánh, săn ma thú nâng cấp sức mạnh và đoạt thủ khoa kỳ thi. 📋 THÔNG ĐIỆP TÍCH CỰC * Dù bị người đời gắn mác hay rơi vào nghịch cảnh khắc nghiệt, giá trị...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Trò chơi / Phó bản"
+      ],
+      "subGenres": [
+        "Kiếm tu / Tông môn / Cẩu đạo"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/a3i83WPuz3o/hqdefault.jpg",
+      "publishedAt": "2026-12-09T10:00:18+00:00",
+      "updatedAt": "2026-12-09T10:00:18+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Dị Năng Cấp F Lật Kèo Đoạt Thủ Khoa Nhờ Triệu Hồi Kiếm Tiên Truyền Thuyết | Đậu Đậu Vietsub",
+          "url": "https://www.youtube.com/watch?v=a3i83WPuz3o",
+          "id": "a3i83WPuz3o",
+          "duration": 12470,
+          "durationStr": "3:27:50",
+          "publishedAt": "2026-12-09T10:00:18+00:00",
+          "views": 9,
+          "likes": 1,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
       "id": "film_9913",
       "title": "12 GIỜ 43 THỎA MÃN | Chán Cảnh Làm Thuê - Bán Cánh Gà Nướng Nhận Thưởng 50 Vạn, Khách Xếp Hàng Dài",
       "channelId": "2ksub",
@@ -321,8 +362,8 @@
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 45829,
       "totalDurationStr": "12 giờ 43 phút",
-      "totalViews": 0,
-      "totalLikes": 1,
+      "totalViews": 420,
+      "totalLikes": 36,
       "review": "( Cảnh giới : 📌 Tóm Tắt Phim: 🔥 Chán ngán cuộc sống làm thuê, mức lương ít ỏi và những ngày tăng ca không lương, nhân vật chính bất ngờ thức tỉnh Hệ Thống Ẩm Thực, mở ra cơ hội thoát khỏi kiếp sống của một nhân viên công sở. 🍗 Nhiệm vụ đầu tiên của hệ thống là bán cánh gà nướng cay địa ngục trước cổng bệnh viện vào mỗi buổi tối. Chỉ cần hoàn thành nhiệm...",
       "genres": [
         "Hệ thống / Thức tỉnh"
@@ -344,8 +385,8 @@
           "duration": 45829,
           "durationStr": "12:43:49",
           "publishedAt": "2026-12-09T10:00:05+00:00",
-          "views": 0,
-          "likes": 1,
+          "views": 420,
+          "likes": 36,
           "isRedundant": false
         }
       ]
