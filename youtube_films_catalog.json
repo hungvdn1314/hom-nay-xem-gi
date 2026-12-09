@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 9635,
+    "totalFilms": 9636,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-09T07:01:21.863831+00:00",
+    "lastUpdated": "2026-12-09T07:15:37.737526+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -130,7 +130,7 @@
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 774
+      "filmCount": 775
     },
     {
       "id": "naophangtutien",
@@ -310,6 +310,44 @@
     }
   ],
   "films": [
+    {
+      "id": "film_9905",
+      "title": "11 GIỜ 23 THỎA MÃN | Cựu Quân Nhân Mở Di Vật Ông Nội - Nhận Truyền Thừa Võ Đạo Tông Sư",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 41021,
+      "totalDurationStr": "11 giờ 23 phút",
+      "totalViews": 286,
+      "totalLikes": 27,
+      "review": "( Cảnh giới : 📌 Tóm Tắt Phim: 🔥 Đường Dao là một cựu quân nhân sống tại Giang Thành. Sau khi ông nội qua đời, hắn mở chiếc rương di vật được dặn phải đợi đến năm 26 tuổi mới được mở. Không ngờ bên trong lại ẩn chứa một cuốn Vô Tự Thiên Thư thần bí. 📖 Cuốn thiên thư chứa tàn niệm của Huyền Thanh Tử, một võ đạo tông sư từ trăm năm trước. Nhờ sở hữu huyết...",
+      "genres": [
+        "Cao võ / Dị năng"
+      ],
+      "subGenres": [],
+      "thumbnail": "https://i.ytimg.com/vi/LSjlbJDZOv8/hqdefault.jpg",
+      "publishedAt": "2026-12-09T07:00:19.673404+00:00",
+      "updatedAt": "2026-12-09T07:00:19.673404+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "11 GIỜ 23 THỎA MÃN | Cựu Quân Nhân Mở Di Vật Ông Nội - Nhận Truyền Thừa Võ Đạo Tông Sư",
+          "url": "https://www.youtube.com/watch?v=LSjlbJDZOv8",
+          "id": "LSjlbJDZOv8",
+          "duration": 41021,
+          "durationStr": "11:23:41",
+          "publishedAt": "2026-12-09T07:00:19.673404+00:00",
+          "views": 286,
+          "likes": 27,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_9889",
       "title": "Full Phần 1 | Trước Khi Ký Ức Của Em Quay Về, Anh Chỉ Muốn Cùng Em Đi Qua Những Ngày Quên Lãng",
@@ -4324,7 +4362,7 @@
       "thumbnail": "https://i2.ytimg.com/vi/qU1UMMFaGFc/hqdefault.jpg",
       "publishedAt": "2026-11-29T10:00:01+00:00",
       "updatedAt": "2026-12-08T07:15:05+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -4386,7 +4424,7 @@
       "thumbnail": "https://i.ytimg.com/vi/Dp4SoFYEMic/hqdefault.jpg",
       "publishedAt": "2026-08-28T00:00:00+00:00",
       "updatedAt": "2026-12-08T07:01:53+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -144659,7 +144697,7 @@
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 7200,
       "totalDurationStr": "2 giờ 00 phút",
-      "totalViews": 5503,
+      "totalViews": 5501,
       "totalLikes": 82,
       "review": "Today, let's explore the episode | Transmigrating to the Beast Taming World, Possessing an SSSS-Level God-Level Evolution System",
       "genres": [
@@ -144683,7 +144721,7 @@
           "duration": 7200,
           "durationStr": "2:00:00",
           "publishedAt": "2026-11-02T00:00:00+00:00",
-          "views": 5503,
+          "views": 5501,
           "likes": 82,
           "isRedundant": false
         }
