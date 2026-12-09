@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 9623,
+    "totalFilms": 9625,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-09T02:45:39.163423+00:00",
+    "lastUpdated": "2026-12-09T03:01:11.432568+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -154,7 +154,7 @@
       "id": "daudauvietsub",
       "name": "Đậu Đậu Vietsub",
       "url": "https://www.youtube.com/@daudau.vietsub",
-      "filmCount": 410
+      "filmCount": 411
     },
     {
       "id": "godsub",
@@ -282,7 +282,7 @@
       "id": "tieuhotutien",
       "name": "Tiểu Hồ Tu Tiên",
       "url": "https://www.youtube.com/@tieuhotutien",
-      "filmCount": 350
+      "filmCount": 351
     },
     {
       "id": "konreview",
@@ -310,6 +310,88 @@
     }
   ],
   "films": [
+    {
+      "id": "film_9893",
+      "title": "Kẻ Mang Thân Xác Cự Thú Đi Cứu Thế Giới | Đậu Đậu Vietsub",
+      "channelId": "daudauvietsub",
+      "channelName": "Đậu Đậu Vietsub",
+      "channelUrl": "https://www.youtube.com/@daudau.vietsub",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 8306,
+      "totalDurationStr": "2 giờ 18 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Kẻ Mang Thân Xác Cự Thú Đi Cứu Thế Giới | Đậu Đậu Vietsub 📋 TÓM TẮT : Trần Minh Hiên mang bí mật biến thành cự thú \"Tai Ương\", sát cánh cùng phi công cơ giáp chống quái vật, vạch trần âm mưu phản bội và chiến đấu sinh tử ngoài mặt trăng 📋 THÔNG ĐIỆP TÍCH CỰC * Dù bị người đời gắn mác hay rơi vào nghịch cảnh khắc nghiệt, giá trị của bạn vẫn do chính bạn...",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Cao võ / Dị năng"
+      ],
+      "subGenres": [
+        "Cơ giáp / Khoa huyễn / Tinh tế"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/0JqwmrYJzsM/hqdefault.jpg",
+      "publishedAt": "2026-12-09T03:00:07+00:00",
+      "updatedAt": "2026-12-09T03:00:07+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Kẻ Mang Thân Xác Cự Thú Đi Cứu Thế Giới | Đậu Đậu Vietsub",
+          "url": "https://www.youtube.com/watch?v=0JqwmrYJzsM",
+          "id": "0JqwmrYJzsM",
+          "duration": 8306,
+          "durationStr": "2:18:26",
+          "publishedAt": "2026-12-09T03:00:07+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_9894",
+      "title": "FULL 10H | Toàn Dân Sinh Tồn: Khởi Đầu Lều Rách, Ta Xây Dựng Thành Bảo Ma Pháp!",
+      "channelId": "tieuhotutien",
+      "channelName": "Tiểu Hồ Tu Tiên",
+      "channelUrl": "https://www.youtube.com/@tieuhotutien",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 36131,
+      "totalDurationStr": "10 giờ 02 phút",
+      "totalViews": 129,
+      "totalLikes": 9,
+      "review": "Ma Pháp Phế Thổ: Ta Dựa Vào Thành Bảo Để Sinh Tồn! Sau một giấc ngủ, Khương Tầm cùng mọi người bị đưa đến thế giới hoang tàn đầy ma pháp, trong tay chỉ có một chiếc lều rách gió lùa. Trong khi những người khác còn mải tranh giành tài nguyên, hắn đã đi đốn gỗ từ lúc trời chưa sáng, đến khi mặt trời lặn thì dựng xong tường. Từ chiếc lều dựng thành nhà gỗ,...",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Trò chơi / Phó bản"
+      ],
+      "subGenres": [
+        "Toàn dân chuyển chức / Lãnh chúa"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/KPJvvlx3CSQ/hqdefault.jpg",
+      "publishedAt": "2026-12-09T02:47:07+00:00",
+      "updatedAt": "2026-12-09T02:47:07+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "FULL 10H | Toàn Dân Sinh Tồn: Khởi Đầu Lều Rách, Ta Xây Dựng Thành Bảo Ma Pháp!",
+          "url": "https://www.youtube.com/watch?v=KPJvvlx3CSQ",
+          "id": "KPJvvlx3CSQ",
+          "duration": 36131,
+          "durationStr": "10:02:11",
+          "publishedAt": "2026-12-09T02:47:07+00:00",
+          "views": 129,
+          "likes": 9,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_611",
       "title": "Cùng Xuyên Thành Vai Ở Rể Pháo Hôi Tôi Và Huynh Đệ Bắt Tay Lập Đế Chế Trăm Tỷ!",
@@ -4766,7 +4848,7 @@
       "thumbnail": "https://i2.ytimg.com/vi/mOJA5vzx244/hqdefault.jpg",
       "publishedAt": "2026-12-08T03:00:10+00:00",
       "updatedAt": "2026-12-08T03:00:10+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -4808,7 +4890,7 @@
       "thumbnail": "https://i4.ytimg.com/vi/_SkbLzn7u7U/hqdefault.jpg",
       "publishedAt": "2026-12-08T03:00:02+00:00",
       "updatedAt": "2026-12-08T03:00:02+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -4853,7 +4935,7 @@
       "thumbnail": "https://i2.ytimg.com/vi/iPdCavJfZ88/hqdefault.jpg",
       "publishedAt": "2026-12-08T02:53:23+00:00",
       "updatedAt": "2026-12-08T02:53:23+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -4891,7 +4973,7 @@
       "thumbnail": "https://i2.ytimg.com/vi/AxJNVEygHuY/hqdefault.jpg",
       "publishedAt": "2026-12-08T02:49:36+00:00",
       "updatedAt": "2026-12-08T02:49:36+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
