@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 9638,
+    "totalFilms": 9639,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-09T08:15:35.257829+00:00",
+    "lastUpdated": "2026-12-09T08:30:53.623700+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -282,7 +282,7 @@
       "id": "tieuhotutien",
       "name": "Tiểu Hồ Tu Tiên",
       "url": "https://www.youtube.com/@tieuhotutien",
-      "filmCount": 352
+      "filmCount": 353
     },
     {
       "id": "konreview",
@@ -310,6 +310,46 @@
     }
   ],
   "films": [
+    {
+      "id": "film_9908",
+      "title": "FULL 8H | Càng Làm Việc Thiện Càng Mạnh, Ta Dựa Vào Công Đức Nghịch Thiên Cải Mệnh!",
+      "channelId": "tieuhotutien",
+      "channelName": "Tiểu Hồ Tu Tiên",
+      "channelUrl": "https://www.youtube.com/@tieuhotutien",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 30841,
+      "totalDurationStr": "8 giờ 34 phút",
+      "totalViews": 378,
+      "totalLikes": 45,
+      "review": "Ta Càng Làm Việc Thiện, Thực Lực Càng Mạnh! Khi Từ Mộc tỉnh lại, trong nhà đang vô cùng hỗn loạn. Người vợ Diệp Đồng bưng đĩa thức ăn đứng bên cửa sổ, ánh mắt đầy tủi thân. Cô em gái Diệp Vũ co ro trong góc sofa, ngay cả đầu cũng không dám ngẩng lên. Kênh chuyên chia sẻ truyện giải trí được sáng tạo và xây dựng bằng công nghệ AI. 🚫 Đề nghị người xem...",
+      "genres": [
+        "Tu tiên / Huyền huyễn"
+      ],
+      "subGenres": [
+        "Đô thị âm nhạc / Showbiz"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/NHQ_M9ReQdM/hqdefault.jpg",
+      "publishedAt": "2026-12-09T08:03:19+00:00",
+      "updatedAt": "2026-12-09T08:03:19+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "FULL 8H | Càng Làm Việc Thiện Càng Mạnh, Ta Dựa Vào Công Đức Nghịch Thiên Cải Mệnh!",
+          "url": "https://www.youtube.com/watch?v=NHQ_M9ReQdM",
+          "id": "NHQ_M9ReQdM",
+          "duration": 30841,
+          "durationStr": "8:34:01",
+          "publishedAt": "2026-12-09T08:03:19+00:00",
+          "views": 378,
+          "likes": 45,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_9906",
       "title": "12 GIỜ 17 THỎA MÃN | Xuyên Không Thành Nữ Trừ Yêu Sư - Sư Phụ Bỏ Trốn, Gánh Nợ Hành Tẩu Sơn Hải",
@@ -4003,7 +4043,7 @@
       "thumbnail": "https://i3.ytimg.com/vi/fOOPaYgUy-4/hqdefault.jpg",
       "publishedAt": "2026-12-08T08:26:46+00:00",
       "updatedAt": "2026-12-08T08:26:46+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -4041,7 +4081,7 @@
       "thumbnail": "https://i1.ytimg.com/vi/ddzOLZwMBJ4/hqdefault.jpg",
       "publishedAt": "2026-12-03T17:52:57+00:00",
       "updatedAt": "2026-12-08T08:18:00+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -144781,7 +144821,7 @@
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 7200,
       "totalDurationStr": "2 giờ 00 phút",
-      "totalViews": 5503,
+      "totalViews": 5504,
       "totalLikes": 82,
       "review": "Today, let's explore the episode | Transmigrating to the Beast Taming World, Possessing an SSSS-Level God-Level Evolution System",
       "genres": [
@@ -144805,7 +144845,7 @@
           "duration": 7200,
           "durationStr": "2:00:00",
           "publishedAt": "2026-11-02T00:00:00+00:00",
-          "views": 5503,
+          "views": 5504,
           "likes": 82,
           "isRedundant": false
         }
