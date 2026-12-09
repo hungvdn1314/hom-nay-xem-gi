@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 9633,
+    "totalFilms": 9634,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-09T05:45:49.430256+00:00",
+    "lastUpdated": "2026-12-09T06:00:48.008255+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -130,7 +130,7 @@
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 773
+      "filmCount": 774
     },
     {
       "id": "naophangtutien",
@@ -310,6 +310,47 @@
     }
   ],
   "films": [
+    {
+      "id": "film_9903",
+      "title": "15 GIỜ 16 THỎA MÃN | Hoàng Tử Thất Sủng - Càng Muốn Bị Ghét, Càng Được Triều Đình Trọng Dụng",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 54981,
+      "totalDurationStr": "15 giờ 16 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "( Cảnh giới : 📌 Tóm Tắt Phim: 📌 Tóm Tắt Phim: 🔥 Xuyên không về thời cổ đại, Sở Phàm trở thành Lục hoàng tử không được sủng ái. Nguyên chủ vốn hiền lành, luôn nhẫn nhịn và giúp đỡ người khác, nhưng cuối cùng lại bị chính người thân lợi dụng, ép nhận tội thay huynh trưởng và mất đi vương vị. 💎 Sau khi xuyên không, Sở Phàm thức tỉnh Hệ Thống Hiền Vương. Mỗi...",
+      "genres": [
+        "Võ hiệp / Cổ trang",
+        "Đô thị / Ngôn tình"
+      ],
+      "subGenres": [
+        "Cung đấu / Triều đình / Cổ đại"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/blfpFOLLj34/hqdefault.jpg",
+      "publishedAt": "2026-12-09T06:00:10.791024+00:00",
+      "updatedAt": "2026-12-09T06:00:10.791024+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "15 GIỜ 16 THỎA MÃN | Hoàng Tử Thất Sủng - Càng Muốn Bị Ghét, Càng Được Triều Đình Trọng Dụng",
+          "url": "https://www.youtube.com/watch?v=blfpFOLLj34",
+          "id": "blfpFOLLj34",
+          "duration": 54981,
+          "durationStr": "15:16:21",
+          "publishedAt": "2026-12-09T06:00:10.791024+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_9902",
       "title": "Xuyên Không Thành Bọ Ngựa Thăng Cấp Như Ăn Cơm Càn Quét Từ Rừng Sâu Tới Thảo Nguyên| Đậu Đậu Vietsub",
@@ -4553,7 +4594,7 @@
       "thumbnail": "https://i4.ytimg.com/vi/g8zukX8KZIY/hqdefault.jpg",
       "publishedAt": "2026-12-08T06:00:24+00:00",
       "updatedAt": "2026-12-08T06:00:24+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -4594,7 +4635,7 @@
       "thumbnail": "https://i.ytimg.com/vi/sByvZZA2Nk4/hqdefault.jpg",
       "publishedAt": "2026-11-14T10:49:42.537089+00:00",
       "updatedAt": "2026-12-08T05:59:33+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
