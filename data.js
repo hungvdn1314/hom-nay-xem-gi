@@ -6,7 +6,7 @@ window.FILMS_DATA = {
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-09T06:45:45.329559+00:00",
+    "lastUpdated": "2026-12-09T07:01:21.863831+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -310,6 +310,62 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_9889",
+      "title": "Full Phần 1 | Trước Khi Ký Ức Của Em Quay Về, Anh Chỉ Muốn Cùng Em Đi Qua Những Ngày Quên Lãng",
+      "channelId": "larasub22",
+      "channelName": "Lara Sub",
+      "channelUrl": "https://www.youtube.com/@larasub22",
+      "playlistUrl": null,
+      "totalParts": 2,
+      "partsStr": "2 phần",
+      "totalDurationSec": 18316,
+      "totalDurationStr": "5 giờ 05 phút",
+      "totalViews": 7,
+      "totalLikes": 2,
+      "review": "Trước Khi Ký Ức Của Em Quay Về, Anh Chỉ Muốn Cùng Em Đi Qua Những Ngày Quên Lãng — Tuyển tập hoạt hình 3D đặc sắc từ kênh Lara Sub.",
+      "genres": [
+        "Hoạt hình 3D Chọn Lọc"
+      ],
+      "subGenres": [],
+      "thumbnail": "https://i1.ytimg.com/vi/4XFosbIZASA/hqdefault.jpg",
+      "publishedAt": "2026-12-08T16:08:57+00:00",
+      "updatedAt": "2026-12-09T06:50:38+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full Phần 1 | Trước Khi Ký Ức Của Em Quay Về, Anh Chỉ Muốn Cùng Em Đi Qua Những Ngày Quên Lãng",
+          "url": "https://www.youtube.com/watch?v=4XFosbIZASA",
+          "id": "4XFosbIZASA",
+          "duration": 8760,
+          "durationStr": "2:26:00",
+          "publishedAt": "2026-12-08T16:08:57+00:00",
+          "views": 1,
+          "likes": 0,
+          "isRedundant": false
+        },
+        {
+          "index": 2,
+          "label": "Phần 2",
+          "title": "Full Phần 2 | Trước Khi Ký Ức Của Em Quay Về, Anh Chỉ Muốn Cùng Em Đi Qua Những Ngày Quên Lãng",
+          "url": "https://www.youtube.com/watch?v=aDebA8i6piQ",
+          "id": "aDebA8i6piQ",
+          "duration": 9556,
+          "durationStr": "2:39:16",
+          "publishedAt": "2026-12-09T06:50:38+00:00",
+          "views": 6,
+          "likes": 2,
+          "isRedundant": false,
+          "channelId": "larasub22",
+          "channelName": "Lara Sub"
+        }
+      ],
+      "channelIds": [
+        "larasub22"
+      ]
+    },
     {
       "id": "film_9904",
       "title": "Miên Du Tinh Hải: Xuyên Không Đến Thế Giới Thú Nhân, Tạo Ra Những Trò Chơi Gây Sốt Toàn Liên Tinh",
@@ -1971,44 +2027,6 @@ window.FILMS_DATA = {
       "subGenres": [
         "Kiếm tu / Tông môn / Cẩu đạo",
         "Tiến hóa quái thú / Ngự thú"
-      ]
-    },
-    {
-      "id": "film_9889",
-      "title": "Full Phần 1 | Trước Khi Ký Ức Của Em Quay Về, Anh Chỉ Muốn Cùng Em Đi Qua Những Ngày Quên Lãng",
-      "channelId": "larasub22",
-      "channelName": "Lara Sub",
-      "channelUrl": "https://www.youtube.com/@larasub22",
-      "playlistUrl": null,
-      "totalParts": 1,
-      "partsStr": "1 phần (Phần 1)",
-      "totalDurationSec": 8760,
-      "totalDurationStr": "2 giờ 26 phút",
-      "totalViews": 1,
-      "totalLikes": 0,
-      "review": "Trước Khi Ký Ức Của Em Quay Về, Anh Chỉ Muốn Cùng Em Đi Qua Những Ngày Quên Lãng — Tuyển tập hoạt hình 3D đặc sắc từ kênh Lara Sub.",
-      "genres": [
-        "Hoạt hình 3D Chọn Lọc"
-      ],
-      "subGenres": [],
-      "thumbnail": "https://i1.ytimg.com/vi/4XFosbIZASA/hqdefault.jpg",
-      "publishedAt": "2026-12-08T16:08:57+00:00",
-      "updatedAt": "2026-12-08T16:08:57+00:00",
-      "isRecent24h": true,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 1",
-          "title": "Full Phần 1 | Trước Khi Ký Ức Của Em Quay Về, Anh Chỉ Muốn Cùng Em Đi Qua Những Ngày Quên Lãng",
-          "url": "https://www.youtube.com/watch?v=4XFosbIZASA",
-          "id": "4XFosbIZASA",
-          "duration": 8760,
-          "durationStr": "2:26:00",
-          "publishedAt": "2026-12-08T16:08:57+00:00",
-          "views": 1,
-          "likes": 0,
-          "isRedundant": false
-        }
       ]
     },
     {
@@ -4471,7 +4489,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i3.ytimg.com/vi/NG0oE_YLEzM/hqdefault.jpg",
       "publishedAt": "2026-12-08T07:00:38+00:00",
       "updatedAt": "2026-12-08T07:00:38+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -144641,7 +144659,7 @@ window.FILMS_DATA = {
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 7200,
       "totalDurationStr": "2 giờ 00 phút",
-      "totalViews": 5501,
+      "totalViews": 5503,
       "totalLikes": 82,
       "review": "Today, let's explore the episode | Transmigrating to the Beast Taming World, Possessing an SSSS-Level God-Level Evolution System",
       "genres": [
@@ -144665,7 +144683,7 @@ window.FILMS_DATA = {
           "duration": 7200,
           "durationStr": "2:00:00",
           "publishedAt": "2026-11-02T00:00:00+00:00",
-          "views": 5501,
+          "views": 5503,
           "likes": 82,
           "isRedundant": false
         }
