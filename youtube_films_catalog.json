@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 9641,
+    "totalFilms": 9642,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-09T09:15:40.582685+00:00",
+    "lastUpdated": "2026-12-09T09:30:43.976649+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -180,7 +180,7 @@
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 193,
+      "filmCount": 194,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -264,7 +264,7 @@
       "id": "bestsub",
       "name": "Best Sub",
       "url": "https://www.youtube.com/@BestSub1",
-      "filmCount": 150
+      "filmCount": 151
     },
     {
       "id": "coitv",
@@ -310,6 +310,108 @@
     }
   ],
   "films": [
+    {
+      "id": "film_510",
+      "title": "Toàn Dân Làm Lãnh Chúa, Chỉ Mình Tôi Là Anh Hùng!",
+      "channelId": "vanmonggiao",
+      "channelName": "Vân Mộng Studio",
+      "channelUrl": "https://www.youtube.com/@vanmonggiao",
+      "playlistUrl": null,
+      "totalParts": 2,
+      "partsStr": "2 phần",
+      "totalDurationSec": 20515,
+      "totalDurationStr": "5 giờ 41 phút",
+      "totalViews": 194,
+      "totalLikes": 13,
+      "review": "🎬 【Mùa 1–2】Toàn Dân Làm Lãnh Chúa, Chỉ Mình Tôi Là Anh Hùng! ⚔️ Ai cũng trở thành lãnh chúa và bắt đầu gây dựng lãnh địa của mình. Riêng nam chính lại nhận được thân phận Anh Hùng. Khi những người khác bận củng cố thế lực, anh phải tự tìm xem vai trò khác biệt ấy có thể giúp mình tiến xa đến đâu. 🏰 Giữa một thế giới mà ai cũng muốn mở rộng lãnh địa, một.",
+      "genres": [
+        "Trò chơi / Phó bản",
+        "Đô thị / Ngôn tình"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/pKYlW1XjCes/hqdefault.jpg",
+      "publishedAt": "2026-11-15T00:00:00+00:00",
+      "updatedAt": "2026-12-09T09:26:28+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 1-2",
+          "title": "【Mùa 1–2】Toàn Dân Làm Lãnh Chúa, Chỉ Mình Tôi Là Anh Hùng!",
+          "url": "https://www.youtube.com/watch?v=pKYlW1XjCes",
+          "id": "pKYlW1XjCes",
+          "duration": 12082,
+          "durationStr": "3:21:22",
+          "publishedAt": "2026-11-15T00:00:00+00:00",
+          "views": 180,
+          "likes": 12,
+          "isRedundant": false,
+          "channelId": "vanmonggiao",
+          "channelName": "Vân Mộng Studio"
+        },
+        {
+          "index": 2,
+          "label": "Mùa 3",
+          "title": "【Mùa 3】Toàn Dân Làm Lãnh Chúa, Chỉ Mình Tôi Là Anh Hùng!",
+          "url": "https://www.youtube.com/watch?v=g-i_2b5mTQ8",
+          "id": "g-i_2b5mTQ8",
+          "duration": 8433,
+          "durationStr": "2:20:33",
+          "publishedAt": "2026-12-09T09:26:28+00:00",
+          "views": 14,
+          "likes": 1,
+          "isRedundant": false,
+          "channelId": "vananhstudio",
+          "channelName": "Vạn Ảnh Studio"
+        }
+      ],
+      "channelIds": [
+        "vanmonggiao",
+        "vananhstudio"
+      ],
+      "subGenres": [
+        "Toàn dân chuyển chức / Lãnh chúa"
+      ]
+    },
+    {
+      "id": "film_9911",
+      "title": "Full End : Cưới Thay Chị Gái, Nào Ngờ Được Tổng Tài Yêu Chiều Suốt Đời",
+      "channelId": "bestsub",
+      "channelName": "Best Sub",
+      "channelUrl": "https://www.youtube.com/@BestSub1",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 10197,
+      "totalDurationStr": "2 giờ 49 phút",
+      "totalViews": 20,
+      "totalLikes": 1,
+      "review": "👉 Thông tin phim: Ôn Từ là một cô gái dịu dàng, kín đáo. Vì chị gái không thực hiện được hôn ước, cô đã kết hôn với Phó Tư Chiến – người mà cô luôn thầm giữ trong tim. Dưới sự chăm sóc chu đáo, tôn trọng và ủng hộ của chồng, Ôn Từ quyết tâm theo đuổi ước mơ sự nghiệp, lên đường ra nước ngoài học tập chuyên sâu. Trải qua những thử thách của khoảng cách...",
+      "genres": [
+        "Đô thị / Ngôn tình"
+      ],
+      "subGenres": [
+        "Tổng tài / Hào môn / Học đường"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/w9U5LE_L6Lw/hqdefault.jpg",
+      "publishedAt": "2026-12-09T09:23:03+00:00",
+      "updatedAt": "2026-12-09T09:23:03+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full End : Cưới Thay Chị Gái, Nào Ngờ Được Tổng Tài Yêu Chiều Suốt Đời",
+          "url": "https://www.youtube.com/watch?v=w9U5LE_L6Lw",
+          "id": "w9U5LE_L6Lw",
+          "duration": 10197,
+          "durationStr": "2:49:57",
+          "publishedAt": "2026-12-09T09:23:03+00:00",
+          "views": 20,
+          "likes": 1,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_9910",
       "title": "12 GIỜ 47 THỎA MÃN | Toàn Dân Xuyên Không - Khởi Đầu Một Căn Lều, Phát Triển Thành Thế Lực Ma Pháp",
@@ -3951,7 +4053,7 @@
       "thumbnail": "https://i1.ytimg.com/vi/hOrrYcStc_I/hqdefault.jpg",
       "publishedAt": "2026-12-08T09:29:01+00:00",
       "updatedAt": "2026-12-08T09:29:01+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -88839,52 +88941,6 @@
       "subGenres": []
     },
     {
-      "id": "film_510",
-      "title": "Toàn Dân Làm Lãnh Chúa, Chỉ Mình Tôi Là Anh Hùng!",
-      "channelId": "vanmonggiao",
-      "channelName": "Vân Mộng Studio",
-      "channelUrl": "https://www.youtube.com/@vanmonggiao",
-      "playlistUrl": null,
-      "totalParts": 1,
-      "partsStr": "1 phần (Phần 1)",
-      "totalDurationSec": 12082,
-      "totalDurationStr": "3 giờ 21 phút",
-      "totalViews": 180,
-      "totalLikes": 12,
-      "review": "🎬 【Mùa 1–2】Toàn Dân Làm Lãnh Chúa, Chỉ Mình Tôi Là Anh Hùng! ⚔️ Ai cũng trở thành lãnh chúa và bắt đầu gây dựng lãnh địa của mình. Riêng nam chính lại nhận được thân phận Anh Hùng. Khi những người khác bận củng cố thế lực, anh phải tự tìm xem vai trò khác biệt ấy có thể giúp mình tiến xa đến đâu. 🏰 Giữa một thế giới mà ai cũng muốn mở rộng lãnh địa, một.",
-      "genres": [
-        "Trò chơi / Phó bản",
-        "Đô thị / Ngôn tình"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/pKYlW1XjCes/hqdefault.jpg",
-      "publishedAt": "2026-11-15T00:00:00+00:00",
-      "updatedAt": "2026-11-15T00:00:00+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Mùa 1-2",
-          "title": "【Mùa 1–2】Toàn Dân Làm Lãnh Chúa, Chỉ Mình Tôi Là Anh Hùng!",
-          "url": "https://www.youtube.com/watch?v=pKYlW1XjCes",
-          "id": "pKYlW1XjCes",
-          "duration": 12082,
-          "durationStr": "3:21:22",
-          "publishedAt": "2026-11-15T00:00:00+00:00",
-          "views": 180,
-          "likes": 12,
-          "isRedundant": false,
-          "channelId": "vanmonggiao",
-          "channelName": "Vân Mộng Studio"
-        }
-      ],
-      "channelIds": [
-        "vanmonggiao"
-      ],
-      "subGenres": [
-        "Toàn dân chuyển chức / Lãnh chúa"
-      ]
-    },
-    {
       "id": "film_511",
       "title": "Minh Hài Lục: Khế Ước Với Nữ Thần! Trọng Sinh Vào Thế Giới Trò Chơi Nhập Vào Một Bộ Xương Khô",
       "channelId": "thienanhstudio9",
@@ -144904,7 +144960,7 @@
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 7200,
       "totalDurationStr": "2 giờ 00 phút",
-      "totalViews": 5504,
+      "totalViews": 5503,
       "totalLikes": 82,
       "review": "Today, let's explore the episode | Transmigrating to the Beast Taming World, Possessing an SSSS-Level God-Level Evolution System",
       "genres": [
@@ -144928,7 +144984,7 @@
           "duration": 7200,
           "durationStr": "2:00:00",
           "publishedAt": "2026-11-02T00:00:00+00:00",
-          "views": 5504,
+          "views": 5503,
           "likes": 82,
           "isRedundant": false
         }
