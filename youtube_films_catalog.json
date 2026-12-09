@@ -6,7 +6,7 @@
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-09T03:01:11.432568+00:00",
+    "lastUpdated": "2026-12-09T03:15:39.731225+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -311,6 +311,63 @@
   ],
   "films": [
     {
+      "id": "film_7163",
+      "title": "14 GIỜ THỎA MÃN | Sinh Tồn Cáp Treo: Mỗi Lần Lên Cấp Được Chọn 1 Trong 3 Thiên Phú!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 2,
+      "partsStr": "2 phần",
+      "totalDurationSec": 70372,
+      "totalDurationStr": "19 giờ 32 phút",
+      "totalViews": 72272,
+      "totalLikes": 1005,
+      "review": "Cảnh giới : 📌 Tóm Tắt Phim: ⚔️ **Tô Mộc** cùng 10 tỷ người trên toàn cầu bất ngờ bị dịch chuyển vào trò chơi sinh tồn cáp treo **Lãm Tinh**. Mỗi người chỉ có một chiếc cáp treo nhỏ bé, phải xuống mặt đất tìm vật tư, săn quái và nâng cấp phương tiện để sống sót. Đặc biệt, ban đêm quỷ vật xuất hiện khiến hành...",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Trò chơi / Phó bản"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/q-BDWimjGOc/hqdefault.jpg",
+      "publishedAt": "2026-12-04T09:00:23+00:00",
+      "updatedAt": "2026-12-09T03:00:25+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "14 GIỜ THỎA MÃN | Sinh Tồn Cáp Treo: Mỗi Lần Lên Cấp Được Chọn 1 Trong 3 Thiên Phú!",
+          "url": "https://www.youtube.com/watch?v=q-BDWimjGOc",
+          "id": "q-BDWimjGOc",
+          "duration": 51367,
+          "durationStr": "14:16:07",
+          "publishedAt": "2026-12-04T09:00:23+00:00",
+          "views": 72100,
+          "likes": 989,
+          "isRedundant": false
+        },
+        {
+          "index": 2,
+          "label": "Mùa 5",
+          "title": "SS5-SS6 | Sinh Tồn Cáp Treo: Mỗi Lần Lên Cấp Được Chọn 1 Trong 3 Thiên Phú!",
+          "url": "https://www.youtube.com/watch?v=-z4RWE9XMVo",
+          "id": "-z4RWE9XMVo",
+          "duration": 19005,
+          "durationStr": "5:16:45",
+          "publishedAt": "2026-12-09T03:00:25+00:00",
+          "views": 172,
+          "likes": 16,
+          "isRedundant": false,
+          "channelId": "2ksub",
+          "channelName": "2K Sub"
+        }
+      ],
+      "subGenres": [],
+      "channelIds": [
+        "2ksub"
+      ]
+    },
+    {
       "id": "film_9893",
       "title": "Kẻ Mang Thân Xác Cự Thú Đi Cứu Thế Giới | Đậu Đậu Vietsub",
       "channelId": "daudauvietsub",
@@ -321,8 +378,8 @@
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 8306,
       "totalDurationStr": "2 giờ 18 phút",
-      "totalViews": 0,
-      "totalLikes": 0,
+      "totalViews": 23,
+      "totalLikes": 2,
       "review": "Kẻ Mang Thân Xác Cự Thú Đi Cứu Thế Giới | Đậu Đậu Vietsub 📋 TÓM TẮT : Trần Minh Hiên mang bí mật biến thành cự thú \"Tai Ương\", sát cánh cùng phi công cơ giáp chống quái vật, vạch trần âm mưu phản bội và chiến đấu sinh tử ngoài mặt trăng 📋 THÔNG ĐIỆP TÍCH CỰC * Dù bị người đời gắn mác hay rơi vào nghịch cảnh khắc nghiệt, giá trị của bạn vẫn do chính bạn...",
       "genres": [
         "Sinh tồn / Mạt thế",
@@ -345,8 +402,8 @@
           "duration": 8306,
           "durationStr": "2:18:26",
           "publishedAt": "2026-12-09T03:00:07+00:00",
-          "views": 0,
-          "likes": 0,
+          "views": 23,
+          "likes": 2,
           "isRedundant": false
         }
       ]
@@ -16224,45 +16281,6 @@
           "publishedAt": "2026-12-04T09:10:33+00:00",
           "views": 19,
           "likes": 1,
-          "isRedundant": false
-        }
-      ],
-      "subGenres": []
-    },
-    {
-      "id": "film_7163",
-      "title": "14 GIỜ THỎA MÃN | Sinh Tồn Cáp Treo: Mỗi Lần Lên Cấp Được Chọn 1 Trong 3 Thiên Phú!",
-      "channelId": "2ksub",
-      "channelName": "2K Sub",
-      "channelUrl": "https://www.youtube.com/@2KSUB2000",
-      "playlistUrl": null,
-      "totalParts": 1,
-      "partsStr": "1 phần (Phần 1)",
-      "totalDurationSec": 51367,
-      "totalDurationStr": "14 giờ 16 phút",
-      "totalViews": 72100,
-      "totalLikes": 989,
-      "review": "Cảnh giới : 📌 Tóm Tắt Phim: ⚔️ **Tô Mộc** cùng 10 tỷ người trên toàn cầu bất ngờ bị dịch chuyển vào trò chơi sinh tồn cáp treo **Lãm Tinh**. Mỗi người chỉ có một chiếc cáp treo nhỏ bé, phải xuống mặt đất tìm vật tư, săn quái và nâng cấp phương tiện để sống sót. Đặc biệt, ban đêm quỷ vật xuất hiện khiến hành...",
-      "genres": [
-        "Sinh tồn / Mạt thế",
-        "Trò chơi / Phó bản"
-      ],
-      "thumbnail": "https://i2.ytimg.com/vi/q-BDWimjGOc/hqdefault.jpg",
-      "publishedAt": "2026-12-04T09:00:23+00:00",
-      "updatedAt": "2026-12-04T09:00:23+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 1",
-          "title": "14 GIỜ THỎA MÃN | Sinh Tồn Cáp Treo: Mỗi Lần Lên Cấp Được Chọn 1 Trong 3 Thiên Phú!",
-          "url": "https://www.youtube.com/watch?v=q-BDWimjGOc",
-          "id": "q-BDWimjGOc",
-          "duration": 51367,
-          "durationStr": "14:16:07",
-          "publishedAt": "2026-12-04T09:00:23+00:00",
-          "views": 72100,
-          "likes": 989,
           "isRedundant": false
         }
       ],
