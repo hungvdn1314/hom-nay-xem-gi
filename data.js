@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 9622,
+    "totalFilms": 9623,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-09T00:15:49.333003+00:00",
+    "lastUpdated": "2026-12-09T00:30:48.025049+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -180,7 +180,7 @@ window.FILMS_DATA = {
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 188,
+      "filmCount": 189,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -310,6 +310,45 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_9892",
+      "title": "P1 | Trò Chơi Giáng Lâm: Tôi Thức Tỉnh Kỹ Năng Kẻ Thứ Ba, Một Người Đoạt Mạng, Một Người Hồi Sinh",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 10588,
+      "totalDurationStr": "2 giờ 56 phút",
+      "totalViews": 18,
+      "totalLikes": 1,
+      "review": "🎬 【Trò Chơi Toàn Cầu Giáng Lâm: Tôi Thức Tỉnh Kỹ Năng Kẻ Thứ Ba, Một Người Đoạt Mạng, Một Người Hồi Sinh!】 🎮⚡ Khi trò chơi toàn cầu bất ngờ giáng lâm, nhân loại bước vào thời đại thức tỉnh năng lực và tranh đấu sinh tồn. Trong khi mọi người tìm kiếm những kỹ năng mạnh mẽ để nâng cao thực lực, nhân vật chính lại thức tỉnh một kỹ năng vô cùng đặc biệt mang...",
+      "genres": [
+        "Trò chơi / Phó bản",
+        "Cao võ / Dị năng"
+      ],
+      "subGenres": [],
+      "thumbnail": "https://i1.ytimg.com/vi/PdckkVrCkZA/hqdefault.jpg",
+      "publishedAt": "2026-12-09T00:20:14+00:00",
+      "updatedAt": "2026-12-09T00:20:14+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "P1 | Trò Chơi Giáng Lâm: Tôi Thức Tỉnh Kỹ Năng Kẻ Thứ Ba, Một Người Đoạt Mạng, Một Người Hồi Sinh",
+          "url": "https://www.youtube.com/watch?v=PdckkVrCkZA",
+          "id": "PdckkVrCkZA",
+          "duration": 10588,
+          "durationStr": "2:56:28",
+          "publishedAt": "2026-12-09T00:20:14+00:00",
+          "views": 18,
+          "likes": 1,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_9002",
       "title": "FULL MÙA 1–4 | Toàn Dân Sinh Tồn Trên Cáp Treo, Mỗi Lần Thăng Cấp Ta Chọn 1 Trong 3 Thiên Phú!",
@@ -4457,7 +4496,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i1.ytimg.com/vi/dR3PP9B1-L4/hqdefault.jpg",
       "publishedAt": "2026-12-08T00:24:16+00:00",
       "updatedAt": "2026-12-08T00:24:16+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -144016,7 +144055,7 @@ window.FILMS_DATA = {
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 7200,
       "totalDurationStr": "2 giờ 00 phút",
-      "totalViews": 5500,
+      "totalViews": 5501,
       "totalLikes": 82,
       "review": "Today, let's explore the episode | Transmigrating to the Beast Taming World, Possessing an SSSS-Level God-Level Evolution System",
       "genres": [
@@ -144040,7 +144079,7 @@ window.FILMS_DATA = {
           "duration": 7200,
           "durationStr": "2:00:00",
           "publishedAt": "2026-11-02T00:00:00+00:00",
-          "views": 5500,
+          "views": 5501,
           "likes": 82,
           "isRedundant": false
         }
