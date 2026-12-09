@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 9639,
+    "totalFilms": 9640,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-09T08:30:53.623700+00:00",
+    "lastUpdated": "2026-12-09T08:45:39.253750+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -282,7 +282,7 @@
       "id": "tieuhotutien",
       "name": "Tiểu Hồ Tu Tiên",
       "url": "https://www.youtube.com/@tieuhotutien",
-      "filmCount": 353
+      "filmCount": 354
     },
     {
       "id": "konreview",
@@ -310,6 +310,48 @@
     }
   ],
   "films": [
+    {
+      "id": "film_9909",
+      "title": "Táng Thần Tháp: Giải Độc Cho Sư Nương, Thức Tỉnh Chí Bảo, Từ Đây Vô Địch!",
+      "channelId": "tieuhotutien",
+      "channelName": "Tiểu Hồ Tu Tiên",
+      "channelUrl": "https://www.youtube.com/@tieuhotutien",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 11035,
+      "totalDurationStr": "3 giờ 03 phút",
+      "totalViews": 2,
+      "totalLikes": 1,
+      "review": "Táng Thần Tháp! Sau Khi Giải Độc Cho Sư Nương, Ta Bắt Đầu Vô Địch! Trong lúc rơi vào tuyệt cảnh, sư nương góa chồng bất chấp nguy hiểm ra tay cứu giúp, vô tình đánh thức Táng Thần Tháp đã ngủ yên suốt 18 năm trong đan điền của La Phong. Thần huyết tẩy tủy, Nữ Đế truyền công, mở ra con đường tu luyện nghịch thiên! Kênh chuyên chia sẻ truyện giải trí được...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "subGenres": [
+        "Đô thị âm nhạc / Showbiz",
+        "Kiếm tu / Tông môn / Cẩu đạo"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/yl4NGQVIMTc/hqdefault.jpg",
+      "publishedAt": "2026-12-09T08:43:46+00:00",
+      "updatedAt": "2026-12-09T08:43:46+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Táng Thần Tháp: Giải Độc Cho Sư Nương, Thức Tỉnh Chí Bảo, Từ Đây Vô Địch!",
+          "url": "https://www.youtube.com/watch?v=yl4NGQVIMTc",
+          "id": "yl4NGQVIMTc",
+          "duration": 11035,
+          "durationStr": "3:03:55",
+          "publishedAt": "2026-12-09T08:43:46+00:00",
+          "views": 2,
+          "likes": 1,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_9908",
       "title": "FULL 8H | Càng Làm Việc Thiện Càng Mạnh, Ta Dựa Vào Công Đức Nghịch Thiên Cải Mệnh!",
@@ -3949,7 +3991,7 @@
       "thumbnail": "https://i.ytimg.com/vi/H4w5p5BEzL4/hqdefault.jpg",
       "publishedAt": "2026-11-15T00:00:00+00:00",
       "updatedAt": "2026-12-08T08:43:37+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
