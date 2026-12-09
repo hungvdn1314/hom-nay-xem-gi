@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 9642,
+    "totalFilms": 9643,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-09T09:30:43.976649+00:00",
+    "lastUpdated": "2026-12-09T09:45:37.249343+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -282,7 +282,7 @@
       "id": "tieuhotutien",
       "name": "Tiểu Hồ Tu Tiên",
       "url": "https://www.youtube.com/@tieuhotutien",
-      "filmCount": 354
+      "filmCount": 355
     },
     {
       "id": "konreview",
@@ -310,6 +310,47 @@
     }
   ],
   "films": [
+    {
+      "id": "film_9912",
+      "title": "MÙA 1–3 | Toàn Dân Sinh Tồn: Chư Thần Mở Trò Chơi Sinh Tử, Ta Thức Tỉnh Thiên Phú Cấp Thần!",
+      "channelId": "tieuhotutien",
+      "channelName": "Tiểu Hồ Tu Tiên",
+      "channelUrl": "https://www.youtube.com/@tieuhotutien",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 18287,
+      "totalDurationStr": "5 giờ 04 phút",
+      "totalViews": 59,
+      "totalLikes": 9,
+      "review": "Mùa 1–3: Tục Tửu Khi Thiên! Toàn bộ nhân loại trên thế giới bị cưỡng ép đưa vào một dị giới mang tên “Lồng Giam”, buộc phải tham gia hàng loạt trò chơi sinh tử do chư thần chủ trì. Kẻ thất bại sẽ mất mạng, chỉ có liên tục vượt ải mới có thể sống sót. Nhân vật chính Tô Dương thức tỉnh năng lực cấp thần độc nhất vô nhị... Kênh chuyên chia sẻ truyện giải...",
+      "genres": [
+        "Trò chơi / Phó bản",
+        "Sinh tồn / Mạt thế"
+      ],
+      "subGenres": [
+        "Toàn dân chuyển chức / Lãnh chúa"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/de9SNYZvP_4/hqdefault.jpg",
+      "publishedAt": "2026-12-09T09:38:00+00:00",
+      "updatedAt": "2026-12-09T09:38:00+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 1-3",
+          "title": "MÙA 1–3 | Toàn Dân Sinh Tồn: Chư Thần Mở Trò Chơi Sinh Tử, Ta Thức Tỉnh Thiên Phú Cấp Thần!",
+          "url": "https://www.youtube.com/watch?v=de9SNYZvP_4",
+          "id": "de9SNYZvP_4",
+          "duration": 18287,
+          "durationStr": "5:04:47",
+          "publishedAt": "2026-12-09T09:38:00+00:00",
+          "views": 59,
+          "likes": 9,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_510",
       "title": "Toàn Dân Làm Lãnh Chúa, Chỉ Mình Tôi Là Anh Hùng!",
@@ -3962,7 +4003,7 @@
       "thumbnail": "https://i.ytimg.com/vi/3z-X85A0meo/hqdefault.jpg",
       "publishedAt": "2026-11-18T10:49:42.537089+00:00",
       "updatedAt": "2026-12-08T09:43:13+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
