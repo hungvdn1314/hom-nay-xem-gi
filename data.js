@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 9646,
+    "totalFilms": 9647,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-09T10:45:36.811395+00:00",
+    "lastUpdated": "2026-12-09T11:01:05.673345+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -106,7 +106,7 @@ window.FILMS_DATA = {
       "id": "tieumuoingontinh",
       "name": "Tiểu Muội Ngôn Tình",
       "url": "https://www.youtube.com/@TieuMuoiNgonTinh",
-      "filmCount": 100
+      "filmCount": 101
     },
     {
       "id": "cibiisub",
@@ -310,6 +310,107 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_9916",
+      "title": "Full Tập 01~115 | Tài Khoản Còn 80 Tệ Đi Quay Show, Cô Gái Nghèo Lại Là Thiên Sư Cấp Thần",
+      "channelId": "tieumuoingontinh",
+      "channelName": "Tiểu Muội Ngôn Tình",
+      "channelUrl": "https://www.youtube.com/@TieuMuoiNgonTinh",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 6250,
+      "totalDurationStr": "1 giờ 44 phút",
+      "totalViews": 20,
+      "totalLikes": 3,
+      "review": "Tài khoản chỉ còn tám mươi tệ, truyền nhân huyền học Lâm Kiến Nguyệt đành tham gia show thực tế để kiếm sống. Giữa trang viên ma ám, thay vì vẽ bùa niệm chú, cô dùng sức mạnh thể tu tay không nhổ cổ thụ, vật lý siêu độ ác linh và đổi đời ngoạn mục. ❖ Thể loại: Phim Hoạt Hình 3D, Donghua Thuyết Minh, Tiên Tôn Trùng Sinh Đô Thị, Cơ Giáp Mạt Nhật, Phim Ngôn...",
+      "genres": [
+        "Đô thị / Ngôn tình",
+        "Quỷ dị / Linh dị"
+      ],
+      "subGenres": [
+        "Đạo sĩ / Trừ tà / Đạo mộ",
+        "Thần hào / Vả mặt",
+        "Cơ giáp / Khoa huyễn / Tinh tế"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/U6r-dg9Kb9c/hqdefault.jpg",
+      "publishedAt": "2026-12-09T10:54:34+00:00",
+      "updatedAt": "2026-12-09T10:54:34+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Tập 1",
+          "title": "Full Tập 01~115 | Tài Khoản Còn 80 Tệ Đi Quay Show, Cô Gái Nghèo Lại Là Thiên Sư Cấp Thần",
+          "url": "https://www.youtube.com/watch?v=U6r-dg9Kb9c",
+          "id": "U6r-dg9Kb9c",
+          "duration": 6250,
+          "durationStr": "1:44:10",
+          "publishedAt": "2026-12-09T10:54:34+00:00",
+          "views": 20,
+          "likes": 3,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_952",
+      "title": "Hôm Nay Có Cơn Mưa Rào Rơi Xuống Đầu Tim",
+      "channelId": "akatsukireview",
+      "channelIds": [
+        "akatsukireview"
+      ],
+      "channelName": "Akatsuki Review",
+      "channelUrl": "https://www.youtube.com/@Akatsuki-KT",
+      "playlistUrl": null,
+      "totalParts": 2,
+      "partsStr": "2 phần",
+      "totalDurationSec": 18296,
+      "totalDurationStr": "5 giờ 04 phút",
+      "totalViews": 5872,
+      "totalLikes": 1,
+      "review": "Chúc mọi người có những phút giây xem phim vui vẻ, nhớ để lại bình luận và cho mình một like + subcribe nhé Mọi Người Ủng Hộ Mình 1 Ly Cafe☕ Để Mình Có Động Lực Làm Video Với Nha🥰🥰🥰 VCB:1026377599",
+      "genres": [
+        "Hoạt hình 3D Chọn Lọc"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/IZAAfD7hJZU/hqdefault.jpg",
+      "publishedAt": "2026-11-03T00:00:00+00:00",
+      "updatedAt": "2026-12-09T10:42:06+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 2",
+          "title": "Full SS2 | Hôm Nay Có Cơn Mưa Rào Rơi Xuống Đầu Tim | AKatsuki Review",
+          "url": "https://www.youtube.com/watch?v=UOvTqAOka40",
+          "id": "UOvTqAOka40",
+          "duration": 7425,
+          "durationStr": "2:03:45",
+          "publishedAt": "2026-12-09T10:42:06+00:00",
+          "views": 72,
+          "likes": 1,
+          "isRedundant": false,
+          "channelId": "akatsukireview",
+          "channelName": "Akatsuki Review"
+        },
+        {
+          "index": 2,
+          "label": "Tập 1-171",
+          "title": "Tập 1-171 | Hôm Nay Có Cơn Mưa Rào Rơi Xuống Đầu Tim | AKatsuki Review",
+          "url": "https://www.youtube.com/watch?v=IZAAfD7hJZU",
+          "id": "IZAAfD7hJZU",
+          "duration": 10871,
+          "durationStr": "3:01:11",
+          "publishedAt": "2026-11-03T00:00:00+00:00",
+          "views": 5800,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "akatsukireview",
+          "channelName": "Akatsuki Review"
+        }
+      ],
+      "subGenres": []
+    },
     {
       "id": "film_9915",
       "title": "Ngày Em Chia Tay, Tôi Hát Một Khúc Khiến Cả Mạng Xót Xa! Muốn Quay Lại, Tôi Lại Dùng Âm Nhạc Đáp Trả",
@@ -3659,7 +3760,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i1.ytimg.com/vi/TSoVsqj0sws/hqdefault.jpg",
       "publishedAt": "2026-12-08T11:00:38+00:00",
       "updatedAt": "2026-12-08T11:00:38+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3700,7 +3801,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i1.ytimg.com/vi/4VrooT7hX70/hqdefault.jpg",
       "publishedAt": "2026-12-08T11:00:34+00:00",
       "updatedAt": "2026-12-08T11:00:34+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3742,7 +3843,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i3.ytimg.com/vi/zV8FQYmHSYM/hqdefault.jpg",
       "publishedAt": "2026-12-08T11:00:27+00:00",
       "updatedAt": "2026-12-08T11:00:27+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3784,7 +3885,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i2.ytimg.com/vi/YGHy2Q6y_Ws/hqdefault.jpg",
       "publishedAt": "2026-12-08T10:59:41+00:00",
       "updatedAt": "2026-12-08T10:59:41+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3823,7 +3924,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i2.ytimg.com/vi/u6fOzl0Obao/hqdefault.jpg",
       "publishedAt": "2026-12-08T10:59:26+00:00",
       "updatedAt": "2026-12-08T10:59:26+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3860,7 +3961,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i2.ytimg.com/vi/5m2nK_NJT6o/hqdefault.jpg",
       "publishedAt": "2026-12-08T10:51:06+00:00",
       "updatedAt": "2026-12-08T10:51:06+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -142298,49 +142399,6 @@ window.FILMS_DATA = {
       "subGenres": [
         "Cơ giáp / Khoa huyễn / Tinh tế"
       ]
-    },
-    {
-      "id": "film_952",
-      "title": "Hôm Nay Có Cơn Mưa Rào Rơi Xuống Đầu Tim",
-      "channelId": "akatsukireview",
-      "channelIds": [
-        "akatsukireview"
-      ],
-      "channelName": "Akatsuki Review",
-      "channelUrl": "https://www.youtube.com/@Akatsuki-KT",
-      "playlistUrl": null,
-      "totalParts": 1,
-      "partsStr": "1 phần (Phần 1)",
-      "totalDurationSec": 10871,
-      "totalDurationStr": "3 giờ 01 phút",
-      "totalViews": 5800,
-      "totalLikes": 0,
-      "review": "Chúc mọi người có những phút giây xem phim vui vẻ, nhớ để lại bình luận và cho mình một like + subcribe nhé Mọi Người Ủng Hộ Mình 1 Ly Cafe☕ Để Mình Có Động Lực Làm Video Với Nha🥰🥰🥰 VCB:1026377599",
-      "genres": [
-        "Hoạt hình 3D Chọn Lọc"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/IZAAfD7hJZU/hqdefault.jpg",
-      "publishedAt": "2026-11-03T00:00:00+00:00",
-      "updatedAt": "2026-11-03T00:00:00+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Tập 1-171",
-          "title": "Tập 1-171 | Hôm Nay Có Cơn Mưa Rào Rơi Xuống Đầu Tim | AKatsuki Review",
-          "url": "https://www.youtube.com/watch?v=IZAAfD7hJZU",
-          "id": "IZAAfD7hJZU",
-          "duration": 10871,
-          "durationStr": "3:01:11",
-          "publishedAt": "2026-11-03T00:00:00+00:00",
-          "views": 5800,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "akatsukireview",
-          "channelName": "Akatsuki Review"
-        }
-      ],
-      "subGenres": []
     },
     {
       "id": "film_1015",
