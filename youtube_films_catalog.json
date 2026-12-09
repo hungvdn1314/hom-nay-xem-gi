@@ -6,7 +6,7 @@
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-09T15:01:04.908987+00:00",
+    "lastUpdated": "2026-12-09T15:15:39.127603+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -321,8 +321,8 @@
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 27982,
       "totalDurationStr": "7 giờ 46 phút",
-      "totalViews": 0,
-      "totalLikes": 1,
+      "totalViews": 164,
+      "totalLikes": 9,
       "review": "( Cảnh giới : 📌 Tóm Tắt Phim: 🔥 Xuyên không về nước Đại Cảnh giữa thời kỳ loạn lạc, nhân vật chính trở thành huyện lệnh huyện Bình An. Tưởng rằng có thể tận hưởng cuộc sống làm quan, nào ngờ nơi hắn tiếp quản lại là một huyện thành nghèo nàn, dân chúng đói khổ, nha môn hoang tàn. 💰 Những huyện lệnh tiền nhiệm đã bóc lột bá tánh, thu thuế trước cả trăm...",
       "genres": [
         "Xuyên không / Trọng sinh",
@@ -343,8 +343,8 @@
           "duration": 27982,
           "durationStr": "7:46:22",
           "publishedAt": "2026-12-09T15:00:00+00:00",
-          "views": 0,
-          "likes": 1,
+          "views": 164,
+          "likes": 9,
           "isRedundant": false
         }
       ]
@@ -3521,7 +3521,7 @@
       "thumbnail": "https://i4.ytimg.com/vi/SIkIJsn09vE/hqdefault.jpg",
       "publishedAt": "2026-12-01T05:05:05+00:00",
       "updatedAt": "2026-12-08T15:08:18+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
