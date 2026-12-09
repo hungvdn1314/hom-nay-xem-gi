@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 9626,
+    "totalFilms": 9627,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-09T03:30:41.748472+00:00",
+    "lastUpdated": "2026-12-09T03:45:38.468510+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -180,7 +180,7 @@
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 190,
+      "filmCount": 191,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -310,6 +310,47 @@
     }
   ],
   "films": [
+    {
+      "id": "film_9896",
+      "title": "Xuyên Không Thế Giới Ngự Thú: Người Khác Dùng Ngự Thú Chiến Đấu, Còn Tôi Lại Dùng Ngự Thú Làm Nông",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 11580,
+      "totalDurationStr": "3 giờ 13 phút",
+      "totalViews": 19,
+      "totalLikes": 4,
+      "review": "🎬 【Xuyên Không Đến Thế Giới Ngự Thú: Người Khác Dùng Ngự Thú Chiến Đấu, Còn Tôi Lại Dùng Ngự Thú Làm Nông!】 🌾🐉 Bất ngờ xuyên không đến thế giới ngự thú, nơi mọi người đều khao khát sở hữu những linh thú hùng mạnh để chiến đấu, nhân vật chính lại lựa chọn một con đường hoàn toàn khác biệt: dùng ngự thú để làm nông! Thay vì tranh đấu với các cường giả, hắn...",
+      "genres": [
+        "Ngự thú / Tiến hóa",
+        "Xuyên không / Trọng sinh"
+      ],
+      "subGenres": [
+        "Tiến hóa quái thú / Ngự thú"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/p8ca-xeAp68/hqdefault.jpg",
+      "publishedAt": "2026-12-09T03:36:19+00:00",
+      "updatedAt": "2026-12-09T03:36:19+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Xuyên Không Thế Giới Ngự Thú: Người Khác Dùng Ngự Thú Chiến Đấu, Còn Tôi Lại Dùng Ngự Thú Làm Nông",
+          "url": "https://www.youtube.com/watch?v=p8ca-xeAp68",
+          "id": "p8ca-xeAp68",
+          "duration": 11580,
+          "durationStr": "3:13:00",
+          "publishedAt": "2026-12-09T03:36:19+00:00",
+          "views": 19,
+          "likes": 4,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7163",
       "title": "14 GIỜ THỎA MÃN | Sinh Tồn Cáp Treo: Mỗi Lần Lên Cấp Được Chọn 1 Trong 3 Thiên Phú!",
@@ -4757,7 +4798,7 @@
       "thumbnail": "https://i4.ytimg.com/vi/OtUcWwVJbv0/hqdefault.jpg",
       "publishedAt": "2026-12-08T03:42:10+00:00",
       "updatedAt": "2026-12-08T03:42:10+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
