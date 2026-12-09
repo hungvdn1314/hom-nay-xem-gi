@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 9656,
+    "totalFilms": 9657,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-09T14:00:59.504938+00:00",
+    "lastUpdated": "2026-12-09T14:15:44.318002+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -230,7 +230,7 @@ window.FILMS_DATA = {
       "id": "mycherrysub2",
       "name": "Bản Tin Cherry",
       "url": "https://www.youtube.com/@MyCherrySub2",
-      "filmCount": 194,
+      "filmCount": 195,
       "groupId": "group_mycherrysub",
       "groupName": "Hệ Thống MyCherrySub"
     },
@@ -311,6 +311,47 @@ window.FILMS_DATA = {
   ],
   "films": [
     {
+      "id": "film_9926",
+      "title": "[Full] Từ Bỏ Trà Xanh Tôi Quay Xe Sống Chung Với Cô Nàng Hoa Khôi Thanh Mai Trúc Mã! | MyCherrySub",
+      "channelId": "mycherrysub2",
+      "channelName": "Bản Tin Cherry",
+      "channelUrl": "https://www.youtube.com/@MyCherrySub2",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 8411,
+      "totalDurationStr": "2 giờ 20 phút",
+      "totalViews": 32,
+      "totalLikes": 4,
+      "review": "📽Phim: [Full] Từ Bỏ Trà Xanh Tôi Quay Xe Sống Chung Với Cô Nàng Hoa Khôi Thanh Mai Trúc Mã! | MyCherrySub Tóm tắt: Nam chính Diệp Vong Xuyên từng dốc lòng kèm cặp và chiều chuộng Lâm Tâm Di với lời hứa hẹn sẽ ở bên nhau nếu cả hai cùng đỗ vào Đại học Việt Thành. Thế nhưng sau kỳ thi, Lâm Tâm Di lại phũ phàng từ chối, xem anh như phương án dự phòng để chờ...",
+      "genres": [
+        "Đô thị / Ngôn tình"
+      ],
+      "subGenres": [
+        "Tổng tài / Hào môn / Học đường",
+        "Thần hào / Vả mặt"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/YkSUlPG0T6I/hqdefault.jpg",
+      "publishedAt": "2026-12-09T14:12:08+00:00",
+      "updatedAt": "2026-12-09T14:12:08+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "[Full] Từ Bỏ Trà Xanh Tôi Quay Xe Sống Chung Với Cô Nàng Hoa Khôi Thanh Mai Trúc Mã! | MyCherrySub",
+          "url": "https://www.youtube.com/watch?v=YkSUlPG0T6I",
+          "id": "YkSUlPG0T6I",
+          "duration": 8411,
+          "durationStr": "2:20:11",
+          "publishedAt": "2026-12-09T14:12:08+00:00",
+          "views": 32,
+          "likes": 4,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
       "id": "film_9925",
       "title": "14 GIỜ 39 THỎA MÃN | Xuyên Về Cuối Thời Bắc Tống - Từ Võ Quan Nhỏ Bé Gây Dựng Cơ Đồ Giữa Loạn Thế",
       "channelId": "2ksub",
@@ -321,8 +362,8 @@ window.FILMS_DATA = {
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 52757,
       "totalDurationStr": "14 giờ 39 phút",
-      "totalViews": 0,
-      "totalLikes": 0,
+      "totalViews": 290,
+      "totalLikes": 24,
       "review": "( Cảnh giới : 📌 Tóm Tắt Phim: 🔥 Xuyên không về cuối thời Bắc Tống, nhân vật chính trở thành một đô đầu họ Lưu vào năm Tuyên Hòa thứ bảy. Trong khi khắp Đại Tống đang vui mừng vì thu hồi Yên Vân Thập Lục Châu, hắn lại biết trước chỉ còn vài tháng nữa quân Kim sẽ nam hạ. ⚔️ Đối mặt với triều đình mục nát, quan lại tham nhũng và quân đội suy yếu, hắn nhận...",
       "genres": [
         "Xuyên không / Trọng sinh",
@@ -345,8 +386,8 @@ window.FILMS_DATA = {
           "duration": 52757,
           "durationStr": "14:39:17",
           "publishedAt": "2026-12-09T14:00:16+00:00",
-          "views": 0,
-          "likes": 0,
+          "views": 290,
+          "likes": 24,
           "isRedundant": false
         }
       ]
