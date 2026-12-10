@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 9686,
+    "totalFilms": 9687,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-10T10:15:46.059145+00:00",
+    "lastUpdated": "2026-12-10T10:30:44.106946+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -180,7 +180,7 @@ window.FILMS_DATA = {
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 203,
+      "filmCount": 204,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -310,6 +310,45 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_9956",
+      "title": "Full Phần 1 |【Trảm Tiên Đài: Ta Thức Tỉnh Hệ Thống Chỉnh Sửa Nhân Sinh, Nghịch Thiên Cải Mệnh!】",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 8267,
+      "totalDurationStr": "2 giờ 17 phút",
+      "totalViews": 16,
+      "totalLikes": 1,
+      "review": "🎬 【Trảm Tiên Đài: Ta Thức Tỉnh Hệ Thống Chỉnh Sửa Nhân Sinh, Nghịch Thiên Cải Mệnh!】 ⚔️🔥 Đứng trước Trảm Tiên Đài, tưởng chừng vận mệnh đã đi đến hồi kết, nhân vật chính bất ngờ thức tỉnh Hệ Thống Chỉnh Sửa Nhân Sinh, mở ra cơ hội thay đổi số phận của mình! Không cam chịu kết cục đã được định sẵn, hắn quyết tâm tận dụng sức mạnh của hệ thống để sửa đổi...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "subGenres": [],
+      "thumbnail": "https://i4.ytimg.com/vi/sAV2YqqrhUI/hqdefault.jpg",
+      "publishedAt": "2026-12-10T10:19:22+00:00",
+      "updatedAt": "2026-12-10T10:19:22+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full Phần 1 |【Trảm Tiên Đài: Ta Thức Tỉnh Hệ Thống Chỉnh Sửa Nhân Sinh, Nghịch Thiên Cải Mệnh!】",
+          "url": "https://www.youtube.com/watch?v=sAV2YqqrhUI",
+          "id": "sAV2YqqrhUI",
+          "duration": 8267,
+          "durationStr": "2:17:47",
+          "publishedAt": "2026-12-10T10:19:22+00:00",
+          "views": 16,
+          "likes": 1,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_9954",
       "title": "19 GIỜ 23 THỎA MÃN | Hồn Võ Đại Lục: Truyền Kỳ Vợ Ta Là Nữ Đế - Thiên Mệnh Nhân Duyên",
@@ -2823,7 +2862,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i2.ytimg.com/vi/MbqkCU3RrOI/hqdefault.jpg",
       "publishedAt": "2026-12-09T10:28:34+00:00",
       "updatedAt": "2026-12-09T10:28:34+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
