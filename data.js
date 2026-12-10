@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 9690,
+    "totalFilms": 9691,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-10T11:15:41.475699+00:00",
+    "lastUpdated": "2026-12-10T11:30:44.928790+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -180,7 +180,7 @@ window.FILMS_DATA = {
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 204,
+      "filmCount": 205,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -310,6 +310,47 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_9960",
+      "title": "Full Phần 1 |【Kinh Dị Trung Hoa Giáng Lâm: Ta Có Thể Dùng Âm Đức Để Nâng Cấp Vạn Vật!】",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 11465,
+      "totalDurationStr": "3 giờ 11 phút",
+      "totalViews": 6,
+      "totalLikes": 0,
+      "review": "🎬 【Kinh Dị Trung Hoa Giáng Lâm: Ta Có Thể Dùng Âm Đức Để Nâng Cấp Vạn Vật!】 👻🏮 Khi thế giới kinh dị Trung Hoa giáng lâm, những truyền thuyết dân gian đáng sợ dần trở thành hiện thực, khiến nhân loại phải đối mặt với vô số hiểm nguy. Giữa thời đại quỷ dị hoành hành, nhân vật chính lại sở hữu một năng lực nghịch thiên: dùng Âm Đức để nâng cấp vạn vật!...",
+      "genres": [
+        "Quỷ dị / Linh dị",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "subGenres": [
+        "Quy tắc quái đàm / Kinh dị"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/ROlyrgo-3kE/hqdefault.jpg",
+      "publishedAt": "2026-12-10T11:27:46+00:00",
+      "updatedAt": "2026-12-10T11:27:46+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full Phần 1 |【Kinh Dị Trung Hoa Giáng Lâm: Ta Có Thể Dùng Âm Đức Để Nâng Cấp Vạn Vật!】",
+          "url": "https://www.youtube.com/watch?v=ROlyrgo-3kE",
+          "id": "ROlyrgo-3kE",
+          "duration": 11465,
+          "durationStr": "3:11:05",
+          "publishedAt": "2026-12-10T11:27:46+00:00",
+          "views": 6,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_9959",
       "title": "Xuyên Không Hậu Tận Thế: Từ Tạp Binh Cày Chay Thành Chúa Tể Vạn Quân | Đậu Đậu Vietsub",
