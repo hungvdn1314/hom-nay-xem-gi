@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 9705,
+    "totalFilms": 9706,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-10T16:31:12.606671+00:00",
+    "lastUpdated": "2026-12-10T16:45:47.511972+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -130,7 +130,7 @@
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 794
+      "filmCount": 795
     },
     {
       "id": "naophangtutien",
@@ -589,6 +589,48 @@
           "publishedAt": "2026-12-10T13:42:37+00:00",
           "views": 16,
           "likes": 3,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_9975",
+      "title": "7 GIỜ 35 | Toàn Dân Cơ Giới Phi Thăng - Khổ Luyện 5 Năm, Thức Tỉnh Nghề Siêu Thần",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 26772,
+      "totalDurationStr": "7 giờ 26 phút",
+      "totalViews": 881,
+      "totalLikes": 32,
+      "review": "( Cảnh giới : 📌 Tóm Tắt Phim: 🔥 Xuyên không đến thế giới trò chơi xâm nhập hiện thực, Tô Châu thức tỉnh nghề Xạ Thủ Súng Đạn tưởng chừng bình thường, nhưng lại nhận được nhiệm vụ kích hoạt nghề nghiệp thần cấp chưa từng có tiền lệ. 💎 Nhờ cơ chế đặc biệt của nhiệm vụ, Tô Châu dành suốt 5 năm khổ luyện trong phòng huấn luyện ảo. Trong khi bạn bè đã tốt...",
+      "genres": [
+        "Trò chơi / Phó bản",
+        "Tu tiên / Huyền huyễn"
+      ],
+      "subGenres": [
+        "Toàn dân chuyển chức / Lãnh chúa",
+        "Kiếm tu / Tông môn / Cẩu đạo"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/upPbPN3Kvv0/hqdefault.jpg",
+      "publishedAt": "2026-12-10T13:30:29+00:00",
+      "updatedAt": "2026-12-10T13:30:29+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "7 GIỜ 35 | Toàn Dân Cơ Giới Phi Thăng - Khổ Luyện 5 Năm, Thức Tỉnh Nghề Siêu Thần",
+          "url": "https://www.youtube.com/watch?v=upPbPN3Kvv0",
+          "id": "upPbPN3Kvv0",
+          "duration": 26772,
+          "durationStr": "7:26:12",
+          "publishedAt": "2026-12-10T13:30:29+00:00",
+          "views": 881,
+          "likes": 32,
           "isRedundant": false
         }
       ]
