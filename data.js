@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 9684,
+    "totalFilms": 9686,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-10T09:53:18.768704+00:00",
+    "lastUpdated": "2026-12-10T10:00:51.721270+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -130,7 +130,7 @@ window.FILMS_DATA = {
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 788
+      "filmCount": 789
     },
     {
       "id": "naophangtutien",
@@ -154,7 +154,7 @@ window.FILMS_DATA = {
       "id": "daudauvietsub",
       "name": "Đậu Đậu Vietsub",
       "url": "https://www.youtube.com/@daudau.vietsub",
-      "filmCount": 421
+      "filmCount": 422
     },
     {
       "id": "godsub",
@@ -310,6 +310,88 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_9954",
+      "title": "19 GIỜ 23 THỎA MÃN | Hồn Võ Đại Lục: Truyền Kỳ Vợ Ta Là Nữ Đế - Thiên Mệnh Nhân Duyên",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 69820,
+      "totalDurationStr": "19 giờ 23 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "( Cảnh giới : 📌 Tóm Tắt Phim: 🔥 Lạc Phàm Trần vốn là một thanh niên 24 tuổi, nổi tiếng với biệt danh Đệ Nhất Thâm Tình Giang Thành. Một ngày nọ, hắn bất ngờ được Hệ Thống Thiên Mệnh Nhân Duyên ràng buộc và dịch chuyển đến Hồn Võ Đại Lục. 🦊 Ngay ngày đầu xuyên không, Lạc Phàm Trần cứu được Cửu Vĩ Yêu Đế Tô Cửu Nhi, nhưng bản thân lại bị hệ thống đưa về...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "subGenres": [
+        "Kiếm tu / Tông môn / Cẩu đạo"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/Ebo1vJ2Dwm0/hqdefault.jpg",
+      "publishedAt": "2026-12-10T10:00:18+00:00",
+      "updatedAt": "2026-12-10T10:00:18+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "19 GIỜ 23 THỎA MÃN | Hồn Võ Đại Lục: Truyền Kỳ Vợ Ta Là Nữ Đế - Thiên Mệnh Nhân Duyên",
+          "url": "https://www.youtube.com/watch?v=Ebo1vJ2Dwm0",
+          "id": "Ebo1vJ2Dwm0",
+          "duration": 69820,
+          "durationStr": "19:23:40",
+          "publishedAt": "2026-12-10T10:00:18+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_9955",
+      "title": "Sinh Tồn Cao Tốc Mạt Thế Sở Hữu Hệ Thống Săn Quỷ & Nâng Cấp Chiến Xa | Đậu Đậu Vietsub",
+      "channelId": "daudauvietsub",
+      "channelName": "Đậu Đậu Vietsub",
+      "channelUrl": "https://www.youtube.com/@daudau.vietsub",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 9174,
+      "totalDurationStr": "2 giờ 32 phút",
+      "totalViews": 0,
+      "totalLikes": 1,
+      "review": "Sinh Tồn Cao Tốc Mạt Thế Sở Hữu Hệ Thống Săn Quỷ & Nâng Cấp Chiến Xa | Đậu Đậu Vietsub 📋 TÓM TẮT : Lục Tuần xuyên không vào thế giới cao tốc mạt thế, nhận hệ thống săn quỷ, chiêu mộ đồng đội, nâng cấp vũ khí và xe cộ để sinh tồn trước quỷ dị. 📋 THÔNG ĐIỆP TÍCH CỰC * Dù bị người đời gắn mác hay rơi vào nghịch cảnh khắc nghiệt, giá trị của bạn vẫn do chính...",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "subGenres": [
+        "Sinh tồn xa lộ / Xe cộ"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/x6XrA0hhPZA/hqdefault.jpg",
+      "publishedAt": "2026-12-10T10:00:03+00:00",
+      "updatedAt": "2026-12-10T10:00:03+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Sinh Tồn Cao Tốc Mạt Thế Sở Hữu Hệ Thống Săn Quỷ & Nâng Cấp Chiến Xa | Đậu Đậu Vietsub",
+          "url": "https://www.youtube.com/watch?v=x6XrA0hhPZA",
+          "id": "x6XrA0hhPZA",
+          "duration": 9174,
+          "durationStr": "2:32:54",
+          "publishedAt": "2026-12-10T10:00:03+00:00",
+          "views": 0,
+          "likes": 1,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_9952",
       "title": "8 GIỜ 37 | Võ Thánh Nhân Gian: Bắt Đầu Từ Việc Trang Bị Tú Xuân Đao",
@@ -2782,7 +2864,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i2.ytimg.com/vi/a3i83WPuz3o/hqdefault.jpg",
       "publishedAt": "2026-12-09T10:00:18+00:00",
       "updatedAt": "2026-12-09T10:00:18+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -2822,7 +2904,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i3.ytimg.com/vi/nf0yQtG7zJQ/hqdefault.jpg",
       "publishedAt": "2026-12-09T10:00:05+00:00",
       "updatedAt": "2026-12-09T10:00:05+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -146771,7 +146853,7 @@ window.FILMS_DATA = {
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 7200,
       "totalDurationStr": "2 giờ 00 phút",
-      "totalViews": 5513,
+      "totalViews": 5516,
       "totalLikes": 82,
       "review": "Today, let's explore the episode | Transmigrating to the Beast Taming World, Possessing an SSSS-Level God-Level Evolution System",
       "genres": [
@@ -146795,7 +146877,7 @@ window.FILMS_DATA = {
           "duration": 7200,
           "durationStr": "2:00:00",
           "publishedAt": "2026-11-02T00:00:00+00:00",
-          "views": 5513,
+          "views": 5516,
           "likes": 82,
           "isRedundant": false
         }
