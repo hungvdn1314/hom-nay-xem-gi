@@ -6,7 +6,7 @@ window.FILMS_DATA = {
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-10T06:30:56.338159+00:00",
+    "lastUpdated": "2026-12-10T06:45:36.703769+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -321,8 +321,8 @@ window.FILMS_DATA = {
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 48863,
       "totalDurationStr": "13 giờ 34 phút",
-      "totalViews": 0,
-      "totalLikes": 0,
+      "totalViews": 129,
+      "totalLikes": 9,
       "review": "( Cảnh giới : 📌 Tóm Tắt Phim: 🔥 Sau khi qua đời ở kiếp trước, Trần Trường Sinh chuyển sinh đến thế giới tu tiên, trở thành thiên kiêu Trần gia với Thiên Linh Căn đỉnh cấp. Tuy nhiên, sau khi phụ thân mất tích trong đại chiến bách triều, hắn bị người trong gia tộc hãm hại và đoạt mất linh căn. 💎 Trong lúc con đường tu hành tưởng chừng đã chấm dứt, Trần...",
       "genres": [
         "Tu tiên / Huyền huyễn",
@@ -345,8 +345,8 @@ window.FILMS_DATA = {
           "duration": 48863,
           "durationStr": "13:34:23",
           "publishedAt": "2026-12-10T06:30:19+00:00",
-          "views": 0,
-          "likes": 0,
+          "views": 129,
+          "likes": 9,
           "isRedundant": false
         }
       ]
@@ -146439,7 +146439,7 @@ window.FILMS_DATA = {
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 7200,
       "totalDurationStr": "2 giờ 00 phút",
-      "totalViews": 5513,
+      "totalViews": 5510,
       "totalLikes": 82,
       "review": "Today, let's explore the episode | Transmigrating to the Beast Taming World, Possessing an SSSS-Level God-Level Evolution System",
       "genres": [
@@ -146463,7 +146463,7 @@ window.FILMS_DATA = {
           "duration": 7200,
           "durationStr": "2:00:00",
           "publishedAt": "2026-11-02T00:00:00+00:00",
-          "views": 5513,
+          "views": 5510,
           "likes": 82,
           "isRedundant": false
         }
