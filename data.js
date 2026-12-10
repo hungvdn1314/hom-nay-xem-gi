@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 9682,
+    "totalFilms": 9684,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-10T09:15:43.892417+00:00",
+    "lastUpdated": "2026-12-10T09:31:00.514126+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -130,7 +130,7 @@ window.FILMS_DATA = {
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 787
+      "filmCount": 788
     },
     {
       "id": "naophangtutien",
@@ -264,7 +264,7 @@ window.FILMS_DATA = {
       "id": "bestsub",
       "name": "Best Sub",
       "url": "https://www.youtube.com/@BestSub1",
-      "filmCount": 151
+      "filmCount": 152
     },
     {
       "id": "coitv",
@@ -310,6 +310,83 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_9952",
+      "title": "8 GIỜ 37 | Võ Thánh Nhân Gian: Bắt Đầu Từ Việc Trang Bị Tú Xuân Đao",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 31073,
+      "totalDurationStr": "8 giờ 37 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "( Cảnh giới : 📌 Tóm Tắt Phim: 📌 Tóm Tắt Phim: 🔥 Trọng sinh trở về Đại Chu vương triều, nơi võ đạo hưng thịnh và yêu ma hoành hành, Dương Tiêu quyết tâm thay đổi vận mệnh. Kiếp trước, vì si tình với Hồ Thanh Thanh, hắn đem thanh Tú Xuân Đao do phụ thân để lại nhường cho em trai nàng, cuối cùng bị bỏ rơi và chết dưới tay yêu ma. ⚔️ Sau khi trọng sinh,...",
+      "genres": [
+        "Xuyên không / Trọng sinh",
+        "Quỷ dị / Linh dị"
+      ],
+      "subGenres": [],
+      "thumbnail": "https://i2.ytimg.com/vi/YZ4-rye7VOk/hqdefault.jpg",
+      "publishedAt": "2026-12-10T09:30:12+00:00",
+      "updatedAt": "2026-12-10T09:30:12+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "8 GIỜ 37 | Võ Thánh Nhân Gian: Bắt Đầu Từ Việc Trang Bị Tú Xuân Đao",
+          "url": "https://www.youtube.com/watch?v=YZ4-rye7VOk",
+          "id": "YZ4-rye7VOk",
+          "duration": 31073,
+          "durationStr": "8:37:53",
+          "publishedAt": "2026-12-10T09:30:12+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_9953",
+      "title": "Full Version 1 : Anh Tìm Lại Ký Ức, Nhưng Lại Đánh Mất Người Con Gái Yêu Anh Nhất",
+      "channelId": "bestsub",
+      "channelName": "Best Sub",
+      "channelUrl": "https://www.youtube.com/@BestSub1",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 7405,
+      "totalDurationStr": "2 giờ 03 phút",
+      "totalViews": 8,
+      "totalLikes": 0,
+      "review": "👉 Thông tin phim: Nhà thiết kế trang sức Kiều Tư Uyển bị đạo nhái bản thiết kế nên xảy ra mâu thuẫn với Tạ Cẩn Châu, tổng giám đốc tập đoàn Thịnh Vũ. Không ngờ, Tạ Cẩm Châu gặp tai nạn xe hơi dẫn đến mất trí nhớ, tâm trí trở nên như một đứa trẻ. Anh khăng khăng nhận Kiều Tư Uyển là vợ mình, bám lấy cô không chịu rời đi. Trong quá trình chung sống, Kiều...",
+      "genres": [
+        "Hoạt hình 3D Chọn Lọc"
+      ],
+      "subGenres": [],
+      "thumbnail": "https://i4.ytimg.com/vi/wMyD2qcbB3I/hqdefault.jpg",
+      "publishedAt": "2026-12-10T09:26:32+00:00",
+      "updatedAt": "2026-12-10T09:26:32+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full Version 1 : Anh Tìm Lại Ký Ức, Nhưng Lại Đánh Mất Người Con Gái Yêu Anh Nhất",
+          "url": "https://www.youtube.com/watch?v=wMyD2qcbB3I",
+          "id": "wMyD2qcbB3I",
+          "duration": 7405,
+          "durationStr": "2:03:25",
+          "publishedAt": "2026-12-10T09:26:32+00:00",
+          "views": 8,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_9950",
       "title": "14 GIỜ 33 THỎA MÃN | Đếm Ngược Xâm Lấn: Ta Trở Thành Người Chơi Duy Nhất - Nghịch Tập Dị Giới",
@@ -2824,7 +2901,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i.ytimg.com/vi/pKYlW1XjCes/hqdefault.jpg",
       "publishedAt": "2026-11-15T00:00:00+00:00",
       "updatedAt": "2026-12-09T09:26:28+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -2888,7 +2965,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i4.ytimg.com/vi/w9U5LE_L6Lw/hqdefault.jpg",
       "publishedAt": "2026-12-09T09:23:03+00:00",
       "updatedAt": "2026-12-09T09:23:03+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -146694,7 +146771,7 @@ window.FILMS_DATA = {
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 7200,
       "totalDurationStr": "2 giờ 00 phút",
-      "totalViews": 5516,
+      "totalViews": 5513,
       "totalLikes": 82,
       "review": "Today, let's explore the episode | Transmigrating to the Beast Taming World, Possessing an SSSS-Level God-Level Evolution System",
       "genres": [
@@ -146718,7 +146795,7 @@ window.FILMS_DATA = {
           "duration": 7200,
           "durationStr": "2:00:00",
           "publishedAt": "2026-11-02T00:00:00+00:00",
-          "views": 5516,
+          "views": 5513,
           "likes": 82,
           "isRedundant": false
         }
