@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 9666,
+    "totalFilms": 9667,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-10T03:30:54.281953+00:00",
+    "lastUpdated": "2026-12-10T03:45:40.857760+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -282,7 +282,7 @@ window.FILMS_DATA = {
       "id": "tieuhotutien",
       "name": "Tiểu Hồ Tu Tiên",
       "url": "https://www.youtube.com/@tieuhotutien",
-      "filmCount": 359
+      "filmCount": 360
     },
     {
       "id": "konreview",
@@ -310,6 +310,44 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_9936",
+      "title": "Thiết Huyết Tù Vương: Từ Tử Tù Oan Uổng Vươn Lên Bá Chủ Sa Trường!",
+      "channelId": "tieuhotutien",
+      "channelName": "Tiểu Hồ Tu Tiên",
+      "channelUrl": "https://www.youtube.com/@tieuhotutien",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 20673,
+      "totalDurationStr": "5 giờ 44 phút",
+      "totalViews": 4,
+      "totalLikes": 0,
+      "review": "Mang trên mình nỗi oan khuất, nhân vật chính bị đày vào doanh trại tử tù, đối mặt với vô vàn hiểm cảnh. Không cam chịu số phận, hắn từng bước tôi luyện thân thể, nâng cao thực lực và trưởng thành giữa chiến trường khốc liệt. Từ một tử tù bị người đời khinh thường, hắn quyết tâm nghịch thiên cải mệnh, rửa sạch oan khuất, bảo vệ người thân và viết nên...",
+      "genres": [
+        "Tu tiên / Huyền huyễn"
+      ],
+      "subGenres": [],
+      "thumbnail": "https://i2.ytimg.com/vi/QBd8wljfJX8/hqdefault.jpg",
+      "publishedAt": "2026-12-10T03:43:11+00:00",
+      "updatedAt": "2026-12-10T03:43:11+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Thiết Huyết Tù Vương: Từ Tử Tù Oan Uổng Vươn Lên Bá Chủ Sa Trường!",
+          "url": "https://www.youtube.com/watch?v=QBd8wljfJX8",
+          "id": "QBd8wljfJX8",
+          "duration": 20673,
+          "durationStr": "5:44:33",
+          "publishedAt": "2026-12-10T03:43:11+00:00",
+          "views": 4,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_9935",
       "title": "Mạt Thế Quỷ Dị: Dùng Hệ Thống Thôi Diễn Sống Sót Giữa Bầy Quỷ | Đậu Đậu Vietsub",
@@ -2753,7 +2791,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i1.ytimg.com/vi/p8ca-xeAp68/hqdefault.jpg",
       "publishedAt": "2026-12-09T03:36:19+00:00",
       "updatedAt": "2026-12-09T03:36:19+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -2794,7 +2832,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i2.ytimg.com/vi/URyjdkP6QbU/hqdefault.jpg",
       "publishedAt": "2026-12-09T03:35:34+00:00",
       "updatedAt": "2026-12-09T03:35:34+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
