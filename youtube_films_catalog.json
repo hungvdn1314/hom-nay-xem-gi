@@ -6,7 +6,7 @@
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-10T17:15:37.821965+00:00",
+    "lastUpdated": "2026-12-10T17:30:46.065414+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -310,6 +310,81 @@
     }
   ],
   "films": [
+    {
+      "id": "film_61",
+      "title": "Tiểu Sư Muội Quỷ Tài Toàn Năng",
+      "channelId": "melacreview",
+      "channelName": "Mễ Lạc Review",
+      "channelUrl": "https://www.youtube.com/@M%E1%BB%85L%E1%BA%A1cReview",
+      "playlistUrl": null,
+      "totalParts": 3,
+      "partsStr": "3 phần",
+      "totalDurationSec": 35935,
+      "totalDurationStr": "9 giờ 58 phút",
+      "review": "Tiểu Sư Muội Quỷ Tài Toàn Năng — Tuyển tập hoạt hình 3D đặc sắc từ kênh Mễ Lạc Review.",
+      "genres": [
+        "Tu tiên / Huyền huyễn"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/4bBpWOfiPvI/hqdefault.jpg",
+      "publishedAt": "2026-11-14T11:49:36+00:00",
+      "updatedAt": "2026-12-10T17:09:30+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 5",
+          "title": "Mùa 5 | Tiểu Sư Muội Quỷ Tài Toàn Năng",
+          "url": "https://www.youtube.com/watch?v=4bBpWOfiPvI",
+          "id": "4bBpWOfiPvI",
+          "duration": 11062,
+          "durationStr": "3:04:22",
+          "publishedAt": "2026-11-14T11:49:36+00:00",
+          "isRedundant": false,
+          "views": 6219,
+          "likes": 71,
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        },
+        {
+          "index": 2,
+          "label": "Mùa 6",
+          "title": "Mùa 6 | Tiểu Sư Muội Quỷ Tài Toàn Năng",
+          "url": "https://www.youtube.com/watch?v=ME7RMNq__tk",
+          "id": "ME7RMNq__tk",
+          "duration": 13710,
+          "durationStr": "3:48:30",
+          "publishedAt": "2026-11-23T06:21:40+00:00",
+          "views": 40,
+          "likes": 5,
+          "isRedundant": false,
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        },
+        {
+          "index": 3,
+          "label": "Mùa 7",
+          "title": "Mùa 7 | Tiểu Sư Muội Quỷ Tài Toàn Năng",
+          "url": "https://www.youtube.com/watch?v=hX3PXxQ27ZA",
+          "id": "hX3PXxQ27ZA",
+          "duration": 11163,
+          "durationStr": "3:06:03",
+          "publishedAt": "2026-12-10T17:09:30+00:00",
+          "views": 54,
+          "likes": 6,
+          "isRedundant": false,
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        }
+      ],
+      "totalViews": 6313,
+      "totalLikes": 82,
+      "channelIds": [
+        "melacreview"
+      ],
+      "subGenres": [
+        "Phản diện / Đọc tâm / Hài hước"
+      ]
+    },
     {
       "id": "film_9974",
       "title": "Người Khác Độ Thiên Kiếp, Ta Tu Tiên Vượt Cả Tiên Giới Nhờ Tuệ Nhãn Thần Cấp!",
@@ -58769,66 +58844,6 @@
       "subGenres": [
         "Kỷ băng hà / Thiên tai",
         "Quy tắc quái đàm / Kinh dị"
-      ]
-    },
-    {
-      "id": "film_61",
-      "title": "Tiểu Sư Muội Quỷ Tài Toàn Năng",
-      "channelId": "melacreview",
-      "channelName": "Mễ Lạc Review",
-      "channelUrl": "https://www.youtube.com/@M%E1%BB%85L%E1%BA%A1cReview",
-      "playlistUrl": null,
-      "totalParts": 2,
-      "partsStr": "2 phần",
-      "totalDurationSec": 24772,
-      "totalDurationStr": "6 giờ 52 phút",
-      "review": "Tiểu Sư Muội Quỷ Tài Toàn Năng — Tuyển tập hoạt hình 3D đặc sắc từ kênh Mễ Lạc Review.",
-      "genres": [
-        "Tu tiên / Huyền huyễn"
-      ],
-      "thumbnail": "https://i1.ytimg.com/vi/4bBpWOfiPvI/hqdefault.jpg",
-      "publishedAt": "2026-11-14T11:49:36+00:00",
-      "updatedAt": "2026-11-23T06:21:40+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Mùa 5",
-          "title": "Mùa 5 | Tiểu Sư Muội Quỷ Tài Toàn Năng",
-          "url": "https://www.youtube.com/watch?v=4bBpWOfiPvI",
-          "id": "4bBpWOfiPvI",
-          "duration": 11062,
-          "durationStr": "3:04:22",
-          "publishedAt": "2026-11-14T11:49:36+00:00",
-          "isRedundant": false,
-          "views": 6219,
-          "likes": 71,
-          "channelId": "melacreview",
-          "channelName": "Mễ Lạc Review"
-        },
-        {
-          "index": 2,
-          "label": "Mùa 6",
-          "title": "Mùa 6 | Tiểu Sư Muội Quỷ Tài Toàn Năng",
-          "url": "https://www.youtube.com/watch?v=ME7RMNq__tk",
-          "id": "ME7RMNq__tk",
-          "duration": 13710,
-          "durationStr": "3:48:30",
-          "publishedAt": "2026-11-23T06:21:40+00:00",
-          "views": 40,
-          "likes": 5,
-          "isRedundant": false,
-          "channelId": "melacreview",
-          "channelName": "Mễ Lạc Review"
-        }
-      ],
-      "totalViews": 6259,
-      "totalLikes": 76,
-      "channelIds": [
-        "melacreview"
-      ],
-      "subGenres": [
-        "Phản diện / Đọc tâm / Hài hước"
       ]
     },
     {
@@ -148037,7 +148052,7 @@
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 7200,
       "totalDurationStr": "2 giờ 00 phút",
-      "totalViews": 5524,
+      "totalViews": 5522,
       "totalLikes": 82,
       "review": "Today, let's explore the episode | Transmigrating to the Beast Taming World, Possessing an SSSS-Level God-Level Evolution System",
       "genres": [
@@ -148061,7 +148076,7 @@
           "duration": 7200,
           "durationStr": "2:00:00",
           "publishedAt": "2026-11-02T00:00:00+00:00",
-          "views": 5524,
+          "views": 5522,
           "likes": 82,
           "isRedundant": false
         }
