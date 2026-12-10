@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 9664,
+    "totalFilms": 9666,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-10T03:00:48.207927+00:00",
+    "lastUpdated": "2026-12-10T03:15:42.809101+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -130,7 +130,7 @@
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 782
+      "filmCount": 783
     },
     {
       "id": "naophangtutien",
@@ -154,7 +154,7 @@
       "id": "daudauvietsub",
       "name": "Đậu Đậu Vietsub",
       "url": "https://www.youtube.com/@daudau.vietsub",
-      "filmCount": 418
+      "filmCount": 419
     },
     {
       "id": "godsub",
@@ -310,6 +310,87 @@
     }
   ],
   "films": [
+    {
+      "id": "film_9935",
+      "title": "Mạt Thế Quỷ Dị: Dùng Hệ Thống Thôi Diễn Sống Sót Giữa Bầy Quỷ | Đậu Đậu Vietsub",
+      "channelId": "daudauvietsub",
+      "channelName": "Đậu Đậu Vietsub",
+      "channelUrl": "https://www.youtube.com/@daudau.vietsub",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 9419,
+      "totalDurationStr": "2 giờ 36 phút",
+      "totalViews": 36,
+      "totalLikes": 4,
+      "review": "Mạt Thế Quỷ Dị: Dùng Hệ Thống Thôi Diễn Sống Sót Giữa Bầy Quỷ | Đậu Đậu Vietsub 📋 TÓM TẮT : Dương Tấn dùng hệ thống thôi diễn sinh tồn giữa mạt thế quỷ dị, vượt bách quỷ dạ hành, đánh Nhập Liệm Sư, nhận Tu La Tâm và chuẩn bị rời Luyện Thi Thành 📋 THÔNG ĐIỆP TÍCH CỰC * Dù bị người đời gắn mác hay rơi vào nghịch cảnh khắc nghiệt, giá trị của bạn vẫn do...",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Quỷ dị / Linh dị"
+      ],
+      "subGenres": [],
+      "thumbnail": "https://i1.ytimg.com/vi/lSRlhtam_E8/hqdefault.jpg",
+      "publishedAt": "2026-12-10T03:00:39+00:00",
+      "updatedAt": "2026-12-10T03:00:39+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Mạt Thế Quỷ Dị: Dùng Hệ Thống Thôi Diễn Sống Sót Giữa Bầy Quỷ | Đậu Đậu Vietsub",
+          "url": "https://www.youtube.com/watch?v=lSRlhtam_E8",
+          "id": "lSRlhtam_E8",
+          "duration": 9419,
+          "durationStr": "2:36:59",
+          "publishedAt": "2026-12-10T03:00:39+00:00",
+          "views": 36,
+          "likes": 4,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_9934",
+      "title": "11 GIỜ 58 THỎA MÃN | Phong Đao Thư Sinh: Cửu Châu Cộng Chủ - Hệ Thống Sát Lục, Tân Binh Nghịch Tập",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 43096,
+      "totalDurationStr": "11 giờ 58 phút",
+      "totalViews": 259,
+      "totalLikes": 20,
+      "review": "( Cảnh giới : 📌 Tóm Tắt Phim: 🔥 Xuyên không đến thế giới cổ đại cao võ, Thẩm Hoài An trở thành một tân binh giữa chiến trường khốc liệt. ⚔️ Trong thời khắc nguy hiểm, hắn thức tỉnh Hệ Thống Sát Lục. Mỗi lần tiêu diệt kẻ địch, hắn có thể nhận điểm sát lục để trực tiếp nâng cao tu vi. 💎 Từ một cung thủ mới nhập ngũ, hắn từng bước tu luyện võ đạo, tích lũy...",
+      "genres": [
+        "Đô thị / Ngôn tình",
+        "Cao võ / Dị năng"
+      ],
+      "subGenres": [
+        "Cung đấu / Triều đình / Cổ đại",
+        "Cơ giáp / Khoa huyễn / Tinh tế"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/tyjpAf-dlcQ/hqdefault.jpg",
+      "publishedAt": "2026-12-10T03:00:20+00:00",
+      "updatedAt": "2026-12-10T03:00:20+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "11 GIỜ 58 THỎA MÃN | Phong Đao Thư Sinh: Cửu Châu Cộng Chủ - Hệ Thống Sát Lục, Tân Binh Nghịch Tập",
+          "url": "https://www.youtube.com/watch?v=tyjpAf-dlcQ",
+          "id": "tyjpAf-dlcQ",
+          "duration": 43096,
+          "durationStr": "11:58:16",
+          "publishedAt": "2026-12-10T03:00:20+00:00",
+          "views": 259,
+          "likes": 20,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_9933",
       "title": "P1 |【Hệ Thống Thù Lao Gấp Vạn Lần: Tôi Chỉ Đi Làm Thêm Mà Kiếm Được Siêu Xe Và Căn Hộ Hạng Sang!】",
