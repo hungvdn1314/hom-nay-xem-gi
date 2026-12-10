@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 9674,
+    "totalFilms": 9675,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-10T05:45:40.149040+00:00",
+    "lastUpdated": "2026-12-10T06:00:48.272672+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -180,7 +180,7 @@
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 201,
+      "filmCount": 202,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -310,6 +310,44 @@
     }
   ],
   "films": [
+    {
+      "id": "film_9944",
+      "title": "Full Phần 1 |【Hồng Nguyệt Giáng Lâm: Tôi Thức Tỉnh Thiên Phú May Mắn, Được Vận Mệnh Ưu Ái!】",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 8498,
+      "totalDurationStr": "2 giờ 21 phút",
+      "totalViews": 25,
+      "totalLikes": 3,
+      "review": "🎬 【Hồng Nguyệt Giáng Lâm: Tôi Thức Tỉnh Thiên Phú May Mắn, Được Vận Mệnh Ưu Ái!】 🌕🍀 Khi Hồng Nguyệt bất ngờ giáng lâm, thế giới chìm vào những biến động bí ẩn và hiểm nguy khó lường. Trong khi mọi người phải chật vật tìm kiếm cơ hội sống sót, nhân vật chính lại thức tỉnh Thiên Phú May Mắn, trở thành người được vận mệnh đặc biệt ưu ái! Những tình huống...",
+      "genres": [
+        "Hệ thống / Thức tỉnh"
+      ],
+      "subGenres": [],
+      "thumbnail": "https://i4.ytimg.com/vi/CLpXVI78U3M/hqdefault.jpg",
+      "publishedAt": "2026-12-10T05:49:04+00:00",
+      "updatedAt": "2026-12-10T05:49:04+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full Phần 1 |【Hồng Nguyệt Giáng Lâm: Tôi Thức Tỉnh Thiên Phú May Mắn, Được Vận Mệnh Ưu Ái!】",
+          "url": "https://www.youtube.com/watch?v=CLpXVI78U3M",
+          "id": "CLpXVI78U3M",
+          "duration": 8498,
+          "durationStr": "2:21:38",
+          "publishedAt": "2026-12-10T05:49:04+00:00",
+          "views": 25,
+          "likes": 3,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_9943",
       "title": "12 GIỜ 50 THỎA MÃN | Xuyên Không Thành Cha Của Phế Vật - Nào Ngờ Hai Cha Con Đều Có Bàn Tay Vàng",
@@ -2831,7 +2869,7 @@
       "thumbnail": "https://i.ytimg.com/vi/blfpFOLLj34/hqdefault.jpg",
       "publishedAt": "2026-12-09T06:00:11+00:00",
       "updatedAt": "2026-12-09T06:00:11+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
