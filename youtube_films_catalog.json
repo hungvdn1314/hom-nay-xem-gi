@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 9673,
+    "totalFilms": 9674,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-10T05:30:46.227190+00:00",
+    "lastUpdated": "2026-12-10T05:45:40.149040+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -130,7 +130,7 @@
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 783
+      "filmCount": 784
     },
     {
       "id": "naophangtutien",
@@ -310,6 +310,47 @@
     }
   ],
   "films": [
+    {
+      "id": "film_9943",
+      "title": "12 GIỜ 50 THỎA MÃN | Xuyên Không Thành Cha Của Phế Vật - Nào Ngờ Hai Cha Con Đều Có Bàn Tay Vàng",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 46244,
+      "totalDurationStr": "12 giờ 50 phút",
+      "totalViews": 279,
+      "totalLikes": 20,
+      "review": "( Cảnh giới : 📌 Tóm Tắt Phim: 🔥 Xuyên không đến thế giới tu tiên, Hứa Viễn bất ngờ trở thành tộc trưởng Hứa gia, sở hữu cuộc sống sung túc cùng một đứa con trai từng là thiên tài nhưng đã biến thành phế vật từ ba năm trước. 💎 Hứa Viễn thức tỉnh Hệ Thống Từ Phụ, chỉ cần con trai đắc tội với cường giả, hắn sẽ lập tức nhận được tu vi ngang bằng đối phương...",
+      "genres": [
+        "Hệ thống / Thức tỉnh",
+        "Tu tiên / Huyền huyễn"
+      ],
+      "subGenres": [
+        "Kiếm tu / Tông môn / Cẩu đạo"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/fIhwoP3EP1w/hqdefault.jpg",
+      "publishedAt": "2026-12-10T05:30:20+00:00",
+      "updatedAt": "2026-12-10T05:30:20+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "12 GIỜ 50 THỎA MÃN | Xuyên Không Thành Cha Của Phế Vật - Nào Ngờ Hai Cha Con Đều Có Bàn Tay Vàng",
+          "url": "https://www.youtube.com/watch?v=fIhwoP3EP1w",
+          "id": "fIhwoP3EP1w",
+          "duration": 46244,
+          "durationStr": "12:50:44",
+          "publishedAt": "2026-12-10T05:30:20+00:00",
+          "views": 279,
+          "likes": 20,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_9942",
       "title": "Mùa 1–2 | Mạt Thế Trọng Sinh: Tôi Và Bạn Thân Hóa Mèo, Điên Cuồng Tích Trữ Vật Tư!",
