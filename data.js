@@ -6,7 +6,7 @@ window.FILMS_DATA = {
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-10T08:00:48.730525+00:00",
+    "lastUpdated": "2026-12-10T08:15:40.798291+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -321,8 +321,8 @@ window.FILMS_DATA = {
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 7381,
       "totalDurationStr": "2 giờ 03 phút",
-      "totalViews": 0,
-      "totalLikes": 2,
+      "totalViews": 108,
+      "totalLikes": 14,
       "review": "[ Full ] Phần 3, Lưu Ban 5 Năm Tích Lũy 1 Tỷ Viên Đạn, Một Khi Chuyển Chức Liền Hóa Sát Thần Cập nhật Anime, Hoạt Hình Trung Quốc Hay Và Hấp Dẫn Hằng Ngày ! Video được dịch và thuyết minh bởi Anime 3D Trung Quốc",
       "genres": [
         "Trò chơi / Phó bản"
@@ -344,8 +344,8 @@ window.FILMS_DATA = {
           "duration": 7381,
           "durationStr": "2:03:01",
           "publishedAt": "2026-12-10T07:59:45+00:00",
-          "views": 0,
-          "likes": 2,
+          "views": 108,
+          "likes": 14,
           "isRedundant": false
         }
       ]
@@ -2931,7 +2931,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i3.ytimg.com/vi/NHQ_M9ReQdM/hqdefault.jpg",
       "publishedAt": "2026-12-09T08:03:19+00:00",
       "updatedAt": "2026-12-09T08:03:19+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -146614,7 +146614,7 @@ window.FILMS_DATA = {
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 7200,
       "totalDurationStr": "2 giờ 00 phút",
-      "totalViews": 5516,
+      "totalViews": 5513,
       "totalLikes": 82,
       "review": "Today, let's explore the episode | Transmigrating to the Beast Taming World, Possessing an SSSS-Level God-Level Evolution System",
       "genres": [
@@ -146638,7 +146638,7 @@ window.FILMS_DATA = {
           "duration": 7200,
           "durationStr": "2:00:00",
           "publishedAt": "2026-11-02T00:00:00+00:00",
-          "views": 5516,
+          "views": 5513,
           "likes": 82,
           "isRedundant": false
         }
