@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 9672,
+    "totalFilms": 9673,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-10T05:15:36.967337+00:00",
+    "lastUpdated": "2026-12-10T05:30:46.227190+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -282,7 +282,7 @@
       "id": "tieuhotutien",
       "name": "Tiểu Hồ Tu Tiên",
       "url": "https://www.youtube.com/@tieuhotutien",
-      "filmCount": 361
+      "filmCount": 362
     },
     {
       "id": "konreview",
@@ -310,6 +310,48 @@
     }
   ],
   "films": [
+    {
+      "id": "film_9942",
+      "title": "Mùa 1–2 | Mạt Thế Trọng Sinh: Tôi Và Bạn Thân Hóa Mèo, Điên Cuồng Tích Trữ Vật Tư!",
+      "channelId": "tieuhotutien",
+      "channelName": "Tiểu Hồ Tu Tiên",
+      "channelUrl": "https://www.youtube.com/@tieuhotutien",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 13231,
+      "totalDurationStr": "3 giờ 40 phút",
+      "totalViews": 12,
+      "totalLikes": 1,
+      "review": "Trong thời kỳ mạt thế, Khương Tuế Ninh và cô bạn thân Hứa Tri Hạ bị từ chối cho vào nơi trú ẩn, cuối cùng qua đời vì giá rét. Sau khi trọng sinh, cả hai bất ngờ hóa thành mèo cam Nguyên Bảo và mèo Ragdoll Nãi Cái. Kênh chuyên chia sẻ truyện giải trí được sáng tạo và xây dựng bằng công nghệ AI. 🚫 Đề nghị người xem không bắt chước, làm theo hoặc áp dụng...",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Xuyên không / Trọng sinh"
+      ],
+      "subGenres": [
+        "Kỷ băng hà / Thiên tai",
+        "Đô thị âm nhạc / Showbiz"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/Pav7K3LLKrQ/hqdefault.jpg",
+      "publishedAt": "2026-12-10T05:24:48+00:00",
+      "updatedAt": "2026-12-10T05:24:48+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 1-2",
+          "title": "Mùa 1–2 | Mạt Thế Trọng Sinh: Tôi Và Bạn Thân Hóa Mèo, Điên Cuồng Tích Trữ Vật Tư!",
+          "url": "https://www.youtube.com/watch?v=Pav7K3LLKrQ",
+          "id": "Pav7K3LLKrQ",
+          "duration": 13231,
+          "durationStr": "3:40:31",
+          "publishedAt": "2026-12-10T05:24:48+00:00",
+          "views": 12,
+          "likes": 1,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_9941",
       "title": "Trọng Sinh Trước Ngày Thiên Nhãn Giáng Thế: Sát Thủ Càn Quét Thôn Tân Thủ | Đậu Đậu VietSub",
