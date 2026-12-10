@@ -6,7 +6,7 @@
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-10T07:30:42.514824+00:00",
+    "lastUpdated": "2026-12-10T07:45:35.148515+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -311,6 +311,127 @@
   ],
   "films": [
     {
+      "id": "film_1950",
+      "title": "Bị Cướp Về Làm Lô Đỉnh, Ta Còn Chưa Ra Tay Sư Tôn Đã Tự Ngã Vào Lòng",
+      "channelId": "naophangtutien",
+      "channelIds": [
+        "naophangtutien"
+      ],
+      "channelName": "Não Phẳng Tu Tiên",
+      "channelUrl": "https://www.youtube.com/@nao-phang",
+      "playlistUrl": null,
+      "totalParts": 6,
+      "partsStr": "6 phần",
+      "totalDurationSec": 62153,
+      "totalDurationStr": "17 giờ 15 phút",
+      "totalViews": 43321,
+      "totalLikes": 1,
+      "review": "Tên Phim: Bị Cướp Về Làm Lô Đỉnh, Ta Còn Chưa Ra Tay Sư Tôn Đã Tự Ngã Vào Lòng 👉 “Video này chạy bằng cơm với niềm đam mê 🥲 Ai thương thì donate cho ad có động lực tiếp tục nha! Không có gì ngoài lòng biết ơn 🚀” Từ khoá: ✔ Phàm Nhân Bách Thế Thư ✔ Phim Hoạt Hình Trung Quốc ✔ Hoạt Hình 3D ✔ Hoạt Hình Xuyên Không ✔ Hoạt Hình Cổ Trang ✔ Hoạt Hình TQ ✔ HHTQ...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Võ hiệp / Cổ trang"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/Dp4SoFYEMic/hqdefault.jpg",
+      "publishedAt": "2026-08-28T00:00:00+00:00",
+      "updatedAt": "2026-12-10T07:41:04+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1-2",
+          "title": "Phần 1-2: Bị Cướp Về Làm Lô Đỉnh, Ta Còn Chưa Ra Tay Sư Tôn Đã Tự Ngã Vào Lòng",
+          "url": "https://www.youtube.com/watch?v=lFmLeGYUkmU",
+          "id": "lFmLeGYUkmU",
+          "duration": 18556,
+          "durationStr": "5:09:16",
+          "publishedAt": "2026-08-28T00:00:00+00:00",
+          "views": 18000,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "naophangtutien",
+          "channelName": "Não Phẳng Tu Tiên"
+        },
+        {
+          "index": 2,
+          "label": "Phần 3",
+          "title": "Phần 3: Bị Cướp Về Làm Lô Đỉnh, Ta Còn Chưa Ra Tay Sư Tôn Đã Tự Ngã Vào Lòng",
+          "url": "https://www.youtube.com/watch?v=Dp4SoFYEMic",
+          "id": "Dp4SoFYEMic",
+          "duration": 9178,
+          "durationStr": "2:32:58",
+          "publishedAt": "2026-08-30T00:00:00+00:00",
+          "views": 15000,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "naophangtutien",
+          "channelName": "Não Phẳng Tu Tiên"
+        },
+        {
+          "index": 3,
+          "label": "Phần 4",
+          "title": "Phần 4: Bị Cướp Về Làm Lô Đỉnh, Ta Còn Chưa Ra Tay Sư Tôn Đã Tự Ngã Vào Lòng",
+          "url": "https://www.youtube.com/watch?v=ebM310-Tpe8",
+          "id": "ebM310-Tpe8",
+          "duration": 7464,
+          "durationStr": "2:04:24",
+          "publishedAt": "2026-10-05T00:00:00+00:00",
+          "views": 4300,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "naophangtutien",
+          "channelName": "Não Phẳng Tu Tiên"
+        },
+        {
+          "index": 4,
+          "label": "Phần 5",
+          "title": "Phần 5: Bị Cướp Về Làm Lô Đỉnh, Ta Còn Chưa Ra Tay Sư Tôn Đã Tự Ngã Vào Lòng",
+          "url": "https://www.youtube.com/watch?v=QETc0ZQHB7M",
+          "id": "QETc0ZQHB7M",
+          "duration": 10404,
+          "durationStr": "2:53:24",
+          "publishedAt": "2026-10-05T00:00:00+00:00",
+          "views": 6000,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "naophangtutien",
+          "channelName": "Não Phẳng Tu Tiên"
+        },
+        {
+          "index": 5,
+          "label": "Phần 6",
+          "title": "Phần 6: Bị Cướp Về Làm Lô Đỉnh, Ta Còn Chưa Ra Tay Sư Tôn Đã Tự Ngã Vào Lòng",
+          "url": "https://www.youtube.com/watch?v=aMraemFXvTE",
+          "id": "aMraemFXvTE",
+          "duration": 7935,
+          "durationStr": "2:12:15",
+          "publishedAt": "2026-12-08T07:01:53+00:00",
+          "views": 12,
+          "likes": 1,
+          "isRedundant": false,
+          "channelId": "naophangtutien",
+          "channelName": "Não Phẳng Tu Tiên"
+        },
+        {
+          "index": 6,
+          "label": "Phần 7",
+          "title": "Phần 7: Bị Cướp Về Làm Lô Đỉnh, Ta Còn Chưa Ra Tay Sư Tôn Đã Tự Ngã Vào Lòng",
+          "url": "https://www.youtube.com/watch?v=Lcq_Pw9WVzo",
+          "id": "Lcq_Pw9WVzo",
+          "duration": 8616,
+          "durationStr": "2:23:36",
+          "publishedAt": "2026-12-10T07:41:04+00:00",
+          "views": 9,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "naophangtutien",
+          "channelName": "Não Phẳng Tu Tiên"
+        }
+      ],
+      "subGenres": [
+        "Kiếm tu / Tông môn / Cẩu đạo"
+      ]
+    },
+    {
       "id": "film_9947",
       "title": "14 GIỜ 41 THỎA MÃN | Trấn Thủ Trăm Vạn Năm, Đồ Đệ Của Ta Đánh Bại Chư Thiên - Sư Phụ Vô Địch",
       "channelId": "2ksub",
@@ -321,8 +442,8 @@
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 52921,
       "totalDurationStr": "14 giờ 42 phút",
-      "totalViews": 0,
-      "totalLikes": 0,
+      "totalViews": 314,
+      "totalLikes": 29,
       "review": "( Cảnh giới : 📌 Tóm Tắt Phim: 🔥 Bạch Phong Lưu là một cường giả kiếm đạo có thực lực sâu không lường được. Đệ tử mà hắn từng tự hào nhất vốn là Chấp Kiếm Nhân cai quản vạn giới, nhưng lại bị người mà hắn từng xem là huynh đệ hãm hại. ⚔️ Sau khi trải qua những biến cố liên quan đến Chấp Kiếm Nhân, Bạch Phong Lưu gặp được Kha Vô Nhai, một tán tu có thiên...",
       "genres": [
         "Tu tiên / Huyền huyễn"
@@ -342,8 +463,8 @@
           "duration": 52921,
           "durationStr": "14:42:01",
           "publishedAt": "2026-12-10T07:30:00+00:00",
-          "views": 0,
-          "likes": 0,
+          "views": 314,
+          "likes": 29,
           "isRedundant": false
         }
       ]
@@ -6915,112 +7036,6 @@
       ],
       "channelIds": [
         "2ksub"
-      ],
-      "subGenres": [
-        "Kiếm tu / Tông môn / Cẩu đạo"
-      ]
-    },
-    {
-      "id": "film_1950",
-      "title": "Bị Cướp Về Làm Lô Đỉnh, Ta Còn Chưa Ra Tay Sư Tôn Đã Tự Ngã Vào Lòng",
-      "channelId": "naophangtutien",
-      "channelIds": [
-        "naophangtutien"
-      ],
-      "channelName": "Não Phẳng Tu Tiên",
-      "channelUrl": "https://www.youtube.com/@nao-phang",
-      "playlistUrl": null,
-      "totalParts": 5,
-      "partsStr": "5 phần",
-      "totalDurationSec": 53537,
-      "totalDurationStr": "14 giờ 52 phút",
-      "totalViews": 43312,
-      "totalLikes": 1,
-      "review": "Tên Phim: Bị Cướp Về Làm Lô Đỉnh, Ta Còn Chưa Ra Tay Sư Tôn Đã Tự Ngã Vào Lòng 👉 “Video này chạy bằng cơm với niềm đam mê 🥲 Ai thương thì donate cho ad có động lực tiếp tục nha! Không có gì ngoài lòng biết ơn 🚀” Từ khoá: ✔ Phàm Nhân Bách Thế Thư ✔ Phim Hoạt Hình Trung Quốc ✔ Hoạt Hình 3D ✔ Hoạt Hình Xuyên Không ✔ Hoạt Hình Cổ Trang ✔ Hoạt Hình TQ ✔ HHTQ...",
-      "genres": [
-        "Tu tiên / Huyền huyễn",
-        "Võ hiệp / Cổ trang"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/Dp4SoFYEMic/hqdefault.jpg",
-      "publishedAt": "2026-08-28T00:00:00+00:00",
-      "updatedAt": "2026-12-08T07:01:53+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 1-2",
-          "title": "Phần 1-2: Bị Cướp Về Làm Lô Đỉnh, Ta Còn Chưa Ra Tay Sư Tôn Đã Tự Ngã Vào Lòng",
-          "url": "https://www.youtube.com/watch?v=lFmLeGYUkmU",
-          "id": "lFmLeGYUkmU",
-          "duration": 18556,
-          "durationStr": "5:09:16",
-          "publishedAt": "2026-08-28T00:00:00+00:00",
-          "views": 18000,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "naophangtutien",
-          "channelName": "Não Phẳng Tu Tiên"
-        },
-        {
-          "index": 2,
-          "label": "Phần 3",
-          "title": "Phần 3: Bị Cướp Về Làm Lô Đỉnh, Ta Còn Chưa Ra Tay Sư Tôn Đã Tự Ngã Vào Lòng",
-          "url": "https://www.youtube.com/watch?v=Dp4SoFYEMic",
-          "id": "Dp4SoFYEMic",
-          "duration": 9178,
-          "durationStr": "2:32:58",
-          "publishedAt": "2026-08-30T00:00:00+00:00",
-          "views": 15000,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "naophangtutien",
-          "channelName": "Não Phẳng Tu Tiên"
-        },
-        {
-          "index": 3,
-          "label": "Phần 4",
-          "title": "Phần 4: Bị Cướp Về Làm Lô Đỉnh, Ta Còn Chưa Ra Tay Sư Tôn Đã Tự Ngã Vào Lòng",
-          "url": "https://www.youtube.com/watch?v=ebM310-Tpe8",
-          "id": "ebM310-Tpe8",
-          "duration": 7464,
-          "durationStr": "2:04:24",
-          "publishedAt": "2026-10-05T00:00:00+00:00",
-          "views": 4300,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "naophangtutien",
-          "channelName": "Não Phẳng Tu Tiên"
-        },
-        {
-          "index": 4,
-          "label": "Phần 5",
-          "title": "Phần 5: Bị Cướp Về Làm Lô Đỉnh, Ta Còn Chưa Ra Tay Sư Tôn Đã Tự Ngã Vào Lòng",
-          "url": "https://www.youtube.com/watch?v=QETc0ZQHB7M",
-          "id": "QETc0ZQHB7M",
-          "duration": 10404,
-          "durationStr": "2:53:24",
-          "publishedAt": "2026-10-05T00:00:00+00:00",
-          "views": 6000,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "naophangtutien",
-          "channelName": "Não Phẳng Tu Tiên"
-        },
-        {
-          "index": 5,
-          "label": "Phần 6",
-          "title": "Phần 6: Bị Cướp Về Làm Lô Đỉnh, Ta Còn Chưa Ra Tay Sư Tôn Đã Tự Ngã Vào Lòng",
-          "url": "https://www.youtube.com/watch?v=aMraemFXvTE",
-          "id": "aMraemFXvTE",
-          "duration": 7935,
-          "durationStr": "2:12:15",
-          "publishedAt": "2026-12-08T07:01:53+00:00",
-          "views": 12,
-          "likes": 1,
-          "isRedundant": false,
-          "channelId": "naophangtutien",
-          "channelName": "Não Phẳng Tu Tiên"
-        }
       ],
       "subGenres": [
         "Kiếm tu / Tông môn / Cẩu đạo"
