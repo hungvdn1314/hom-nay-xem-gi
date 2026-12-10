@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 9688,
+    "totalFilms": 9690,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-10T10:45:38.286584+00:00",
+    "lastUpdated": "2026-12-10T11:00:56.845918+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -130,7 +130,7 @@ window.FILMS_DATA = {
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 789
+      "filmCount": 790
     },
     {
       "id": "naophangtutien",
@@ -154,7 +154,7 @@ window.FILMS_DATA = {
       "id": "daudauvietsub",
       "name": "Đậu Đậu Vietsub",
       "url": "https://www.youtube.com/@daudau.vietsub",
-      "filmCount": 422
+      "filmCount": 423
     },
     {
       "id": "godsub",
@@ -310,6 +310,90 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_9959",
+      "title": "Xuyên Không Hậu Tận Thế: Từ Tạp Binh Cày Chay Thành Chúa Tể Vạn Quân | Đậu Đậu Vietsub",
+      "channelId": "daudauvietsub",
+      "channelName": "Đậu Đậu Vietsub",
+      "channelUrl": "https://www.youtube.com/@daudau.vietsub",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 10348,
+      "totalDurationStr": "2 giờ 52 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Xuyên Không Hậu Tận Thế: Từ Tạp Binh Cày Chay Thành Chúa Tể Vạn Quân | Đậu Đậu Vietsub 📋 TÓM TẮT : Bạch Du xuyên không vào vùng đất hoang, dùng năng lực triệu hồi linh hồn lập quân đoàn, cùng cha và Diệp Linh đánh bại kẻ thù, săn dị thú. 📋 THÔNG ĐIỆP TÍCH CỰC * Dù bị người đời gắn mác hay rơi vào nghịch cảnh khắc nghiệt, giá trị của bạn vẫn do chính bạn...",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Trò chơi / Phó bản"
+      ],
+      "subGenres": [
+        "Toàn dân chuyển chức / Lãnh chúa",
+        "Tiến hóa quái thú / Ngự thú"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/1B8i3Dik-K0/hqdefault.jpg",
+      "publishedAt": "2026-12-10T11:00:24+00:00",
+      "updatedAt": "2026-12-10T11:00:24+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Xuyên Không Hậu Tận Thế: Từ Tạp Binh Cày Chay Thành Chúa Tể Vạn Quân | Đậu Đậu Vietsub",
+          "url": "https://www.youtube.com/watch?v=1B8i3Dik-K0",
+          "id": "1B8i3Dik-K0",
+          "duration": 10348,
+          "durationStr": "2:52:28",
+          "publishedAt": "2026-12-10T11:00:24+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_9958",
+      "title": "10 GIỜ 58 THỎA MÃN | Ta Có Vô Hạn Trang Bị, Mạnh Lên Vô Hạn - Thức Tỉnh Nghề Rèn Đúc",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 39532,
+      "totalDurationStr": "10 giờ 58 phút",
+      "totalViews": 0,
+      "totalLikes": 2,
+      "review": "( Cảnh giới : 📌 Tóm Tắt Phim: 🔥 Xuyên không đến thế giới toàn dân thức tỉnh nghề nghiệp suốt ba năm, Lâm Uyên vốn có thành tích lý thuyết đứng đầu khối, nhưng lại thức tỉnh nghề sinh hoạt Rèn Đúc Sư và bị mọi người xem thường. 💎 Không ngờ ngay sau khi thức tỉnh, hắn kích hoạt thiết bị đầu cuối Nuốt Chửng Vô Hạn. Bất kể trang bị nguyên vẹn hay hư hỏng, có...",
+      "genres": [
+        "Trò chơi / Phó bản",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "subGenres": [
+        "Toàn dân chuyển chức / Lãnh chúa",
+        "Tiến hóa quái thú / Ngự thú"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/VdexeXpZSM4/hqdefault.jpg",
+      "publishedAt": "2026-12-10T11:00:09+00:00",
+      "updatedAt": "2026-12-10T11:00:09+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "10 GIỜ 58 THỎA MÃN | Ta Có Vô Hạn Trang Bị, Mạnh Lên Vô Hạn - Thức Tỉnh Nghề Rèn Đúc",
+          "url": "https://www.youtube.com/watch?v=VdexeXpZSM4",
+          "id": "VdexeXpZSM4",
+          "duration": 39532,
+          "durationStr": "10:58:52",
+          "publishedAt": "2026-12-10T11:00:09+00:00",
+          "views": 0,
+          "likes": 2,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_9957",
       "title": "SINH TỒN ĐẠI LỤC: SỞ HỮU CON RỐI TIẾN HÓA VÔ HẠN, THỐNG TRỊ THẾ GIỚI SINH TỒN!",
@@ -2724,7 +2808,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i4.ytimg.com/vi/wg3wQmtHdyg/hqdefault.jpg",
       "publishedAt": "2026-12-09T11:00:35+00:00",
       "updatedAt": "2026-12-09T11:00:35+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -2762,7 +2846,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i1.ytimg.com/vi/DI53B40URUM/hqdefault.jpg",
       "publishedAt": "2026-12-09T11:00:27+00:00",
       "updatedAt": "2026-12-09T11:00:27+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -2805,7 +2889,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i2.ytimg.com/vi/U6r-dg9Kb9c/hqdefault.jpg",
       "publishedAt": "2026-12-09T10:54:34+00:00",
       "updatedAt": "2026-12-09T10:54:34+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
