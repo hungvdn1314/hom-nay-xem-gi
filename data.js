@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 9694,
+    "totalFilms": 9695,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-10T12:01:16.387932+00:00",
+    "lastUpdated": "2026-12-10T12:15:41.212684+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -130,7 +130,7 @@ window.FILMS_DATA = {
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 790
+      "filmCount": 791
     },
     {
       "id": "naophangtutien",
@@ -311,6 +311,110 @@ window.FILMS_DATA = {
   ],
   "films": [
     {
+      "id": "film_2391",
+      "title": "Thủ tiết ba năm, phu quân Nguyên Anh đã trở về",
+      "channelId": "melacreview",
+      "channelName": "Mễ Lạc Review",
+      "channelUrl": "https://www.youtube.com/@M%E1%BB%85L%E1%BA%A1cReview",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLFfUq4uwoHSM",
+      "totalParts": 5,
+      "partsStr": "5 phần",
+      "totalDurationSec": 47198,
+      "totalDurationStr": "13 giờ 06 phút",
+      "review": "Thủ tiết ba năm, phu quân Nguyên Anh đã trở về",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Võ hiệp / Cổ trang"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/oiyYE7bbnrs/hqdefault.jpg",
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 7",
+          "title": "Mùa 7 | Thủ tiết ba năm, phu quân Nguyên Anh đã trở về",
+          "url": "https://www.youtube.com/watch?v=oiyYE7bbnrs",
+          "id": "oiyYE7bbnrs",
+          "duration": 7659,
+          "durationStr": "2:07:39",
+          "isRedundant": false,
+          "views": 15318,
+          "likes": 107,
+          "publishedAt": "2026-08-13T00:00:00+00:00",
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        },
+        {
+          "index": 2,
+          "label": "Mùa 8",
+          "title": "Mùa 8 | Thủ tiết ba năm, phu quân Nguyên Anh đã trở về",
+          "url": "https://www.youtube.com/watch?v=Z0BA8CSPqgY",
+          "id": "Z0BA8CSPqgY",
+          "duration": 8214,
+          "durationStr": "2:16:54",
+          "isRedundant": false,
+          "views": 17805,
+          "likes": 111,
+          "publishedAt": "2026-08-16T00:00:00+00:00",
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        },
+        {
+          "index": 3,
+          "label": "Mùa 9",
+          "title": "Mùa 9 | Thủ tiết ba năm, phu quân Nguyên Anh đã trở về",
+          "url": "https://www.youtube.com/watch?v=mSnvE9j5W6E",
+          "id": "mSnvE9j5W6E",
+          "duration": 8009,
+          "durationStr": "2:13:29",
+          "isRedundant": false,
+          "views": 22417,
+          "likes": 115,
+          "publishedAt": "2026-09-07T00:00:00+00:00",
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        },
+        {
+          "index": 4,
+          "label": "Mùa 10",
+          "title": "Mùa 10 | Thủ tiết ba năm, phu quân Nguyên Anh đã trở về",
+          "url": "https://www.youtube.com/watch?v=zpZ8zqxQq40",
+          "id": "zpZ8zqxQq40",
+          "duration": 8578,
+          "durationStr": "2:22:58",
+          "isRedundant": false,
+          "views": 13182,
+          "likes": 63,
+          "publishedAt": "2026-10-22T00:00:00+00:00",
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        },
+        {
+          "index": 5,
+          "label": "Mùa 11",
+          "title": "Mùa 11 | Thủ tiết ba năm, phu quân Nguyên Anh đã trở về",
+          "url": "https://www.youtube.com/watch?v=CvmJ2y-5Q78",
+          "id": "CvmJ2y-5Q78",
+          "duration": 14738,
+          "durationStr": "4:05:38",
+          "publishedAt": "2026-12-10T12:13:28+00:00",
+          "views": 20,
+          "likes": 3,
+          "isRedundant": false,
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        }
+      ],
+      "totalViews": 68742,
+      "totalLikes": 399,
+      "publishedAt": "2026-08-13T00:00:00+00:00",
+      "updatedAt": "2026-12-10T12:13:28+00:00",
+      "isRecent24h": true,
+      "channelIds": [
+        "melacreview"
+      ],
+      "subGenres": []
+    },
+    {
       "id": "film_9963",
       "title": "Xuyên Không Vào Thế Giới Tàu Hỏa Sinh Tồn: Từ Tân Thủ Thành Thợ Săn Bá Đạo | Đậu Đậu Vietsub",
       "channelId": "daudauvietsub",
@@ -321,8 +425,8 @@ window.FILMS_DATA = {
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 9332,
       "totalDurationStr": "2 giờ 35 phút",
-      "totalViews": 0,
-      "totalLikes": 0,
+      "totalViews": 60,
+      "totalLikes": 5,
       "review": "Xuyên Không Vào Thế Giới Tàu Hỏa Sinh Tồn: Từ Tân Thủ Thành Thợ Săn Bá Đạo | Đậu Đậu Vietsub 📋 THÔNG ĐIỆP TÍCH CỰC * Dù bị người đời gắn mác hay rơi vào nghịch cảnh khắc nghiệt, giá trị của bạn vẫn do chính bạn định nghĩa. Giữ vững bản lĩnh, tinh thần đồng đội và chút lạc quan hài hước sẽ giúp bạn biến thử thách thành bàn đạp để vươn lên và bảo vệ những...",
       "genres": [
         "Sinh tồn / Mạt thế",
@@ -347,8 +451,49 @@ window.FILMS_DATA = {
           "duration": 9332,
           "durationStr": "2:35:32",
           "publishedAt": "2026-12-10T12:00:30+00:00",
-          "views": 0,
-          "likes": 0,
+          "views": 60,
+          "likes": 5,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_9964",
+      "title": "13 GIỜ 06 THỎA MÃN | Tiên Nông: Nếu Một Ngày Ta Trở Thành Thanh Đế! - Trồng Linh Dược Tăng Tu Vi",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 47212,
+      "totalDurationStr": "13 giờ 06 phút",
+      "totalViews": 323,
+      "totalLikes": 24,
+      "review": "( Cảnh giới : 📌 Tóm Tắt Phim: 🔥 Xuyên không đến thế giới tu tiên, Trương Huyền sở hữu tư chất linh căn bình thường. Sau 15 năm chờ đợi, hắn cuối cùng cũng thức tỉnh bàn tay vàng liên quan đến việc trồng trọt linh thực. 🌱 Chỉ cần tự tay gieo trồng và thu hoạch linh thực, Trương Huyền có thể nhận được linh khí tương đương với thời gian đả tọa tu luyện....",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "subGenres": [
+        "Kiếm tu / Tông môn / Cẩu đạo"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/bIOAyBiBG5U/hqdefault.jpg",
+      "publishedAt": "2026-12-10T12:00:03+00:00",
+      "updatedAt": "2026-12-10T12:00:03+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "13 GIỜ 06 THỎA MÃN | Tiên Nông: Nếu Một Ngày Ta Trở Thành Thanh Đế! - Trồng Linh Dược Tăng Tu Vi",
+          "url": "https://www.youtube.com/watch?v=bIOAyBiBG5U",
+          "id": "bIOAyBiBG5U",
+          "duration": 47212,
+          "durationStr": "13:06:52",
+          "publishedAt": "2026-12-10T12:00:03+00:00",
+          "views": 323,
+          "likes": 24,
           "isRedundant": false
         }
       ]
@@ -394,6 +539,96 @@ window.FILMS_DATA = {
           "isRedundant": false
         }
       ]
+    },
+    {
+      "id": "film_1212",
+      "title": "Xuyên Không Nhầm Chỗ Tôi Lỡ Kết Hôn Chớp Nhoáng Luôn Với Nữ Thần Quốc Dân!",
+      "channelId": "mycherrysub",
+      "channelIds": [
+        "mycherrysub",
+        "mycherrysub2"
+      ],
+      "channelName": "MyCherrySub",
+      "channelUrl": "https://www.youtube.com/@MyCherrySub",
+      "playlistUrl": null,
+      "totalParts": 4,
+      "partsStr": "4 phần",
+      "totalDurationSec": 44172,
+      "totalDurationStr": "12 giờ 16 phút",
+      "totalViews": 150678,
+      "totalLikes": 216,
+      "review": "📽Phim: [Full 1] Xuyên Không Nhầm Chỗ Tôi Lỡ Kết Hôn Chớp Nhoáng Luôn Với Nữ Thần Quốc Dân! | MyCherrySub Tóm tắt: Nam chính Lý Thạc bất ngờ xuyên không vào thân xác của một thanh niên bị chẩn đoán mắc chứng tự kỷ, bị gia đình ruột thịt hắt hủi và ép đi xem mắt để làm rể nhà người ta. Chưa kịp thích ứng với hoàn cảnh, một sự nhầm lẫn tai hại đã xảy ra tại...",
+      "genres": [
+        "Đô thị / Ngôn tình",
+        "Xuyên không / Trọng sinh"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/fDcoWDVQNGs/hqdefault.jpg",
+      "publishedAt": "2026-09-29T00:00:00+00:00",
+      "updatedAt": "2026-12-10T11:54:30+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "[Full 1] Xuyên Không Nhầm Chỗ Tôi Lỡ Kết Hôn Chớp Nhoáng Luôn Với Nữ Thần Quốc Dân! | MyCherrySub",
+          "url": "https://www.youtube.com/watch?v=fDcoWDVQNGs",
+          "id": "fDcoWDVQNGs",
+          "duration": 11539,
+          "durationStr": "3:12:19",
+          "publishedAt": "2026-09-29T00:00:00+00:00",
+          "views": 120000,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "mycherrysub",
+          "channelName": "MyCherrySub"
+        },
+        {
+          "index": 2,
+          "label": "Phần 3",
+          "title": "[Full 3] Xuyên Không Nhầm Chỗ Tôi Lỡ Kết Hôn Chớp Nhoáng Luôn Với Nữ Thần Quốc Dân! | MyCherrySub",
+          "url": "https://www.youtube.com/watch?v=sJe-wFFLoIk",
+          "id": "sJe-wFFLoIk",
+          "duration": 11705,
+          "durationStr": "3:15:05",
+          "publishedAt": "2026-11-06T00:00:00+00:00",
+          "views": 23000,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "mycherrysub",
+          "channelName": "MyCherrySub"
+        },
+        {
+          "index": 3,
+          "label": "Phần 4",
+          "title": "[Full 4] Xuyên Không Nhầm Chỗ Tôi Lỡ Kết Hôn Chớp Nhoáng Luôn Với Nữ Thần Quốc Dân! | MyCherrySub",
+          "url": "https://www.youtube.com/watch?v=NN0CdBBRS38",
+          "id": "NN0CdBBRS38",
+          "duration": 12042,
+          "durationStr": "3:20:42",
+          "publishedAt": "2026-11-21T00:00:00+00:00",
+          "views": 7453,
+          "likes": 188,
+          "isRedundant": false,
+          "channelId": "mycherrysub2",
+          "channelName": "Bản Tin Cherry"
+        },
+        {
+          "index": 4,
+          "label": "Phần 5",
+          "title": "[Full 5] Xuyên Không Nhầm Chỗ Tôi Lỡ Kết Hôn Chớp Nhoáng Luôn Với Nữ Thần Quốc Dân! | MyCherrySub",
+          "url": "https://www.youtube.com/watch?v=pCTMN6eGftw",
+          "id": "pCTMN6eGftw",
+          "duration": 8886,
+          "durationStr": "2:28:06",
+          "publishedAt": "2026-12-10T11:54:30+00:00",
+          "views": 225,
+          "likes": 28,
+          "isRedundant": false,
+          "channelId": "mycherrysub",
+          "channelName": "MyCherrySub"
+        }
+      ],
+      "subGenres": []
     },
     {
       "id": "film_9961",
@@ -2754,7 +2989,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i3.ytimg.com/vi/nswws8mHeck/hqdefault.jpg",
       "publishedAt": "2026-12-09T12:14:16+00:00",
       "updatedAt": "2026-12-09T12:14:16+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -2793,7 +3028,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i3.ytimg.com/vi/bzrRGhJ0jJc/hqdefault.jpg",
       "publishedAt": "2026-12-09T12:09:28+00:00",
       "updatedAt": "2026-12-09T12:09:31+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -65691,81 +65926,6 @@ window.FILMS_DATA = {
         "Tiến hóa quái thú / Ngự thú",
         "Phản diện / Đọc tâm / Hài hước"
       ]
-    },
-    {
-      "id": "film_1212",
-      "title": "Xuyên Không Nhầm Chỗ Tôi Lỡ Kết Hôn Chớp Nhoáng Luôn Với Nữ Thần Quốc Dân!",
-      "channelId": "mycherrysub",
-      "channelIds": [
-        "mycherrysub",
-        "mycherrysub2"
-      ],
-      "channelName": "MyCherrySub",
-      "channelUrl": "https://www.youtube.com/@MyCherrySub",
-      "playlistUrl": null,
-      "totalParts": 3,
-      "partsStr": "3 phần",
-      "totalDurationSec": 35286,
-      "totalDurationStr": "9 giờ 48 phút",
-      "totalViews": 150453,
-      "totalLikes": 188,
-      "review": "📽Phim: [Full 1] Xuyên Không Nhầm Chỗ Tôi Lỡ Kết Hôn Chớp Nhoáng Luôn Với Nữ Thần Quốc Dân! | MyCherrySub Tóm tắt: Nam chính Lý Thạc bất ngờ xuyên không vào thân xác của một thanh niên bị chẩn đoán mắc chứng tự kỷ, bị gia đình ruột thịt hắt hủi và ép đi xem mắt để làm rể nhà người ta. Chưa kịp thích ứng với hoàn cảnh, một sự nhầm lẫn tai hại đã xảy ra tại...",
-      "genres": [
-        "Đô thị / Ngôn tình",
-        "Xuyên không / Trọng sinh"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/fDcoWDVQNGs/hqdefault.jpg",
-      "publishedAt": "2026-09-29T00:00:00+00:00",
-      "updatedAt": "2026-11-21T00:00:00+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 1",
-          "title": "[Full 1] Xuyên Không Nhầm Chỗ Tôi Lỡ Kết Hôn Chớp Nhoáng Luôn Với Nữ Thần Quốc Dân! | MyCherrySub",
-          "url": "https://www.youtube.com/watch?v=fDcoWDVQNGs",
-          "id": "fDcoWDVQNGs",
-          "duration": 11539,
-          "durationStr": "3:12:19",
-          "publishedAt": "2026-09-29T00:00:00+00:00",
-          "views": 120000,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "mycherrysub",
-          "channelName": "MyCherrySub"
-        },
-        {
-          "index": 2,
-          "label": "Phần 3",
-          "title": "[Full 3] Xuyên Không Nhầm Chỗ Tôi Lỡ Kết Hôn Chớp Nhoáng Luôn Với Nữ Thần Quốc Dân! | MyCherrySub",
-          "url": "https://www.youtube.com/watch?v=sJe-wFFLoIk",
-          "id": "sJe-wFFLoIk",
-          "duration": 11705,
-          "durationStr": "3:15:05",
-          "publishedAt": "2026-11-06T00:00:00+00:00",
-          "views": 23000,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "mycherrysub",
-          "channelName": "MyCherrySub"
-        },
-        {
-          "index": 3,
-          "label": "Phần 4",
-          "title": "[Full 4] Xuyên Không Nhầm Chỗ Tôi Lỡ Kết Hôn Chớp Nhoáng Luôn Với Nữ Thần Quốc Dân! | MyCherrySub",
-          "url": "https://www.youtube.com/watch?v=NN0CdBBRS38",
-          "id": "NN0CdBBRS38",
-          "duration": 12042,
-          "durationStr": "3:20:42",
-          "publishedAt": "2026-11-21T00:00:00+00:00",
-          "views": 7453,
-          "likes": 188,
-          "isRedundant": false,
-          "channelId": "mycherrysub2",
-          "channelName": "Bản Tin Cherry"
-        }
-      ],
-      "subGenres": []
     },
     {
       "id": "film_1786",
@@ -183535,95 +183695,6 @@ window.FILMS_DATA = {
       "subGenres": [
         "Kiếm tu / Tông môn / Cẩu đạo"
       ]
-    },
-    {
-      "id": "film_2391",
-      "title": "Thủ tiết ba năm, phu quân Nguyên Anh đã trở về",
-      "channelId": "melacreview",
-      "channelName": "Mễ Lạc Review",
-      "channelUrl": "https://www.youtube.com/@M%E1%BB%85L%E1%BA%A1cReview",
-      "playlistUrl": "https://www.youtube.com/playlist?list=PLFfUq4uwoHSM",
-      "totalParts": 4,
-      "partsStr": "4 phần",
-      "totalDurationSec": 32460,
-      "totalDurationStr": "9 giờ 01 phút",
-      "review": "Thủ tiết ba năm, phu quân Nguyên Anh đã trở về",
-      "genres": [
-        "Tu tiên / Huyền huyễn",
-        "Võ hiệp / Cổ trang"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/oiyYE7bbnrs/hqdefault.jpg",
-      "parts": [
-        {
-          "index": 1,
-          "label": "Mùa 7",
-          "title": "Mùa 7 | Thủ tiết ba năm, phu quân Nguyên Anh đã trở về",
-          "url": "https://www.youtube.com/watch?v=oiyYE7bbnrs",
-          "id": "oiyYE7bbnrs",
-          "duration": 7659,
-          "durationStr": "2:07:39",
-          "isRedundant": false,
-          "views": 15318,
-          "likes": 107,
-          "publishedAt": "2026-08-13T00:00:00+00:00",
-          "channelId": "melacreview",
-          "channelName": "Mễ Lạc Review"
-        },
-        {
-          "index": 2,
-          "label": "Mùa 8",
-          "title": "Mùa 8 | Thủ tiết ba năm, phu quân Nguyên Anh đã trở về",
-          "url": "https://www.youtube.com/watch?v=Z0BA8CSPqgY",
-          "id": "Z0BA8CSPqgY",
-          "duration": 8214,
-          "durationStr": "2:16:54",
-          "isRedundant": false,
-          "views": 17805,
-          "likes": 111,
-          "publishedAt": "2026-08-16T00:00:00+00:00",
-          "channelId": "melacreview",
-          "channelName": "Mễ Lạc Review"
-        },
-        {
-          "index": 3,
-          "label": "Mùa 9",
-          "title": "Mùa 9 | Thủ tiết ba năm, phu quân Nguyên Anh đã trở về",
-          "url": "https://www.youtube.com/watch?v=mSnvE9j5W6E",
-          "id": "mSnvE9j5W6E",
-          "duration": 8009,
-          "durationStr": "2:13:29",
-          "isRedundant": false,
-          "views": 22417,
-          "likes": 115,
-          "publishedAt": "2026-09-07T00:00:00+00:00",
-          "channelId": "melacreview",
-          "channelName": "Mễ Lạc Review"
-        },
-        {
-          "index": 4,
-          "label": "Mùa 10",
-          "title": "Mùa 10 | Thủ tiết ba năm, phu quân Nguyên Anh đã trở về",
-          "url": "https://www.youtube.com/watch?v=zpZ8zqxQq40",
-          "id": "zpZ8zqxQq40",
-          "duration": 8578,
-          "durationStr": "2:22:58",
-          "isRedundant": false,
-          "views": 13182,
-          "likes": 63,
-          "publishedAt": "2026-10-22T00:00:00+00:00",
-          "channelId": "melacreview",
-          "channelName": "Mễ Lạc Review"
-        }
-      ],
-      "totalViews": 68722,
-      "totalLikes": 396,
-      "publishedAt": "2026-08-13T00:00:00+00:00",
-      "updatedAt": "2026-10-22T00:00:00+00:00",
-      "isRecent24h": false,
-      "channelIds": [
-        "melacreview"
-      ],
-      "subGenres": []
     },
     {
       "id": "film_2392",
