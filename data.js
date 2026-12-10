@@ -6,7 +6,7 @@ window.FILMS_DATA = {
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-10T10:00:51.721270+00:00",
+    "lastUpdated": "2026-12-10T10:15:46.059145+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -321,8 +321,8 @@ window.FILMS_DATA = {
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 69820,
       "totalDurationStr": "19 giờ 23 phút",
-      "totalViews": 0,
-      "totalLikes": 0,
+      "totalViews": 252,
+      "totalLikes": 19,
       "review": "( Cảnh giới : 📌 Tóm Tắt Phim: 🔥 Lạc Phàm Trần vốn là một thanh niên 24 tuổi, nổi tiếng với biệt danh Đệ Nhất Thâm Tình Giang Thành. Một ngày nọ, hắn bất ngờ được Hệ Thống Thiên Mệnh Nhân Duyên ràng buộc và dịch chuyển đến Hồn Võ Đại Lục. 🦊 Ngay ngày đầu xuyên không, Lạc Phàm Trần cứu được Cửu Vĩ Yêu Đế Tô Cửu Nhi, nhưng bản thân lại bị hệ thống đưa về...",
       "genres": [
         "Tu tiên / Huyền huyễn",
@@ -345,8 +345,8 @@ window.FILMS_DATA = {
           "duration": 69820,
           "durationStr": "19:23:40",
           "publishedAt": "2026-12-10T10:00:18+00:00",
-          "views": 0,
-          "likes": 0,
+          "views": 252,
+          "likes": 19,
           "isRedundant": false
         }
       ]
@@ -362,8 +362,8 @@ window.FILMS_DATA = {
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 9174,
       "totalDurationStr": "2 giờ 32 phút",
-      "totalViews": 0,
-      "totalLikes": 1,
+      "totalViews": 96,
+      "totalLikes": 12,
       "review": "Sinh Tồn Cao Tốc Mạt Thế Sở Hữu Hệ Thống Săn Quỷ & Nâng Cấp Chiến Xa | Đậu Đậu Vietsub 📋 TÓM TẮT : Lục Tuần xuyên không vào thế giới cao tốc mạt thế, nhận hệ thống săn quỷ, chiêu mộ đồng đội, nâng cấp vũ khí và xe cộ để sinh tồn trước quỷ dị. 📋 THÔNG ĐIỆP TÍCH CỰC * Dù bị người đời gắn mác hay rơi vào nghịch cảnh khắc nghiệt, giá trị của bạn vẫn do chính...",
       "genres": [
         "Sinh tồn / Mạt thế",
@@ -386,8 +386,8 @@ window.FILMS_DATA = {
           "duration": 9174,
           "durationStr": "2:32:54",
           "publishedAt": "2026-12-10T10:00:03+00:00",
-          "views": 0,
-          "likes": 1,
+          "views": 96,
+          "likes": 12,
           "isRedundant": false
         }
       ]
