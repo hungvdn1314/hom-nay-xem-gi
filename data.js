@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 9698,
+    "totalFilms": 9699,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-10T13:30:48.245244+00:00",
+    "lastUpdated": "2026-12-10T13:45:46.287075+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -282,7 +282,7 @@ window.FILMS_DATA = {
       "id": "tieuhotutien",
       "name": "Tiểu Hồ Tu Tiên",
       "url": "https://www.youtube.com/@tieuhotutien",
-      "filmCount": 366
+      "filmCount": 367
     },
     {
       "id": "konreview",
@@ -310,6 +310,49 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_9968",
+      "title": "MÙA 1-3 | Shipper Bị Thiên Lôi Đánh Thức Tỉnh Dị Năng, Ba Vị Tiên Gia Bám Theo Bắt Tu Tiên!",
+      "channelId": "tieuhotutien",
+      "channelName": "Tiểu Hồ Tu Tiên",
+      "channelUrl": "https://www.youtube.com/@tieuhotutien",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 23102,
+      "totalDurationStr": "6 giờ 25 phút",
+      "totalViews": 16,
+      "totalLikes": 3,
+      "review": "Dương Nhị Lư vốn chỉ là một shipper bình thường. Sau khi bị rắn độc cắn và thiên lôi đánh trúng, hắn bất ngờ sở hữu năng lực siêu nhiên. Một nồi thịt hầm vô tình thu hút ba vị tiên gia, mở ra hành trình tu tiên đầy hài hước. Ban ngày giao đồ ăn, ban đêm bắt quỷ trừ tà, từng bước khám phá thế giới huyền bí. Kênh chuyên chia sẻ truyện giải trí được sáng...",
+      "genres": [
+        "Cao võ / Dị năng",
+        "Tu tiên / Huyền huyễn"
+      ],
+      "subGenres": [
+        "Ẩm thực / Thần y / Nghề nghiệp",
+        "Kiếm tu / Tông môn / Cẩu đạo",
+        "Đạo sĩ / Trừ tà / Đạo mộ"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/WBJ0FKad99I/hqdefault.jpg",
+      "publishedAt": "2026-12-10T13:42:37+00:00",
+      "updatedAt": "2026-12-10T13:42:37+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 1-3",
+          "title": "MÙA 1-3 | Shipper Bị Thiên Lôi Đánh Thức Tỉnh Dị Năng, Ba Vị Tiên Gia Bám Theo Bắt Tu Tiên!",
+          "url": "https://www.youtube.com/watch?v=WBJ0FKad99I",
+          "id": "WBJ0FKad99I",
+          "duration": 23102,
+          "durationStr": "6:25:02",
+          "publishedAt": "2026-12-10T13:42:37+00:00",
+          "views": 16,
+          "likes": 3,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_9967",
       "title": "6 GIỜ 34 | Xuyên Không 200 Năm - Mang Cả Tiên Sơn Và Trăm Đại Yêu Về Hiện Đại Làm Giàu",
@@ -147712,7 +147755,7 @@ window.FILMS_DATA = {
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 7200,
       "totalDurationStr": "2 giờ 00 phút",
-      "totalViews": 5517,
+      "totalViews": 5516,
       "totalLikes": 82,
       "review": "Today, let's explore the episode | Transmigrating to the Beast Taming World, Possessing an SSSS-Level God-Level Evolution System",
       "genres": [
@@ -147736,7 +147779,7 @@ window.FILMS_DATA = {
           "duration": 7200,
           "durationStr": "2:00:00",
           "publishedAt": "2026-11-02T00:00:00+00:00",
-          "views": 5517,
+          "views": 5516,
           "likes": 82,
           "isRedundant": false
         }
