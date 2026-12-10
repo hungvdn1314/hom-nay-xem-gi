@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 9701,
+    "totalFilms": 9703,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-10T14:45:43.442739+00:00",
+    "lastUpdated": "2026-12-10T15:01:28.979259+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -180,7 +180,7 @@
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 206,
+      "filmCount": 207,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -282,7 +282,7 @@
       "id": "tieuhotutien",
       "name": "Tiểu Hồ Tu Tiên",
       "url": "https://www.youtube.com/@tieuhotutien",
-      "filmCount": 367
+      "filmCount": 368
     },
     {
       "id": "konreview",
@@ -310,6 +310,84 @@
     }
   ],
   "films": [
+    {
+      "id": "film_9971",
+      "title": "Full Phần 1 |【Tôi Chỉ Muốn Làm Nhân Vật Qua Đường, Nào Ngờ Lại Nhận Hết Kịch Bản Của Nữ Chính!】",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 8293,
+      "totalDurationStr": "2 giờ 18 phút",
+      "totalViews": 10,
+      "totalLikes": 0,
+      "review": "🎬 【Tôi Chỉ Muốn Làm Nhân Vật Qua Đường, Nào Ngờ Lại Nhận Hết Kịch Bản Của Nữ Chính!】 📖🌸 Vốn chỉ muốn trở thành một nhân vật qua đường, sống cuộc đời bình yên và tránh xa những rắc rối trong cốt truyện, cô lại liên tục bị cuốn vào những tình tiết vốn thuộc về nữ chính! Từ những cơ duyên bất ngờ đến các mối quan hệ đặc biệt, mọi chuyện đều diễn ra theo...",
+      "genres": [
+        "Đô thị / Ngôn tình"
+      ],
+      "subGenres": [],
+      "thumbnail": "https://i3.ytimg.com/vi/FqG2wBaocaE/hqdefault.jpg",
+      "publishedAt": "2026-12-10T14:55:58+00:00",
+      "updatedAt": "2026-12-10T14:55:58+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full Phần 1 |【Tôi Chỉ Muốn Làm Nhân Vật Qua Đường, Nào Ngờ Lại Nhận Hết Kịch Bản Của Nữ Chính!】",
+          "url": "https://www.youtube.com/watch?v=FqG2wBaocaE",
+          "id": "FqG2wBaocaE",
+          "duration": 8293,
+          "durationStr": "2:18:13",
+          "publishedAt": "2026-12-10T14:55:58+00:00",
+          "views": 10,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_9972",
+      "title": "Thiên Tài Trạng Nguyên Phá Kỳ Án, Khuấy Đảo Triều Đình Đại Thịnh!",
+      "channelId": "tieuhotutien",
+      "channelName": "Tiểu Hồ Tu Tiên",
+      "channelUrl": "https://www.youtube.com/@tieuhotutien",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 30732,
+      "totalDurationStr": "8 giờ 32 phút",
+      "totalViews": 57,
+      "totalLikes": 7,
+      "review": "RẠNG NGUYÊN HAI MẶT – TRÍ TUỆ VÔ SONG, PHÁ KỲ ÁN ĐẠI THỊNH! Giữa vương triều Đại Thịnh đầy bí ẩn, một vị trạng nguyên tài trí hơn người mang trong mình hai thân phận. Bằng khả năng suy luận sắc bén và trí tuệ phi phàm, chàng từng bước khám phá những vụ kỳ án ly kỳ, vạch trần những bí mật ẩn giấu sau màn sương dối trá. Những vụ án tưởng chừng không có lời...",
+      "genres": [
+        "Võ hiệp / Cổ trang"
+      ],
+      "subGenres": [
+        "Cung đấu / Triều đình / Cổ đại"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/nPgWix1YLDY/hqdefault.jpg",
+      "publishedAt": "2026-12-10T14:52:57+00:00",
+      "updatedAt": "2026-12-10T14:52:57+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Thiên Tài Trạng Nguyên Phá Kỳ Án, Khuấy Đảo Triều Đình Đại Thịnh!",
+          "url": "https://www.youtube.com/watch?v=nPgWix1YLDY",
+          "id": "nPgWix1YLDY",
+          "duration": 30732,
+          "durationStr": "8:32:12",
+          "publishedAt": "2026-12-10T14:52:57+00:00",
+          "views": 57,
+          "likes": 7,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_9969",
       "title": "5 GIỜ 04 | Thiếu Niên Được Sư Phụ Cho Xuống Núi - Thi Triển Tuyệt Kỹ Châm Cứu, Khiến Danh Y Kinh Hãi",
@@ -3241,7 +3319,7 @@
       "thumbnail": "https://i1.ytimg.com/vi/LdI6_0iOrrM/hqdefault.jpg",
       "publishedAt": "2026-12-09T15:00:00+00:00",
       "updatedAt": "2026-12-09T15:00:00+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3282,7 +3360,7 @@
       "thumbnail": "https://i4.ytimg.com/vi/WksWO6t_PDo/hqdefault.jpg",
       "publishedAt": "2026-12-09T14:53:39+00:00",
       "updatedAt": "2026-12-09T14:53:39+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -147835,7 +147913,7 @@
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 7200,
       "totalDurationStr": "2 giờ 00 phút",
-      "totalViews": 5517,
+      "totalViews": 5516,
       "totalLikes": 82,
       "review": "Today, let's explore the episode | Transmigrating to the Beast Taming World, Possessing an SSSS-Level God-Level Evolution System",
       "genres": [
@@ -147859,7 +147937,7 @@
           "duration": 7200,
           "durationStr": "2:00:00",
           "publishedAt": "2026-11-02T00:00:00+00:00",
-          "views": 5517,
+          "views": 5516,
           "likes": 82,
           "isRedundant": false
         }
