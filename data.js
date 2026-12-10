@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 9691,
+    "totalFilms": 9692,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-10T11:30:44.928790+00:00",
+    "lastUpdated": "2026-12-10T11:45:43.834554+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -282,7 +282,7 @@ window.FILMS_DATA = {
       "id": "tieuhotutien",
       "name": "Tiểu Hồ Tu Tiên",
       "url": "https://www.youtube.com/@tieuhotutien",
-      "filmCount": 365
+      "filmCount": 366
     },
     {
       "id": "konreview",
@@ -310,6 +310,48 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_9961",
+      "title": "Biến Rác Thành Bảo Vật, Ta Sở Hữu Năng Lực Tẩy Rửa Vạn Vật!",
+      "channelId": "tieuhotutien",
+      "channelName": "Tiểu Hồ Tu Tiên",
+      "channelUrl": "https://www.youtube.com/@tieuhotutien",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 13271,
+      "totalDurationStr": "3 giờ 41 phút",
+      "totalViews": 15,
+      "totalLikes": 2,
+      "review": "Sở hữu năng lực tẩy rửa vạn vật đầy thần kỳ, nam chính có thể biến những món đồ cũ kỹ, hư hỏng và bị vứt bỏ trở nên sáng bóng như mới. Từ giày dép, túi xách đến đồ điện tử và ô tô, những thứ tưởng chừng vô giá trị lại trở thành cơ hội đổi đời! Kênh chuyên chia sẻ truyện giải trí được sáng tạo và xây dựng bằng công nghệ AI. 🚫 Đề nghị người xem không bắt...",
+      "genres": [
+        "Cao võ / Dị năng",
+        "Đô thị / Ngôn tình"
+      ],
+      "subGenres": [
+        "Đô thị âm nhạc / Showbiz",
+        "Thần hào / Vả mặt"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/_jZKT0ap2z8/hqdefault.jpg",
+      "publishedAt": "2026-12-10T11:42:41+00:00",
+      "updatedAt": "2026-12-10T11:42:41+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Biến Rác Thành Bảo Vật, Ta Sở Hữu Năng Lực Tẩy Rửa Vạn Vật!",
+          "url": "https://www.youtube.com/watch?v=_jZKT0ap2z8",
+          "id": "_jZKT0ap2z8",
+          "duration": 13271,
+          "durationStr": "3:41:11",
+          "publishedAt": "2026-12-10T11:42:41+00:00",
+          "views": 15,
+          "likes": 2,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_9960",
       "title": "Full Phần 1 |【Kinh Dị Trung Hoa Giáng Lâm: Ta Có Thể Dùng Âm Đức Để Nâng Cấp Vạn Vật!】",
