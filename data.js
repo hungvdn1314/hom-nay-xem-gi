@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 9676,
+    "totalFilms": 9677,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-10T06:45:36.703769+00:00",
+    "lastUpdated": "2026-12-10T07:01:23.274926+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -282,7 +282,7 @@ window.FILMS_DATA = {
       "id": "tieuhotutien",
       "name": "Tiểu Hồ Tu Tiên",
       "url": "https://www.youtube.com/@tieuhotutien",
-      "filmCount": 362
+      "filmCount": 363
     },
     {
       "id": "konreview",
@@ -310,6 +310,47 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_9946",
+      "title": "Xuyên Không Thời Hồng Hoang, Thu Phục Dị Thú, Xưng Bá Đại Lục!",
+      "channelId": "tieuhotutien",
+      "channelName": "Tiểu Hồ Tu Tiên",
+      "channelUrl": "https://www.youtube.com/@tieuhotutien",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 9190,
+      "totalDurationStr": "2 giờ 33 phút",
+      "totalViews": 37,
+      "totalLikes": 3,
+      "review": "Sơn Hải Cảnh: Nhất Thống Hoang Cổ! Tiến vào thế giới Đại Hoang trong truyền thuyết, chạm trán vô số dị thú trong Sơn Hải Kinh. Dựa vào lòng dũng cảm và trí mưu, nhân vật chính từng bước thu phục các bộ tộc, xây dựng thành trì, phát triển giao thương, thuần hóa dị thú, huấn luyện binh lính, thiết lập luật pháp và dần thống nhất toàn bộ đại lục. Kênh...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Ngự thú / Tiến hóa"
+      ],
+      "subGenres": [
+        "Tiến hóa quái thú / Ngự thú"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/mssTANevcO4/hqdefault.jpg",
+      "publishedAt": "2026-12-10T06:45:31+00:00",
+      "updatedAt": "2026-12-10T06:45:31+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Xuyên Không Thời Hồng Hoang, Thu Phục Dị Thú, Xưng Bá Đại Lục!",
+          "url": "https://www.youtube.com/watch?v=mssTANevcO4",
+          "id": "mssTANevcO4",
+          "duration": 9190,
+          "durationStr": "2:33:10",
+          "publishedAt": "2026-12-10T06:45:31+00:00",
+          "views": 37,
+          "likes": 3,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_9945",
       "title": "13 GIỜ 34 THỎA MÃN | Thiên Kiêu Bị Gia Tộc Hãm Hại - Nhận Truyền Thừa Kiếm Tiên, Nghịch Tập",
@@ -2772,7 +2813,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i.ytimg.com/vi/LSjlbJDZOv8/hqdefault.jpg",
       "publishedAt": "2026-12-09T07:00:19+00:00",
       "updatedAt": "2026-12-09T07:00:19+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -2810,7 +2851,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i1.ytimg.com/vi/4XFosbIZASA/hqdefault.jpg",
       "publishedAt": "2026-12-08T16:08:57+00:00",
       "updatedAt": "2026-12-09T06:50:38+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -146439,7 +146480,7 @@ window.FILMS_DATA = {
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 7200,
       "totalDurationStr": "2 giờ 00 phút",
-      "totalViews": 5510,
+      "totalViews": 5513,
       "totalLikes": 82,
       "review": "Today, let's explore the episode | Transmigrating to the Beast Taming World, Possessing an SSSS-Level God-Level Evolution System",
       "genres": [
@@ -146463,7 +146504,7 @@ window.FILMS_DATA = {
           "duration": 7200,
           "durationStr": "2:00:00",
           "publishedAt": "2026-11-02T00:00:00+00:00",
-          "views": 5510,
+          "views": 5513,
           "likes": 82,
           "isRedundant": false
         }
