@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 9667,
+    "totalFilms": 9668,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-10T03:45:40.857760+00:00",
+    "lastUpdated": "2026-12-10T04:00:49.007018+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -180,7 +180,7 @@
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 199,
+      "filmCount": 200,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -344,6 +344,46 @@
           "publishedAt": "2026-12-10T03:43:11+00:00",
           "views": 4,
           "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_9937",
+      "title": "Full Phần 1 |【Nhóm Nhạc Nam Đỉnh Lưu: Cả Nhóm Toàn Thánh Tấu Hài, Càng Lầy Lội Càng Nổi Tiếng!】",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 11306,
+      "totalDurationStr": "3 giờ 08 phút",
+      "totalViews": 69,
+      "totalLikes": 11,
+      "review": "🎬 【Nhóm Nhạc Nam Đỉnh Lưu: Cả Nhóm Toàn Thánh Tấu Hài, Càng Lầy Lội Càng Nổi Tiếng!】 🎤😂 Trong khi những nhóm nhạc thần tượng khác luôn cố gắng giữ gìn hình tượng hoàn hảo, nhóm nhạc nam này lại nổi tiếng nhờ độ lầy lội và khả năng tấu hài chẳng giống ai! Từ những màn tương tác khó đỡ đến các tình huống dở khóc dở cười, mỗi thành viên đều mang đến màu sắc...",
+      "genres": [
+        "Hoạt hình 3D Chọn Lọc"
+      ],
+      "subGenres": [
+        "Phản diện / Đọc tâm / Hài hước"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/q8rf4IXKtA4/hqdefault.jpg",
+      "publishedAt": "2026-12-10T03:35:36+00:00",
+      "updatedAt": "2026-12-10T03:35:36+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full Phần 1 |【Nhóm Nhạc Nam Đỉnh Lưu: Cả Nhóm Toàn Thánh Tấu Hài, Càng Lầy Lội Càng Nổi Tiếng!】",
+          "url": "https://www.youtube.com/watch?v=q8rf4IXKtA4",
+          "id": "q8rf4IXKtA4",
+          "duration": 11306,
+          "durationStr": "3:08:26",
+          "publishedAt": "2026-12-10T03:35:36+00:00",
+          "views": 69,
+          "likes": 11,
           "isRedundant": false
         }
       ]
@@ -2671,7 +2711,7 @@
       "thumbnail": "https://i2.ytimg.com/vi/ahL4G0tqymI/hqdefault.jpg",
       "publishedAt": "2026-12-09T04:00:24+00:00",
       "updatedAt": "2026-12-09T04:00:24+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -2710,7 +2750,7 @@
       "thumbnail": "https://i2.ytimg.com/vi/9AP208oEfx0/hqdefault.jpg",
       "publishedAt": "2026-12-09T04:00:13+00:00",
       "updatedAt": "2026-12-09T04:00:13+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -2750,7 +2790,7 @@
       "thumbnail": "https://i1.ytimg.com/vi/lwY5-6dIHLo/hqdefault.jpg",
       "publishedAt": "2026-12-09T04:00:06+00:00",
       "updatedAt": "2026-12-09T04:00:06+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
