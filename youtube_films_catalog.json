@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 9703,
+    "totalFilms": 9704,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-10T15:01:28.979259+00:00",
+    "lastUpdated": "2026-12-10T15:15:43.673727+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -230,7 +230,7 @@
       "id": "mycherrysub2",
       "name": "Bản Tin Cherry",
       "url": "https://www.youtube.com/@MyCherrySub2",
-      "filmCount": 195,
+      "filmCount": 196,
       "groupId": "group_mycherrysub",
       "groupName": "Hệ Thống MyCherrySub"
     },
@@ -310,6 +310,46 @@
     }
   ],
   "films": [
+    {
+      "id": "film_9973",
+      "title": "[Full] Gọi Nhầm Nữ Tổng Tài Băng Sơn Là Mẹ Tưởng Mất Việc Ai Ngờ Được Cô Ấy Nuôi Cơm! | MyCherrySub",
+      "channelId": "mycherrysub2",
+      "channelName": "Bản Tin Cherry",
+      "channelUrl": "https://www.youtube.com/@MyCherrySub2",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 3613,
+      "totalDurationStr": "1 giờ 00 phút",
+      "totalViews": 40,
+      "totalLikes": 4,
+      "review": "📽Phim: [Full] Gọi Nhầm Nữ Tổng Tài Băng Sơn Là Mẹ Tưởng Mất Việc Ai Ngờ Được Cô Ấy Nuôi Cơm! | MyCherrySub Tóm tắt: Nam chính Lý Tranh (24 tuổi) là một nhân viên viết nội dung quèn tại tập đoàn Cẩm Xương với mức lương ít ỏi, thường xuyên phải nhắn WeChat làm nũng xin tiền mẹ. Trớ trêu thay, vì mẹ anh đổi ảnh đại diện mà ảnh của nữ tổng tài máu lạnh Cố...",
+      "genres": [
+        "Đô thị / Ngôn tình"
+      ],
+      "subGenres": [
+        "Tổng tài / Hào môn / Học đường"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/UG4_5OA_XVw/hqdefault.jpg",
+      "publishedAt": "2026-12-10T15:09:00+00:00",
+      "updatedAt": "2026-12-10T15:09:00+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "[Full] Gọi Nhầm Nữ Tổng Tài Băng Sơn Là Mẹ Tưởng Mất Việc Ai Ngờ Được Cô Ấy Nuôi Cơm! | MyCherrySub",
+          "url": "https://www.youtube.com/watch?v=UG4_5OA_XVw",
+          "id": "UG4_5OA_XVw",
+          "duration": 3613,
+          "durationStr": "1:00:13",
+          "publishedAt": "2026-12-10T15:09:00+00:00",
+          "views": 40,
+          "likes": 4,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_9971",
       "title": "Full Phần 1 |【Tôi Chỉ Muốn Làm Nhân Vật Qua Đường, Nào Ngờ Lại Nhận Hết Kịch Bản Của Nữ Chính!】",
@@ -147913,7 +147953,7 @@
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 7200,
       "totalDurationStr": "2 giờ 00 phút",
-      "totalViews": 5516,
+      "totalViews": 5517,
       "totalLikes": 82,
       "review": "Today, let's explore the episode | Transmigrating to the Beast Taming World, Possessing an SSSS-Level God-Level Evolution System",
       "genres": [
@@ -147937,7 +147977,7 @@
           "duration": 7200,
           "durationStr": "2:00:00",
           "publishedAt": "2026-11-02T00:00:00+00:00",
-          "views": 5516,
+          "views": 5517,
           "likes": 82,
           "isRedundant": false
         }
