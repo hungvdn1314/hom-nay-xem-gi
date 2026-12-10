@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 9661,
+    "totalFilms": 9662,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-10T00:30:55.660823+00:00",
+    "lastUpdated": "2026-12-10T00:45:39.417139+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -180,7 +180,7 @@ window.FILMS_DATA = {
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 197,
+      "filmCount": 198,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -310,6 +310,44 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_9931",
+      "title": "Full Phần 1 |【Khách Sạn Giữa Hoang Dã: Toàn Bộ Khách Đến Ở Đều Là Động Vật Cấp Quốc Bảo!】",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 8093,
+      "totalDurationStr": "2 giờ 14 phút",
+      "totalViews": 3,
+      "totalLikes": 1,
+      "review": "🎬 【Khách Sạn Giữa Hoang Dã: Toàn Bộ Khách Đến Ở Đều Là Động Vật Cấp Quốc Bảo!】 🐼🏡 Giữa thiên nhiên hoang dã, nhân vật chính điều hành một khách sạn vô cùng đặc biệt! Thay vì đón tiếp những vị khách bình thường, nơi đây lại trở thành điểm dừng chân của hàng loạt động vật quý hiếm cấp quốc bảo! Những vị khách lông xù đáng yêu với tính cách khác nhau mang...",
+      "genres": [
+        "Hoạt hình 3D Chọn Lọc"
+      ],
+      "subGenres": [],
+      "thumbnail": "https://i4.ytimg.com/vi/c2v4m5QJgGA/hqdefault.jpg",
+      "publishedAt": "2026-12-10T00:42:54+00:00",
+      "updatedAt": "2026-12-10T00:42:54+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full Phần 1 |【Khách Sạn Giữa Hoang Dã: Toàn Bộ Khách Đến Ở Đều Là Động Vật Cấp Quốc Bảo!】",
+          "url": "https://www.youtube.com/watch?v=c2v4m5QJgGA",
+          "id": "c2v4m5QJgGA",
+          "duration": 8093,
+          "durationStr": "2:14:53",
+          "publishedAt": "2026-12-10T00:42:54+00:00",
+          "views": 3,
+          "likes": 1,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_9930",
       "title": "Nuôi Hơn 100 Đại Yêu, Ta Biến Núi Hoang Thành Khu Du Lịch Có Một Không Hai!",
