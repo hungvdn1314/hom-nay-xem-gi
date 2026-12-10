@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 9675,
+    "totalFilms": 9676,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-10T06:15:41.419116+00:00",
+    "lastUpdated": "2026-12-10T06:30:56.338159+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -130,7 +130,7 @@ window.FILMS_DATA = {
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 784
+      "filmCount": 785
     },
     {
       "id": "naophangtutien",
@@ -310,6 +310,47 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_9945",
+      "title": "13 GIỜ 34 THỎA MÃN | Thiên Kiêu Bị Gia Tộc Hãm Hại - Nhận Truyền Thừa Kiếm Tiên, Nghịch Tập",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 48863,
+      "totalDurationStr": "13 giờ 34 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "( Cảnh giới : 📌 Tóm Tắt Phim: 🔥 Sau khi qua đời ở kiếp trước, Trần Trường Sinh chuyển sinh đến thế giới tu tiên, trở thành thiên kiêu Trần gia với Thiên Linh Căn đỉnh cấp. Tuy nhiên, sau khi phụ thân mất tích trong đại chiến bách triều, hắn bị người trong gia tộc hãm hại và đoạt mất linh căn. 💎 Trong lúc con đường tu hành tưởng chừng đã chấm dứt, Trần...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Đô thị / Ngôn tình"
+      ],
+      "subGenres": [
+        "Kiếm tu / Tông môn / Cẩu đạo"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/q5PH71u7zuM/hqdefault.jpg",
+      "publishedAt": "2026-12-10T06:30:19+00:00",
+      "updatedAt": "2026-12-10T06:30:19+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "13 GIỜ 34 THỎA MÃN | Thiên Kiêu Bị Gia Tộc Hãm Hại - Nhận Truyền Thừa Kiếm Tiên, Nghịch Tập",
+          "url": "https://www.youtube.com/watch?v=q5PH71u7zuM",
+          "id": "q5PH71u7zuM",
+          "duration": 48863,
+          "durationStr": "13:34:23",
+          "publishedAt": "2026-12-10T06:30:19+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_9944",
       "title": "Full Phần 1 |【Hồng Nguyệt Giáng Lâm: Tôi Thức Tỉnh Thiên Phú May Mắn, Được Vận Mệnh Ưu Ái!】",
@@ -146398,7 +146439,7 @@ window.FILMS_DATA = {
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 7200,
       "totalDurationStr": "2 giờ 00 phút",
-      "totalViews": 5510,
+      "totalViews": 5513,
       "totalLikes": 82,
       "review": "Today, let's explore the episode | Transmigrating to the Beast Taming World, Possessing an SSSS-Level God-Level Evolution System",
       "genres": [
@@ -146422,7 +146463,7 @@ window.FILMS_DATA = {
           "duration": 7200,
           "durationStr": "2:00:00",
           "publishedAt": "2026-11-02T00:00:00+00:00",
-          "views": 5510,
+          "views": 5513,
           "likes": 82,
           "isRedundant": false
         }
