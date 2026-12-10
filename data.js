@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 9660,
+    "totalFilms": 9661,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-09T23:45:44.703175+00:00",
+    "lastUpdated": "2026-12-10T00:00:56.009827+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -282,7 +282,7 @@ window.FILMS_DATA = {
       "id": "tieuhotutien",
       "name": "Tiểu Hồ Tu Tiên",
       "url": "https://www.youtube.com/@tieuhotutien",
-      "filmCount": 357
+      "filmCount": 358
     },
     {
       "id": "konreview",
@@ -310,6 +310,48 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_9930",
+      "title": "Nuôi Hơn 100 Đại Yêu, Ta Biến Núi Hoang Thành Khu Du Lịch Có Một Không Hai!",
+      "channelId": "tieuhotutien",
+      "channelName": "Tiểu Hồ Tu Tiên",
+      "channelUrl": "https://www.youtube.com/@tieuhotutien",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 19093,
+      "totalDurationStr": "5 giờ 18 phút",
+      "totalViews": 85,
+      "totalLikes": 17,
+      "review": "Khu Du Lịch Nhà Ai Mà NPC Toàn Là Đại Yêu Thượng Cổ! Thoát khỏi tu tiên giới đang sụp đổ, nhân vật chính trở về quê nhà, mang theo hơn một trăm miệng ăn. Để nuôi sống tất cả, anh quyết định mở khu du lịch tại núi Vân Ẩn, để các đại yêu thượng cổ đóng vai NPC, khiến du khách được phen hú vía! Kênh chuyên chia sẻ truyện giải trí được sáng tạo và xây dựng...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Xuyên không / Trọng sinh"
+      ],
+      "subGenres": [
+        "Đô thị âm nhạc / Showbiz",
+        "Kiếm tu / Tông môn / Cẩu đạo"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/E8jo5_z3dfE/hqdefault.jpg",
+      "publishedAt": "2026-12-09T23:44:56+00:00",
+      "updatedAt": "2026-12-09T23:44:56+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Nuôi Hơn 100 Đại Yêu, Ta Biến Núi Hoang Thành Khu Du Lịch Có Một Không Hai!",
+          "url": "https://www.youtube.com/watch?v=E8jo5_z3dfE",
+          "id": "E8jo5_z3dfE",
+          "duration": 19093,
+          "durationStr": "5:18:13",
+          "publishedAt": "2026-12-09T23:44:56+00:00",
+          "views": 85,
+          "likes": 17,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_80",
       "title": "Thái Huyền Thai Châu Truyện",
@@ -3510,7 +3552,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i.ytimg.com/vi/E9Z6k1jsxT8/hqdefault.jpg",
       "publishedAt": "2026-12-03T00:00:00+00:00",
       "updatedAt": "2026-12-08T23:59:24+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
