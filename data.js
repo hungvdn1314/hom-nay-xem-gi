@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 9696,
+    "totalFilms": 9698,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-10T13:01:08.768131+00:00",
+    "lastUpdated": "2026-12-10T13:15:45.191020+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -32,7 +32,7 @@ window.FILMS_DATA = {
       "id": "melacreview",
       "name": "Mễ Lạc Review",
       "url": "https://www.youtube.com/@M%E1%BB%85L%E1%BA%A1cReview",
-      "filmCount": 171
+      "filmCount": 172
     },
     {
       "id": "thienanhstudio9",
@@ -130,7 +130,7 @@ window.FILMS_DATA = {
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 792
+      "filmCount": 793
     },
     {
       "id": "naophangtutien",
@@ -310,6 +310,89 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_9967",
+      "title": "6 GIỜ 34 | Xuyên Không 200 Năm - Mang Cả Tiên Sơn Và Trăm Đại Yêu Về Hiện Đại Làm Giàu",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 23673,
+      "totalDurationStr": "6 giờ 34 phút",
+      "totalViews": 201,
+      "totalLikes": 16,
+      "review": "( Cảnh giới : 📌 Tóm Tắt Phim: 🔥 Cố Trì vốn là một bác sĩ thú y, bất ngờ xuyên không đến thế giới tu tiên suốt 200 năm. Khi thiên địa sụp đổ, các cường giả lần lượt ngã xuống, Hệ Thống Du Lịch Vạn Giới số 007 cuối cùng cũng kết nối thành công. 🐉 Không muốn bỏ lại những đồng bạn đã cùng mình trải qua bao năm tháng, Cố Trì mang theo hơn trăm đại yêu cùng cả...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Xuyên không / Trọng sinh"
+      ],
+      "subGenres": [
+        "Ẩm thực / Thần y / Nghề nghiệp",
+        "Kiếm tu / Tông môn / Cẩu đạo"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/MBBwOTfOrzw/hqdefault.jpg",
+      "publishedAt": "2026-12-10T13:00:06+00:00",
+      "updatedAt": "2026-12-10T13:00:06+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "6 GIỜ 34 | Xuyên Không 200 Năm - Mang Cả Tiên Sơn Và Trăm Đại Yêu Về Hiện Đại Làm Giàu",
+          "url": "https://www.youtube.com/watch?v=MBBwOTfOrzw",
+          "id": "MBBwOTfOrzw",
+          "duration": 23673,
+          "durationStr": "6:34:33",
+          "publishedAt": "2026-12-10T13:00:06+00:00",
+          "views": 201,
+          "likes": 16,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_9966",
+      "title": "Mùa 9 | Bắt Đầu Từ Việc Lừa Dối Thần Minh",
+      "channelId": "melacreview",
+      "channelName": "Mễ Lạc Review",
+      "channelUrl": "https://www.youtube.com/@M%E1%BB%85L%E1%BA%A1cReview",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 13846,
+      "totalDurationStr": "3 giờ 50 phút",
+      "totalViews": 114,
+      "totalLikes": 7,
+      "review": "Mùa 9 | Bắt Đầu Từ Việc Lừa Dối Thần MinhDiễn viên kịch nói Lâm Ngự vô tình bị cuốn vào một cuộc thử thách bí ẩn và thức tỉnh năng lực \"Kẻ Lừa Đảo\" độc nhất vô nhị: chỉ cần diễn xuất đủ chân thực, điều hư cấu hoàn toàn có thể biến thành sự thật. Đối mặt với muôn vàn câu đố hóc búa cùng các phe phái phức tạp, anh dựa vào kỹ năng diễn xuất, khả năng quan...",
+      "genres": [
+        "Cao võ / Dị năng",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "subGenres": [
+        "Đô thị âm nhạc / Showbiz"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/hf8Ea1TUmfg/hqdefault.jpg",
+      "publishedAt": "2026-12-10T12:50:19+00:00",
+      "updatedAt": "2026-12-10T12:50:19+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 9",
+          "title": "Mùa 9 | Bắt Đầu Từ Việc Lừa Dối Thần Minh",
+          "url": "https://www.youtube.com/watch?v=hf8Ea1TUmfg",
+          "id": "hf8Ea1TUmfg",
+          "duration": 13846,
+          "durationStr": "3:50:46",
+          "publishedAt": "2026-12-10T12:50:19+00:00",
+          "views": 114,
+          "likes": 7,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7182",
       "title": "【Mùa 3-4】Xuyên Không 5 Năm, Ta Sở Hữu Thần Công Đế Phẩm, Thần Binh Và Chân Long Phượng Hoàng",
@@ -147629,7 +147712,7 @@ window.FILMS_DATA = {
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 7200,
       "totalDurationStr": "2 giờ 00 phút",
-      "totalViews": 5516,
+      "totalViews": 5517,
       "totalLikes": 82,
       "review": "Today, let's explore the episode | Transmigrating to the Beast Taming World, Possessing an SSSS-Level God-Level Evolution System",
       "genres": [
@@ -147653,7 +147736,7 @@ window.FILMS_DATA = {
           "duration": 7200,
           "durationStr": "2:00:00",
           "publishedAt": "2026-11-02T00:00:00+00:00",
-          "views": 5516,
+          "views": 5517,
           "likes": 82,
           "isRedundant": false
         }
