@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 9668,
+    "totalFilms": 9669,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-10T04:00:49.007018+00:00",
+    "lastUpdated": "2026-12-10T04:15:39.539950+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -154,7 +154,7 @@ window.FILMS_DATA = {
       "id": "daudauvietsub",
       "name": "Đậu Đậu Vietsub",
       "url": "https://www.youtube.com/@daudau.vietsub",
-      "filmCount": 419
+      "filmCount": 420
     },
     {
       "id": "godsub",
@@ -310,6 +310,48 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_9938",
+      "title": "Mùa 1-3 | Trọng Sinh Về Trước Mạt Thế: Đại Tiểu Thư Tích Trữ Vật Tư Khắp Thế Giới | Đậu Đậu VietSub",
+      "channelId": "daudauvietsub",
+      "channelName": "Đậu Đậu Vietsub",
+      "channelUrl": "https://www.youtube.com/@daudau.vietsub",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 65778,
+      "totalDurationStr": "18 giờ 16 phút",
+      "totalViews": 58,
+      "totalLikes": 6,
+      "review": "Mùa 1-3 | Trọng Sinh Về Trước Mạt Thế: Đại Tiểu Thư Tích Trữ Vật Tư Khắp Thế Giới | Đậu Đậu VietSub 📋 TÓM TẮT : Trọng sinh về trước mạt thế, Hoa Nhan dùng không gian và tài sản tích trữ vật tư khắp thế giới, tái hợp Văn Trưng, cùng nhau vượt qua thiên tai khắc nghiệ 📋 THÔNG ĐIỆP TÍCH CỰC * Dù bị người đời gắn mác hay rơi vào nghịch cảnh khắc nghiệt, giá...",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Đô thị / Ngôn tình"
+      ],
+      "subGenres": [
+        "Kỷ băng hà / Thiên tai",
+        "Tổng tài / Hào môn / Học đường"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/K6ikqenKDJM/hqdefault.jpg",
+      "publishedAt": "2026-12-10T04:00:32+00:00",
+      "updatedAt": "2026-12-10T04:00:32+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 1-3",
+          "title": "Mùa 1-3 | Trọng Sinh Về Trước Mạt Thế: Đại Tiểu Thư Tích Trữ Vật Tư Khắp Thế Giới | Đậu Đậu VietSub",
+          "url": "https://www.youtube.com/watch?v=K6ikqenKDJM",
+          "id": "K6ikqenKDJM",
+          "duration": 65778,
+          "durationStr": "18:16:18",
+          "publishedAt": "2026-12-10T04:00:32+00:00",
+          "views": 58,
+          "likes": 6,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_9936",
       "title": "Thiết Huyết Tù Vương: Từ Tử Tù Oan Uổng Vươn Lên Bá Chủ Sa Trường!",
