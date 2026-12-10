@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 9687,
+    "totalFilms": 9688,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-10T10:30:44.106946+00:00",
+    "lastUpdated": "2026-12-10T10:45:38.286584+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -282,7 +282,7 @@ window.FILMS_DATA = {
       "id": "tieuhotutien",
       "name": "Tiểu Hồ Tu Tiên",
       "url": "https://www.youtube.com/@tieuhotutien",
-      "filmCount": 364
+      "filmCount": 365
     },
     {
       "id": "konreview",
@@ -310,6 +310,47 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_9957",
+      "title": "SINH TỒN ĐẠI LỤC: SỞ HỮU CON RỐI TIẾN HÓA VÔ HẠN, THỐNG TRỊ THẾ GIỚI SINH TỒN!",
+      "channelId": "tieuhotutien",
+      "channelName": "Tiểu Hồ Tu Tiên",
+      "channelUrl": "https://www.youtube.com/@tieuhotutien",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 8142,
+      "totalDurationStr": "2 giờ 15 phút",
+      "totalViews": 172,
+      "totalLikes": 28,
+      "review": "Toàn bộ thanh niên trai tráng bị đưa đến đại lục sinh tồn. Mỗi người chỉ được cấp một căn nhà gỗ cũ nát, một chiếc rìu cứu hỏa và một thiên phú ngẫu nhiên. Nhờ thiên phú đặc biệt, Bạch Khải nhận được một cuộn trục con rối. Đứng trước lựa chọn giữa con rối cấp 0 có khả năng tiến hóa vô hạn và con rối chiến lực cao cố định cấp 15, liệu hắn sẽ lựa chọn thế...",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Ngự thú / Tiến hóa"
+      ],
+      "subGenres": [
+        "Tiến hóa quái thú / Ngự thú"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/9hU5lgHJ_GE/hqdefault.jpg",
+      "publishedAt": "2026-12-10T10:26:34+00:00",
+      "updatedAt": "2026-12-10T10:26:34+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "SINH TỒN ĐẠI LỤC: SỞ HỮU CON RỐI TIẾN HÓA VÔ HẠN, THỐNG TRỊ THẾ GIỚI SINH TỒN!",
+          "url": "https://www.youtube.com/watch?v=9hU5lgHJ_GE",
+          "id": "9hU5lgHJ_GE",
+          "duration": 8142,
+          "durationStr": "2:15:42",
+          "publishedAt": "2026-12-10T10:26:34+00:00",
+          "views": 172,
+          "likes": 28,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_9956",
       "title": "Full Phần 1 |【Trảm Tiên Đài: Ta Thức Tỉnh Hệ Thống Chỉnh Sửa Nhân Sinh, Nghịch Thiên Cải Mệnh!】",
@@ -2804,7 +2845,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i.ytimg.com/vi/IZAAfD7hJZU/hqdefault.jpg",
       "publishedAt": "2026-11-03T00:00:00+00:00",
       "updatedAt": "2026-12-09T10:42:06+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
