@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 9692,
+    "totalFilms": 9694,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-10T11:45:43.834554+00:00",
+    "lastUpdated": "2026-12-10T12:01:16.387932+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -106,7 +106,7 @@
       "id": "tieumuoingontinh",
       "name": "Tiểu Muội Ngôn Tình",
       "url": "https://www.youtube.com/@TieuMuoiNgonTinh",
-      "filmCount": 101
+      "filmCount": 102
     },
     {
       "id": "cibiisub",
@@ -154,7 +154,7 @@
       "id": "daudauvietsub",
       "name": "Đậu Đậu Vietsub",
       "url": "https://www.youtube.com/@daudau.vietsub",
-      "filmCount": 423
+      "filmCount": 424
     },
     {
       "id": "godsub",
@@ -310,6 +310,91 @@
     }
   ],
   "films": [
+    {
+      "id": "film_9963",
+      "title": "Xuyên Không Vào Thế Giới Tàu Hỏa Sinh Tồn: Từ Tân Thủ Thành Thợ Săn Bá Đạo | Đậu Đậu Vietsub",
+      "channelId": "daudauvietsub",
+      "channelName": "Đậu Đậu Vietsub",
+      "channelUrl": "https://www.youtube.com/@daudau.vietsub",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 9332,
+      "totalDurationStr": "2 giờ 35 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Xuyên Không Vào Thế Giới Tàu Hỏa Sinh Tồn: Từ Tân Thủ Thành Thợ Săn Bá Đạo | Đậu Đậu Vietsub 📋 THÔNG ĐIỆP TÍCH CỰC * Dù bị người đời gắn mác hay rơi vào nghịch cảnh khắc nghiệt, giá trị của bạn vẫn do chính bạn định nghĩa. Giữ vững bản lĩnh, tinh thần đồng đội và chút lạc quan hài hước sẽ giúp bạn biến thử thách thành bàn đạp để vươn lên và bảo vệ những...",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Đô thị / Ngôn tình"
+      ],
+      "subGenres": [
+        "Sinh tồn xa lộ / Xe cộ",
+        "Tổng tài / Hào môn / Học đường",
+        "Phản diện / Đọc tâm / Hài hước"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/DTExhlQH9rU/hqdefault.jpg",
+      "publishedAt": "2026-12-10T12:00:30+00:00",
+      "updatedAt": "2026-12-10T12:00:30+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Xuyên Không Vào Thế Giới Tàu Hỏa Sinh Tồn: Từ Tân Thủ Thành Thợ Săn Bá Đạo | Đậu Đậu Vietsub",
+          "url": "https://www.youtube.com/watch?v=DTExhlQH9rU",
+          "id": "DTExhlQH9rU",
+          "duration": 9332,
+          "durationStr": "2:35:32",
+          "publishedAt": "2026-12-10T12:00:30+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_9962",
+      "title": "Full P6 01~203 | Vô Tình Giải Độc Cho Đại Lão Nghìn Tỷ, Nữ Sinh Nghèo Trở Thành Đại Phu Nhân",
+      "channelId": "tieumuoingontinh",
+      "channelName": "Tiểu Muội Ngôn Tình",
+      "channelUrl": "https://www.youtube.com/@TieuMuoiNgonTinh",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 8775,
+      "totalDurationStr": "2 giờ 26 phút",
+      "totalViews": 32,
+      "totalLikes": 3,
+      "review": "Thẩm Hi - nữ thiên tài Trung y ẩn thế kiêm cao thủ võ học bị nhà hào môn Ôn gia sỉ nhục. Nhờ y thuật thần sầu và thần châm cứu mạng, cô cứu đại lão Khuyết Tư Lẫm khỏi kịch độc, vạch trần kẻ thù, lật ngược thế cờ và được Khuyết gia công khai bảo vệ, ép gả làm đệ nhất phu nhân. ❖ Thể loại: Phim Hoạt Hình 3D, Donghua Thuyết Minh, Tiên Tôn Trùng Sinh Đô Thị,...",
+      "genres": [
+        "Đô thị / Ngôn tình",
+        "Tu tiên / Huyền huyễn"
+      ],
+      "subGenres": [
+        "Tổng tài / Hào môn / Học đường",
+        "Ẩm thực / Thần y / Nghề nghiệp"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/hlb2B4mAxYA/hqdefault.jpg",
+      "publishedAt": "2026-12-10T11:55:21+00:00",
+      "updatedAt": "2026-12-10T11:55:21+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 6",
+          "title": "Full P6 01~203 | Vô Tình Giải Độc Cho Đại Lão Nghìn Tỷ, Nữ Sinh Nghèo Trở Thành Đại Phu Nhân",
+          "url": "https://www.youtube.com/watch?v=hlb2B4mAxYA",
+          "id": "hlb2B4mAxYA",
+          "duration": 8775,
+          "durationStr": "2:26:15",
+          "publishedAt": "2026-12-10T11:55:21+00:00",
+          "views": 32,
+          "likes": 3,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_9961",
       "title": "Biến Rác Thành Bảo Vật, Ta Sở Hữu Năng Lực Tẩy Rửa Vạn Vật!",
@@ -2767,7 +2852,7 @@
       "thumbnail": "https://i2.ytimg.com/vi/9WVzOysVTnU/hqdefault.jpg",
       "publishedAt": "2026-12-09T12:00:28+00:00",
       "updatedAt": "2026-12-09T12:00:28+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -2809,7 +2894,7 @@
       "thumbnail": "https://i4.ytimg.com/vi/_8va7YvdJCw/hqdefault.jpg",
       "publishedAt": "2026-12-09T12:00:12+00:00",
       "updatedAt": "2026-12-09T12:00:12+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
