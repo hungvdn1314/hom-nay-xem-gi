@@ -6,7 +6,7 @@ window.FILMS_DATA = {
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-10T09:31:00.514126+00:00",
+    "lastUpdated": "2026-12-10T09:45:42.612797+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -321,8 +321,8 @@ window.FILMS_DATA = {
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 31073,
       "totalDurationStr": "8 giờ 37 phút",
-      "totalViews": 0,
-      "totalLikes": 0,
+      "totalViews": 351,
+      "totalLikes": 19,
       "review": "( Cảnh giới : 📌 Tóm Tắt Phim: 📌 Tóm Tắt Phim: 🔥 Trọng sinh trở về Đại Chu vương triều, nơi võ đạo hưng thịnh và yêu ma hoành hành, Dương Tiêu quyết tâm thay đổi vận mệnh. Kiếp trước, vì si tình với Hồ Thanh Thanh, hắn đem thanh Tú Xuân Đao do phụ thân để lại nhường cho em trai nàng, cuối cùng bị bỏ rơi và chết dưới tay yêu ma. ⚔️ Sau khi trọng sinh,...",
       "genres": [
         "Xuyên không / Trọng sinh",
@@ -343,8 +343,8 @@ window.FILMS_DATA = {
           "duration": 31073,
           "durationStr": "8:37:53",
           "publishedAt": "2026-12-10T09:30:12+00:00",
-          "views": 0,
-          "likes": 0,
+          "views": 351,
+          "likes": 19,
           "isRedundant": false
         }
       ]
@@ -2863,7 +2863,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i1.ytimg.com/vi/de9SNYZvP_4/hqdefault.jpg",
       "publishedAt": "2026-12-09T09:38:00+00:00",
       "updatedAt": "2026-12-09T09:38:00+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -146771,7 +146771,7 @@ window.FILMS_DATA = {
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 7200,
       "totalDurationStr": "2 giờ 00 phút",
-      "totalViews": 5513,
+      "totalViews": 5516,
       "totalLikes": 82,
       "review": "Today, let's explore the episode | Transmigrating to the Beast Taming World, Possessing an SSSS-Level God-Level Evolution System",
       "genres": [
@@ -146795,7 +146795,7 @@ window.FILMS_DATA = {
           "duration": 7200,
           "durationStr": "2:00:00",
           "publishedAt": "2026-11-02T00:00:00+00:00",
-          "views": 5513,
+          "views": 5516,
           "likes": 82,
           "isRedundant": false
         }
