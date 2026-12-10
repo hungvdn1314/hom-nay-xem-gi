@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 9678,
+    "totalFilms": 9680,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-10T07:45:35.148515+00:00",
+    "lastUpdated": "2026-12-10T08:00:48.730525+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -68,7 +68,7 @@ window.FILMS_DATA = {
       "id": "hh3dtrungquoc",
       "name": "Anime 3D Trung Quốc",
       "url": "https://www.youtube.com/@HH3dTrungQuocAI",
-      "filmCount": 355
+      "filmCount": 356
     },
     {
       "id": "zzzphim",
@@ -282,7 +282,7 @@ window.FILMS_DATA = {
       "id": "tieuhotutien",
       "name": "Tiểu Hồ Tu Tiên",
       "url": "https://www.youtube.com/@tieuhotutien",
-      "filmCount": 363
+      "filmCount": 364
     },
     {
       "id": "konreview",
@@ -310,6 +310,87 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_9948",
+      "title": "Phần 3, Lưu Ban 5 Năm Tích Lũy 1 Tỷ Viên Đạn, Một Khi Chuyển Chức Liền Hóa Sát Thần",
+      "channelId": "hh3dtrungquoc",
+      "channelName": "Anime 3D Trung Quốc",
+      "channelUrl": "https://www.youtube.com/@HH3dTrungQuocAI",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 7381,
+      "totalDurationStr": "2 giờ 03 phút",
+      "totalViews": 0,
+      "totalLikes": 2,
+      "review": "[ Full ] Phần 3, Lưu Ban 5 Năm Tích Lũy 1 Tỷ Viên Đạn, Một Khi Chuyển Chức Liền Hóa Sát Thần Cập nhật Anime, Hoạt Hình Trung Quốc Hay Và Hấp Dẫn Hằng Ngày ! Video được dịch và thuyết minh bởi Anime 3D Trung Quốc",
+      "genres": [
+        "Trò chơi / Phó bản"
+      ],
+      "subGenres": [
+        "Toàn dân chuyển chức / Lãnh chúa"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/hGKmt8kupRo/hqdefault.jpg",
+      "publishedAt": "2026-12-10T07:59:45+00:00",
+      "updatedAt": "2026-12-10T07:59:45+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 3",
+          "title": "Phần 3, Lưu Ban 5 Năm Tích Lũy 1 Tỷ Viên Đạn, Một Khi Chuyển Chức Liền Hóa Sát Thần",
+          "url": "https://www.youtube.com/watch?v=hGKmt8kupRo",
+          "id": "hGKmt8kupRo",
+          "duration": 7381,
+          "durationStr": "2:03:01",
+          "publishedAt": "2026-12-10T07:59:45+00:00",
+          "views": 0,
+          "likes": 2,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_9949",
+      "title": "Mùa 1–3 | Mạt Thế Thần Tự: Thức Tỉnh Huyết Tổ , Hệ Thống Mới Xuất Hiện!",
+      "channelId": "tieuhotutien",
+      "channelName": "Tiểu Hồ Tu Tiên",
+      "channelUrl": "https://www.youtube.com/@tieuhotutien",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 22052,
+      "totalDurationStr": "6 giờ 07 phút",
+      "totalViews": 20,
+      "totalLikes": 5,
+      "review": "Mạt thế giáng lâm, quỷ dị hoành hành, thành phố thất thủ, nhân loại buộc phải theo các đoàn xe bước lên hành trình di cư sinh tồn. Lâm Dạ thức tỉnh Thần Minh Danh Sách số 005 – Huyết Tổ, nhưng vẫn luôn che giấu thực lực của mình! Kênh chuyên chia sẻ truyện giải trí được sáng tạo và xây dựng bằng công nghệ AI. 🚫 Đề nghị người xem không bắt chước, làm theo...",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "subGenres": [
+        "Đô thị âm nhạc / Showbiz"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/AvL62Hp1ZQo/hqdefault.jpg",
+      "publishedAt": "2026-12-10T07:58:44+00:00",
+      "updatedAt": "2026-12-10T07:58:44+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 1-3",
+          "title": "Mùa 1–3 | Mạt Thế Thần Tự: Thức Tỉnh Huyết Tổ , Hệ Thống Mới Xuất Hiện!",
+          "url": "https://www.youtube.com/watch?v=AvL62Hp1ZQo",
+          "id": "AvL62Hp1ZQo",
+          "duration": 22052,
+          "durationStr": "6:07:32",
+          "publishedAt": "2026-12-10T07:58:44+00:00",
+          "views": 20,
+          "likes": 5,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_1950",
       "title": "Bị Cướp Về Làm Lô Đỉnh, Ta Còn Chưa Ra Tay Sư Tôn Đã Tự Ngã Vào Lòng",
@@ -2891,7 +2972,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i3.ytimg.com/vi/rze8swgKyuM/hqdefault.jpg",
       "publishedAt": "2026-12-09T08:00:10+00:00",
       "updatedAt": "2026-12-09T08:00:10+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -2934,7 +3015,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i3.ytimg.com/vi/f-ho67kRyFI/hqdefault.jpg",
       "publishedAt": "2026-12-09T07:52:32+00:00",
       "updatedAt": "2026-12-09T07:52:32+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
