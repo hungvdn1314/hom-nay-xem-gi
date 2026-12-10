@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 9680,
+    "totalFilms": 9682,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-10T08:30:39.767419+00:00",
+    "lastUpdated": "2026-12-10T08:45:45.456301+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -130,7 +130,7 @@ window.FILMS_DATA = {
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 786
+      "filmCount": 787
     },
     {
       "id": "naophangtutien",
@@ -180,7 +180,7 @@ window.FILMS_DATA = {
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 202,
+      "filmCount": 203,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -310,6 +310,86 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_9950",
+      "title": "14 GIỜ 33 THỎA MÃN | Đếm Ngược Xâm Lấn: Ta Trở Thành Người Chơi Duy Nhất - Nghịch Tập Dị Giới",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 52422,
+      "totalDurationStr": "14 giờ 33 phút",
+      "totalViews": 410,
+      "totalLikes": 23,
+      "review": "( Cảnh giới : 📌 Tóm Tắt Phim: 🔥 Xuyên không đến thế giới của một trò chơi từng nghe nói ở kiếp trước, La Tát khởi đầu với hai bàn tay trắng, không hệ thống, không bàn tay vàng, trong túi chỉ còn khoảng 20 đồng xu đồng. ⏳ Điều đáng sợ hơn là hắn biết trước hơn hai năm nữa, ma vật sẽ xâm lược đại lục, khiến một phần ba nhân loại tử vong. Để thay đổi vận...",
+      "genres": [
+        "Trò chơi / Phó bản",
+        "Đô thị / Ngôn tình"
+      ],
+      "subGenres": [],
+      "thumbnail": "https://i4.ytimg.com/vi/kESYnZjdMD8/hqdefault.jpg",
+      "publishedAt": "2026-12-10T08:30:38+00:00",
+      "updatedAt": "2026-12-10T08:30:38+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "14 GIỜ 33 THỎA MÃN | Đếm Ngược Xâm Lấn: Ta Trở Thành Người Chơi Duy Nhất - Nghịch Tập Dị Giới",
+          "url": "https://www.youtube.com/watch?v=kESYnZjdMD8",
+          "id": "kESYnZjdMD8",
+          "duration": 52422,
+          "durationStr": "14:33:42",
+          "publishedAt": "2026-12-10T08:30:38+00:00",
+          "views": 410,
+          "likes": 23,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_9951",
+      "title": "【Người Khác Xuyên Không Để Thi Cử Lập Công Danh, Còn Ta Lại Được Vị Thần Phi Chủ Lưu Lựa Chọn!】",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 8599,
+      "totalDurationStr": "2 giờ 23 phút",
+      "totalViews": 28,
+      "totalLikes": 1,
+      "review": "🎬 【Người Khác Xuyên Không Để Thi Cử Lập Công Danh, Còn Ta Lại Được Vị Thần Phi Chủ Lưu Lựa Chọn!】 📜⚡ Người khác xuyên không về thời cổ đại đều mong muốn thi đỗ khoa cử, bước vào quan trường và lập nên công danh hiển hách. Thế nhưng, nhân vật chính lại bất ngờ được một vị Thần Phi Chủ Lưu lựa chọn, mở ra con đường hoàn toàn khác biệt! Thay vì chuyên tâm...",
+      "genres": [
+        "Xuyên không / Trọng sinh",
+        "Võ hiệp / Cổ trang"
+      ],
+      "subGenres": [
+        "Cung đấu / Triều đình / Cổ đại"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/re4cfXNsxyg/hqdefault.jpg",
+      "publishedAt": "2026-12-10T08:24:21+00:00",
+      "updatedAt": "2026-12-10T08:24:21+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "【Người Khác Xuyên Không Để Thi Cử Lập Công Danh, Còn Ta Lại Được Vị Thần Phi Chủ Lưu Lựa Chọn!】",
+          "url": "https://www.youtube.com/watch?v=re4cfXNsxyg",
+          "id": "re4cfXNsxyg",
+          "duration": 8599,
+          "durationStr": "2:23:19",
+          "publishedAt": "2026-12-10T08:24:21+00:00",
+          "views": 28,
+          "likes": 1,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_9948",
       "title": "Phần 3, Lưu Ban 5 Năm Tích Lũy 1 Tỷ Viên Đạn, Một Khi Chuyển Chức Liền Hóa Sát Thần",
@@ -2891,7 +2971,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i2.ytimg.com/vi/yl4NGQVIMTc/hqdefault.jpg",
       "publishedAt": "2026-12-09T08:43:46+00:00",
       "updatedAt": "2026-12-09T08:43:46+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -146614,7 +146694,7 @@ window.FILMS_DATA = {
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 7200,
       "totalDurationStr": "2 giờ 00 phút",
-      "totalViews": 5516,
+      "totalViews": 5513,
       "totalLikes": 82,
       "review": "Today, let's explore the episode | Transmigrating to the Beast Taming World, Possessing an SSSS-Level God-Level Evolution System",
       "genres": [
@@ -146638,7 +146718,7 @@ window.FILMS_DATA = {
           "duration": 7200,
           "durationStr": "2:00:00",
           "publishedAt": "2026-11-02T00:00:00+00:00",
-          "views": 5516,
+          "views": 5513,
           "likes": 82,
           "isRedundant": false
         }
