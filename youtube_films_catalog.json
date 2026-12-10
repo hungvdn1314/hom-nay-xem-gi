@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 9671,
+    "totalFilms": 9672,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-10T05:00:53.998247+00:00",
+    "lastUpdated": "2026-12-10T05:15:36.967337+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -154,7 +154,7 @@
       "id": "daudauvietsub",
       "name": "Đậu Đậu Vietsub",
       "url": "https://www.youtube.com/@daudau.vietsub",
-      "filmCount": 420
+      "filmCount": 421
     },
     {
       "id": "godsub",
@@ -310,6 +310,47 @@
     }
   ],
   "films": [
+    {
+      "id": "film_9941",
+      "title": "Trọng Sinh Trước Ngày Thiên Nhãn Giáng Thế: Sát Thủ Càn Quét Thôn Tân Thủ | Đậu Đậu VietSub",
+      "channelId": "daudauvietsub",
+      "channelName": "Đậu Đậu Vietsub",
+      "channelUrl": "https://www.youtube.com/@daudau.vietsub",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 9227,
+      "totalDurationStr": "2 giờ 33 phút",
+      "totalViews": 31,
+      "totalLikes": 2,
+      "review": "Trọng Sinh Trước Ngày Thiên Nhãn Giáng Thế: Sát Thủ Càn Quét Thôn Tân Thủ | Đậu Đậu VietSub 📋 TÓM TẮT : Trọng sinh trước ngày Thiên Nhãn Giới mở, Sát thủ Giang Thần bảo vệ em gái, cày cấp vượt trội ở thôn 9527, giành thủ sát toàn server, sang Thanh Dương Thành lập bang Sơn Hải 📋 THÔNG ĐIỆP TÍCH CỰC * Dù bị người đời gắn mác hay rơi vào nghịch cảnh khắc...",
+      "genres": [
+        "Trò chơi / Phó bản",
+        "Cao võ / Dị năng"
+      ],
+      "subGenres": [
+        "Toàn dân chuyển chức / Lãnh chúa"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/cdI8vdMGf4A/hqdefault.jpg",
+      "publishedAt": "2026-12-10T05:00:27+00:00",
+      "updatedAt": "2026-12-10T05:00:27+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Trọng Sinh Trước Ngày Thiên Nhãn Giáng Thế: Sát Thủ Càn Quét Thôn Tân Thủ | Đậu Đậu VietSub",
+          "url": "https://www.youtube.com/watch?v=cdI8vdMGf4A",
+          "id": "cdI8vdMGf4A",
+          "duration": 9227,
+          "durationStr": "2:33:47",
+          "publishedAt": "2026-12-10T05:00:27+00:00",
+          "views": 31,
+          "likes": 2,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_9939",
       "title": "Full Phần 1-2 | 【Ta Lấy Thân Phàm Nhân Đúc Nên Thiên Đình!】",
