@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 9677,
+    "totalFilms": 9678,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-10T07:15:38.090853+00:00",
+    "lastUpdated": "2026-12-10T07:30:42.514824+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -130,7 +130,7 @@
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 785
+      "filmCount": 786
     },
     {
       "id": "naophangtutien",
@@ -310,6 +310,44 @@
     }
   ],
   "films": [
+    {
+      "id": "film_9947",
+      "title": "14 GIỜ 41 THỎA MÃN | Trấn Thủ Trăm Vạn Năm, Đồ Đệ Của Ta Đánh Bại Chư Thiên - Sư Phụ Vô Địch",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 52921,
+      "totalDurationStr": "14 giờ 42 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "( Cảnh giới : 📌 Tóm Tắt Phim: 🔥 Bạch Phong Lưu là một cường giả kiếm đạo có thực lực sâu không lường được. Đệ tử mà hắn từng tự hào nhất vốn là Chấp Kiếm Nhân cai quản vạn giới, nhưng lại bị người mà hắn từng xem là huynh đệ hãm hại. ⚔️ Sau khi trải qua những biến cố liên quan đến Chấp Kiếm Nhân, Bạch Phong Lưu gặp được Kha Vô Nhai, một tán tu có thiên...",
+      "genres": [
+        "Tu tiên / Huyền huyễn"
+      ],
+      "subGenres": [],
+      "thumbnail": "https://i4.ytimg.com/vi/3geDMshMwnc/hqdefault.jpg",
+      "publishedAt": "2026-12-10T07:30:00+00:00",
+      "updatedAt": "2026-12-10T07:30:00+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "14 GIỜ 41 THỎA MÃN | Trấn Thủ Trăm Vạn Năm, Đồ Đệ Của Ta Đánh Bại Chư Thiên - Sư Phụ Vô Địch",
+          "url": "https://www.youtube.com/watch?v=3geDMshMwnc",
+          "id": "3geDMshMwnc",
+          "duration": 52921,
+          "durationStr": "14:42:01",
+          "publishedAt": "2026-12-10T07:30:00+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_9946",
       "title": "Xuyên Không Thời Hồng Hoang, Thu Phục Dị Thú, Xưng Bá Đại Lục!",
@@ -146480,7 +146518,7 @@
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 7200,
       "totalDurationStr": "2 giờ 00 phút",
-      "totalViews": 5510,
+      "totalViews": 5516,
       "totalLikes": 82,
       "review": "Today, let's explore the episode | Transmigrating to the Beast Taming World, Possessing an SSSS-Level God-Level Evolution System",
       "genres": [
@@ -146504,7 +146542,7 @@
           "duration": 7200,
           "durationStr": "2:00:00",
           "publishedAt": "2026-11-02T00:00:00+00:00",
-          "views": 5510,
+          "views": 5516,
           "likes": 82,
           "isRedundant": false
         }
