@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 9663,
+    "totalFilms": 9664,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-10T02:40:20.341633+00:00",
+    "lastUpdated": "2026-12-10T02:45:48.532764+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -180,7 +180,7 @@ window.FILMS_DATA = {
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 198,
+      "filmCount": 199,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -310,6 +310,44 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_9933",
+      "title": "P1 |【Hệ Thống Thù Lao Gấp Vạn Lần: Tôi Chỉ Đi Làm Thêm Mà Kiếm Được Siêu Xe Và Căn Hộ Hạng Sang!】",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 8928,
+      "totalDurationStr": "2 giờ 28 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "🎬 【Hệ Thống Thù Lao Gấp Vạn Lần: Tôi Chỉ Đi Làm Thêm Mà Kiếm Được Siêu Xe Và Căn Hộ Hạng Sang!】 💰🚗 Vốn chỉ muốn đi làm thêm để kiếm tiền trang trải cuộc sống, nhân vật chính bất ngờ kích hoạt Hệ Thống Thù Lao Gấp Vạn Lần! Từ những công việc bình thường với mức thu nhập ít ỏi, anh lại nhận được những phần thưởng vượt xa sức tưởng tượng. Siêu xe đắt tiền,...",
+      "genres": [
+        "Hệ thống / Thức tỉnh"
+      ],
+      "subGenres": [],
+      "thumbnail": "https://i3.ytimg.com/vi/n-VKfu8V6qM/hqdefault.jpg",
+      "publishedAt": "2026-12-10T02:45:19+00:00",
+      "updatedAt": "2026-12-10T02:45:19+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "P1 |【Hệ Thống Thù Lao Gấp Vạn Lần: Tôi Chỉ Đi Làm Thêm Mà Kiếm Được Siêu Xe Và Căn Hộ Hạng Sang!】",
+          "url": "https://www.youtube.com/watch?v=n-VKfu8V6qM",
+          "id": "n-VKfu8V6qM",
+          "duration": 8928,
+          "durationStr": "2:28:48",
+          "publishedAt": "2026-12-10T02:45:19+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_9932",
       "title": "FULL 9H | MÙA 1–2 | Người Khác Cầu Thần Ban Sức Mạnh, Ta Chiến Đấu Để Trở Nên Vô Địch!",
