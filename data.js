@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 9699,
+    "totalFilms": 9701,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-10T13:45:46.287075+00:00",
+    "lastUpdated": "2026-12-10T14:01:17.090986+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -130,7 +130,7 @@ window.FILMS_DATA = {
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 793
+      "filmCount": 794
     },
     {
       "id": "naophangtutien",
@@ -180,7 +180,7 @@ window.FILMS_DATA = {
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 205,
+      "filmCount": 206,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -310,6 +310,86 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_9969",
+      "title": "5 GIỜ 04 | Thiếu Niên Được Sư Phụ Cho Xuống Núi - Thi Triển Tuyệt Kỹ Châm Cứu, Khiến Danh Y Kinh Hãi",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 18272,
+      "totalDurationStr": "5 giờ 04 phút",
+      "totalViews": 92,
+      "totalLikes": 9,
+      "review": "( Cảnh giới : 📌 Tóm Tắt Phim: 🔥 Lâm Phi Vũ từ nhỏ được một ông lão nhận nuôi trên núi, truyền thụ y thuật cùng phương pháp tu luyện đặc biệt. Vì cảnh giới khó đột phá, sư phụ yêu cầu hắn xuống núi trải nghiệm hồng trần, tìm kiếm cơ duyên tu luyện. 🌹 Vừa đặt chân đến thành phố, Lâm Phi Vũ tình cờ gặp Đỗ Mỹ Khanh tại căn nhà của tam sư huynh. Từ một thiếu...",
+      "genres": [
+        "Tu tiên / Huyền huyễn"
+      ],
+      "subGenres": [
+        "Ẩm thực / Thần y / Nghề nghiệp"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/dl9Yy3s9Yb8/hqdefault.jpg",
+      "publishedAt": "2026-12-10T13:49:13+00:00",
+      "updatedAt": "2026-12-10T13:49:13+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "5 GIỜ 04 | Thiếu Niên Được Sư Phụ Cho Xuống Núi - Thi Triển Tuyệt Kỹ Châm Cứu, Khiến Danh Y Kinh Hãi",
+          "url": "https://www.youtube.com/watch?v=dl9Yy3s9Yb8",
+          "id": "dl9Yy3s9Yb8",
+          "duration": 18272,
+          "durationStr": "5:04:32",
+          "publishedAt": "2026-12-10T13:49:13+00:00",
+          "views": 92,
+          "likes": 9,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_9970",
+      "title": "Full Phần 1 |【Một Đĩa Cơm Chiên Trứng Phong Thần: Mỗi Tháng Làm Mới Một Nghề Nghiệp!】",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 8536,
+      "totalDurationStr": "2 giờ 22 phút",
+      "totalViews": 44,
+      "totalLikes": 3,
+      "review": "🎬 【Một Đĩa Cơm Chiên Trứng Phong Thần: Mỗi Tháng Làm Mới Một Nghề Nghiệp!】 👨‍🍳🍚 Chỉ với một đĩa cơm chiên trứng tưởng chừng bình thường, nhân vật chính đã thể hiện tài nghệ nấu nướng khiến mọi người phải kinh ngạc! Điều đặc biệt hơn cả là anh sở hữu khả năng làm mới một nghề nghiệp mỗi tháng, mở ra vô số cơ hội phát triển tài năng và thay đổi cuộc đời....",
+      "genres": [
+        "Trò chơi / Phó bản"
+      ],
+      "subGenres": [
+        "Toàn dân chuyển chức / Lãnh chúa"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/-g43_6_gAwg/hqdefault.jpg",
+      "publishedAt": "2026-12-10T13:45:33+00:00",
+      "updatedAt": "2026-12-10T13:45:33+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full Phần 1 |【Một Đĩa Cơm Chiên Trứng Phong Thần: Mỗi Tháng Làm Mới Một Nghề Nghiệp!】",
+          "url": "https://www.youtube.com/watch?v=-g43_6_gAwg",
+          "id": "-g43_6_gAwg",
+          "duration": 8536,
+          "durationStr": "2:22:16",
+          "publishedAt": "2026-12-10T13:45:33+00:00",
+          "views": 44,
+          "likes": 3,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_9968",
       "title": "MÙA 1-3 | Shipper Bị Thiên Lôi Đánh Thức Tỉnh Dị Năng, Ba Vị Tiên Gia Bám Theo Bắt Tu Tiên!",
@@ -3284,7 +3364,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i4.ytimg.com/vi/oYElUVJeY7s/hqdefault.jpg",
       "publishedAt": "2026-12-09T14:00:16+00:00",
       "updatedAt": "2026-12-09T14:00:16+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3413,7 +3493,7 @@ window.FILMS_DATA = {
       "totalLikes": 761,
       "publishedAt": "2026-10-29T00:00:00+00:00",
       "updatedAt": "2026-12-09T13:58:39+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "channelIds": [
         "hoathinhmonganh",
         "vananhstudio"
@@ -147755,7 +147835,7 @@ window.FILMS_DATA = {
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 7200,
       "totalDurationStr": "2 giờ 00 phút",
-      "totalViews": 5516,
+      "totalViews": 5517,
       "totalLikes": 82,
       "review": "Today, let's explore the episode | Transmigrating to the Beast Taming World, Possessing an SSSS-Level God-Level Evolution System",
       "genres": [
@@ -147779,7 +147859,7 @@ window.FILMS_DATA = {
           "duration": 7200,
           "durationStr": "2:00:00",
           "publishedAt": "2026-11-02T00:00:00+00:00",
-          "views": 5516,
+          "views": 5517,
           "likes": 82,
           "isRedundant": false
         }
