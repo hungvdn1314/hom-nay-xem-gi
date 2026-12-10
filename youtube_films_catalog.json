@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 9695,
+    "totalFilms": 9696,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-10T12:31:11.905048+00:00",
+    "lastUpdated": "2026-12-10T12:45:45.165633+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -130,7 +130,7 @@
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 791
+      "filmCount": 792
     },
     {
       "id": "naophangtutien",
@@ -310,6 +310,104 @@
     }
   ],
   "films": [
+    {
+      "id": "film_7182",
+      "title": "【Mùa 3-4】Xuyên Không 5 Năm, Ta Sở Hữu Thần Công Đế Phẩm, Thần Binh Và Chân Long Phượng Hoàng",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 2,
+      "partsStr": "2 phần",
+      "totalDurationSec": 31613,
+      "totalDurationStr": "8 giờ 46 phút",
+      "totalViews": 797,
+      "totalLikes": 18,
+      "review": "🎬 【Mùa 1–2】Xuyên Không 5 Năm, Ta Sở Hữu Thần Công Đế Phẩm, Thần Binh Và Chân Long Phượng Hoàngå 🐉🔥 Sau 5 năm xuyên không đến thế giới huyền huyễn, nhân vật chính đã sở hữu những cơ duyên khiến vô số cường giả phải ao ước: Thần Công Đế Phẩm, thần binh tuyệt thế cùng Chân Long và Phượng Hoàng! Trong một thế giới lấy thực lực làm tôn, những bảo vật và thần...",
+      "genres": [
+        "Cao võ / Dị năng",
+        "Tu tiên / Huyền huyễn"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/5o0osiKdfEU/hqdefault.jpg",
+      "publishedAt": "2026-12-04T13:55:57+00:00",
+      "updatedAt": "2026-12-10T12:41:39+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 3-4",
+          "title": "【Mùa 3-4】Xuyên Không 5 Năm, Ta Sở Hữu Thần Công Đế Phẩm, Thần Binh Và Chân Long Phượng Hoàng",
+          "url": "https://www.youtube.com/watch?v=5o0osiKdfEU",
+          "id": "5o0osiKdfEU",
+          "duration": 27169,
+          "durationStr": "7:32:49",
+          "publishedAt": "2026-12-04T13:55:57+00:00",
+          "views": 794,
+          "likes": 17,
+          "isRedundant": false
+        },
+        {
+          "index": 2,
+          "label": "Mùa 5",
+          "title": "【Mùa 5】Xuyên Không 5 Năm, Ta Sở Hữu Thần Công Đế Phẩm, Thần Binh Và Chân Long Phượng Hoàng",
+          "url": "https://www.youtube.com/watch?v=swRiBr73Abw",
+          "id": "swRiBr73Abw",
+          "duration": 4444,
+          "durationStr": "1:14:04",
+          "publishedAt": "2026-12-10T12:41:39+00:00",
+          "views": 3,
+          "likes": 1,
+          "isRedundant": false,
+          "channelId": "vananhstudio",
+          "channelName": "Vạn Ảnh Studio"
+        }
+      ],
+      "subGenres": [],
+      "channelIds": [
+        "vananhstudio"
+      ]
+    },
+    {
+      "id": "film_9965",
+      "title": "6 GIỜ 13 | Thiếu Gia Phá Sản - Chơi Game Trả Nợ 13 Triệu, Thức Tỉnh Thiên Phú Bách Bội",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 22418,
+      "totalDurationStr": "6 giờ 13 phút",
+      "totalViews": 304,
+      "totalLikes": 16,
+      "review": "( Cảnh giới : 📌 Tóm Tắt Phim: 🔥 Sau khi gia đình đầu tư thất bại, Tiểu Phong từ một thiếu gia có cuộc sống sung túc bất ngờ rơi vào cảnh phá sản, gánh khoản nợ lên tới 13 triệu tệ. Tận dụng kinh nghiệm từng lọt top 10 máy chủ, hắn quyết định trở thành game thủ chuyên nghiệp để kiếm tiền nuôi sống gia đình. 🎮 Ngay khi trò chơi thực tế ảo Kỷ Nguyên mở máy...",
+      "genres": [
+        "Đô thị / Ngôn tình",
+        "Trò chơi / Phó bản"
+      ],
+      "subGenres": [
+        "Thần hào / Vả mặt"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/AKKueIvnv7I/hqdefault.jpg",
+      "publishedAt": "2026-12-10T12:30:38+00:00",
+      "updatedAt": "2026-12-10T12:30:38+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "6 GIỜ 13 | Thiếu Gia Phá Sản - Chơi Game Trả Nợ 13 Triệu, Thức Tỉnh Thiên Phú Bách Bội",
+          "url": "https://www.youtube.com/watch?v=AKKueIvnv7I",
+          "id": "AKKueIvnv7I",
+          "duration": 22418,
+          "durationStr": "6:13:38",
+          "publishedAt": "2026-12-10T12:30:38+00:00",
+          "views": 304,
+          "likes": 16,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_640",
       "title": "Phàm Nhân Bách Thế Thư - Luân Hồi Trăm Kiếp",
@@ -19290,45 +19388,6 @@
       "subGenres": [
         "Tiến hóa quái thú / Ngự thú"
       ]
-    },
-    {
-      "id": "film_7182",
-      "title": "【Mùa 3-4】Xuyên Không 5 Năm, Ta Sở Hữu Thần Công Đế Phẩm, Thần Binh Và Chân Long Phượng Hoàng",
-      "channelId": "vananhstudio",
-      "channelName": "Vạn Ảnh Studio",
-      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
-      "playlistUrl": null,
-      "totalParts": 1,
-      "partsStr": "1 phần (Phần 1)",
-      "totalDurationSec": 27169,
-      "totalDurationStr": "7 giờ 32 phút",
-      "totalViews": 794,
-      "totalLikes": 17,
-      "review": "🎬 【Mùa 1–2】Xuyên Không 5 Năm, Ta Sở Hữu Thần Công Đế Phẩm, Thần Binh Và Chân Long Phượng Hoàngå 🐉🔥 Sau 5 năm xuyên không đến thế giới huyền huyễn, nhân vật chính đã sở hữu những cơ duyên khiến vô số cường giả phải ao ước: Thần Công Đế Phẩm, thần binh tuyệt thế cùng Chân Long và Phượng Hoàng! Trong một thế giới lấy thực lực làm tôn, những bảo vật và thần...",
-      "genres": [
-        "Cao võ / Dị năng",
-        "Tu tiên / Huyền huyễn"
-      ],
-      "thumbnail": "https://i2.ytimg.com/vi/5o0osiKdfEU/hqdefault.jpg",
-      "publishedAt": "2026-12-04T13:55:57+00:00",
-      "updatedAt": "2026-12-04T13:55:57+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Mùa 3-4",
-          "title": "【Mùa 3-4】Xuyên Không 5 Năm, Ta Sở Hữu Thần Công Đế Phẩm, Thần Binh Và Chân Long Phượng Hoàng",
-          "url": "https://www.youtube.com/watch?v=5o0osiKdfEU",
-          "id": "5o0osiKdfEU",
-          "duration": 27169,
-          "durationStr": "7:32:49",
-          "publishedAt": "2026-12-04T13:55:57+00:00",
-          "views": 794,
-          "likes": 17,
-          "isRedundant": false
-        }
-      ],
-      "subGenres": []
     },
     {
       "id": "film_342",
