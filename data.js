@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 9704,
+    "totalFilms": 9705,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-10T15:15:43.673727+00:00",
+    "lastUpdated": "2026-12-10T15:30:46.156783+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -282,7 +282,7 @@ window.FILMS_DATA = {
       "id": "tieuhotutien",
       "name": "Tiểu Hồ Tu Tiên",
       "url": "https://www.youtube.com/@tieuhotutien",
-      "filmCount": 368
+      "filmCount": 369
     },
     {
       "id": "konreview",
@@ -310,6 +310,48 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_9974",
+      "title": "Người Khác Độ Thiên Kiếp, Ta Tu Tiên Vượt Cả Tiên Giới Nhờ Tuệ Nhãn Thần Cấp!",
+      "channelId": "tieuhotutien",
+      "channelName": "Tiểu Hồ Tu Tiên",
+      "channelUrl": "https://www.youtube.com/@tieuhotutien",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 13914,
+      "totalDurationStr": "3 giờ 51 phút",
+      "totalViews": 78,
+      "totalLikes": 6,
+      "review": "Bái sư thất bại, bị tông môn từ chối, hắn phải mưu sinh bằng nghề bán đậu phụ thối. Một năm sau, hắn trở lại với năng lực nhìn thấu thiên phú. Khi mọi người tranh giành thiên tài, hắn lại chuyên lựa chọn những linh căn hạ phẩm bị xem thường. Từ đây, hành trình tu tiên khác biệt chính thức bắt đầu! Kênh chuyên chia sẻ truyện giải trí được sáng tạo và xây...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "subGenres": [
+        "Kiếm tu / Tông môn / Cẩu đạo",
+        "Đô thị âm nhạc / Showbiz"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/u4bzIbsMHWA/hqdefault.jpg",
+      "publishedAt": "2026-12-10T15:17:25+00:00",
+      "updatedAt": "2026-12-10T15:17:25+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Người Khác Độ Thiên Kiếp, Ta Tu Tiên Vượt Cả Tiên Giới Nhờ Tuệ Nhãn Thần Cấp!",
+          "url": "https://www.youtube.com/watch?v=u4bzIbsMHWA",
+          "id": "u4bzIbsMHWA",
+          "duration": 13914,
+          "durationStr": "3:51:54",
+          "publishedAt": "2026-12-10T15:17:25+00:00",
+          "views": 78,
+          "likes": 6,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_9973",
       "title": "[Full] Gọi Nhầm Nữ Tổng Tài Băng Sơn Là Mẹ Tưởng Mất Việc Ai Ngờ Được Cô Ấy Nuôi Cơm! | MyCherrySub",
@@ -3320,7 +3362,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i3.ytimg.com/vi/jIkKKYRABNo/hqdefault.jpg",
       "publishedAt": "2026-12-09T15:17:16+00:00",
       "updatedAt": "2026-12-09T15:17:16+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
