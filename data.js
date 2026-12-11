@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 9739,
+    "totalFilms": 9741,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-11T13:45:43.062708+00:00",
+    "lastUpdated": "2026-12-11T14:01:00.618785+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -130,7 +130,7 @@ window.FILMS_DATA = {
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 806
+      "filmCount": 807
     },
     {
       "id": "naophangtutien",
@@ -180,7 +180,7 @@ window.FILMS_DATA = {
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 212,
+      "filmCount": 213,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -310,6 +310,84 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_10009",
+      "title": "13 GIỜ 03 THỎA MÃN |Thanh Niên Làm Kiểm Lâm - Nghe Hiểu Tiếng Thú, Gấu Trúc Bám Theo",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 47043,
+      "totalDurationStr": "13 giờ 04 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "( Cảnh giới : 📌 Tóm Tắt Phim: 🔥 Giang Triệt từ nhỏ đã sở hữu thể chất đặc biệt, có thể nghe hiểu tiếng lòng của các loài động vật. Không thích cuộc sống ồn ào nơi thành phố, hắn quyết định trở thành kiểm lâm, tận hưởng cuộc sống giữa thiên nhiên hoang dã. 🐼 Ngay ngày đầu tiên vào rừng nhận nhiệm vụ, Giang Triệt đã gặp một con gấu trúc nhỏ bám theo mình....",
+      "genres": [
+        "Tu tiên / Huyền huyễn"
+      ],
+      "subGenres": [
+        "Phản diện / Đọc tâm / Hài hước"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/vlieKSvafo0/hqdefault.jpg",
+      "publishedAt": "2026-12-11T14:00:16+00:00",
+      "updatedAt": "2026-12-11T14:00:16+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "13 GIỜ 03 THỎA MÃN |Thanh Niên Làm Kiểm Lâm - Nghe Hiểu Tiếng Thú, Gấu Trúc Bám Theo",
+          "url": "https://www.youtube.com/watch?v=vlieKSvafo0",
+          "id": "vlieKSvafo0",
+          "duration": 47043,
+          "durationStr": "13:04:03",
+          "publishedAt": "2026-12-11T14:00:16+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_10010",
+      "title": "【Mùa 1–2】Thần Minh Đồ Giám: Từ Thợ Làm Vàng Mã Cấp F Đến Vạn Tiên Chi Tổ!",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 10399,
+      "totalDurationStr": "2 giờ 53 phút",
+      "totalViews": 10,
+      "totalLikes": 3,
+      "review": "🎬 【Mùa 1–2】Thần Minh Đồ Giám: Từ Thợ Làm Vàng Mã Cấp F Đến Vạn Tiên Chi Tổ! 🏮🔥 Khởi đầu với nghề làm vàng mã cấp F tưởng chừng yếu kém, nhân vật chính lại mở ra con đường nghịch tập đầy kỳ diệu nhờ Thần Minh Đồ Giám! Trong thế giới tồn tại vô số quyền năng thần bí, những món đồ vàng mã bình thường lại ẩn chứa tiềm năng vượt xa sức tưởng tượng. Từ một...",
+      "genres": [
+        "Đô thị / Ngôn tình"
+      ],
+      "subGenres": [],
+      "thumbnail": "https://i3.ytimg.com/vi/fbgaXieg6Jw/hqdefault.jpg",
+      "publishedAt": "2026-12-11T13:56:19+00:00",
+      "updatedAt": "2026-12-11T13:56:19+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 1-2",
+          "title": "【Mùa 1–2】Thần Minh Đồ Giám: Từ Thợ Làm Vàng Mã Cấp F Đến Vạn Tiên Chi Tổ!",
+          "url": "https://www.youtube.com/watch?v=fbgaXieg6Jw",
+          "id": "fbgaXieg6Jw",
+          "duration": 10399,
+          "durationStr": "2:53:19",
+          "publishedAt": "2026-12-11T13:56:19+00:00",
+          "views": 10,
+          "likes": 3,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_10008",
       "title": "Sinh Tồn Trong Ký Túc Xá: Tôi Dùng Trí Tuệ Phá Giải Quy Tắc, Điều Khiển Quỷ Dị Để Nhàn Nhã Vượt Ải",
@@ -3738,7 +3816,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i1.ytimg.com/vi/dl9Yy3s9Yb8/hqdefault.jpg",
       "publishedAt": "2026-12-10T13:49:13+00:00",
       "updatedAt": "2026-12-10T13:49:13+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -149726,7 +149804,7 @@ window.FILMS_DATA = {
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 7200,
       "totalDurationStr": "2 giờ 00 phút",
-      "totalViews": 5543,
+      "totalViews": 5541,
       "totalLikes": 82,
       "review": "Today, let's explore the episode | Transmigrating to the Beast Taming World, Possessing an SSSS-Level God-Level Evolution System",
       "genres": [
@@ -149750,7 +149828,7 @@ window.FILMS_DATA = {
           "duration": 7200,
           "durationStr": "2:00:00",
           "publishedAt": "2026-11-02T00:00:00+00:00",
-          "views": 5543,
+          "views": 5541,
           "likes": 82,
           "isRedundant": false
         }
