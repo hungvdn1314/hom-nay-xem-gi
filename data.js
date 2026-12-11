@@ -6,7 +6,7 @@ window.FILMS_DATA = {
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-11T04:45:41.893696+00:00",
+    "lastUpdated": "2026-12-11T05:01:16.633924+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -310,6 +310,66 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_6741",
+      "title": "【Mùa 3】Trường Sinh Giữa Vũ Trụ: Chỉ Cần Sống Đủ Lâu, Ta Có Thể Xưng Bá Toàn Bộ Ngân Hà!",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 2,
+      "partsStr": "2 phần",
+      "totalDurationSec": 16716,
+      "totalDurationStr": "4 giờ 38 phút",
+      "totalViews": 2,
+      "totalLikes": 0,
+      "review": "🎬 【Mùa 3】Trường Sinh Giữa Vũ Trụ: Chỉ Cần Sống Đủ Lâu, Ta Có Thể Xưng Bá Toàn Bộ Ngân Hà! 🌌⚡ Giữa vũ trụ bao la, nơi vô số nền văn minh và các cường giả tinh tế tranh giành quyền lực, nhân vật chính lại lựa chọn một con đường hoàn toàn khác biệt: dựa vào trường sinh để từng bước trở nên vô địch! Trong khi người khác phải tranh đoạt cơ duyên và chạy đua...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Cao võ / Dị năng"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/PvUmyij1gJQ/hqdefault.jpg",
+      "publishedAt": "2026-11-26T00:10:24+00:00",
+      "updatedAt": "2026-12-11T04:59:08+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 3",
+          "title": "【Mùa 3】Trường Sinh Giữa Vũ Trụ: Chỉ Cần Sống Đủ Lâu, Ta Có Thể Xưng Bá Toàn Bộ Ngân Hà!",
+          "url": "https://www.youtube.com/watch?v=PvUmyij1gJQ",
+          "id": "PvUmyij1gJQ",
+          "duration": 8259,
+          "durationStr": "2:17:39",
+          "publishedAt": "2026-11-26T00:10:24+00:00",
+          "views": 1,
+          "likes": 0,
+          "isRedundant": false
+        },
+        {
+          "index": 2,
+          "label": "Mùa 4",
+          "title": "【Mùa 4】Trường Sinh Giữa Vũ Trụ: Chỉ Cần Sống Đủ Lâu, Ta Có Thể Xưng Bá Toàn Bộ Ngân Hà!",
+          "url": "https://www.youtube.com/watch?v=v-fbJ1aRFTA",
+          "id": "v-fbJ1aRFTA",
+          "duration": 8457,
+          "durationStr": "2:20:57",
+          "publishedAt": "2026-12-11T04:59:08+00:00",
+          "views": 1,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "vananhstudio",
+          "channelName": "Vạn Ảnh Studio"
+        }
+      ],
+      "subGenres": [
+        "Cơ giáp / Khoa huyễn / Tinh tế",
+        "Kiếm tu / Tông môn / Cẩu đạo"
+      ],
+      "channelIds": [
+        "vananhstudio"
+      ]
+    },
     {
       "id": "film_8052",
       "title": "Full Version 2 : Cô Gái Nhà Quê Bị Coi Thường, Ai Ngờ Là Bảo Bối Của Tước Gia Quyền Lực",
@@ -4250,7 +4310,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i4.ytimg.com/vi/cdI8vdMGf4A/hqdefault.jpg",
       "publishedAt": "2026-12-10T05:00:27+00:00",
       "updatedAt": "2026-12-10T05:00:27+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -50515,48 +50575,6 @@ window.FILMS_DATA = {
       ],
       "subGenres": [
         "Sinh tồn xa lộ / Xe cộ",
-        "Kiếm tu / Tông môn / Cẩu đạo"
-      ]
-    },
-    {
-      "id": "film_6741",
-      "title": "【Mùa 3】Trường Sinh Giữa Vũ Trụ: Chỉ Cần Sống Đủ Lâu, Ta Có Thể Xưng Bá Toàn Bộ Ngân Hà!",
-      "channelId": "vananhstudio",
-      "channelName": "Vạn Ảnh Studio",
-      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
-      "playlistUrl": null,
-      "totalParts": 1,
-      "partsStr": "1 phần (Phần 1)",
-      "totalDurationSec": 8259,
-      "totalDurationStr": "2 giờ 17 phút",
-      "totalViews": 1,
-      "totalLikes": 0,
-      "review": "🎬 【Mùa 3】Trường Sinh Giữa Vũ Trụ: Chỉ Cần Sống Đủ Lâu, Ta Có Thể Xưng Bá Toàn Bộ Ngân Hà! 🌌⚡ Giữa vũ trụ bao la, nơi vô số nền văn minh và các cường giả tinh tế tranh giành quyền lực, nhân vật chính lại lựa chọn một con đường hoàn toàn khác biệt: dựa vào trường sinh để từng bước trở nên vô địch! Trong khi người khác phải tranh đoạt cơ duyên và chạy đua...",
-      "genres": [
-        "Tu tiên / Huyền huyễn",
-        "Cao võ / Dị năng"
-      ],
-      "thumbnail": "https://i1.ytimg.com/vi/PvUmyij1gJQ/hqdefault.jpg",
-      "publishedAt": "2026-11-26T00:10:24+00:00",
-      "updatedAt": "2026-11-26T00:10:24+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Mùa 3",
-          "title": "【Mùa 3】Trường Sinh Giữa Vũ Trụ: Chỉ Cần Sống Đủ Lâu, Ta Có Thể Xưng Bá Toàn Bộ Ngân Hà!",
-          "url": "https://www.youtube.com/watch?v=PvUmyij1gJQ",
-          "id": "PvUmyij1gJQ",
-          "duration": 8259,
-          "durationStr": "2:17:39",
-          "publishedAt": "2026-11-26T00:10:24+00:00",
-          "views": 1,
-          "likes": 0,
-          "isRedundant": false
-        }
-      ],
-      "subGenres": [
-        "Cơ giáp / Khoa huyễn / Tinh tế",
         "Kiếm tu / Tông môn / Cẩu đạo"
       ]
     },
@@ -148601,7 +148619,7 @@ window.FILMS_DATA = {
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 7200,
       "totalDurationStr": "2 giờ 00 phút",
-      "totalViews": 5533,
+      "totalViews": 5532,
       "totalLikes": 82,
       "review": "Today, let's explore the episode | Transmigrating to the Beast Taming World, Possessing an SSSS-Level God-Level Evolution System",
       "genres": [
@@ -148625,7 +148643,7 @@ window.FILMS_DATA = {
           "duration": 7200,
           "durationStr": "2:00:00",
           "publishedAt": "2026-11-02T00:00:00+00:00",
-          "views": 5533,
+          "views": 5532,
           "likes": 82,
           "isRedundant": false
         }
