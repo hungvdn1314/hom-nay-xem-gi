@@ -6,7 +6,7 @@
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-11T18:32:09.116974+00:00",
+    "lastUpdated": "2026-12-11T18:45:53.086601+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -310,6 +310,125 @@
     }
   ],
   "films": [
+    {
+      "id": "film_367",
+      "title": "Ma Thần Nhân Sinh: Khí Tử Vấn Thiên",
+      "channelId": "melacreview",
+      "channelName": "Mễ Lạc Review",
+      "channelUrl": "https://www.youtube.com/@M%E1%BB%85L%E1%BA%A1cReview",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLK13eJAAPcmo",
+      "totalParts": 6,
+      "partsStr": "6 phần",
+      "totalDurationSec": 162802,
+      "totalDurationStr": "45 giờ 13 phút",
+      "review": "Khí Tử Vấn Thiên",
+      "genres": [
+        "Hoạt hình 3D Chọn Lọc"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/67-0jBTHSm8/hqdefault.jpg",
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 1",
+          "title": "Mùa 1 | Ma Thần Nhân Sinh: Khí Tử Vấn Thiên",
+          "url": "https://www.youtube.com/watch?v=67-0jBTHSm8",
+          "id": "67-0jBTHSm8",
+          "duration": 24811,
+          "durationStr": "6:53:31",
+          "isRedundant": false,
+          "views": 53917,
+          "likes": 531,
+          "publishedAt": "2026-10-12T00:00:00+00:00",
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        },
+        {
+          "index": 2,
+          "label": "Mùa 2",
+          "title": "Mùa 2 | Ma Thần Nhân Sinh: Khí Tử Vấn Thiên",
+          "url": "https://www.youtube.com/watch?v=2eLUD2y_tlI",
+          "id": "2eLUD2y_tlI",
+          "duration": 27003,
+          "durationStr": "7:30:03",
+          "isRedundant": false,
+          "views": 35008,
+          "likes": 388,
+          "publishedAt": "2026-11-01T00:00:00+00:00",
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        },
+        {
+          "index": 3,
+          "label": "Mùa 1-2",
+          "title": "Mùa 1-2: Ma Thần Nhân Sinh: Khí Tử Vấn Thiên | TusVietsub",
+          "url": "https://www.youtube.com/watch?v=RaHKkMfmpR0",
+          "id": "RaHKkMfmpR0",
+          "duration": 58747,
+          "durationStr": "16:19:07",
+          "publishedAt": "2026-11-04T00:00:00+00:00",
+          "views": 30493,
+          "likes": 242,
+          "isRedundant": false,
+          "channelId": "tusvietsub",
+          "channelName": "TusVietsub"
+        },
+        {
+          "index": 4,
+          "label": "Mùa 3",
+          "title": "Mùa 3 | Ma Thần Nhân Sinh: Khí Tử Vấn Thiên",
+          "url": "https://www.youtube.com/watch?v=9Fsvsgcll8c",
+          "id": "9Fsvsgcll8c",
+          "duration": 14091,
+          "durationStr": "3:54:51",
+          "publishedAt": "2026-11-17T18:39:56+00:00",
+          "views": 28,
+          "likes": 4,
+          "isRedundant": false,
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        },
+        {
+          "index": 5,
+          "label": "Mùa 4",
+          "title": "Mùa 4 | Ma Thần Nhân Sinh: Khí Tử Vấn Thiên",
+          "url": "https://www.youtube.com/watch?v=NHVnkZ8l6e8",
+          "id": "NHVnkZ8l6e8",
+          "duration": 19715,
+          "durationStr": "5:28:35",
+          "publishedAt": "2026-11-25T18:33:55+00:00",
+          "views": 335,
+          "likes": 28,
+          "isRedundant": false,
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        },
+        {
+          "index": 6,
+          "label": "Mùa 5",
+          "title": "Mùa 5 | Ma Thần Nhân Sinh: Khí Tử Vấn Thiên",
+          "url": "https://www.youtube.com/watch?v=qAefBAvQb-0",
+          "id": "qAefBAvQb-0",
+          "duration": 18435,
+          "durationStr": "5:07:15",
+          "publishedAt": "2026-12-11T18:35:13+00:00",
+          "views": 83,
+          "likes": 15,
+          "isRedundant": false,
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        }
+      ],
+      "totalViews": 119864,
+      "totalLikes": 1208,
+      "publishedAt": "2026-10-12T00:00:00+00:00",
+      "updatedAt": "2026-12-11T18:35:13+00:00",
+      "isRecent24h": true,
+      "channelIds": [
+        "melacreview",
+        "tusvietsub"
+      ],
+      "subGenres": []
+    },
     {
       "id": "film_309",
       "title": "Bị Cha Mẹ Ruồng Bỏ, Ta Nhập Ma Thức Tỉnh Hệ Thống, Từ Phế Vật Thành Ma Thần!",
@@ -52980,110 +53099,6 @@
           "likes": 49,
           "isRedundant": false
         }
-      ],
-      "subGenres": []
-    },
-    {
-      "id": "film_367",
-      "title": "Ma Thần Nhân Sinh: Khí Tử Vấn Thiên",
-      "channelId": "melacreview",
-      "channelName": "Mễ Lạc Review",
-      "channelUrl": "https://www.youtube.com/@M%E1%BB%85L%E1%BA%A1cReview",
-      "playlistUrl": "https://www.youtube.com/playlist?list=PLK13eJAAPcmo",
-      "totalParts": 5,
-      "partsStr": "5 phần",
-      "totalDurationSec": 144367,
-      "totalDurationStr": "40 giờ 06 phút",
-      "review": "Khí Tử Vấn Thiên",
-      "genres": [
-        "Hoạt hình 3D Chọn Lọc"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/67-0jBTHSm8/hqdefault.jpg",
-      "parts": [
-        {
-          "index": 1,
-          "label": "Mùa 1",
-          "title": "Mùa 1 | Ma Thần Nhân Sinh: Khí Tử Vấn Thiên",
-          "url": "https://www.youtube.com/watch?v=67-0jBTHSm8",
-          "id": "67-0jBTHSm8",
-          "duration": 24811,
-          "durationStr": "6:53:31",
-          "isRedundant": false,
-          "views": 53917,
-          "likes": 531,
-          "publishedAt": "2026-10-12T00:00:00+00:00",
-          "channelId": "melacreview",
-          "channelName": "Mễ Lạc Review"
-        },
-        {
-          "index": 2,
-          "label": "Mùa 2",
-          "title": "Mùa 2 | Ma Thần Nhân Sinh: Khí Tử Vấn Thiên",
-          "url": "https://www.youtube.com/watch?v=2eLUD2y_tlI",
-          "id": "2eLUD2y_tlI",
-          "duration": 27003,
-          "durationStr": "7:30:03",
-          "isRedundant": false,
-          "views": 35008,
-          "likes": 388,
-          "publishedAt": "2026-11-01T00:00:00+00:00",
-          "channelId": "melacreview",
-          "channelName": "Mễ Lạc Review"
-        },
-        {
-          "index": 3,
-          "label": "Mùa 1-2",
-          "title": "Mùa 1-2: Ma Thần Nhân Sinh: Khí Tử Vấn Thiên | TusVietsub",
-          "url": "https://www.youtube.com/watch?v=RaHKkMfmpR0",
-          "id": "RaHKkMfmpR0",
-          "duration": 58747,
-          "durationStr": "16:19:07",
-          "publishedAt": "2026-11-04T00:00:00+00:00",
-          "views": 30493,
-          "likes": 242,
-          "isRedundant": false,
-          "channelId": "tusvietsub",
-          "channelName": "TusVietsub"
-        },
-        {
-          "index": 4,
-          "label": "Mùa 3",
-          "title": "Mùa 3 | Ma Thần Nhân Sinh: Khí Tử Vấn Thiên",
-          "url": "https://www.youtube.com/watch?v=9Fsvsgcll8c",
-          "id": "9Fsvsgcll8c",
-          "duration": 14091,
-          "durationStr": "3:54:51",
-          "publishedAt": "2026-11-17T18:39:56+00:00",
-          "views": 28,
-          "likes": 4,
-          "isRedundant": false,
-          "channelId": "melacreview",
-          "channelName": "Mễ Lạc Review"
-        },
-        {
-          "index": 5,
-          "label": "Mùa 4",
-          "title": "Mùa 4 | Ma Thần Nhân Sinh: Khí Tử Vấn Thiên",
-          "url": "https://www.youtube.com/watch?v=NHVnkZ8l6e8",
-          "id": "NHVnkZ8l6e8",
-          "duration": 19715,
-          "durationStr": "5:28:35",
-          "publishedAt": "2026-11-25T18:33:55+00:00",
-          "views": 335,
-          "likes": 28,
-          "isRedundant": false,
-          "channelId": "melacreview",
-          "channelName": "Mễ Lạc Review"
-        }
-      ],
-      "totalViews": 119781,
-      "totalLikes": 1193,
-      "publishedAt": "2026-10-12T00:00:00+00:00",
-      "updatedAt": "2026-11-25T18:33:55+00:00",
-      "isRecent24h": false,
-      "channelIds": [
-        "melacreview",
-        "tusvietsub"
       ],
       "subGenres": []
     },
