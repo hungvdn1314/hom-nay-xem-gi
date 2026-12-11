@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 9712,
+    "totalFilms": 9713,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-11T02:58:43.105288+00:00",
+    "lastUpdated": "2026-12-11T03:00:50.596228+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -130,7 +130,7 @@
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 795
+      "filmCount": 796
     },
     {
       "id": "naophangtutien",
@@ -310,6 +310,105 @@
     }
   ],
   "films": [
+    {
+      "id": "film_9982",
+      "title": "7 GIỜ 57 | Thanh Niên Nghèo Sống Dưới Gầm Cầu - Gặp Ba Địa Tiên, Bước Lên Tiên Đạo",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 28663,
+      "totalDurationStr": "7 giờ 57 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "( Cảnh giới : 📌 Tóm Tắt Phim: 🔥 Dương Nguyệt Minh, biệt danh Dương Nhị Lư, là một thanh niên nghèo sống tại Thượng Hải. Vì không đủ tiền thuê nhà, hắn bị chủ nhà đuổi đi, chỉ đành dựng lều dưới gầm cầu để sinh sống qua ngày. ⚡ Sau khi bị mãng xà đen cắn và sét đánh, Dương Nhị Lư bất ngờ phát hiện bản thân có khả năng nghe hiểu tiếng nói của những động...",
+      "genres": [
+        "Hoạt hình 3D Chọn Lọc"
+      ],
+      "subGenres": [],
+      "thumbnail": "https://i1.ytimg.com/vi/p90sqzVpVsQ/hqdefault.jpg",
+      "publishedAt": "2026-12-11T03:00:24+00:00",
+      "updatedAt": "2026-12-11T03:00:24+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "7 GIỜ 57 | Thanh Niên Nghèo Sống Dưới Gầm Cầu - Gặp Ba Địa Tiên, Bước Lên Tiên Đạo",
+          "url": "https://www.youtube.com/watch?v=p90sqzVpVsQ",
+          "id": "p90sqzVpVsQ",
+          "duration": 28663,
+          "durationStr": "7:57:43",
+          "publishedAt": "2026-12-11T03:00:24+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_85",
+      "title": "Sinh Tồn Khu Dân Cư: Xây Nơi Trú Ẩn Bằng Từ Khóa",
+      "channelId": "daudauvietsub",
+      "channelName": "Đậu Đậu Vietsub",
+      "channelUrl": "https://www.youtube.com/@daudau.vietsub",
+      "playlistUrl": null,
+      "totalParts": 2,
+      "partsStr": "2 phần",
+      "totalDurationSec": 27250,
+      "totalDurationStr": "7 giờ 34 phút",
+      "totalViews": 6000,
+      "totalLikes": 0,
+      "review": "Thông điệp tích cực: Dù bị người đời gắn mác hay rơi vào nghịch cảnh khắc nghiệt, giá trị của bạn vẫn do chính bạn định nghĩa. Giữ vững bản lĩnh, tinh thần đồng đội và chút lạc quan hài hước sẽ giúp bạn biến thử thách thành bàn đạp để vươn lên và bảo vệ những điều xứng đáng. Sinh Tồn Khu Dân Cư: Xây Nơi Trú Ẩn Bằng Từ Khóa | Đậu Đậu Vietsub • Thể loại:...",
+      "genres": [
+        "Sinh tồn / Mạt thế"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/v3WBU19wo7E/hqdefault.jpg",
+      "publishedAt": "2026-11-22T00:00:00+00:00",
+      "updatedAt": "2026-12-11T03:00:08+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Sinh Tồn Khu Dân Cư: Xây Nơi Trú Ẩn Bằng Từ Khóa | Đậu Đậu Vietsub",
+          "url": "https://www.youtube.com/watch?v=v3WBU19wo7E",
+          "id": "v3WBU19wo7E",
+          "duration": 13448,
+          "durationStr": "3:44:08",
+          "publishedAt": "2026-11-22T00:00:00+00:00",
+          "views": 6000,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "daudauvietsub",
+          "channelName": "Đậu Đậu Vietsub"
+        },
+        {
+          "index": 2,
+          "label": "Mùa 2",
+          "title": "Full Mùa 2 | Sinh Tồn Khu Dân Cư: Xây Nơi Trú Ẩn Bằng Từ Khóa | Đậu Đậu Vietsub",
+          "url": "https://www.youtube.com/watch?v=bl__v6QGuNE",
+          "id": "bl__v6QGuNE",
+          "duration": 13802,
+          "durationStr": "3:50:02",
+          "publishedAt": "2026-12-11T03:00:08+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "daudauvietsub",
+          "channelName": "Đậu Đậu Vietsub"
+        }
+      ],
+      "channelIds": [
+        "daudauvietsub"
+      ],
+      "subGenres": [
+        "Kỷ băng hà / Thiên tai",
+        "Phản diện / Đọc tâm / Hài hước"
+      ]
+    },
     {
       "id": "film_189",
       "title": "Tiên Nhãn",
@@ -4136,7 +4235,7 @@
       "thumbnail": "https://i1.ytimg.com/vi/lSRlhtam_E8/hqdefault.jpg",
       "publishedAt": "2026-12-10T03:00:39+00:00",
       "updatedAt": "2026-12-10T03:00:39+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -4178,7 +4277,7 @@
       "thumbnail": "https://i1.ytimg.com/vi/tyjpAf-dlcQ/hqdefault.jpg",
       "publishedAt": "2026-12-10T03:00:20+00:00",
       "updatedAt": "2026-12-10T03:00:20+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -63826,52 +63925,6 @@
       "subGenres": [
         "Kiếm tu / Tông môn / Cẩu đạo",
         "Cung đấu / Triều đình / Cổ đại"
-      ]
-    },
-    {
-      "id": "film_85",
-      "title": "Sinh Tồn Khu Dân Cư: Xây Nơi Trú Ẩn Bằng Từ Khóa",
-      "channelId": "daudauvietsub",
-      "channelName": "Đậu Đậu Vietsub",
-      "channelUrl": "https://www.youtube.com/@daudau.vietsub",
-      "playlistUrl": null,
-      "totalParts": 1,
-      "partsStr": "1 phần (Phần 1)",
-      "totalDurationSec": 13448,
-      "totalDurationStr": "3 giờ 44 phút",
-      "totalViews": 6000,
-      "totalLikes": 0,
-      "review": "Thông điệp tích cực: Dù bị người đời gắn mác hay rơi vào nghịch cảnh khắc nghiệt, giá trị của bạn vẫn do chính bạn định nghĩa. Giữ vững bản lĩnh, tinh thần đồng đội và chút lạc quan hài hước sẽ giúp bạn biến thử thách thành bàn đạp để vươn lên và bảo vệ những điều xứng đáng. Sinh Tồn Khu Dân Cư: Xây Nơi Trú Ẩn Bằng Từ Khóa | Đậu Đậu Vietsub • Thể loại:...",
-      "genres": [
-        "Sinh tồn / Mạt thế"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/v3WBU19wo7E/hqdefault.jpg",
-      "publishedAt": "2026-11-22T00:00:00+00:00",
-      "updatedAt": "2026-11-22T00:00:00+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 1",
-          "title": "Sinh Tồn Khu Dân Cư: Xây Nơi Trú Ẩn Bằng Từ Khóa | Đậu Đậu Vietsub",
-          "url": "https://www.youtube.com/watch?v=v3WBU19wo7E",
-          "id": "v3WBU19wo7E",
-          "duration": 13448,
-          "durationStr": "3:44:08",
-          "publishedAt": "2026-11-22T00:00:00+00:00",
-          "views": 6000,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "daudauvietsub",
-          "channelName": "Đậu Đậu Vietsub"
-        }
-      ],
-      "channelIds": [
-        "daudauvietsub"
-      ],
-      "subGenres": [
-        "Kỷ băng hà / Thiên tai",
-        "Phản diện / Đọc tâm / Hài hước"
       ]
     },
     {
