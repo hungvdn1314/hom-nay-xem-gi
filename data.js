@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 9720,
+    "totalFilms": 9721,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-11T06:45:33.035702+00:00",
+    "lastUpdated": "2026-12-11T07:00:50.744814+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -130,7 +130,7 @@ window.FILMS_DATA = {
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 799
+      "filmCount": 800
     },
     {
       "id": "naophangtutien",
@@ -180,7 +180,7 @@ window.FILMS_DATA = {
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 209,
+      "filmCount": 210,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -310,6 +310,111 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_9990",
+      "title": "15 GIỜ 43 THỎA MÃN | Thiếu Niên Bị Phế Tu Vi - Nhận Chí Bảo Thượng Cổ, Trở Về Báo Thù",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 56603,
+      "totalDurationStr": "15 giờ 43 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "( Cảnh giới : 📌 Tóm Tắt Phim: 🔥 Tô Hàn sở hữu Thuần Dương Thánh Thể duy nhất trong kỷ nguyên, có tốc độ tu luyện vượt xa người thường và tiềm năng tiến hóa thành Thái Dương Thần Thể. Thế nhưng, người nữ nhân mà hắn hết lòng bồi dưỡng lại phản bội, giúp kẻ khác đoạt kiếm cốt rồi đẩy hắn xuống vực sâu vạn trượng. 💎 Dưới vực sâu Huyền Quang Bí Cảnh, Tô Hàn...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Xuyên không / Trọng sinh"
+      ],
+      "subGenres": [
+        "Kiếm tu / Tông môn / Cẩu đạo",
+        "Tiến hóa quái thú / Ngự thú"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/Z_Vj9W5UhW8/hqdefault.jpg",
+      "publishedAt": "2026-12-11T07:00:01+00:00",
+      "updatedAt": "2026-12-11T07:00:01+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "15 GIỜ 43 THỎA MÃN | Thiếu Niên Bị Phế Tu Vi - Nhận Chí Bảo Thượng Cổ, Trở Về Báo Thù",
+          "url": "https://www.youtube.com/watch?v=Z_Vj9W5UhW8",
+          "id": "Z_Vj9W5UhW8",
+          "duration": 56603,
+          "durationStr": "15:43:23",
+          "publishedAt": "2026-12-11T07:00:01+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_362",
+      "title": "Nữ Phụ Nổi Loạn: Tôi Dựa Vào Hồi Quy Để Tu Tiên!",
+      "channelId": "hoathinhmonganh",
+      "channelName": "Mộng Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@HoatHinhMongAnh",
+      "playlistUrl": null,
+      "totalParts": 2,
+      "partsStr": "2 phần",
+      "totalDurationSec": 39536,
+      "totalDurationStr": "10 giờ 58 phút",
+      "totalViews": 34,
+      "totalLikes": 3,
+      "review": "🎬 【Mùa 1–3】Nữ Phụ Nổi Loạn: Tôi Dựa Vào Hồi Quy Để Tu Tiên! ⚡ Ngày người ta tới từ hôn, Diêm Tam Đường vừa cứng miệng đáp trả đã bị giết. Mở mắt ra, cô lại nghe đúng câu gọi dậy ban nãy. Lần này cô thử nhượng bộ, rồi thử đóng cửa không tiếp khách. Kết quả lần nào cũng vậy. Cứ chết là cô lại quay về đúng buổi sáng ấy! 🔥 Sau 99 lần chết đi sống lại, cô mở.",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Đô thị / Ngôn tình"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/k2zSDXucFYs/hqdefault.jpg",
+      "publishedAt": "2026-11-18T01:17:22+00:00",
+      "updatedAt": "2026-12-11T06:55:18+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 1-3",
+          "title": "【Mùa 1–3】Nữ Phụ Nổi Loạn: Tôi Dựa Vào Hồi Quy Để Tu Tiên!",
+          "url": "https://www.youtube.com/watch?v=k2zSDXucFYs",
+          "id": "k2zSDXucFYs",
+          "duration": 30785,
+          "durationStr": "8:33:05",
+          "publishedAt": "2026-11-18T01:17:22+00:00",
+          "views": 26,
+          "likes": 3,
+          "isRedundant": false,
+          "channelId": "hoathinhmonganh",
+          "channelName": "Mộng Ảnh Studio"
+        },
+        {
+          "index": 2,
+          "label": "Mùa 4",
+          "title": "【Mùa 4】Nữ Phụ Nổi Loạn: Tôi Dựa Vào Hồi Quy Để Tu Tiên!",
+          "url": "https://www.youtube.com/watch?v=38WzLsmlgPI",
+          "id": "38WzLsmlgPI",
+          "duration": 8751,
+          "durationStr": "2:25:51",
+          "publishedAt": "2026-12-11T06:55:18+00:00",
+          "views": 8,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "vananhstudio",
+          "channelName": "Vạn Ảnh Studio"
+        }
+      ],
+      "channelIds": [
+        "hoathinhmonganh",
+        "vananhstudio"
+      ],
+      "subGenres": [
+        "Kiếm tu / Tông môn / Cẩu đạo",
+        "Thần hào / Vả mặt"
+      ]
+    },
     {
       "id": "film_9989",
       "title": "FULL 8H | Từ Hai Bàn Tay Trắng, Ta Xây Dựng Đế Chế Công Nghiệp Hùng Mạnh!",
@@ -4271,7 +4376,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i2.ytimg.com/vi/mssTANevcO4/hqdefault.jpg",
       "publishedAt": "2026-12-10T06:45:31+00:00",
       "updatedAt": "2026-12-10T06:45:31+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -78629,53 +78734,6 @@ window.FILMS_DATA = {
       ]
     },
     {
-      "id": "film_362",
-      "title": "Nữ Phụ Nổi Loạn: Tôi Dựa Vào Hồi Quy Để Tu Tiên!",
-      "channelId": "hoathinhmonganh",
-      "channelName": "Mộng Ảnh Studio",
-      "channelUrl": "https://www.youtube.com/@HoatHinhMongAnh",
-      "playlistUrl": null,
-      "totalParts": 1,
-      "partsStr": "1 phần (Phần 1)",
-      "totalDurationSec": 30785,
-      "totalDurationStr": "8 giờ 33 phút",
-      "totalViews": 26,
-      "totalLikes": 3,
-      "review": "🎬 【Mùa 1–3】Nữ Phụ Nổi Loạn: Tôi Dựa Vào Hồi Quy Để Tu Tiên! ⚡ Ngày người ta tới từ hôn, Diêm Tam Đường vừa cứng miệng đáp trả đã bị giết. Mở mắt ra, cô lại nghe đúng câu gọi dậy ban nãy. Lần này cô thử nhượng bộ, rồi thử đóng cửa không tiếp khách. Kết quả lần nào cũng vậy. Cứ chết là cô lại quay về đúng buổi sáng ấy! 🔥 Sau 99 lần chết đi sống lại, cô mở.",
-      "genres": [
-        "Tu tiên / Huyền huyễn",
-        "Đô thị / Ngôn tình"
-      ],
-      "thumbnail": "https://i4.ytimg.com/vi/k2zSDXucFYs/hqdefault.jpg",
-      "publishedAt": "2026-11-18T01:17:22+00:00",
-      "updatedAt": "2026-11-18T01:17:22+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Mùa 1-3",
-          "title": "【Mùa 1–3】Nữ Phụ Nổi Loạn: Tôi Dựa Vào Hồi Quy Để Tu Tiên!",
-          "url": "https://www.youtube.com/watch?v=k2zSDXucFYs",
-          "id": "k2zSDXucFYs",
-          "duration": 30785,
-          "durationStr": "8:33:05",
-          "publishedAt": "2026-11-18T01:17:22+00:00",
-          "views": 26,
-          "likes": 3,
-          "isRedundant": false,
-          "channelId": "hoathinhmonganh",
-          "channelName": "Mộng Ảnh Studio"
-        }
-      ],
-      "channelIds": [
-        "hoathinhmonganh"
-      ],
-      "subGenres": [
-        "Kiếm tu / Tông môn / Cẩu đạo",
-        "Thần hào / Vả mặt"
-      ]
-    },
-    {
       "id": "film_363",
       "title": "Trò Chơi Kinh Dị: Tôi Dựa Vào Hệ Thống Học Tập Để Trở Thành Phù Thủy!",
       "channelId": "vanmonggiao",
@@ -148783,7 +148841,7 @@ window.FILMS_DATA = {
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 7200,
       "totalDurationStr": "2 giờ 00 phút",
-      "totalViews": 5534,
+      "totalViews": 5533,
       "totalLikes": 82,
       "review": "Today, let's explore the episode | Transmigrating to the Beast Taming World, Possessing an SSSS-Level God-Level Evolution System",
       "genres": [
@@ -148807,7 +148865,7 @@ window.FILMS_DATA = {
           "duration": 7200,
           "durationStr": "2:00:00",
           "publishedAt": "2026-11-02T00:00:00+00:00",
-          "views": 5534,
+          "views": 5533,
           "likes": 82,
           "isRedundant": false
         }
