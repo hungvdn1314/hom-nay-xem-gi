@@ -6,7 +6,7 @@
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-11T23:15:50.762775+00:00",
+    "lastUpdated": "2026-12-11T23:30:46.412328+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -310,6 +310,65 @@
     }
   ],
   "films": [
+    {
+      "id": "film_9011",
+      "title": "PHẦN 6 | NGỰ THIÊN SỨ VÔ ĐỊCH! KẺ KHÁC NGỰ THÚ, TA TRIỆU HỒI THIÊN SỨ",
+      "channelId": "tieuhotutien",
+      "channelName": "Tiểu Hồ Tu Tiên",
+      "channelUrl": "https://www.youtube.com/@tieuhotutien",
+      "playlistUrl": null,
+      "totalParts": 2,
+      "partsStr": "2 phần",
+      "totalDurationSec": 21939,
+      "totalDurationStr": "6 giờ 05 phút",
+      "totalViews": 10240,
+      "totalLikes": 274,
+      "review": "Người khác thuần phục thần thú, còn ta lại có thể triệu hồi và điều khiển Thiên Sứ! Trong một thế giới nơi sức mạnh ngự thú quyết định địa vị, người người đều tìm kiếm những linh thú hùng mạnh để trở thành cường giả. Thế nhưng, nhân vật chính lại sở hữu năng lực đặc biệt: Ngự Thiên Sứ! Khi kẻ khác còn vất vả thuần phục yêu thú, hắn đã có thể triệu hồi...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Ngự thú / Tiến hóa"
+      ],
+      "subGenres": [
+        "Tiến hóa quái thú / Ngự thú"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/2y494LAIbEA/hqdefault.jpg",
+      "publishedAt": "2026-12-04T00:00:00+00:00",
+      "updatedAt": "2026-12-11T23:26:23+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 6",
+          "title": "PHẦN 6 | NGỰ THIÊN SỨ VÔ ĐỊCH! KẺ KHÁC NGỰ THÚ, TA TRIỆU HỒI THIÊN SỨ",
+          "url": "https://www.youtube.com/watch?v=2y494LAIbEA",
+          "id": "2y494LAIbEA",
+          "duration": 10848,
+          "durationStr": "3:00:48",
+          "publishedAt": "2026-12-04T00:00:00+00:00",
+          "views": 10218,
+          "likes": 270,
+          "isRedundant": false
+        },
+        {
+          "index": 2,
+          "label": "Mùa 7",
+          "title": "MÙA 7 | NGỰ THIÊN SỨ VÔ ĐỊCH! KẺ KHÁC NGỰ THÚ, TA TRIỆU HỒI THIÊN SỨ .",
+          "url": "https://www.youtube.com/watch?v=m2YQpajcGMI",
+          "id": "m2YQpajcGMI",
+          "duration": 11091,
+          "durationStr": "3:04:51",
+          "publishedAt": "2026-12-11T23:26:23+00:00",
+          "views": 22,
+          "likes": 4,
+          "isRedundant": false,
+          "channelId": "tieuhotutien",
+          "channelName": "Tiểu Hồ Tu Tiên"
+        }
+      ],
+      "channelIds": [
+        "tieuhotutien"
+      ]
+    },
     {
       "id": "film_684",
       "title": "Tụ Bảo Tiên Bồn: Tạp Linh Căn Mới Là BOSS Thật Sự",
@@ -26228,47 +26287,6 @@
           "publishedAt": "2026-12-04T00:00:00+00:00",
           "views": 26352,
           "likes": 614,
-          "isRedundant": false
-        }
-      ]
-    },
-    {
-      "id": "film_9011",
-      "title": "PHẦN 6 | NGỰ THIÊN SỨ VÔ ĐỊCH! KẺ KHÁC NGỰ THÚ, TA TRIỆU HỒI THIÊN SỨ",
-      "channelId": "tieuhotutien",
-      "channelName": "Tiểu Hồ Tu Tiên",
-      "channelUrl": "https://www.youtube.com/@tieuhotutien",
-      "playlistUrl": null,
-      "totalParts": 1,
-      "partsStr": "1 phần (Phần 1)",
-      "totalDurationSec": 10848,
-      "totalDurationStr": "3 giờ 00 phút",
-      "totalViews": 10218,
-      "totalLikes": 270,
-      "review": "Người khác thuần phục thần thú, còn ta lại có thể triệu hồi và điều khiển Thiên Sứ! Trong một thế giới nơi sức mạnh ngự thú quyết định địa vị, người người đều tìm kiếm những linh thú hùng mạnh để trở thành cường giả. Thế nhưng, nhân vật chính lại sở hữu năng lực đặc biệt: Ngự Thiên Sứ! Khi kẻ khác còn vất vả thuần phục yêu thú, hắn đã có thể triệu hồi...",
-      "genres": [
-        "Tu tiên / Huyền huyễn",
-        "Ngự thú / Tiến hóa"
-      ],
-      "subGenres": [
-        "Tiến hóa quái thú / Ngự thú"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/2y494LAIbEA/hqdefault.jpg",
-      "publishedAt": "2026-12-04T00:00:00+00:00",
-      "updatedAt": "2026-12-04T00:00:00+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 6",
-          "title": "PHẦN 6 | NGỰ THIÊN SỨ VÔ ĐỊCH! KẺ KHÁC NGỰ THÚ, TA TRIỆU HỒI THIÊN SỨ",
-          "url": "https://www.youtube.com/watch?v=2y494LAIbEA",
-          "id": "2y494LAIbEA",
-          "duration": 10848,
-          "durationStr": "3:00:48",
-          "publishedAt": "2026-12-04T00:00:00+00:00",
-          "views": 10218,
-          "likes": 270,
           "isRedundant": false
         }
       ]
