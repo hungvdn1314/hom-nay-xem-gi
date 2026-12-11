@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 9715,
+    "totalFilms": 9716,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-11T04:01:00.891240+00:00",
+    "lastUpdated": "2026-12-11T04:15:56.550308+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -154,7 +154,7 @@
       "id": "daudauvietsub",
       "name": "Đậu Đậu Vietsub",
       "url": "https://www.youtube.com/@daudau.vietsub",
-      "filmCount": 424
+      "filmCount": 425
     },
     {
       "id": "godsub",
@@ -311,6 +311,47 @@
   ],
   "films": [
     {
+      "id": "film_9985",
+      "title": "Full | Xuyên Không Vào Game Mạt Thế Tôi Dùng Hệ Thống \"Từ Khóa\" Để Trở Thành Kẻ Mạnh Nhất Tòa Nhà",
+      "channelId": "daudauvietsub",
+      "channelName": "Đậu Đậu Vietsub",
+      "channelUrl": "https://www.youtube.com/@daudau.vietsub",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 9004,
+      "totalDurationStr": "2 giờ 30 phút",
+      "totalViews": 34,
+      "totalLikes": 2,
+      "review": "Full | Xuyên Không Vào Game Mạt Thế Tôi Dùng Hệ Thống \"Từ Khóa\" Để Trở Thành Kẻ Mạnh Nhất Tòa Nhà 📋 THÔNG ĐIỆP TÍCH CỰC * Dù bị người đời gắn mác hay rơi vào nghịch cảnh khắc nghiệt, giá trị của bạn vẫn do chính bạn định nghĩa. Giữ vững bản lĩnh, tinh thần đồng đội và chút lạc quan hài hước sẽ giúp bạn biến thử thách thành bàn đạp để vươn lên và bảo vệ...",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Trò chơi / Phó bản"
+      ],
+      "subGenres": [
+        "Phản diện / Đọc tâm / Hài hước"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/jJbUBKv-3wc/hqdefault.jpg",
+      "publishedAt": "2026-12-11T04:00:34+00:00",
+      "updatedAt": "2026-12-11T04:00:34+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full | Xuyên Không Vào Game Mạt Thế Tôi Dùng Hệ Thống \"Từ Khóa\" Để Trở Thành Kẻ Mạnh Nhất Tòa Nhà",
+          "url": "https://www.youtube.com/watch?v=jJbUBKv-3wc",
+          "id": "jJbUBKv-3wc",
+          "duration": 9004,
+          "durationStr": "2:30:04",
+          "publishedAt": "2026-12-11T04:00:34+00:00",
+          "views": 34,
+          "likes": 2,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
       "id": "film_9984",
       "title": "10 GIỜ 30 THỎA MÃN | Đạo Thánh Xuyên Không Thành Thế Tử Mù Chữ - Thi Đỗ Trạng Nguyên, Phá Kỳ Án",
       "channelId": "2ksub",
@@ -321,8 +362,8 @@
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 37856,
       "totalDurationStr": "10 giờ 30 phút",
-      "totalViews": 0,
-      "totalLikes": 0,
+      "totalViews": 180,
+      "totalLikes": 14,
       "review": "( Cảnh giới : 📌 Tóm Tắt Phim: 🔥 Kiếp trước là Đạo Thánh lừng danh thiên hạ, Tiêu Dạ bất ngờ xuyên không về thời cổ đại, trở thành một thế tử nổi tiếng bất học vô thuật. Vì muốn chấn hưng cơ nghiệp tổ tiên, hắn quyết định tham gia khoa cử và bất ngờ giành ngôi trạng nguyên. 📜 Không cam tâm trước thất bại, Bùi Triệu Minh cùng các thế lực quyền quý vu cáo...",
       "genres": [
         "Võ hiệp / Cổ trang",
@@ -345,8 +386,8 @@
           "duration": 37856,
           "durationStr": "10:30:56",
           "publishedAt": "2026-12-11T04:00:02+00:00",
-          "views": 0,
-          "likes": 0,
+          "views": 180,
+          "likes": 14,
           "isRedundant": false
         }
       ]
