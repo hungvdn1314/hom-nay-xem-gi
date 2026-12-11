@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 9741,
+    "totalFilms": 9742,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-11T14:15:38.488876+00:00",
+    "lastUpdated": "2026-12-11T14:30:52.737641+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -282,7 +282,7 @@
       "id": "tieuhotutien",
       "name": "Tiểu Hồ Tu Tiên",
       "url": "https://www.youtube.com/@tieuhotutien",
-      "filmCount": 377
+      "filmCount": 378
     },
     {
       "id": "konreview",
@@ -310,6 +310,48 @@
     }
   ],
   "films": [
+    {
+      "id": "film_10011",
+      "title": "Vừa Xuất Quan Đã Vô Địch, Thu Nhận Đệ Tử Bá Chủ Vạn Giới!",
+      "channelId": "tieuhotutien",
+      "channelName": "Tiểu Hồ Tu Tiên",
+      "channelUrl": "https://www.youtube.com/@tieuhotutien",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 20407,
+      "totalDurationStr": "5 giờ 40 phút",
+      "totalViews": 110,
+      "totalLikes": 13,
+      "review": "Vân Trần tu luyện đến cảnh giới Tiên Đế, sở hữu thực lực vô địch thì hệ thống mới xuất hiện. Hắn hóa thân thành trưởng lão, thu nhận và chỉ dạy đệ tử. Khi chư thiên đại loạn, Vân Trần chỉ cần búng tay liền trấn áp mọi biến loạn. Hành trình của một vị Tiên Đế vô địch chính thức bắt đầu! Kênh chuyên chia sẻ truyện giải trí được sáng tạo và xây dựng bằng...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "subGenres": [
+        "Đô thị âm nhạc / Showbiz",
+        "Kiếm tu / Tông môn / Cẩu đạo"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/W6g50cmb-UI/hqdefault.jpg",
+      "publishedAt": "2026-12-11T14:16:53+00:00",
+      "updatedAt": "2026-12-11T14:16:53+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Vừa Xuất Quan Đã Vô Địch, Thu Nhận Đệ Tử Bá Chủ Vạn Giới!",
+          "url": "https://www.youtube.com/watch?v=W6g50cmb-UI",
+          "id": "W6g50cmb-UI",
+          "duration": 20407,
+          "durationStr": "5:40:07",
+          "publishedAt": "2026-12-11T14:16:53+00:00",
+          "views": 110,
+          "likes": 13,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_10009",
       "title": "13 GIỜ 03 THỎA MÃN |Thanh Niên Làm Kiểm Lâm - Nghe Hiểu Tiếng Thú, Gấu Trúc Bám Theo",
@@ -149804,7 +149846,7 @@
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 7200,
       "totalDurationStr": "2 giờ 00 phút",
-      "totalViews": 5541,
+      "totalViews": 5543,
       "totalLikes": 82,
       "review": "Today, let's explore the episode | Transmigrating to the Beast Taming World, Possessing an SSSS-Level God-Level Evolution System",
       "genres": [
@@ -149828,7 +149870,7 @@
           "duration": 7200,
           "durationStr": "2:00:00",
           "publishedAt": "2026-11-02T00:00:00+00:00",
-          "views": 5541,
+          "views": 5543,
           "likes": 82,
           "isRedundant": false
         }
