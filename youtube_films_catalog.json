@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 9730,
+    "totalFilms": 9732,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-11T11:30:50.198464+00:00",
+    "lastUpdated": "2026-12-11T11:45:50.737720+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -180,7 +180,7 @@
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 211,
+      "filmCount": 212,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -282,7 +282,7 @@
       "id": "tieuhotutien",
       "name": "Tiểu Hồ Tu Tiên",
       "url": "https://www.youtube.com/@tieuhotutien",
-      "filmCount": 375
+      "filmCount": 376
     },
     {
       "id": "konreview",
@@ -310,6 +310,85 @@
     }
   ],
   "films": [
+    {
+      "id": "film_10000",
+      "title": "Full Phần 1 |【U Minh Độ: Thất Nghiệp Về Quê, Ta Trở Thành Sứ Giả Qua Lại Hai Cõi Âm Dương!】",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 23888,
+      "totalDurationStr": "6 giờ 38 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "🎬 【U Minh Độ: Thất Nghiệp Về Quê, Ta Trở Thành Sứ Giả Qua Lại Hai Cõi Âm Dương!】 🏮👻 Sau khi thất nghiệp trở về quê, nhân vật chính vốn chỉ muốn tìm kiếm một cuộc sống bình yên, nào ngờ lại bước vào con đường đầy huyền bí và trở thành sứ giả có khả năng qua lại giữa hai cõi âm dương! Từ một người bình thường, hắn dần tiếp xúc với những hiện tượng siêu...",
+      "genres": [
+        "Quỷ dị / Linh dị",
+        "Xuyên không / Trọng sinh"
+      ],
+      "subGenres": [],
+      "thumbnail": "https://i1.ytimg.com/vi/4xjP39qclbs/hqdefault.jpg",
+      "publishedAt": "2026-12-11T11:44:54+00:00",
+      "updatedAt": "2026-12-11T11:44:54+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full Phần 1 |【U Minh Độ: Thất Nghiệp Về Quê, Ta Trở Thành Sứ Giả Qua Lại Hai Cõi Âm Dương!】",
+          "url": "https://www.youtube.com/watch?v=4xjP39qclbs",
+          "id": "4xjP39qclbs",
+          "duration": 23888,
+          "durationStr": "6:38:08",
+          "publishedAt": "2026-12-11T11:44:54+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_10001",
+      "title": "MÙA 1-3 | Thức Tỉnh Thần Nhãn, Một Ánh Mắt Nhìn Thấu Vạn Bảo!",
+      "channelId": "tieuhotutien",
+      "channelName": "Tiểu Hồ Tu Tiên",
+      "channelUrl": "https://www.youtube.com/@tieuhotutien",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 19044,
+      "totalDurationStr": "5 giờ 17 phút",
+      "totalViews": 32,
+      "totalLikes": 4,
+      "review": "Sở hữu thần nhãn với khả năng phân biệt thật giả chỉ trong một ánh mắt, nhân vật chính bước vào thế giới giám định bảo vật đầy bí ẩn. Những món đồ tưởng chừng vô giá trị lại có thể ẩn chứa kho báu kinh thiên, mở ra cơ hội thay đổi vận mệnh. Kênh chuyên chia sẻ truyện giải trí được sáng tạo và xây dựng bằng công nghệ AI. 🚫 Đề nghị người xem không bắt...",
+      "genres": [
+        "Hệ thống / Thức tỉnh"
+      ],
+      "subGenres": [
+        "Đô thị âm nhạc / Showbiz"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/x4T1jYXBXF8/hqdefault.jpg",
+      "publishedAt": "2026-12-11T11:41:50+00:00",
+      "updatedAt": "2026-12-11T11:41:50+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 1-3",
+          "title": "MÙA 1-3 | Thức Tỉnh Thần Nhãn, Một Ánh Mắt Nhìn Thấu Vạn Bảo!",
+          "url": "https://www.youtube.com/watch?v=x4T1jYXBXF8",
+          "id": "x4T1jYXBXF8",
+          "duration": 19044,
+          "durationStr": "5:17:24",
+          "publishedAt": "2026-12-11T11:41:50+00:00",
+          "views": 32,
+          "likes": 4,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_9999",
       "title": "14 GIỜ 18 THỎA MÃN | Xuyên Không Thành Sử Quan Đại Đường - Càng Muốn Từ Quan, Càng Được Trọng Dụng",
@@ -4287,7 +4366,7 @@
       "thumbnail": "https://i4.ytimg.com/vi/_jZKT0ap2z8/hqdefault.jpg",
       "publishedAt": "2026-12-10T11:42:41+00:00",
       "updatedAt": "2026-12-10T11:42:41+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -149339,7 +149418,7 @@
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 7200,
       "totalDurationStr": "2 giờ 00 phút",
-      "totalViews": 5539,
+      "totalViews": 5540,
       "totalLikes": 82,
       "review": "Today, let's explore the episode | Transmigrating to the Beast Taming World, Possessing an SSSS-Level God-Level Evolution System",
       "genres": [
@@ -149363,7 +149442,7 @@
           "duration": 7200,
           "durationStr": "2:00:00",
           "publishedAt": "2026-11-02T00:00:00+00:00",
-          "views": 5539,
+          "views": 5540,
           "likes": 82,
           "isRedundant": false
         }
