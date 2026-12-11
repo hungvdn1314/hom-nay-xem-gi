@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 9721,
+    "totalFilms": 9722,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-11T08:00:48.967790+00:00",
+    "lastUpdated": "2026-12-11T08:15:42.749452+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -130,7 +130,7 @@ window.FILMS_DATA = {
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 800
+      "filmCount": 801
     },
     {
       "id": "naophangtutien",
@@ -310,6 +310,48 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_9991",
+      "title": "10 GIỜ 30 THỎA MÃN | Mạt Thế Tang Thi - Người Khác Liều Mạng Cầu Sinh, Ta Mở Khách Sạn Kiếm Tiền",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 37820,
+      "totalDurationStr": "10 giờ 30 phút",
+      "totalViews": 212,
+      "totalLikes": 10,
+      "review": "( Cảnh giới : 📌 Tóm Tắt Phim: 🔥 Giữa thời đại mạt thế, tang thi hoành hành, những người sống sót phải đối mặt với tình trạng thiếu thốn lương thực, nước uống và nơi trú ẩn. Thế nhưng nhân vật chính lại sở hữu một nhà nghỉ có khả năng phòng thủ đặc biệt. 🏨 Nhờ sự hỗ trợ của hệ thống, nhà nghỉ trở thành khu vực an toàn mà tang thi không thể xâm nhập. Khách...",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "subGenres": [
+        "Zombie / Tang thi",
+        "Kỷ băng hà / Thiên tai"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/bvZHKyBxDYI/hqdefault.jpg",
+      "publishedAt": "2026-12-11T08:00:27+00:00",
+      "updatedAt": "2026-12-11T08:00:27+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "10 GIỜ 30 THỎA MÃN | Mạt Thế Tang Thi - Người Khác Liều Mạng Cầu Sinh, Ta Mở Khách Sạn Kiếm Tiền",
+          "url": "https://www.youtube.com/watch?v=bvZHKyBxDYI",
+          "id": "bvZHKyBxDYI",
+          "duration": 37820,
+          "durationStr": "10:30:20",
+          "publishedAt": "2026-12-11T08:00:27+00:00",
+          "views": 212,
+          "likes": 10,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_9990",
       "title": "15 GIỜ 43 THỎA MÃN | Thiếu Niên Bị Phế Tu Vi - Nhận Chí Bảo Thượng Cổ, Trở Về Báo Thù",
@@ -148841,7 +148883,7 @@ window.FILMS_DATA = {
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 7200,
       "totalDurationStr": "2 giờ 00 phút",
-      "totalViews": 5534,
+      "totalViews": 5533,
       "totalLikes": 82,
       "review": "Today, let's explore the episode | Transmigrating to the Beast Taming World, Possessing an SSSS-Level God-Level Evolution System",
       "genres": [
@@ -148865,7 +148907,7 @@ window.FILMS_DATA = {
           "duration": 7200,
           "durationStr": "2:00:00",
           "publishedAt": "2026-11-02T00:00:00+00:00",
-          "views": 5534,
+          "views": 5533,
           "likes": 82,
           "isRedundant": false
         }
