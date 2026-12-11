@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 9706,
+    "totalFilms": 9708,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-10T23:45:40.430678+00:00",
+    "lastUpdated": "2026-12-11T00:00:55.788882+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -180,7 +180,7 @@
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 207,
+      "filmCount": 208,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -282,7 +282,7 @@
       "id": "tieuhotutien",
       "name": "Tiểu Hồ Tu Tiên",
       "url": "https://www.youtube.com/@tieuhotutien",
-      "filmCount": 369
+      "filmCount": 370
     },
     {
       "id": "konreview",
@@ -310,6 +310,86 @@
     }
   ],
   "films": [
+    {
+      "id": "film_9976",
+      "title": "Xuyên Không Thành Sinh Viên, Tôi Tham Gia Cuộc Thi Ca Hát Chỉ Để Kiếm Một Chiếc Điều Hòa!",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 8721,
+      "totalDurationStr": "2 giờ 25 phút",
+      "totalViews": 16,
+      "totalLikes": 1,
+      "review": "🎬 【Hạ Trùng Bất Khả Ngữ Băng: Xuyên Không Thành Sinh Viên, Tôi Tham Gia Cuộc Thi Ca Hát Chỉ Để Kiếm Một Chiếc Điều Hòa!】 🎤❄️ Bất ngờ xuyên không trở thành một sinh viên, nhân vật chính phải đối mặt với cái nóng oi bức của mùa hè. Trong khi những thí sinh khác tham gia cuộc thi ca hát với ước mơ trở thành ngôi sao nổi tiếng, anh lại có một mục tiêu vô...",
+      "genres": [
+        "Xuyên không / Trọng sinh"
+      ],
+      "subGenres": [
+        "Đô thị âm nhạc / Showbiz"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/DdMeKuUAAZ8/hqdefault.jpg",
+      "publishedAt": "2026-12-10T23:51:25+00:00",
+      "updatedAt": "2026-12-10T23:51:25+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Xuyên Không Thành Sinh Viên, Tôi Tham Gia Cuộc Thi Ca Hát Chỉ Để Kiếm Một Chiếc Điều Hòa!",
+          "url": "https://www.youtube.com/watch?v=DdMeKuUAAZ8",
+          "id": "DdMeKuUAAZ8",
+          "duration": 8721,
+          "durationStr": "2:25:21",
+          "publishedAt": "2026-12-10T23:51:25+00:00",
+          "views": 16,
+          "likes": 1,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_9977",
+      "title": "Lạc Vào Miếu Thần, Ta Bất Ngờ Có Hai Vị Thần Làm Ông Chủ!  Hóa Giải Ân Oán Nhân Gian!",
+      "channelId": "tieuhotutien",
+      "channelName": "Tiểu Hồ Tu Tiên",
+      "channelUrl": "https://www.youtube.com/@tieuhotutien",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 9936,
+      "totalDurationStr": "2 giờ 45 phút",
+      "totalViews": 52,
+      "totalLikes": 7,
+      "review": "Vô tình bước vào một ngôi miếu thần bí, nhân vật chính bất ngờ có hai vị thần làm ông chủ. Sau khi tiếp quản phòng lưu trữ hồ sơ cũ tại quê nhà, anh bắt đầu khám phá những câu chuyện bị thời gian vùi lấp. Qua từng trang sổ cũ, những bí mật, ân oán và khúc mắc lòng người dần được hé mở. Kênh chuyên chia sẻ truyện giải trí được sáng tạo và xây dựng bằng...",
+      "genres": [
+        "Hoạt hình 3D Chọn Lọc"
+      ],
+      "subGenres": [
+        "Đô thị âm nhạc / Showbiz"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/_xgEl04GyxM/hqdefault.jpg",
+      "publishedAt": "2026-12-10T23:50:56+00:00",
+      "updatedAt": "2026-12-10T23:50:56+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Lạc Vào Miếu Thần, Ta Bất Ngờ Có Hai Vị Thần Làm Ông Chủ!  Hóa Giải Ân Oán Nhân Gian!",
+          "url": "https://www.youtube.com/watch?v=_xgEl04GyxM",
+          "id": "_xgEl04GyxM",
+          "duration": 9936,
+          "durationStr": "2:45:36",
+          "publishedAt": "2026-12-10T23:50:56+00:00",
+          "views": 52,
+          "likes": 7,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_430",
       "title": "Nàng Đến Từ Màn Đêm",
