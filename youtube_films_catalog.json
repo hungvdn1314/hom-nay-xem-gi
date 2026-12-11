@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 9728,
+    "totalFilms": 9729,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-11T10:30:50.261669+00:00",
+    "lastUpdated": "2026-12-11T10:45:34.371706+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -180,7 +180,7 @@
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 210,
+      "filmCount": 211,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -310,6 +310,119 @@
     }
   ],
   "films": [
+    {
+      "id": "film_9998",
+      "title": "Nghỉ Việc Lên Núi Trồng Rau: Vừa Làm Tổ Cho Nhím, Hôm Sau Đã Có Một Bé Bạch Hổ Nằm Trong Chăn",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 8447,
+      "totalDurationStr": "2 giờ 20 phút",
+      "totalViews": 8,
+      "totalLikes": 2,
+      "review": "🎬 【Nghỉ Việc Lên Núi Trồng Rau Dưỡng Lão: Vừa Làm Tổ Cho Nhím, Hôm Sau Đã Có Một Bé Bạch Hổ Nằm Trong Chăn!】 🌿🏡 Rời bỏ công việc áp lực nơi thành phố, nhân vật chính quyết định lên núi trồng rau, tận hưởng cuộc sống điền viên yên bình giữa thiên nhiên. Tưởng chừng những ngày tháng dưỡng lão chỉ xoay quanh việc chăm sóc vườn tược, nào ngờ những vị khách...",
+      "genres": [
+        "Hoạt hình 3D Chọn Lọc"
+      ],
+      "subGenres": [
+        "Ẩm thực / Thần y / Nghề nghiệp"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/SXWQGKflMBo/hqdefault.jpg",
+      "publishedAt": "2026-12-11T10:39:13+00:00",
+      "updatedAt": "2026-12-11T10:39:13+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Nghỉ Việc Lên Núi Trồng Rau: Vừa Làm Tổ Cho Nhím, Hôm Sau Đã Có Một Bé Bạch Hổ Nằm Trong Chăn",
+          "url": "https://www.youtube.com/watch?v=SXWQGKflMBo",
+          "id": "SXWQGKflMBo",
+          "duration": 8447,
+          "durationStr": "2:20:47",
+          "publishedAt": "2026-12-11T10:39:13+00:00",
+          "views": 8,
+          "likes": 2,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_130",
+      "title": "Tiên Thê Nhà Tôi Chẳng Đứng Đắn",
+      "channelId": "melacreview",
+      "channelName": "Mễ Lạc Review",
+      "channelUrl": "https://www.youtube.com/@M%E1%BB%85L%E1%BA%A1cReview",
+      "playlistUrl": null,
+      "totalParts": 3,
+      "partsStr": "3 phần",
+      "totalDurationSec": 51856,
+      "totalDurationStr": "14 giờ 24 phút",
+      "review": "Tiên Thê Nhà Tôi Chẳng Đứng Đắn",
+      "genres": [
+        "Hoạt hình 3D Chọn Lọc"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/kuG2kchVIcQ/hqdefault.jpg",
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 1-4",
+          "title": "Mùa 1 -  Mùa 4 | Tiên Thê Nhà Tôi Chẳng Đứng Đắn",
+          "url": "https://www.youtube.com/watch?v=kuG2kchVIcQ",
+          "id": "kuG2kchVIcQ",
+          "duration": 35774,
+          "durationStr": "9:56:14",
+          "isRedundant": false,
+          "views": 27933,
+          "likes": 431,
+          "publishedAt": "2026-11-06T00:00:00+00:00",
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        },
+        {
+          "index": 2,
+          "label": "Mùa 5",
+          "title": "Mùa 5 | Tiên Thê Nhà Tôi Chẳng Đứng Đắn",
+          "url": "https://www.youtube.com/watch?v=3ftiJ-JdIJQ",
+          "id": "3ftiJ-JdIJQ",
+          "duration": 7985,
+          "durationStr": "2:13:05",
+          "publishedAt": "2026-11-22T02:19:34+00:00",
+          "views": 48,
+          "likes": 7,
+          "isRedundant": false,
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        },
+        {
+          "index": 3,
+          "label": "Mùa 6",
+          "title": "Mùa 6 | Tiên Thê Nhà Tôi Chẳng Đứng Đắn",
+          "url": "https://www.youtube.com/watch?v=iHDKNP8KZoA",
+          "id": "iHDKNP8KZoA",
+          "duration": 8097,
+          "durationStr": "2:14:57",
+          "publishedAt": "2026-12-11T10:27:00+00:00",
+          "views": 74,
+          "likes": 6,
+          "isRedundant": false,
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        }
+      ],
+      "totalViews": 28055,
+      "totalLikes": 444,
+      "publishedAt": "2026-11-06T00:00:00+00:00",
+      "updatedAt": "2026-12-11T10:27:00+00:00",
+      "isRecent24h": true,
+      "channelIds": [
+        "melacreview"
+      ],
+      "subGenres": []
+    },
     {
       "id": "film_7009",
       "title": "Full Mùa 1+2 | Bị Gia Tộc Trục Xuất Ra Vùng Cấm Tôi Dẫn Quân Đoàn Côn Trùng San Bằng Cả Thành Phố",
@@ -62731,64 +62844,6 @@
         "Zombie / Tang thi",
         "Tiến hóa quái thú / Ngự thú"
       ]
-    },
-    {
-      "id": "film_130",
-      "title": "Tiên Thê Nhà Tôi Chẳng Đứng Đắn",
-      "channelId": "melacreview",
-      "channelName": "Mễ Lạc Review",
-      "channelUrl": "https://www.youtube.com/@M%E1%BB%85L%E1%BA%A1cReview",
-      "playlistUrl": null,
-      "totalParts": 2,
-      "partsStr": "2 phần",
-      "totalDurationSec": 43759,
-      "totalDurationStr": "12 giờ 09 phút",
-      "review": "Tiên Thê Nhà Tôi Chẳng Đứng Đắn",
-      "genres": [
-        "Hoạt hình 3D Chọn Lọc"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/kuG2kchVIcQ/hqdefault.jpg",
-      "parts": [
-        {
-          "index": 1,
-          "label": "Mùa 1-4",
-          "title": "Mùa 1 -  Mùa 4 | Tiên Thê Nhà Tôi Chẳng Đứng Đắn",
-          "url": "https://www.youtube.com/watch?v=kuG2kchVIcQ",
-          "id": "kuG2kchVIcQ",
-          "duration": 35774,
-          "durationStr": "9:56:14",
-          "isRedundant": false,
-          "views": 27933,
-          "likes": 431,
-          "publishedAt": "2026-11-06T00:00:00+00:00",
-          "channelId": "melacreview",
-          "channelName": "Mễ Lạc Review"
-        },
-        {
-          "index": 2,
-          "label": "Mùa 5",
-          "title": "Mùa 5 | Tiên Thê Nhà Tôi Chẳng Đứng Đắn",
-          "url": "https://www.youtube.com/watch?v=3ftiJ-JdIJQ",
-          "id": "3ftiJ-JdIJQ",
-          "duration": 7985,
-          "durationStr": "2:13:05",
-          "publishedAt": "2026-11-22T02:19:34+00:00",
-          "views": 48,
-          "likes": 7,
-          "isRedundant": false,
-          "channelId": "melacreview",
-          "channelName": "Mễ Lạc Review"
-        }
-      ],
-      "totalViews": 27981,
-      "totalLikes": 438,
-      "publishedAt": "2026-11-06T00:00:00+00:00",
-      "updatedAt": "2026-11-22T02:19:34+00:00",
-      "isRecent24h": false,
-      "channelIds": [
-        "melacreview"
-      ],
-      "subGenres": []
     },
     {
       "id": "film_131",
