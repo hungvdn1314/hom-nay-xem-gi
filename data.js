@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 9726,
+    "totalFilms": 9728,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-11T10:01:22.159568+00:00",
+    "lastUpdated": "2026-12-11T10:15:40.702195+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -68,7 +68,7 @@ window.FILMS_DATA = {
       "id": "hh3dtrungquoc",
       "name": "Anime 3D Trung Quốc",
       "url": "https://www.youtube.com/@HH3dTrungQuocAI",
-      "filmCount": 356
+      "filmCount": 357
     },
     {
       "id": "zzzphim",
@@ -130,7 +130,7 @@ window.FILMS_DATA = {
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 802
+      "filmCount": 803
     },
     {
       "id": "naophangtutien",
@@ -321,8 +321,8 @@ window.FILMS_DATA = {
       "partsStr": "2 phần",
       "totalDurationSec": 24921,
       "totalDurationStr": "6 giờ 55 phút",
-      "totalViews": 61145,
-      "totalLikes": 537,
+      "totalViews": 61201,
+      "totalLikes": 538,
       "review": "Full Mùa 1+2 | Bị Gia Tộc Trục Xuất Ra Vùng Cấm Tôi Dẫn Quân Đoàn Côn Trùng San Bằng Cả Thành Phố 📋 TÓM TẮT : 📋 THÔNG ĐIỆP TÍCH CỰC * Dù bị người đời gắn mác hay rơi vào nghịch cảnh khắc nghiệt, giá trị của bạn vẫn do chính bạn định nghĩa. Giữ vững bản lĩnh, tinh thần đồng đội và chút lạc quan hài hước sẽ giúp bạn biến thử thách thành bàn đạp để vươn lên...",
       "genres": [
         "Trò chơi / Phó bản"
@@ -354,8 +354,8 @@ window.FILMS_DATA = {
           "duration": 5530,
           "durationStr": "1:32:10",
           "publishedAt": "2026-12-11T10:00:25+00:00",
-          "views": 0,
-          "likes": 0,
+          "views": 56,
+          "likes": 1,
           "isRedundant": false,
           "channelId": "daudauvietsub",
           "channelName": "Đậu Đậu Vietsub"
@@ -380,8 +380,8 @@ window.FILMS_DATA = {
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 18657,
       "totalDurationStr": "5 giờ 10 phút",
-      "totalViews": 0,
-      "totalLikes": 1,
+      "totalViews": 84,
+      "totalLikes": 10,
       "review": "Thiên đạo sụp đổ, Yêu Vương Cố Trì cùng hơn một trăm đại yêu bất ngờ xuyên về thế giới hiện đại. Nhờ thức tỉnh Hệ Thống Văn Hóa Du Lịch Vạn Giới, hắn bắt đầu hành trình xây dựng khu du lịch độc nhất vô nhị, biến những đại yêu hùng mạnh thành NPC phục vụ du khách. Một hành trình khởi nghiệp đầy hài hước, kỳ ảo và bất ngờ chính thức bắt đầu! Kênh chuyên...",
       "genres": [
         "Tu tiên / Huyền huyễn",
@@ -404,8 +404,92 @@ window.FILMS_DATA = {
           "duration": 18657,
           "durationStr": "5:10:57",
           "publishedAt": "2026-12-11T10:00:10+00:00",
-          "views": 0,
-          "likes": 1,
+          "views": 84,
+          "likes": 10,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_9997",
+      "title": "5 GIỜ 23 | Tân Sinh Viên Thức Tỉnh Thần Hào - Làm Nhiệm Vụ Đơn Giản Nhận Thưởng Khủng",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 19424,
+      "totalDurationStr": "5 giờ 23 phút",
+      "totalViews": 339,
+      "totalLikes": 33,
+      "review": "( Cảnh giới : 📌 Tóm Tắt Phim: 🔥 Lâm Vân là một tân sinh viên chuẩn bị nhập học tại Đại học Giang Thành. Trong lúc đi xe buýt, hắn bất ngờ kích hoạt Hệ Thống Thần Hào, mở ra cơ hội thay đổi hoàn toàn cuộc sống của mình. 🏍️ Nhiệm vụ đầu tiên của hệ thống chỉ đơn giản là nhường ghế cho người khác. Sau khi hoàn thành, Lâm Vân lập tức nhận được một chiếc...",
+      "genres": [
+        "Đô thị / Ngôn tình",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "subGenres": [
+        "Thần hào / Vả mặt",
+        "Sinh tồn xa lộ / Xe cộ",
+        "Tổng tài / Hào môn / Học đường"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/nLsjRIML4RA/hqdefault.jpg",
+      "publishedAt": "2026-12-11T10:00:09+00:00",
+      "updatedAt": "2026-12-11T10:00:09+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "5 GIỜ 23 | Tân Sinh Viên Thức Tỉnh Thần Hào - Làm Nhiệm Vụ Đơn Giản Nhận Thưởng Khủng",
+          "url": "https://www.youtube.com/watch?v=nLsjRIML4RA",
+          "id": "nLsjRIML4RA",
+          "duration": 19424,
+          "durationStr": "5:23:44",
+          "publishedAt": "2026-12-11T10:00:09+00:00",
+          "views": 339,
+          "likes": 33,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_9996",
+      "title": "P1, Vừa Thức Tỉnh Thiên Phú Thôn Phệ, Thiếu Niên Đã Khế Ước Cùng Các Thần Thú Cấm Kỵ Siêu Cấp",
+      "channelId": "hh3dtrungquoc",
+      "channelName": "Anime 3D Trung Quốc",
+      "channelUrl": "https://www.youtube.com/@HH3dTrungQuocAI",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 7825,
+      "totalDurationStr": "2 giờ 10 phút",
+      "totalViews": 236,
+      "totalLikes": 21,
+      "review": "[ Full ] P1, Vừa Thức Tỉnh Thiên Phú Thôn Phệ, Thiếu Niên Đã Khế Ước Cùng Các Thần Thú Cấm Kỵ Siêu Cấp Cập nhật Anime, Hoạt Hình Trung Quốc Hay Và Hấp Dẫn Hằng Ngày ! Video được dịch và thuyết minh bởi Anime 3D Trung Quốc",
+      "genres": [
+        "Ngự thú / Tiến hóa",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "subGenres": [
+        "Tiến hóa quái thú / Ngự thú"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/ds4zDXa9KYQ/hqdefault.jpg",
+      "publishedAt": "2026-12-11T09:53:33+00:00",
+      "updatedAt": "2026-12-11T09:53:33+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "P1, Vừa Thức Tỉnh Thiên Phú Thôn Phệ, Thiếu Niên Đã Khế Ước Cùng Các Thần Thú Cấm Kỵ Siêu Cấp",
+          "url": "https://www.youtube.com/watch?v=ds4zDXa9KYQ",
+          "id": "ds4zDXa9KYQ",
+          "duration": 7825,
+          "durationStr": "2:10:25",
+          "publishedAt": "2026-12-11T09:53:33+00:00",
+          "views": 236,
+          "likes": 21,
           "isRedundant": false
         }
       ]
@@ -149067,7 +149151,7 @@ window.FILMS_DATA = {
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 7200,
       "totalDurationStr": "2 giờ 00 phút",
-      "totalViews": 5534,
+      "totalViews": 5539,
       "totalLikes": 82,
       "review": "Today, let's explore the episode | Transmigrating to the Beast Taming World, Possessing an SSSS-Level God-Level Evolution System",
       "genres": [
@@ -149091,7 +149175,7 @@ window.FILMS_DATA = {
           "duration": 7200,
           "durationStr": "2:00:00",
           "publishedAt": "2026-11-02T00:00:00+00:00",
-          "views": 5534,
+          "views": 5539,
           "likes": 82,
           "isRedundant": false
         }
