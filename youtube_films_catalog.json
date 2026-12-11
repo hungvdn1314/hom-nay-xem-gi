@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 9719,
+    "totalFilms": 9720,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-11T06:15:43.290686+00:00",
+    "lastUpdated": "2026-12-11T06:30:47.489576+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -282,7 +282,7 @@
       "id": "tieuhotutien",
       "name": "Tiểu Hồ Tu Tiên",
       "url": "https://www.youtube.com/@tieuhotutien",
-      "filmCount": 371
+      "filmCount": 372
     },
     {
       "id": "konreview",
@@ -310,6 +310,46 @@
     }
   ],
   "films": [
+    {
+      "id": "film_9989",
+      "title": "FULL 8H | Từ Hai Bàn Tay Trắng, Ta Xây Dựng Đế Chế Công Nghiệp Hùng Mạnh!",
+      "channelId": "tieuhotutien",
+      "channelName": "Tiểu Hồ Tu Tiên",
+      "channelUrl": "https://www.youtube.com/@tieuhotutien",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 31895,
+      "totalDurationStr": "8 giờ 51 phút",
+      "totalViews": 42,
+      "totalLikes": 8,
+      "review": "Cùng những người bạn chung chí hướng đặt chân đến vùng đất mới đầy cơ hội, nam chính phải bắt đầu mọi thứ từ con số không. Không hề sợ hãi trước khó khăn, bằng trí tuệ, tinh thần ham học hỏi và kỹ năng vượt trội, anh dẫn dắt mọi người xây dựng những xưởng công nghiệp tiên tiến, từng bước tạo dựng cơ nghiệp hùng mạnh. Kênh chuyên chia sẻ truyện giải trí...",
+      "genres": [
+        "Đô thị / Ngôn tình"
+      ],
+      "subGenres": [
+        "Đô thị âm nhạc / Showbiz"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/u9ZlfxnvndI/hqdefault.jpg",
+      "publishedAt": "2026-12-11T06:24:05+00:00",
+      "updatedAt": "2026-12-11T06:24:05+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "FULL 8H | Từ Hai Bàn Tay Trắng, Ta Xây Dựng Đế Chế Công Nghiệp Hùng Mạnh!",
+          "url": "https://www.youtube.com/watch?v=u9ZlfxnvndI",
+          "id": "u9ZlfxnvndI",
+          "duration": 31895,
+          "durationStr": "8:51:35",
+          "publishedAt": "2026-12-11T06:24:05+00:00",
+          "views": 42,
+          "likes": 8,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_9988",
       "title": "4 GIỜ 10 | Già Thiên - Chín Rồng Kéo Quan Tài Đồng, Mở Ra Con Đường Tu Tiên Thượng Cổ",
@@ -4272,7 +4312,7 @@
       "thumbnail": "https://i2.ytimg.com/vi/q5PH71u7zuM/hqdefault.jpg",
       "publishedAt": "2026-12-10T06:30:19+00:00",
       "updatedAt": "2026-12-10T06:30:19+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
