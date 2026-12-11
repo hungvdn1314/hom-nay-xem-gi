@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 9742,
+    "totalFilms": 9745,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-11T15:01:00.779741+00:00",
+    "lastUpdated": "2026-12-11T15:15:49.739429+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -130,7 +130,7 @@
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 807
+      "filmCount": 808
     },
     {
       "id": "naophangtutien",
@@ -230,7 +230,7 @@
       "id": "mycherrysub2",
       "name": "Bản Tin Cherry",
       "url": "https://www.youtube.com/@MyCherrySub2",
-      "filmCount": 196,
+      "filmCount": 197,
       "groupId": "group_mycherrysub",
       "groupName": "Hệ Thống MyCherrySub"
     },
@@ -282,7 +282,7 @@
       "id": "tieuhotutien",
       "name": "Tiểu Hồ Tu Tiên",
       "url": "https://www.youtube.com/@tieuhotutien",
-      "filmCount": 378
+      "filmCount": 379
     },
     {
       "id": "konreview",
@@ -310,6 +310,127 @@
     }
   ],
   "films": [
+    {
+      "id": "film_10014",
+      "title": "FULL 3H | Tu Tiên Kiểu Mới: Sờ Thi Thể, Tu Vi Tăng Vọt!",
+      "channelId": "tieuhotutien",
+      "channelName": "Tiểu Hồ Tu Tiên",
+      "channelUrl": "https://www.youtube.com/@tieuhotutien",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 11222,
+      "totalDurationStr": "3 giờ 07 phút",
+      "totalViews": 40,
+      "totalLikes": 2,
+      "review": "Bất ngờ thức tỉnh hệ thống sờ thân thể để tăng cường sức mạnh, nam chính chính thức bước lên con đường tu chân đầy kỳ ngộ. Không cần khổ tu như người thường, hắn sở hữu phương thức trở nên mạnh mẽ vô cùng đặc biệt. Từ đây, hành trình nghịch thiên cải mệnh, vươn lên trong thế giới tu tiên chính thức bắt đầu! Kênh chuyên chia sẻ truyện giải trí được sáng...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Đô thị / Ngôn tình"
+      ],
+      "subGenres": [
+        "Kiếm tu / Tông môn / Cẩu đạo",
+        "Đô thị âm nhạc / Showbiz"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/DaKVjTMmd6k/hqdefault.jpg",
+      "publishedAt": "2026-12-11T15:06:59+00:00",
+      "updatedAt": "2026-12-11T15:06:59+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "FULL 3H | Tu Tiên Kiểu Mới: Sờ Thi Thể, Tu Vi Tăng Vọt!",
+          "url": "https://www.youtube.com/watch?v=DaKVjTMmd6k",
+          "id": "DaKVjTMmd6k",
+          "duration": 11222,
+          "durationStr": "3:07:02",
+          "publishedAt": "2026-12-11T15:06:59+00:00",
+          "views": 40,
+          "likes": 2,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_10013",
+      "title": "[Full] Xuyên Không Vào Thế Giới Thần Hào Đụng Độ Đám Nam Chính Có Hệ Thống Tôi Có 110! | MyCherrySub",
+      "channelId": "mycherrysub2",
+      "channelName": "Bản Tin Cherry",
+      "channelUrl": "https://www.youtube.com/@MyCherrySub2",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 6562,
+      "totalDurationStr": "1 giờ 49 phút",
+      "totalViews": 71,
+      "totalLikes": 8,
+      "review": "📽Phim: [Full] Xuyên Không Vào Thế Giới Thần Hào Đụng Độ Đám Nam Chính Có Hệ Thống Tôi Có 110! | MyCherrySub 🚀 Mọi người xem phim vui vẻ nhé ạ! 🚧 Hình thu nhỏ được tạo bởi AI chỉ mang tính chất MINH HỌA về NỘI DUNG có trong câu chuyện ❌Vui lòng không reup dưới mọi hình thức. ❗Thumbnails are for illustrative purposes only regarding the story content. ❓The...",
+      "genres": [
+        "Đô thị / Ngôn tình",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "subGenres": [
+        "Thần hào / Vả mặt"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/0Rx1UW2Eh2o/hqdefault.jpg",
+      "publishedAt": "2026-12-11T15:06:21+00:00",
+      "updatedAt": "2026-12-11T15:06:21+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "[Full] Xuyên Không Vào Thế Giới Thần Hào Đụng Độ Đám Nam Chính Có Hệ Thống Tôi Có 110! | MyCherrySub",
+          "url": "https://www.youtube.com/watch?v=0Rx1UW2Eh2o",
+          "id": "0Rx1UW2Eh2o",
+          "duration": 6562,
+          "durationStr": "1:49:22",
+          "publishedAt": "2026-12-11T15:06:21+00:00",
+          "views": 71,
+          "likes": 8,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_10012",
+      "title": "3 GIỜ 22 | Thanh Niên Thất Nghiệp Lau Tượng Thần - Được Hắc Bạch Vô Thường Nhận Làm Em Út",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 12171,
+      "totalDurationStr": "3 giờ 22 phút",
+      "totalViews": 124,
+      "totalLikes": 4,
+      "review": "( Cảnh giới : 📌 Tóm Tắt Phim: 🔥 Trần Hạo Vũ vốn là một thanh niên thất nghiệp, kiên định tin tưởng vào khoa học. Trong một lần vô tình lau bụi cho hai pho tượng Hắc Bạch Vô Thường, hắn bất ngờ được hai vị âm thần hiển linh nhận làm em út. 👁️ Nhờ sự giúp đỡ của hai vị âm thần, Trần Hạo Vũ khai mở Thiên Nhãn, có thể nhìn thấy hồn phách, công đức, quan vận,...",
+      "genres": [
+        "Hoạt hình 3D Chọn Lọc"
+      ],
+      "subGenres": [],
+      "thumbnail": "https://i4.ytimg.com/vi/_TH9V2jyFqE/hqdefault.jpg",
+      "publishedAt": "2026-12-11T15:00:31+00:00",
+      "updatedAt": "2026-12-11T15:00:31+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "3 GIỜ 22 | Thanh Niên Thất Nghiệp Lau Tượng Thần - Được Hắc Bạch Vô Thường Nhận Làm Em Út",
+          "url": "https://www.youtube.com/watch?v=_TH9V2jyFqE",
+          "id": "_TH9V2jyFqE",
+          "duration": 12171,
+          "durationStr": "3:22:51",
+          "publishedAt": "2026-12-11T15:00:31+00:00",
+          "views": 124,
+          "likes": 4,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_10011",
       "title": "Vừa Xuất Quan Đã Vô Địch, Thu Nhận Đệ Tử Bá Chủ Vạn Giới!",
@@ -3740,7 +3861,7 @@
       "thumbnail": "https://i2.ytimg.com/vi/UG4_5OA_XVw/hqdefault.jpg",
       "publishedAt": "2026-12-10T15:09:00+00:00",
       "updatedAt": "2026-12-10T15:09:00+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -149846,7 +149967,7 @@
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 7200,
       "totalDurationStr": "2 giờ 00 phút",
-      "totalViews": 5541,
+      "totalViews": 5544,
       "totalLikes": 82,
       "review": "Today, let's explore the episode | Transmigrating to the Beast Taming World, Possessing an SSSS-Level God-Level Evolution System",
       "genres": [
@@ -149870,7 +149991,7 @@
           "duration": 7200,
           "durationStr": "2:00:00",
           "publishedAt": "2026-11-02T00:00:00+00:00",
-          "views": 5541,
+          "views": 5544,
           "likes": 82,
           "isRedundant": false
         }
