@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 9716,
+    "totalFilms": 9717,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-11T05:01:16.633924+00:00",
+    "lastUpdated": "2026-12-11T05:15:53.999218+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -130,7 +130,7 @@
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 797
+      "filmCount": 798
     },
     {
       "id": "naophangtutien",
@@ -310,6 +310,48 @@
     }
   ],
   "films": [
+    {
+      "id": "film_9986",
+      "title": "10 GIỜ 23 THỎA MÃN | Bị Kéo Lên Đoàn Tàu Tử Vong - Đọc Trộm Tin Nhắn Quỷ Dị, Liên Tục Phá Ải",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 37388,
+      "totalDurationStr": "10 giờ 23 phút",
+      "totalViews": 393,
+      "totalLikes": 32,
+      "review": "( Cảnh giới : 📌 Tóm Tắt Phim: 🔥 Bạch Cáp vốn là một chuyên viên trắc nghiệm tâm lý, bất ngờ bị đưa lên đoàn tàu sinh tồn quỷ dị. Mỗi khi đoàn tàu đến một nhà ga, hành khách phải xuống xe hoàn thành nhiệm vụ và tìm kiếm đường sống giữa những quy tắc chết người. 📱 Ngay khi trò chơi bắt đầu, Bạch Cáp bất ngờ được kéo vào nhóm quản lý trò chơi tân thủ 04....",
+      "genres": [
+        "Quỷ dị / Linh dị",
+        "Sinh tồn / Mạt thế"
+      ],
+      "subGenres": [
+        "Sinh tồn xa lộ / Xe cộ",
+        "Quy tắc quái đàm / Kinh dị"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/SJxwckoNHS4/hqdefault.jpg",
+      "publishedAt": "2026-12-11T05:00:31+00:00",
+      "updatedAt": "2026-12-11T05:00:31+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "10 GIỜ 23 THỎA MÃN | Bị Kéo Lên Đoàn Tàu Tử Vong - Đọc Trộm Tin Nhắn Quỷ Dị, Liên Tục Phá Ải",
+          "url": "https://www.youtube.com/watch?v=SJxwckoNHS4",
+          "id": "SJxwckoNHS4",
+          "duration": 37388,
+          "durationStr": "10:23:08",
+          "publishedAt": "2026-12-11T05:00:31+00:00",
+          "views": 393,
+          "likes": 32,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_6741",
       "title": "【Mùa 3】Trường Sinh Giữa Vũ Trụ: Chỉ Cần Sống Đủ Lâu, Ta Có Thể Xưng Bá Toàn Bộ Ngân Hà!",
