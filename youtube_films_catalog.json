@@ -6,7 +6,7 @@
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-11T10:45:34.371706+00:00",
+    "lastUpdated": "2026-12-11T11:01:03.372446+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -310,6 +310,138 @@
     }
   ],
   "films": [
+    {
+      "id": "film_6969",
+      "title": "Mạt Thế Thao Túng Máu: Giả Phế Vật Nửa Tháng Bật Hệ Thống Độ Xe Thành Pháo Đài | Đậu Đậu Vietsub",
+      "channelId": "daudauvietsub",
+      "channelName": "Đậu Đậu Vietsub",
+      "channelUrl": "https://www.youtube.com/@daudau.vietsub",
+      "playlistUrl": null,
+      "totalParts": 2,
+      "partsStr": "2 phần",
+      "totalDurationSec": 27300,
+      "totalDurationStr": "7 giờ 35 phút",
+      "totalViews": 59,
+      "totalLikes": 3,
+      "review": "Mạt Thế Thao Túng Máu: Giả Phế Vật Nửa Tháng Bật Hệ Thống Độ Xe Thành Pháo Đài | Đậu Đậu Vietsub 📋 TÓM TẮT : Lâm Diệp giả yếu giữa mạt thế, kích hoạt hệ thống sát lục, độ xe thành pháo đài, thao túng máu quét sạch quỷ dị và kẻ thù để vươn lên làm bá chủ 📋 THÔNG ĐIỆP TÍCH CỰC * Dù bị người đời gắn mác hay rơi vào nghịch cảnh khắc nghiệt, giá trị của bạn...",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/uFxfsn9GiX8/hqdefault.jpg",
+      "publishedAt": "2026-11-30T03:00:39+00:00",
+      "updatedAt": "2026-12-11T11:00:02+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Mạt Thế Thao Túng Máu: Giả Phế Vật Nửa Tháng Bật Hệ Thống Độ Xe Thành Pháo Đài | Đậu Đậu Vietsub",
+          "url": "https://www.youtube.com/watch?v=uFxfsn9GiX8",
+          "id": "uFxfsn9GiX8",
+          "duration": 9475,
+          "durationStr": "2:37:55",
+          "publishedAt": "2026-11-30T03:00:39+00:00",
+          "views": 59,
+          "likes": 3,
+          "isRedundant": false
+        },
+        {
+          "index": 2,
+          "label": "Mùa 2",
+          "title": "Full Mùa 2 | Mạt Thế Thao Túng Máu Giả Phế Vật Nửa Tháng Bật Hệ Thống Độ Xe Thành Pháo Đài",
+          "url": "https://www.youtube.com/watch?v=5Jy39r82ms8",
+          "id": "5Jy39r82ms8",
+          "duration": 17825,
+          "durationStr": "4:57:05",
+          "publishedAt": "2026-12-11T11:00:02+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "daudauvietsub",
+          "channelName": "Đậu Đậu Vietsub"
+        }
+      ],
+      "subGenres": [],
+      "channelIds": [
+        "daudauvietsub"
+      ]
+    },
+    {
+      "id": "film_1667",
+      "title": "Sư Tôn Rõ Ràng Vô Địch, Sao Lại Nhát Như Kiến?",
+      "channelId": "melacreview",
+      "channelName": "Mễ Lạc Review",
+      "channelUrl": "https://www.youtube.com/@M%E1%BB%85L%E1%BA%A1cReview",
+      "playlistUrl": null,
+      "totalParts": 3,
+      "partsStr": "3 phần",
+      "totalDurationSec": 16886,
+      "totalDurationStr": "4 giờ 41 phút",
+      "review": "Sư Tôn Rõ Ràng Vô Địch, Sao Lại Nhát Như Kiến?",
+      "genres": [
+        "Tu tiên / Huyền huyễn"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/AXqRX0pvsgQ/hqdefault.jpg",
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 4",
+          "title": "Mùa 4 | Sư Tôn Rõ Ràng Vô Địch, Sao Lại Nhát Như Kiến?",
+          "url": "https://www.youtube.com/watch?v=AXqRX0pvsgQ",
+          "id": "AXqRX0pvsgQ",
+          "duration": 7520,
+          "durationStr": "2:05:20",
+          "isRedundant": false,
+          "views": 19100,
+          "likes": 93,
+          "publishedAt": "2026-09-29T00:00:00+00:00",
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        },
+        {
+          "index": 2,
+          "label": "Mùa 5",
+          "title": "Mùa 5 | Sư Tôn Rõ Ràng Vô Địch, Sao Lại Nhát Như Kiến?",
+          "url": "https://www.youtube.com/watch?v=eCwHAT4gmoE",
+          "id": "eCwHAT4gmoE",
+          "duration": 5084,
+          "durationStr": "1:24:44",
+          "isRedundant": false,
+          "views": 7878,
+          "likes": 21,
+          "publishedAt": "2026-10-30T00:00:00+00:00",
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        },
+        {
+          "index": 3,
+          "label": "Mùa 6",
+          "title": "Mùa 6 | Sư Tôn Rõ Ràng Vô Địch, Sao Lại Nhát Như Kiến?",
+          "url": "https://www.youtube.com/watch?v=yuqyf08eCG4",
+          "id": "yuqyf08eCG4",
+          "duration": 4282,
+          "durationStr": "1:11:22",
+          "publishedAt": "2026-12-11T10:55:27+00:00",
+          "views": 14,
+          "likes": 1,
+          "isRedundant": false,
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        }
+      ],
+      "totalViews": 26992,
+      "totalLikes": 115,
+      "publishedAt": "2026-09-29T00:00:00+00:00",
+      "updatedAt": "2026-12-11T10:55:27+00:00",
+      "isRecent24h": true,
+      "channelIds": [
+        "melacreview"
+      ],
+      "subGenres": [
+        "Kiếm tu / Tông môn / Cẩu đạo"
+      ]
+    },
     {
       "id": "film_9998",
       "title": "Nghỉ Việc Lên Núi Trồng Rau: Vừa Làm Tổ Cho Nhím, Hôm Sau Đã Có Một Bé Bạch Hổ Nằm Trong Chăn",
@@ -4198,7 +4330,7 @@
       "thumbnail": "https://i2.ytimg.com/vi/1B8i3Dik-K0/hqdefault.jpg",
       "publishedAt": "2026-12-10T11:00:24+00:00",
       "updatedAt": "2026-12-10T11:00:24+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -4240,7 +4372,7 @@
       "thumbnail": "https://i3.ytimg.com/vi/VdexeXpZSM4/hqdefault.jpg",
       "publishedAt": "2026-12-10T11:00:09+00:00",
       "updatedAt": "2026-12-10T11:00:09+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -36434,45 +36566,6 @@
           "publishedAt": "2026-11-30T03:33:18+00:00",
           "views": 16,
           "likes": 0,
-          "isRedundant": false
-        }
-      ],
-      "subGenres": []
-    },
-    {
-      "id": "film_6969",
-      "title": "Mạt Thế Thao Túng Máu: Giả Phế Vật Nửa Tháng Bật Hệ Thống Độ Xe Thành Pháo Đài | Đậu Đậu Vietsub",
-      "channelId": "daudauvietsub",
-      "channelName": "Đậu Đậu Vietsub",
-      "channelUrl": "https://www.youtube.com/@daudau.vietsub",
-      "playlistUrl": null,
-      "totalParts": 1,
-      "partsStr": "1 phần (Phần 1)",
-      "totalDurationSec": 9475,
-      "totalDurationStr": "2 giờ 37 phút",
-      "totalViews": 59,
-      "totalLikes": 3,
-      "review": "Mạt Thế Thao Túng Máu: Giả Phế Vật Nửa Tháng Bật Hệ Thống Độ Xe Thành Pháo Đài | Đậu Đậu Vietsub 📋 TÓM TẮT : Lâm Diệp giả yếu giữa mạt thế, kích hoạt hệ thống sát lục, độ xe thành pháo đài, thao túng máu quét sạch quỷ dị và kẻ thù để vươn lên làm bá chủ 📋 THÔNG ĐIỆP TÍCH CỰC * Dù bị người đời gắn mác hay rơi vào nghịch cảnh khắc nghiệt, giá trị của bạn...",
-      "genres": [
-        "Sinh tồn / Mạt thế",
-        "Hệ thống / Thức tỉnh"
-      ],
-      "thumbnail": "https://i2.ytimg.com/vi/uFxfsn9GiX8/hqdefault.jpg",
-      "publishedAt": "2026-11-30T03:00:39+00:00",
-      "updatedAt": "2026-11-30T03:00:39+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 1",
-          "title": "Mạt Thế Thao Túng Máu: Giả Phế Vật Nửa Tháng Bật Hệ Thống Độ Xe Thành Pháo Đài | Đậu Đậu Vietsub",
-          "url": "https://www.youtube.com/watch?v=uFxfsn9GiX8",
-          "id": "uFxfsn9GiX8",
-          "duration": 9475,
-          "durationStr": "2:37:55",
-          "publishedAt": "2026-11-30T03:00:39+00:00",
-          "views": 59,
-          "likes": 3,
           "isRedundant": false
         }
       ],
@@ -161660,66 +161753,6 @@
         "thienanhstudio9"
       ],
       "subGenres": []
-    },
-    {
-      "id": "film_1667",
-      "title": "Sư Tôn Rõ Ràng Vô Địch, Sao Lại Nhát Như Kiến?",
-      "channelId": "melacreview",
-      "channelName": "Mễ Lạc Review",
-      "channelUrl": "https://www.youtube.com/@M%E1%BB%85L%E1%BA%A1cReview",
-      "playlistUrl": null,
-      "totalParts": 2,
-      "partsStr": "2 phần",
-      "totalDurationSec": 12604,
-      "totalDurationStr": "3 giờ 30 phút",
-      "review": "Sư Tôn Rõ Ràng Vô Địch, Sao Lại Nhát Như Kiến?",
-      "genres": [
-        "Tu tiên / Huyền huyễn"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/AXqRX0pvsgQ/hqdefault.jpg",
-      "parts": [
-        {
-          "index": 1,
-          "label": "Mùa 4",
-          "title": "Mùa 4 | Sư Tôn Rõ Ràng Vô Địch, Sao Lại Nhát Như Kiến?",
-          "url": "https://www.youtube.com/watch?v=AXqRX0pvsgQ",
-          "id": "AXqRX0pvsgQ",
-          "duration": 7520,
-          "durationStr": "2:05:20",
-          "isRedundant": false,
-          "views": 19100,
-          "likes": 93,
-          "publishedAt": "2026-09-29T00:00:00+00:00",
-          "channelId": "melacreview",
-          "channelName": "Mễ Lạc Review"
-        },
-        {
-          "index": 2,
-          "label": "Mùa 5",
-          "title": "Mùa 5 | Sư Tôn Rõ Ràng Vô Địch, Sao Lại Nhát Như Kiến?",
-          "url": "https://www.youtube.com/watch?v=eCwHAT4gmoE",
-          "id": "eCwHAT4gmoE",
-          "duration": 5084,
-          "durationStr": "1:24:44",
-          "isRedundant": false,
-          "views": 7878,
-          "likes": 21,
-          "publishedAt": "2026-10-30T00:00:00+00:00",
-          "channelId": "melacreview",
-          "channelName": "Mễ Lạc Review"
-        }
-      ],
-      "totalViews": 26978,
-      "totalLikes": 114,
-      "publishedAt": "2026-09-29T00:00:00+00:00",
-      "updatedAt": "2026-10-30T00:00:00+00:00",
-      "isRecent24h": false,
-      "channelIds": [
-        "melacreview"
-      ],
-      "subGenres": [
-        "Kiếm tu / Tông môn / Cẩu đạo"
-      ]
     },
     {
       "id": "film_1668",
