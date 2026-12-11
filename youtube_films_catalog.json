@@ -6,7 +6,7 @@
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-11T01:01:03.684716+00:00",
+    "lastUpdated": "2026-12-11T01:15:39.995612+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -311,6 +311,97 @@
   ],
   "films": [
     {
+      "id": "film_390",
+      "title": "Cao Võ: Thức Tỉnh Trảm Long Kiếm SSS, Ta Một Bước Thành Thiên Tài!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 4,
+      "partsStr": "4 phần",
+      "totalDurationSec": 77586,
+      "totalDurationStr": "21 giờ 33 phút",
+      "totalViews": 100634,
+      "totalLikes": 372,
+      "review": "( Cảnh giới : 📌 Tóm Tắt Phim: 🔥 *CAO VÕ THỨC TỈNH THIÊN PHÚ – TA NHẬN NGAY CẤP SSS! | SS1–SS2* ⚔️ *Thẩm Tinh Vũ* xuyên không đến Lam Tinh, thế giới linh khí hồi sinh, nơi nhân loại thức tỉnh thiên phú để trở thành Linh Võ Giả. Từng bị cả trường chế giễu là kẻ si tình, hắn bất ngờ kích hoạt **Hệ Thống Hỗ Trợ Mạnh Nhất**! 🔥 Sau khi hoàn thành nhiệm vụ tân...",
+      "genres": [
+        "Hệ thống / Thức tỉnh",
+        "Cao võ / Dị năng"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/0URFYq4oKSc/hqdefault.jpg",
+      "publishedAt": "2026-11-16T00:00:00+00:00",
+      "updatedAt": "2026-12-11T01:00:33+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "10 GIỜ 30 THỎA MÃN | Cao Võ: Thức Tỉnh Trảm Long Kiếm SSS, Ta Một Bước Thành Thiên Tài!",
+          "url": "https://www.youtube.com/watch?v=0URFYq4oKSc",
+          "id": "0URFYq4oKSc",
+          "duration": 37591,
+          "durationStr": "10:26:31",
+          "publishedAt": "2026-11-16T00:00:00+00:00",
+          "views": 64000,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "2ksub",
+          "channelName": "2K Sub"
+        },
+        {
+          "index": 2,
+          "label": "Mùa 3",
+          "title": "SS3 | Cao Võ: Thức Tỉnh Trảm Long Kiếm SSS, Ta Một Bước Thành Thiên Tài!",
+          "url": "https://www.youtube.com/watch?v=q1QQwqs7mBM",
+          "id": "q1QQwqs7mBM",
+          "duration": 13100,
+          "durationStr": "3:38:20",
+          "publishedAt": "2026-11-27T02:00:31+00:00",
+          "views": 20114,
+          "likes": 202,
+          "isRedundant": false,
+          "channelId": "2ksub",
+          "channelName": "2K Sub"
+        },
+        {
+          "index": 3,
+          "label": "Mùa 4",
+          "title": "SS4 | Cao Võ: Thức Tỉnh Trảm Long Kiếm SSS, Ta Một Bước Thành Thiên Tài!",
+          "url": "https://www.youtube.com/watch?v=obrVJf-ZaCs",
+          "id": "obrVJf-ZaCs",
+          "duration": 13419,
+          "durationStr": "3:43:39",
+          "publishedAt": "2026-12-04T03:00:02+00:00",
+          "views": 16458,
+          "likes": 168,
+          "isRedundant": false,
+          "channelId": "2ksub",
+          "channelName": "2K Sub"
+        },
+        {
+          "index": 4,
+          "label": "Mùa 5",
+          "title": "SS5 | Cao Võ: Thức Tỉnh Trảm Long Kiếm SSS, Ta Một Bước Thành Thiên Tài!",
+          "url": "https://www.youtube.com/watch?v=644aerP_tFA",
+          "id": "644aerP_tFA",
+          "duration": 13476,
+          "durationStr": "3:44:36",
+          "publishedAt": "2026-12-11T01:00:33+00:00",
+          "views": 62,
+          "likes": 2,
+          "isRedundant": false,
+          "channelId": "2ksub",
+          "channelName": "2K Sub"
+        }
+      ],
+      "channelIds": [
+        "2ksub"
+      ],
+      "subGenres": [
+        "Cơ giáp / Khoa huyễn / Tinh tế"
+      ]
+    },
+    {
       "id": "film_9979",
       "title": "Full End : Người Em Từng Hiểu Lầm Lại Là Người Thương Em Nhất",
       "channelId": "bestsub",
@@ -321,8 +412,8 @@
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 9308,
       "totalDurationStr": "2 giờ 35 phút",
-      "totalViews": 0,
-      "totalLikes": 0,
+      "totalViews": 19,
+      "totalLikes": 2,
       "review": "👉 Thông tin phim: Lâm Nguyệt Vu từng lầm tin bạn thân, tự tay đẩy người thiếu niên duy nhất thật lòng với mình ra xa. Cuối cùng, cô chỉ còn lại những vết thương lòng. Khi nhìn rõ bộ mặt thật sau lớp mặt nạ giả dối, cô quyết định thôi nhẫn nhịn và chủ động đến bên Hoắc Trúc Phong, chàng trai ngang tàng mà trong mắt chỉ có cô. Trước những mưu tính của...",
       "genres": [
         "Hoạt hình 3D Chọn Lọc"
@@ -342,8 +433,8 @@
           "duration": 9308,
           "durationStr": "2:35:08",
           "publishedAt": "2026-12-11T01:00:18+00:00",
-          "views": 0,
-          "likes": 0,
+          "views": 19,
+          "likes": 2,
           "isRedundant": false
         }
       ]
@@ -22179,82 +22270,6 @@
       "subGenres": [
         "Sinh tồn biển / Đảo hoang",
         "Tiến hóa quái thú / Ngự thú"
-      ]
-    },
-    {
-      "id": "film_390",
-      "title": "Cao Võ: Thức Tỉnh Trảm Long Kiếm SSS, Ta Một Bước Thành Thiên Tài!",
-      "channelId": "2ksub",
-      "channelName": "2K Sub",
-      "channelUrl": "https://www.youtube.com/@2KSUB2000",
-      "playlistUrl": null,
-      "totalParts": 3,
-      "partsStr": "3 phần",
-      "totalDurationSec": 64110,
-      "totalDurationStr": "17 giờ 48 phút",
-      "totalViews": 100572,
-      "totalLikes": 370,
-      "review": "( Cảnh giới : 📌 Tóm Tắt Phim: 🔥 *CAO VÕ THỨC TỈNH THIÊN PHÚ – TA NHẬN NGAY CẤP SSS! | SS1–SS2* ⚔️ *Thẩm Tinh Vũ* xuyên không đến Lam Tinh, thế giới linh khí hồi sinh, nơi nhân loại thức tỉnh thiên phú để trở thành Linh Võ Giả. Từng bị cả trường chế giễu là kẻ si tình, hắn bất ngờ kích hoạt **Hệ Thống Hỗ Trợ Mạnh Nhất**! 🔥 Sau khi hoàn thành nhiệm vụ tân...",
-      "genres": [
-        "Hệ thống / Thức tỉnh",
-        "Cao võ / Dị năng"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/0URFYq4oKSc/hqdefault.jpg",
-      "publishedAt": "2026-11-16T00:00:00+00:00",
-      "updatedAt": "2026-12-04T03:00:02+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 1",
-          "title": "10 GIỜ 30 THỎA MÃN | Cao Võ: Thức Tỉnh Trảm Long Kiếm SSS, Ta Một Bước Thành Thiên Tài!",
-          "url": "https://www.youtube.com/watch?v=0URFYq4oKSc",
-          "id": "0URFYq4oKSc",
-          "duration": 37591,
-          "durationStr": "10:26:31",
-          "publishedAt": "2026-11-16T00:00:00+00:00",
-          "views": 64000,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "2ksub",
-          "channelName": "2K Sub"
-        },
-        {
-          "index": 2,
-          "label": "Mùa 3",
-          "title": "SS3 | Cao Võ: Thức Tỉnh Trảm Long Kiếm SSS, Ta Một Bước Thành Thiên Tài!",
-          "url": "https://www.youtube.com/watch?v=q1QQwqs7mBM",
-          "id": "q1QQwqs7mBM",
-          "duration": 13100,
-          "durationStr": "3:38:20",
-          "publishedAt": "2026-11-27T02:00:31+00:00",
-          "views": 20114,
-          "likes": 202,
-          "isRedundant": false,
-          "channelId": "2ksub",
-          "channelName": "2K Sub"
-        },
-        {
-          "index": 3,
-          "label": "Mùa 4",
-          "title": "SS4 | Cao Võ: Thức Tỉnh Trảm Long Kiếm SSS, Ta Một Bước Thành Thiên Tài!",
-          "url": "https://www.youtube.com/watch?v=obrVJf-ZaCs",
-          "id": "obrVJf-ZaCs",
-          "duration": 13419,
-          "durationStr": "3:43:39",
-          "publishedAt": "2026-12-04T03:00:02+00:00",
-          "views": 16458,
-          "likes": 168,
-          "isRedundant": false,
-          "channelId": "2ksub",
-          "channelName": "2K Sub"
-        }
-      ],
-      "channelIds": [
-        "2ksub"
-      ],
-      "subGenres": [
-        "Cơ giáp / Khoa huyễn / Tinh tế"
       ]
     },
     {
