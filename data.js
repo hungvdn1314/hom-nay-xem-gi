@@ -6,7 +6,7 @@ window.FILMS_DATA = {
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-11T07:00:50.744814+00:00",
+    "lastUpdated": "2026-12-11T07:15:38.202784+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -321,8 +321,8 @@ window.FILMS_DATA = {
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 56603,
       "totalDurationStr": "15 giờ 43 phút",
-      "totalViews": 0,
-      "totalLikes": 0,
+      "totalViews": 256,
+      "totalLikes": 14,
       "review": "( Cảnh giới : 📌 Tóm Tắt Phim: 🔥 Tô Hàn sở hữu Thuần Dương Thánh Thể duy nhất trong kỷ nguyên, có tốc độ tu luyện vượt xa người thường và tiềm năng tiến hóa thành Thái Dương Thần Thể. Thế nhưng, người nữ nhân mà hắn hết lòng bồi dưỡng lại phản bội, giúp kẻ khác đoạt kiếm cốt rồi đẩy hắn xuống vực sâu vạn trượng. 💎 Dưới vực sâu Huyền Quang Bí Cảnh, Tô Hàn...",
       "genres": [
         "Tu tiên / Huyền huyễn",
@@ -346,8 +346,8 @@ window.FILMS_DATA = {
           "duration": 56603,
           "durationStr": "15:43:23",
           "publishedAt": "2026-12-11T07:00:01+00:00",
-          "views": 0,
-          "likes": 0,
+          "views": 256,
+          "likes": 14,
           "isRedundant": false
         }
       ]
