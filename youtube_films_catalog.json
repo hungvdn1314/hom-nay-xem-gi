@@ -6,7 +6,7 @@
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-11T21:30:44.840807+00:00",
+    "lastUpdated": "2026-12-11T21:45:46.726897+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -310,6 +310,97 @@
     }
   ],
   "films": [
+    {
+      "id": "film_684",
+      "title": "Tụ Bảo Tiên Bồn: Tạp Linh Căn Mới Là BOSS Thật Sự",
+      "channelId": "melacreview",
+      "channelName": "Mễ Lạc Review",
+      "channelUrl": "https://www.youtube.com/@M%E1%BB%85L%E1%BA%A1cReview",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLH-uJb6p88TU",
+      "totalParts": 4,
+      "partsStr": "4 phần",
+      "totalDurationSec": 75076,
+      "totalDurationStr": "20 giờ 51 phút",
+      "review": "Tạp Linh Căn Mới Là BOSS Thật Sự. (1 video (Mùa 12))",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Trò chơi / Phó bản"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/u3noNNH-7J0/hqdefault.jpg",
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 12",
+          "title": "Mùa 12 | Tụ Bảo Tiên Bồn: Tạp Linh Căn Mới Là BOSS Thật Sự",
+          "url": "https://www.youtube.com/watch?v=u3noNNH-7J0",
+          "id": "u3noNNH-7J0",
+          "duration": 22343,
+          "durationStr": "6:12:23",
+          "isRedundant": false,
+          "views": 18791,
+          "likes": 79,
+          "publishedAt": "2026-10-05T00:00:00+00:00",
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        },
+        {
+          "index": 2,
+          "label": "Mùa 16",
+          "title": "Mùa 16 | Tụ Bảo Tiên Bồn: Tạp Linh Căn Mới Là BOSS Thật Sự",
+          "url": "https://www.youtube.com/watch?v=EbuJM1hXoAc",
+          "id": "EbuJM1hXoAc",
+          "duration": 18663,
+          "durationStr": "5:11:03",
+          "publishedAt": "2026-11-13T23:55:09+00:00",
+          "isRedundant": false,
+          "views": 25815,
+          "likes": 246,
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        },
+        {
+          "index": 3,
+          "label": "Mùa 17",
+          "title": "Mùa 17 | Tụ Bảo Tiên Bồn: Tạp Linh Căn Mới Là BOSS Thật Sự",
+          "url": "https://www.youtube.com/watch?v=f1-f71IoCHI",
+          "id": "f1-f71IoCHI",
+          "duration": 20482,
+          "durationStr": "5:41:22",
+          "publishedAt": "2026-11-27T20:50:27+00:00",
+          "views": 33,
+          "likes": 1,
+          "isRedundant": false,
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        },
+        {
+          "index": 4,
+          "label": "Mùa 18",
+          "title": "Mùa 18 | Tụ Bảo Tiên Bồn: Tạp Linh Căn Mới Là BOSS Thật Sự",
+          "url": "https://www.youtube.com/watch?v=Ykvkf70MwjI",
+          "id": "Ykvkf70MwjI",
+          "duration": 13588,
+          "durationStr": "3:46:28",
+          "publishedAt": "2026-12-11T21:33:59+00:00",
+          "views": 24,
+          "likes": 4,
+          "isRedundant": false,
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        }
+      ],
+      "updatedAt": "2026-12-11T21:33:59+00:00",
+      "isRecent24h": true,
+      "publishedAt": "2026-10-05T00:00:00+00:00",
+      "totalViews": 44663,
+      "totalLikes": 330,
+      "channelIds": [
+        "melacreview"
+      ],
+      "subGenres": [
+        "Kiếm tu / Tông môn / Cẩu đạo"
+      ]
+    },
     {
       "id": "film_93",
       "title": "Thiên Đạo Dư Đồ: Phàm Nhân Vấn Đạo",
@@ -46665,82 +46756,6 @@
       "subGenres": [
         "Kiếm tu / Tông môn / Cẩu đạo",
         "Đô thị âm nhạc / Showbiz"
-      ]
-    },
-    {
-      "id": "film_684",
-      "title": "Tụ Bảo Tiên Bồn: Tạp Linh Căn Mới Là BOSS Thật Sự",
-      "channelId": "melacreview",
-      "channelName": "Mễ Lạc Review",
-      "channelUrl": "https://www.youtube.com/@M%E1%BB%85L%E1%BA%A1cReview",
-      "playlistUrl": "https://www.youtube.com/playlist?list=PLH-uJb6p88TU",
-      "totalParts": 3,
-      "partsStr": "3 phần",
-      "totalDurationSec": 61488,
-      "totalDurationStr": "17 giờ 04 phút",
-      "review": "Tạp Linh Căn Mới Là BOSS Thật Sự. (1 video (Mùa 12))",
-      "genres": [
-        "Tu tiên / Huyền huyễn",
-        "Trò chơi / Phó bản"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/u3noNNH-7J0/hqdefault.jpg",
-      "parts": [
-        {
-          "index": 1,
-          "label": "Mùa 12",
-          "title": "Mùa 12 | Tụ Bảo Tiên Bồn: Tạp Linh Căn Mới Là BOSS Thật Sự",
-          "url": "https://www.youtube.com/watch?v=u3noNNH-7J0",
-          "id": "u3noNNH-7J0",
-          "duration": 22343,
-          "durationStr": "6:12:23",
-          "isRedundant": false,
-          "views": 18791,
-          "likes": 79,
-          "publishedAt": "2026-10-05T00:00:00+00:00",
-          "channelId": "melacreview",
-          "channelName": "Mễ Lạc Review"
-        },
-        {
-          "index": 2,
-          "label": "Mùa 16",
-          "title": "Mùa 16 | Tụ Bảo Tiên Bồn: Tạp Linh Căn Mới Là BOSS Thật Sự",
-          "url": "https://www.youtube.com/watch?v=EbuJM1hXoAc",
-          "id": "EbuJM1hXoAc",
-          "duration": 18663,
-          "durationStr": "5:11:03",
-          "publishedAt": "2026-11-13T23:55:09+00:00",
-          "isRedundant": false,
-          "views": 25815,
-          "likes": 246,
-          "channelId": "melacreview",
-          "channelName": "Mễ Lạc Review"
-        },
-        {
-          "index": 3,
-          "label": "Mùa 17",
-          "title": "Mùa 17 | Tụ Bảo Tiên Bồn: Tạp Linh Căn Mới Là BOSS Thật Sự",
-          "url": "https://www.youtube.com/watch?v=f1-f71IoCHI",
-          "id": "f1-f71IoCHI",
-          "duration": 20482,
-          "durationStr": "5:41:22",
-          "publishedAt": "2026-11-27T20:50:27+00:00",
-          "views": 33,
-          "likes": 1,
-          "isRedundant": false,
-          "channelId": "melacreview",
-          "channelName": "Mễ Lạc Review"
-        }
-      ],
-      "updatedAt": "2026-11-27T20:50:27+00:00",
-      "isRecent24h": false,
-      "publishedAt": "2026-10-05T00:00:00+00:00",
-      "totalViews": 44639,
-      "totalLikes": 326,
-      "channelIds": [
-        "melacreview"
-      ],
-      "subGenres": [
-        "Kiếm tu / Tông môn / Cẩu đạo"
       ]
     },
     {
