@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 9735,
+    "totalFilms": 9737,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-11T12:45:40.891768+00:00",
+    "lastUpdated": "2026-12-11T13:00:58.915918+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -130,7 +130,7 @@
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 805
+      "filmCount": 806
     },
     {
       "id": "naophangtutien",
@@ -154,7 +154,7 @@
       "id": "daudauvietsub",
       "name": "Đậu Đậu Vietsub",
       "url": "https://www.youtube.com/@daudau.vietsub",
-      "filmCount": 427
+      "filmCount": 428
     },
     {
       "id": "godsub",
@@ -310,6 +310,89 @@
     }
   ],
   "films": [
+    {
+      "id": "film_10006",
+      "title": "Huyết Mạch Quỷ Đế: Từ Phế Vật Trở Thành Kẻ Nắm Giữ Quỷ Khí Siêu Hạn | Đậu Đậu Vietsub",
+      "channelId": "daudauvietsub",
+      "channelName": "Đậu Đậu Vietsub",
+      "channelUrl": "https://www.youtube.com/@daudau.vietsub",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 12848,
+      "totalDurationStr": "3 giờ 34 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "Huyết Mạch Quỷ Đế: Từ Phế Vật Trở Thành Kẻ Nắm Giữ Quỷ Khí Siêu Hạn | Đậu Đậu Vietsub 📋 TÓM TẮT : Lục Dã, thiên phú 0.01 nhưng được 18 đời tổ tiên Quỷ Đế chống lưng, liên tiếp phá đảo phó bản kinh dị, thu phục quỷ vương và khuấy đảo Học Viện Sơn Quỷ 📋 THÔNG ĐIỆP TÍCH CỰC * Dù bị người đời gắn mác hay rơi vào nghịch cảnh khắc nghiệt, giá trị của bạn vẫn...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Quỷ dị / Linh dị"
+      ],
+      "subGenres": [
+        "Quy tắc quái đàm / Kinh dị",
+        "Toàn dân chuyển chức / Lãnh chúa"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/KD1GjEqPW_k/hqdefault.jpg",
+      "publishedAt": "2026-12-11T13:00:26+00:00",
+      "updatedAt": "2026-12-11T13:00:26+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Huyết Mạch Quỷ Đế: Từ Phế Vật Trở Thành Kẻ Nắm Giữ Quỷ Khí Siêu Hạn | Đậu Đậu Vietsub",
+          "url": "https://www.youtube.com/watch?v=KD1GjEqPW_k",
+          "id": "KD1GjEqPW_k",
+          "duration": 12848,
+          "durationStr": "3:34:08",
+          "publishedAt": "2026-12-11T13:00:26+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_10005",
+      "title": "11 GIỜ 36 THỎA MÃN | Cùng Thanh Mai Xuyên Không - Khởi Đầu Một Nhà Cây, Thức Tỉnh Thiên Phú",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 41784,
+      "totalDurationStr": "11 giờ 36 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "( Cảnh giới : 📌 Tóm Tắt Phim: 🔥 Vương Bình An là một cựu quân nhân vừa trở lại đô thị, bất ngờ được thanh mai trúc mã Lạc Ninh Tuyết thuê làm vệ sĩ thân cận với mức lương hậu hĩnh. Nào ngờ cả hai lại bị dịch chuyển đến một thế giới xa lạ và buộc phải tham gia trò chơi sinh tồn toàn cầu. 🌳 Mỗi đội sinh tồn gồm hai người, khởi đầu với một căn nhà cây....",
+      "genres": [
+        "Đô thị / Ngôn tình",
+        "Xuyên không / Trọng sinh"
+      ],
+      "subGenres": [
+        "Tổng tài / Hào môn / Học đường"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/leab60NZbuo/hqdefault.jpg",
+      "publishedAt": "2026-12-11T13:00:05+00:00",
+      "updatedAt": "2026-12-11T13:00:05+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "11 GIỜ 36 THỎA MÃN | Cùng Thanh Mai Xuyên Không - Khởi Đầu Một Nhà Cây, Thức Tỉnh Thiên Phú",
+          "url": "https://www.youtube.com/watch?v=leab60NZbuo",
+          "id": "leab60NZbuo",
+          "duration": 41784,
+          "durationStr": "11:36:24",
+          "publishedAt": "2026-12-11T13:00:05+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_10003",
       "title": "Full P4 01~149 | Bị Khinh Là Tiểu Thư Bệnh Yếu, Nào Ngờ Diêm Vương Đích Thân Chống Lưng",
@@ -3738,7 +3821,7 @@
       "thumbnail": "https://i2.ytimg.com/vi/MBBwOTfOrzw/hqdefault.jpg",
       "publishedAt": "2026-12-10T13:00:06+00:00",
       "updatedAt": "2026-12-10T13:00:06+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3779,7 +3862,7 @@
       "thumbnail": "https://i1.ytimg.com/vi/hf8Ea1TUmfg/hqdefault.jpg",
       "publishedAt": "2026-12-10T12:50:19+00:00",
       "updatedAt": "2026-12-10T12:50:19+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
