@@ -6,7 +6,7 @@
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-11T17:30:52.069120+00:00",
+    "lastUpdated": "2026-12-11T17:45:55.584911+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -310,6 +310,97 @@
     }
   ],
   "films": [
+    {
+      "id": "film_309",
+      "title": "Bị Cha Mẹ Ruồng Bỏ, Ta Nhập Ma Thức Tỉnh Hệ Thống, Từ Phế Vật Thành Ma Thần!",
+      "channelId": "2ksub",
+      "channelIds": [
+        "2ksub"
+      ],
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 4,
+      "partsStr": "4 phần",
+      "totalDurationSec": 125501,
+      "totalDurationStr": "34 giờ 51 phút",
+      "totalViews": 172366,
+      "totalLikes": 25,
+      "review": "( Cảnh giới : Nhất Cảnh — Bàn Sơn Nhị Cảnh — Hám Nhạc Tam Cảnh — Huyền Chỉ Tứ Cảnh — Động Thiên Ngũ Cảnh — Luân Hải Lục Cảnh — Vô Cự Thất Cảnh — Thần Tàng Bát Cảnh — Trảm Ngã Cửu Cảnh — Phong Vương Thập Cảnh — Nhân Gian Đại Đế 📌 Tóm Tắt Phim: *BỊ CHA MẸ RUỒNG BỎ – TA NHẬP MA!* Diệp Thu xuyên không đến thế giới tu tiên, nhưng lại mang thân phận của một...",
+      "genres": [
+        "Hệ thống / Thức tỉnh",
+        "Tu tiên / Huyền huyễn"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/A5w-NmPA38c/hqdefault.jpg",
+      "publishedAt": "2026-11-02T00:00:00+00:00",
+      "updatedAt": "2026-12-11T17:37:52+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "17H THỎA MÃN | Bị Cha Mẹ Ruồng Bỏ, Ta Nhập Ma Thức Tỉnh Hệ Thống, Từ Phế Vật Thành Ma Thần!",
+          "url": "https://www.youtube.com/watch?v=A5w-NmPA38c",
+          "id": "A5w-NmPA38c",
+          "duration": 62494,
+          "durationStr": "17:21:34",
+          "publishedAt": "2026-11-02T00:00:00+00:00",
+          "views": 143000,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "2ksub",
+          "channelName": "2K Sub"
+        },
+        {
+          "index": 2,
+          "label": "Mùa 3",
+          "title": "SS3 | Bị Cha Mẹ Ruồng Bỏ, Ta Nhập Ma Thức Tỉnh Hệ Thống, Từ Phế Vật Thành Ma Thần!",
+          "url": "https://www.youtube.com/watch?v=ph44c2G33c0",
+          "id": "ph44c2G33c0",
+          "duration": 16897,
+          "durationStr": "4:41:37",
+          "publishedAt": "2026-11-17T00:00:00+00:00",
+          "views": 29000,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "2ksub",
+          "channelName": "2K Sub"
+        },
+        {
+          "index": 3,
+          "label": "Mùa 4",
+          "title": "SS4 | Bị Cha Mẹ Ruồng Bỏ, Ta Nhập Ma Thức Tỉnh Hệ Thống, Từ Phế Vật Thành Ma Thần!",
+          "url": "https://www.youtube.com/watch?v=J7AL7PZCXgk",
+          "id": "J7AL7PZCXgk",
+          "duration": 23844,
+          "durationStr": "6:37:24",
+          "publishedAt": "2026-11-25T17:58:00+00:00",
+          "views": 271,
+          "likes": 20,
+          "isRedundant": false,
+          "channelId": "2ksub",
+          "channelName": "2K Sub"
+        },
+        {
+          "index": 4,
+          "label": "Mùa 5",
+          "title": "SS5 | Bị Cha Mẹ Ruồng Bỏ, Ta Nhập Ma Thức Tỉnh Hệ Thống, Từ Phế Vật Thành Ma Thần!",
+          "url": "https://www.youtube.com/watch?v=vYMBHVYiUm8",
+          "id": "vYMBHVYiUm8",
+          "duration": 22266,
+          "durationStr": "6:11:06",
+          "publishedAt": "2026-12-11T17:37:52+00:00",
+          "views": 95,
+          "likes": 5,
+          "isRedundant": false,
+          "channelId": "2ksub",
+          "channelName": "2K Sub"
+        }
+      ],
+      "subGenres": [
+        "Kiếm tu / Tông môn / Cẩu đạo"
+      ]
+    },
     {
       "id": "film_95",
       "title": "Hai Phế Vật Không Linh Căn, Nhờ Một Bình Xanh Cùng Nhau Bước Lên Con Đường Tu Tiên",
@@ -52995,82 +53086,6 @@
         "tusvietsub"
       ],
       "subGenres": []
-    },
-    {
-      "id": "film_309",
-      "title": "Bị Cha Mẹ Ruồng Bỏ, Ta Nhập Ma Thức Tỉnh Hệ Thống, Từ Phế Vật Thành Ma Thần!",
-      "channelId": "2ksub",
-      "channelIds": [
-        "2ksub"
-      ],
-      "channelName": "2K Sub",
-      "channelUrl": "https://www.youtube.com/@2KSUB2000",
-      "playlistUrl": null,
-      "totalParts": 3,
-      "partsStr": "3 phần",
-      "totalDurationSec": 103235,
-      "totalDurationStr": "28 giờ 40 phút",
-      "totalViews": 172271,
-      "totalLikes": 20,
-      "review": "( Cảnh giới : Nhất Cảnh — Bàn Sơn Nhị Cảnh — Hám Nhạc Tam Cảnh — Huyền Chỉ Tứ Cảnh — Động Thiên Ngũ Cảnh — Luân Hải Lục Cảnh — Vô Cự Thất Cảnh — Thần Tàng Bát Cảnh — Trảm Ngã Cửu Cảnh — Phong Vương Thập Cảnh — Nhân Gian Đại Đế 📌 Tóm Tắt Phim: *BỊ CHA MẸ RUỒNG BỎ – TA NHẬP MA!* Diệp Thu xuyên không đến thế giới tu tiên, nhưng lại mang thân phận của một...",
-      "genres": [
-        "Hệ thống / Thức tỉnh",
-        "Tu tiên / Huyền huyễn"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/A5w-NmPA38c/hqdefault.jpg",
-      "publishedAt": "2026-11-02T00:00:00+00:00",
-      "updatedAt": "2026-11-25T17:58:00+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 1",
-          "title": "17H THỎA MÃN | Bị Cha Mẹ Ruồng Bỏ, Ta Nhập Ma Thức Tỉnh Hệ Thống, Từ Phế Vật Thành Ma Thần!",
-          "url": "https://www.youtube.com/watch?v=A5w-NmPA38c",
-          "id": "A5w-NmPA38c",
-          "duration": 62494,
-          "durationStr": "17:21:34",
-          "publishedAt": "2026-11-02T00:00:00+00:00",
-          "views": 143000,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "2ksub",
-          "channelName": "2K Sub"
-        },
-        {
-          "index": 2,
-          "label": "Mùa 3",
-          "title": "SS3 | Bị Cha Mẹ Ruồng Bỏ, Ta Nhập Ma Thức Tỉnh Hệ Thống, Từ Phế Vật Thành Ma Thần!",
-          "url": "https://www.youtube.com/watch?v=ph44c2G33c0",
-          "id": "ph44c2G33c0",
-          "duration": 16897,
-          "durationStr": "4:41:37",
-          "publishedAt": "2026-11-17T00:00:00+00:00",
-          "views": 29000,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "2ksub",
-          "channelName": "2K Sub"
-        },
-        {
-          "index": 3,
-          "label": "Mùa 4",
-          "title": "SS4 | Bị Cha Mẹ Ruồng Bỏ, Ta Nhập Ma Thức Tỉnh Hệ Thống, Từ Phế Vật Thành Ma Thần!",
-          "url": "https://www.youtube.com/watch?v=J7AL7PZCXgk",
-          "id": "J7AL7PZCXgk",
-          "duration": 23844,
-          "durationStr": "6:37:24",
-          "publishedAt": "2026-11-25T17:58:00+00:00",
-          "views": 271,
-          "likes": 20,
-          "isRedundant": false,
-          "channelId": "2ksub",
-          "channelName": "2K Sub"
-        }
-      ],
-      "subGenres": [
-        "Kiếm tu / Tông môn / Cẩu đạo"
-      ]
     },
     {
       "id": "film_6545",
