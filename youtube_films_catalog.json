@@ -6,7 +6,7 @@
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-11T13:15:42.483905+00:00",
+    "lastUpdated": "2026-12-11T13:30:53.000873+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -3821,7 +3821,7 @@
       "thumbnail": "https://i2.ytimg.com/vi/upPbPN3Kvv0/hqdefault.jpg",
       "publishedAt": "2026-12-10T13:30:29+00:00",
       "updatedAt": "2026-12-10T13:30:29+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
