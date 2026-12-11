@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 9729,
+    "totalFilms": 9730,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-11T11:01:03.372446+00:00",
+    "lastUpdated": "2026-12-11T11:15:56.468757+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -130,7 +130,7 @@ window.FILMS_DATA = {
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 803
+      "filmCount": 804
     },
     {
       "id": "naophangtutien",
@@ -311,6 +311,46 @@ window.FILMS_DATA = {
   ],
   "films": [
     {
+      "id": "film_9999",
+      "title": "14 GIỜ 18 THỎA MÃN | Xuyên Không Thành Sử Quan Đại Đường - Càng Muốn Từ Quan, Càng Được Trọng Dụng",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 51538,
+      "totalDurationStr": "14 giờ 18 phút",
+      "totalViews": 244,
+      "totalLikes": 20,
+      "review": "( Cảnh giới : 📌 Tóm Tắt Phim: 🔥 Xuyên không về Đại Đường vào năm Vũ Đức thứ chín, nhân vật chính bất ngờ trở thành một Khởi Cư Xá Nhân phụ trách ghi chép sử sách. Đúng lúc Lý Thế Dân phát động biến cố Huyền Vũ Môn, hắn suýt mất mạng vì những ghi chép bất lợi cho Tần Vương. 💎 Nhờ sự hỗ trợ của Đậu Quả cùng kiến thức hiện đại, hắn đưa ra bốn kế sách giúp...",
+      "genres": [
+        "Xuyên không / Trọng sinh"
+      ],
+      "subGenres": [
+        "Cung đấu / Triều đình / Cổ đại"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/9UflUQDYZzQ/hqdefault.jpg",
+      "publishedAt": "2026-12-11T11:00:02+00:00",
+      "updatedAt": "2026-12-11T11:00:02+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "14 GIỜ 18 THỎA MÃN | Xuyên Không Thành Sử Quan Đại Đường - Càng Muốn Từ Quan, Càng Được Trọng Dụng",
+          "url": "https://www.youtube.com/watch?v=9UflUQDYZzQ",
+          "id": "9UflUQDYZzQ",
+          "duration": 51538,
+          "durationStr": "14:18:58",
+          "publishedAt": "2026-12-11T11:00:02+00:00",
+          "views": 244,
+          "likes": 20,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
       "id": "film_6969",
       "title": "Mạt Thế Thao Túng Máu: Giả Phế Vật Nửa Tháng Bật Hệ Thống Độ Xe Thành Pháo Đài | Đậu Đậu Vietsub",
       "channelId": "daudauvietsub",
@@ -321,8 +361,8 @@ window.FILMS_DATA = {
       "partsStr": "2 phần",
       "totalDurationSec": 27300,
       "totalDurationStr": "7 giờ 35 phút",
-      "totalViews": 59,
-      "totalLikes": 3,
+      "totalViews": 194,
+      "totalLikes": 19,
       "review": "Mạt Thế Thao Túng Máu: Giả Phế Vật Nửa Tháng Bật Hệ Thống Độ Xe Thành Pháo Đài | Đậu Đậu Vietsub 📋 TÓM TẮT : Lâm Diệp giả yếu giữa mạt thế, kích hoạt hệ thống sát lục, độ xe thành pháo đài, thao túng máu quét sạch quỷ dị và kẻ thù để vươn lên làm bá chủ 📋 THÔNG ĐIỆP TÍCH CỰC * Dù bị người đời gắn mác hay rơi vào nghịch cảnh khắc nghiệt, giá trị của bạn...",
       "genres": [
         "Sinh tồn / Mạt thế",
@@ -355,8 +395,8 @@ window.FILMS_DATA = {
           "duration": 17825,
           "durationStr": "4:57:05",
           "publishedAt": "2026-12-11T11:00:02+00:00",
-          "views": 0,
-          "likes": 0,
+          "views": 135,
+          "likes": 16,
           "isRedundant": false,
           "channelId": "daudauvietsub",
           "channelName": "Đậu Đậu Vietsub"
@@ -149299,7 +149339,7 @@ window.FILMS_DATA = {
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 7200,
       "totalDurationStr": "2 giờ 00 phút",
-      "totalViews": 5539,
+      "totalViews": 5534,
       "totalLikes": 82,
       "review": "Today, let's explore the episode | Transmigrating to the Beast Taming World, Possessing an SSSS-Level God-Level Evolution System",
       "genres": [
@@ -149323,7 +149363,7 @@ window.FILMS_DATA = {
           "duration": 7200,
           "durationStr": "2:00:00",
           "publishedAt": "2026-11-02T00:00:00+00:00",
-          "views": 5539,
+          "views": 5534,
           "likes": 82,
           "isRedundant": false
         }
