@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 9737,
+    "totalFilms": 9738,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-11T13:00:58.915918+00:00",
+    "lastUpdated": "2026-12-11T13:15:42.483905+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -282,7 +282,7 @@ window.FILMS_DATA = {
       "id": "tieuhotutien",
       "name": "Tiểu Hồ Tu Tiên",
       "url": "https://www.youtube.com/@tieuhotutien",
-      "filmCount": 376
+      "filmCount": 377
     },
     {
       "id": "konreview",
@@ -311,6 +311,48 @@ window.FILMS_DATA = {
   ],
   "films": [
     {
+      "id": "film_10007",
+      "title": "FULL 10H | Trọng Sinh Trước Mạt Thế, Mẹ Bỉm Thức Tỉnh Không Gian Tích Trữ Vật Tư!",
+      "channelId": "tieuhotutien",
+      "channelName": "Tiểu Hồ Tu Tiên",
+      "channelUrl": "https://www.youtube.com/@tieuhotutien",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 38796,
+      "totalDurationStr": "10 giờ 46 phút",
+      "totalViews": 92,
+      "totalLikes": 4,
+      "review": "Kênh chuyên chia sẻ truyện giải trí được sáng tạo và xây dựng bằng công nghệ AI. 🚫 Đề nghị người xem không bắt chước, làm theo hoặc áp dụng các hành động trong nội dung vào thực tế. 🔞 NỘI DUNG DÀNH CHO NGƯỜI TỪ 18 TUỔI TRỞ LÊN. Người dưới 18 tuổi không nên xem. ⚠️ LƯU Ý: CÂN NHẮC TRƯỚC KHI XEM! All Music, Pictures, and Videos are owned by their...",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "subGenres": [
+        "Kỷ băng hà / Thiên tai",
+        "Đô thị âm nhạc / Showbiz"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/RQ2fKjjzmgw/hqdefault.jpg",
+      "publishedAt": "2026-12-11T13:05:17+00:00",
+      "updatedAt": "2026-12-11T13:05:17+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "FULL 10H | Trọng Sinh Trước Mạt Thế, Mẹ Bỉm Thức Tỉnh Không Gian Tích Trữ Vật Tư!",
+          "url": "https://www.youtube.com/watch?v=RQ2fKjjzmgw",
+          "id": "RQ2fKjjzmgw",
+          "duration": 38796,
+          "durationStr": "10:46:36",
+          "publishedAt": "2026-12-11T13:05:17+00:00",
+          "views": 92,
+          "likes": 4,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
       "id": "film_10006",
       "title": "Huyết Mạch Quỷ Đế: Từ Phế Vật Trở Thành Kẻ Nắm Giữ Quỷ Khí Siêu Hạn | Đậu Đậu Vietsub",
       "channelId": "daudauvietsub",
@@ -321,8 +363,8 @@ window.FILMS_DATA = {
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 12848,
       "totalDurationStr": "3 giờ 34 phút",
-      "totalViews": 0,
-      "totalLikes": 0,
+      "totalViews": 48,
+      "totalLikes": 4,
       "review": "Huyết Mạch Quỷ Đế: Từ Phế Vật Trở Thành Kẻ Nắm Giữ Quỷ Khí Siêu Hạn | Đậu Đậu Vietsub 📋 TÓM TẮT : Lục Dã, thiên phú 0.01 nhưng được 18 đời tổ tiên Quỷ Đế chống lưng, liên tiếp phá đảo phó bản kinh dị, thu phục quỷ vương và khuấy đảo Học Viện Sơn Quỷ 📋 THÔNG ĐIỆP TÍCH CỰC * Dù bị người đời gắn mác hay rơi vào nghịch cảnh khắc nghiệt, giá trị của bạn vẫn...",
       "genres": [
         "Tu tiên / Huyền huyễn",
@@ -346,8 +388,8 @@ window.FILMS_DATA = {
           "duration": 12848,
           "durationStr": "3:34:08",
           "publishedAt": "2026-12-11T13:00:26+00:00",
-          "views": 0,
-          "likes": 0,
+          "views": 48,
+          "likes": 4,
           "isRedundant": false
         }
       ]
@@ -363,8 +405,8 @@ window.FILMS_DATA = {
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 41784,
       "totalDurationStr": "11 giờ 36 phút",
-      "totalViews": 0,
-      "totalLikes": 0,
+      "totalViews": 226,
+      "totalLikes": 9,
       "review": "( Cảnh giới : 📌 Tóm Tắt Phim: 🔥 Vương Bình An là một cựu quân nhân vừa trở lại đô thị, bất ngờ được thanh mai trúc mã Lạc Ninh Tuyết thuê làm vệ sĩ thân cận với mức lương hậu hĩnh. Nào ngờ cả hai lại bị dịch chuyển đến một thế giới xa lạ và buộc phải tham gia trò chơi sinh tồn toàn cầu. 🌳 Mỗi đội sinh tồn gồm hai người, khởi đầu với một căn nhà cây....",
       "genres": [
         "Đô thị / Ngôn tình",
@@ -387,8 +429,8 @@ window.FILMS_DATA = {
           "duration": 41784,
           "durationStr": "11:36:24",
           "publishedAt": "2026-12-11T13:00:05+00:00",
-          "views": 0,
-          "likes": 0,
+          "views": 226,
+          "likes": 9,
           "isRedundant": false
         }
       ]
@@ -149642,7 +149684,7 @@ window.FILMS_DATA = {
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 7200,
       "totalDurationStr": "2 giờ 00 phút",
-      "totalViews": 5539,
+      "totalViews": 5541,
       "totalLikes": 82,
       "review": "Today, let's explore the episode | Transmigrating to the Beast Taming World, Possessing an SSSS-Level God-Level Evolution System",
       "genres": [
@@ -149666,7 +149708,7 @@ window.FILMS_DATA = {
           "duration": 7200,
           "durationStr": "2:00:00",
           "publishedAt": "2026-11-02T00:00:00+00:00",
-          "views": 5539,
+          "views": 5541,
           "likes": 82,
           "isRedundant": false
         }
