@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 9711,
+    "totalFilms": 9712,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-11T02:00:50.495879+00:00",
+    "lastUpdated": "2026-12-11T02:15:50.440200+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -180,7 +180,7 @@
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 208,
+      "filmCount": 209,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -310,6 +310,149 @@
     }
   ],
   "films": [
+    {
+      "id": "film_9981",
+      "title": "P1 | Trong Thế Giới Mà Hít Thở Cũng Tốn Tiền, Tôi Lại Sở Hữu Đội Ngũ Nhân Viên Không Cần Hô Hấp",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 8030,
+      "totalDurationStr": "2 giờ 13 phút",
+      "totalViews": 20,
+      "totalLikes": 5,
+      "review": "🎬 【Trong Thế Giới Mà Hít Thở Cũng Tốn Tiền, Tôi Lại Sở Hữu Đội Ngũ Nhân Viên Không Cần Hô Hấp】 💰🌍 Trong một thế giới kỳ lạ, ngay cả việc hít thở cũng phải trả tiền, khiến chi phí sinh tồn và kinh doanh trở thành gánh nặng khổng lồ. Thế nhưng, nhân vật chính lại sở hữu một lợi thế chẳng ai ngờ tới: đội ngũ nhân viên hoàn toàn không cần hô hấp! Trong khi...",
+      "genres": [
+        "Sinh tồn / Mạt thế"
+      ],
+      "subGenres": [],
+      "thumbnail": "https://i1.ytimg.com/vi/pu93jFOhG3U/hqdefault.jpg",
+      "publishedAt": "2026-12-11T02:01:54+00:00",
+      "updatedAt": "2026-12-11T02:01:54+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "P1 | Trong Thế Giới Mà Hít Thở Cũng Tốn Tiền, Tôi Lại Sở Hữu Đội Ngũ Nhân Viên Không Cần Hô Hấp",
+          "url": "https://www.youtube.com/watch?v=pu93jFOhG3U",
+          "id": "pu93jFOhG3U",
+          "duration": 8030,
+          "durationStr": "2:13:50",
+          "publishedAt": "2026-12-11T02:01:54+00:00",
+          "views": 20,
+          "likes": 5,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_7091",
+      "title": "31 GIỜ 30 THỎA MÃN | Xuyên Không Thành Phản Diện, Ta Dùng Mưu Kế Khuấy Đảo Cả Tu Tiên Giới!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 5,
+      "partsStr": "5 phần",
+      "totalDurationSec": 143011,
+      "totalDurationStr": "39 giờ 43 phút",
+      "totalViews": 242507,
+      "totalLikes": 2895,
+      "review": "Cảnh giới : 📌 Tóm Tắt Phim: ⚔️ **Diệp Phong** xuyên không vào thế giới tu tiên, trở thành đệ tử mang tiếng xấu của **Vân Hải Tông**. Vừa bắt đầu đã bị hãm hại đến mất mạng, hắn may mắn sống lại và phải tìm mọi cách sinh tồn trong thế giới đầy âm mưu, tranh đấu. 🔥 Dưới sự chỉ dạy của sư phụ **Ngọc Long**,...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Đô thị / Ngôn tình"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/P0qxU_usYjQ/hqdefault.jpg",
+      "publishedAt": "2026-12-02T11:00:29+00:00",
+      "updatedAt": "2026-12-11T02:00:34+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "31 GIỜ 30 THỎA MÃN | Xuyên Không Thành Phản Diện, Ta Dùng Mưu Kế Khuấy Đảo Cả Tu Tiên Giới!",
+          "url": "https://www.youtube.com/watch?v=P0qxU_usYjQ",
+          "id": "P0qxU_usYjQ",
+          "duration": 113968,
+          "durationStr": "31:39:28",
+          "publishedAt": "2026-12-02T11:00:29+00:00",
+          "views": 227739,
+          "likes": 2724,
+          "isRedundant": false
+        },
+        {
+          "index": 2,
+          "label": "Mùa 3",
+          "title": "SS3 PART 2 | Xuyên Không Thành Phản Diện, Ta Dùng Mưu Kế Khuấy Đảo Cả Tu Tiên Giới!",
+          "url": "https://www.youtube.com/watch?v=bZsjUw7q4KE",
+          "id": "bZsjUw7q4KE",
+          "duration": 7080,
+          "durationStr": "1:58:00",
+          "publishedAt": "2026-12-03T04:00:24+00:00",
+          "views": 9463,
+          "likes": 101,
+          "isRedundant": false,
+          "channelId": "2ksub",
+          "channelName": "2K Sub"
+        },
+        {
+          "index": 3,
+          "label": "Mùa 3",
+          "title": "SS3 PART 3 | Xuyên Không Thành Phản Diện, Ta Dùng Mưu Kế Khuấy Đảo Cả Tu Tiên Giới!",
+          "url": "https://www.youtube.com/watch?v=izpjUXGGgAI",
+          "id": "izpjUXGGgAI",
+          "duration": 7093,
+          "durationStr": "1:58:13",
+          "publishedAt": "2026-12-04T01:00:25+00:00",
+          "views": 24,
+          "likes": 1,
+          "isRedundant": false,
+          "channelId": "2ksub",
+          "channelName": "2K Sub"
+        },
+        {
+          "index": 4,
+          "label": "Mùa 3",
+          "title": "SS3 PART 4 | Xuyên Không Thành Phản Diện, Ta Dùng Mưu Kế Khuấy Đảo Cả Tu Tiên Giới!",
+          "url": "https://www.youtube.com/watch?v=kOM1XNQHAfs",
+          "id": "kOM1XNQHAfs",
+          "duration": 6323,
+          "durationStr": "1:45:23",
+          "publishedAt": "2026-12-07T01:00:27+00:00",
+          "views": 5230,
+          "likes": 66,
+          "isRedundant": false,
+          "channelId": "2ksub",
+          "channelName": "2K Sub"
+        },
+        {
+          "index": 5,
+          "label": "Mùa 3",
+          "title": "SS3 PART 5 | Xuyên Không Thành Phản Diện, Ta Dùng Mưu Kế Khuấy Đảo Cả Tu Tiên Giới!",
+          "url": "https://www.youtube.com/watch?v=VPCrt24u5OM",
+          "id": "VPCrt24u5OM",
+          "duration": 8547,
+          "durationStr": "2:22:27",
+          "publishedAt": "2026-12-11T02:00:34+00:00",
+          "views": 51,
+          "likes": 3,
+          "isRedundant": false,
+          "channelId": "2ksub",
+          "channelName": "2K Sub"
+        }
+      ],
+      "channelIds": [
+        "2ksub"
+      ],
+      "subGenres": [
+        "Kiếm tu / Tông môn / Cẩu đạo",
+        "Phản diện / Đọc tâm / Hài hước"
+      ]
+    },
     {
       "id": "film_9980",
       "title": "FULL 15H | Phế Vật Tạp Dịch Thức Tỉnh Hệ Thống Điểm Danh, Ta Gia Nhập Ma Giáo Cưới Luôn Nữ Ma Đầu!",
@@ -13778,96 +13921,6 @@
           "likes": 195,
           "isRedundant": false
         }
-      ]
-    },
-    {
-      "id": "film_7091",
-      "title": "31 GIỜ 30 THỎA MÃN | Xuyên Không Thành Phản Diện, Ta Dùng Mưu Kế Khuấy Đảo Cả Tu Tiên Giới!",
-      "channelId": "2ksub",
-      "channelName": "2K Sub",
-      "channelUrl": "https://www.youtube.com/@2KSUB2000",
-      "playlistUrl": null,
-      "totalParts": 4,
-      "partsStr": "4 phần",
-      "totalDurationSec": 134464,
-      "totalDurationStr": "37 giờ 21 phút",
-      "totalViews": 242456,
-      "totalLikes": 2892,
-      "review": "Cảnh giới : 📌 Tóm Tắt Phim: ⚔️ **Diệp Phong** xuyên không vào thế giới tu tiên, trở thành đệ tử mang tiếng xấu của **Vân Hải Tông**. Vừa bắt đầu đã bị hãm hại đến mất mạng, hắn may mắn sống lại và phải tìm mọi cách sinh tồn trong thế giới đầy âm mưu, tranh đấu. 🔥 Dưới sự chỉ dạy của sư phụ **Ngọc Long**,...",
-      "genres": [
-        "Tu tiên / Huyền huyễn",
-        "Đô thị / Ngôn tình"
-      ],
-      "thumbnail": "https://i1.ytimg.com/vi/P0qxU_usYjQ/hqdefault.jpg",
-      "publishedAt": "2026-12-02T11:00:29+00:00",
-      "updatedAt": "2026-12-07T01:00:27+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 1",
-          "title": "31 GIỜ 30 THỎA MÃN | Xuyên Không Thành Phản Diện, Ta Dùng Mưu Kế Khuấy Đảo Cả Tu Tiên Giới!",
-          "url": "https://www.youtube.com/watch?v=P0qxU_usYjQ",
-          "id": "P0qxU_usYjQ",
-          "duration": 113968,
-          "durationStr": "31:39:28",
-          "publishedAt": "2026-12-02T11:00:29+00:00",
-          "views": 227739,
-          "likes": 2724,
-          "isRedundant": false
-        },
-        {
-          "index": 2,
-          "label": "Mùa 3",
-          "title": "SS3 PART 2 | Xuyên Không Thành Phản Diện, Ta Dùng Mưu Kế Khuấy Đảo Cả Tu Tiên Giới!",
-          "url": "https://www.youtube.com/watch?v=bZsjUw7q4KE",
-          "id": "bZsjUw7q4KE",
-          "duration": 7080,
-          "durationStr": "1:58:00",
-          "publishedAt": "2026-12-03T04:00:24+00:00",
-          "views": 9463,
-          "likes": 101,
-          "isRedundant": false,
-          "channelId": "2ksub",
-          "channelName": "2K Sub"
-        },
-        {
-          "index": 3,
-          "label": "Mùa 3",
-          "title": "SS3 PART 3 | Xuyên Không Thành Phản Diện, Ta Dùng Mưu Kế Khuấy Đảo Cả Tu Tiên Giới!",
-          "url": "https://www.youtube.com/watch?v=izpjUXGGgAI",
-          "id": "izpjUXGGgAI",
-          "duration": 7093,
-          "durationStr": "1:58:13",
-          "publishedAt": "2026-12-04T01:00:25+00:00",
-          "views": 24,
-          "likes": 1,
-          "isRedundant": false,
-          "channelId": "2ksub",
-          "channelName": "2K Sub"
-        },
-        {
-          "index": 4,
-          "label": "Mùa 3",
-          "title": "SS3 PART 4 | Xuyên Không Thành Phản Diện, Ta Dùng Mưu Kế Khuấy Đảo Cả Tu Tiên Giới!",
-          "url": "https://www.youtube.com/watch?v=kOM1XNQHAfs",
-          "id": "kOM1XNQHAfs",
-          "duration": 6323,
-          "durationStr": "1:45:23",
-          "publishedAt": "2026-12-07T01:00:27+00:00",
-          "views": 5230,
-          "likes": 66,
-          "isRedundant": false,
-          "channelId": "2ksub",
-          "channelName": "2K Sub"
-        }
-      ],
-      "channelIds": [
-        "2ksub"
-      ],
-      "subGenres": [
-        "Kiếm tu / Tông môn / Cẩu đạo",
-        "Phản diện / Đọc tâm / Hài hước"
       ]
     },
     {
