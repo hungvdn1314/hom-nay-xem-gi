@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 9718,
+    "totalFilms": 9719,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-11T05:45:36.183603+00:00",
+    "lastUpdated": "2026-12-11T06:01:10.274209+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -130,7 +130,7 @@
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 798
+      "filmCount": 799
     },
     {
       "id": "naophangtutien",
@@ -310,6 +310,48 @@
     }
   ],
   "films": [
+    {
+      "id": "film_9988",
+      "title": "4 GIỜ 10 | Già Thiên - Chín Rồng Kéo Quan Tài Đồng, Mở Ra Con Đường Tu Tiên Thượng Cổ",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 15014,
+      "totalDurationStr": "4 giờ 10 phút",
+      "totalViews": 0,
+      "totalLikes": 1,
+      "review": "( Cảnh giới : 📌 Tóm Tắt Phim: 🔥 Trong chuyến đi cùng nhóm bạn học tại Thái Sơn, Diệp Phàm bất ngờ chứng kiến chín con rồng khổng lồ kéo theo một cỗ quan tài đồng thần bí. Biến cố này khiến cả nhóm bị đưa rời khỏi Trái Đất, bắt đầu hành trình vượt qua tinh không. 🐉 Sau khi đặt chân đến sao Hỏa, cả nhóm phát hiện những dấu tích của nền văn minh thượng cổ,...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Trò chơi / Phó bản"
+      ],
+      "subGenres": [
+        "Kiếm tu / Tông môn / Cẩu đạo",
+        "Cơ giáp / Khoa huyễn / Tinh tế"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/mQlwN45KaZk/hqdefault.jpg",
+      "publishedAt": "2026-12-11T06:00:05+00:00",
+      "updatedAt": "2026-12-11T06:00:05+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "4 GIỜ 10 | Già Thiên - Chín Rồng Kéo Quan Tài Đồng, Mở Ra Con Đường Tu Tiên Thượng Cổ",
+          "url": "https://www.youtube.com/watch?v=mQlwN45KaZk",
+          "id": "mQlwN45KaZk",
+          "duration": 15014,
+          "durationStr": "4:10:14",
+          "publishedAt": "2026-12-11T06:00:05+00:00",
+          "views": 0,
+          "likes": 1,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_9987",
       "title": "Full Mùa 1+ 2 |  Không Đến Phế Thổ: Cùng Đại Lão Cấp SS Chinh Phục Vùng Đất Chết | Đậu Đậu Vietsub",
@@ -4268,7 +4310,7 @@
       "thumbnail": "https://i4.ytimg.com/vi/CLpXVI78U3M/hqdefault.jpg",
       "publishedAt": "2026-12-10T05:49:04+00:00",
       "updatedAt": "2026-12-10T05:49:04+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -148701,7 +148743,7 @@
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 7200,
       "totalDurationStr": "2 giờ 00 phút",
-      "totalViews": 5534,
+      "totalViews": 5533,
       "totalLikes": 82,
       "review": "Today, let's explore the episode | Transmigrating to the Beast Taming World, Possessing an SSSS-Level God-Level Evolution System",
       "genres": [
@@ -148725,7 +148767,7 @@
           "duration": 7200,
           "durationStr": "2:00:00",
           "publishedAt": "2026-11-02T00:00:00+00:00",
-          "views": 5534,
+          "views": 5533,
           "likes": 82,
           "isRedundant": false
         }
