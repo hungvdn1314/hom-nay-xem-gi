@@ -6,7 +6,7 @@ window.FILMS_DATA = {
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-11T03:00:50.596228+00:00",
+    "lastUpdated": "2026-12-11T03:15:48.108872+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -321,8 +321,8 @@ window.FILMS_DATA = {
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 28663,
       "totalDurationStr": "7 giờ 57 phút",
-      "totalViews": 0,
-      "totalLikes": 0,
+      "totalViews": 240,
+      "totalLikes": 20,
       "review": "( Cảnh giới : 📌 Tóm Tắt Phim: 🔥 Dương Nguyệt Minh, biệt danh Dương Nhị Lư, là một thanh niên nghèo sống tại Thượng Hải. Vì không đủ tiền thuê nhà, hắn bị chủ nhà đuổi đi, chỉ đành dựng lều dưới gầm cầu để sinh sống qua ngày. ⚡ Sau khi bị mãng xà đen cắn và sét đánh, Dương Nhị Lư bất ngờ phát hiện bản thân có khả năng nghe hiểu tiếng nói của những động...",
       "genres": [
         "Hoạt hình 3D Chọn Lọc"
@@ -342,8 +342,8 @@ window.FILMS_DATA = {
           "duration": 28663,
           "durationStr": "7:57:43",
           "publishedAt": "2026-12-11T03:00:24+00:00",
-          "views": 0,
-          "likes": 0,
+          "views": 240,
+          "likes": 20,
           "isRedundant": false
         }
       ]
@@ -359,8 +359,8 @@ window.FILMS_DATA = {
       "partsStr": "2 phần",
       "totalDurationSec": 27250,
       "totalDurationStr": "7 giờ 34 phút",
-      "totalViews": 6000,
-      "totalLikes": 0,
+      "totalViews": 6031,
+      "totalLikes": 3,
       "review": "Thông điệp tích cực: Dù bị người đời gắn mác hay rơi vào nghịch cảnh khắc nghiệt, giá trị của bạn vẫn do chính bạn định nghĩa. Giữ vững bản lĩnh, tinh thần đồng đội và chút lạc quan hài hước sẽ giúp bạn biến thử thách thành bàn đạp để vươn lên và bảo vệ những điều xứng đáng. Sinh Tồn Khu Dân Cư: Xây Nơi Trú Ẩn Bằng Từ Khóa | Đậu Đậu Vietsub • Thể loại:...",
       "genres": [
         "Sinh tồn / Mạt thế"
@@ -394,8 +394,8 @@ window.FILMS_DATA = {
           "duration": 13802,
           "durationStr": "3:50:02",
           "publishedAt": "2026-12-11T03:00:08+00:00",
-          "views": 0,
-          "likes": 0,
+          "views": 31,
+          "likes": 3,
           "isRedundant": false,
           "channelId": "daudauvietsub",
           "channelName": "Đậu Đậu Vietsub"
