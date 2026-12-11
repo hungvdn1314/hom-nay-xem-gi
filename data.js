@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 9713,
+    "totalFilms": 9714,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-11T03:15:48.108872+00:00",
+    "lastUpdated": "2026-12-11T03:30:46.685787+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -194,7 +194,7 @@ window.FILMS_DATA = {
       "id": "mianhstudio",
       "name": "Mị Ảnh Studio",
       "url": "https://www.youtube.com/@M%E1%BB%8B%E1%BA%A2nhStudio",
-      "filmCount": 34,
+      "filmCount": 35,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -310,6 +310,46 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_9983",
+      "title": "【Mùa 1–2】Ta Dựa Vào Hương Hỏa Bảo Hộ Hậu Nhân, Dẫn Dắt Cả Thôn Xây Dựng Cuộc Sống Ấm No!",
+      "channelId": "mianhstudio",
+      "channelName": "Mị Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@M%E1%BB%8B%E1%BA%A2nhStudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 22265,
+      "totalDurationStr": "6 giờ 11 phút",
+      "totalViews": 2,
+      "totalLikes": 0,
+      "review": "🎬 【Mùa 1–2】Lão Tổ Hiển Linh: Ta Dựa Vào Hương Hỏa Bảo Hộ Hậu Nhân, Dẫn Dắt Cả Thôn Xây Dựng Cuộc Sống Ấm No! 🏮🌾 Trở thành một vị Lão Tổ được hậu nhân thờ phụng, nhân vật chính dựa vào sức mạnh hương hỏa để hiển linh, ban phúc và bảo hộ con cháu! Trước cuộc sống còn nhiều khó khăn của dân làng, hắn từng bước giúp hậu nhân vượt qua nghịch cảnh, phát triển...",
+      "genres": [
+        "Tu tiên / Huyền huyễn"
+      ],
+      "subGenres": [
+        "Kiếm tu / Tông môn / Cẩu đạo"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/cuwOL_3qr5w/hqdefault.jpg",
+      "publishedAt": "2026-12-11T03:25:22+00:00",
+      "updatedAt": "2026-12-11T03:25:22+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 1-2",
+          "title": "【Mùa 1–2】Ta Dựa Vào Hương Hỏa Bảo Hộ Hậu Nhân, Dẫn Dắt Cả Thôn Xây Dựng Cuộc Sống Ấm No!",
+          "url": "https://www.youtube.com/watch?v=cuwOL_3qr5w",
+          "id": "cuwOL_3qr5w",
+          "duration": 22265,
+          "durationStr": "6:11:05",
+          "publishedAt": "2026-12-11T03:25:22+00:00",
+          "views": 2,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_9982",
       "title": "7 GIỜ 57 | Thanh Niên Nghèo Sống Dưới Gầm Cầu - Gặp Ba Địa Tiên, Bước Lên Tiên Đạo",
