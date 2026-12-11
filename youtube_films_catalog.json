@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 9708,
+    "totalFilms": 9710,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-11T00:45:42.046576+00:00",
+    "lastUpdated": "2026-12-11T01:01:03.684716+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -172,7 +172,7 @@
       "id": "nhatanhstudio",
       "name": "Nhật Ảnh Studio",
       "url": "https://www.youtube.com/@StudioCitraMentari",
-      "filmCount": 36,
+      "filmCount": 37,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -264,7 +264,7 @@
       "id": "bestsub",
       "name": "Best Sub",
       "url": "https://www.youtube.com/@BestSub1",
-      "filmCount": 152
+      "filmCount": 153
     },
     {
       "id": "coitv",
@@ -310,6 +310,85 @@
     }
   ],
   "films": [
+    {
+      "id": "film_9979",
+      "title": "Full End : Người Em Từng Hiểu Lầm Lại Là Người Thương Em Nhất",
+      "channelId": "bestsub",
+      "channelName": "Best Sub",
+      "channelUrl": "https://www.youtube.com/@BestSub1",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 9308,
+      "totalDurationStr": "2 giờ 35 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "👉 Thông tin phim: Lâm Nguyệt Vu từng lầm tin bạn thân, tự tay đẩy người thiếu niên duy nhất thật lòng với mình ra xa. Cuối cùng, cô chỉ còn lại những vết thương lòng. Khi nhìn rõ bộ mặt thật sau lớp mặt nạ giả dối, cô quyết định thôi nhẫn nhịn và chủ động đến bên Hoắc Trúc Phong, chàng trai ngang tàng mà trong mắt chỉ có cô. Trước những mưu tính của...",
+      "genres": [
+        "Hoạt hình 3D Chọn Lọc"
+      ],
+      "subGenres": [],
+      "thumbnail": "https://i1.ytimg.com/vi/xwZ0axnkEAY/hqdefault.jpg",
+      "publishedAt": "2026-12-11T01:00:18+00:00",
+      "updatedAt": "2026-12-11T01:00:18+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full End : Người Em Từng Hiểu Lầm Lại Là Người Thương Em Nhất",
+          "url": "https://www.youtube.com/watch?v=xwZ0axnkEAY",
+          "id": "xwZ0axnkEAY",
+          "duration": 9308,
+          "durationStr": "2:35:08",
+          "publishedAt": "2026-12-11T01:00:18+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_9978",
+      "title": "Full Phần 1 | Kinh Dị: Ta Có Thể Quay Ngược Thời Gian Vô Hạn!",
+      "channelId": "nhatanhstudio",
+      "channelName": "Nhật Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@StudioCitraMentari",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 21345,
+      "totalDurationStr": "5 giờ 55 phút",
+      "totalViews": 4,
+      "totalLikes": 1,
+      "review": "🎬 【Kinh Dị: Ta Có Thể Quay Ngược Thời Gian Vô Hạn!】 👻⏳ Giữa thế giới kinh dị đầy rẫy quỷ quái và những hiểm nguy chết người, nhân vật chính bất ngờ sở hữu một năng lực nghịch thiên: quay ngược thời gian vô hạn! Trong khi người khác chỉ có một cơ hội sống sót, hắn lại có thể trở về quá khứ, sửa chữa sai lầm và tìm ra phương án vượt qua hiểm cảnh. Mỗi lần...",
+      "genres": [
+        "Quỷ dị / Linh dị",
+        "Tu tiên / Huyền huyễn"
+      ],
+      "subGenres": [
+        "Quy tắc quái đàm / Kinh dị"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/fxAK15IzqY4/hqdefault.jpg",
+      "publishedAt": "2026-12-11T00:35:45+00:00",
+      "updatedAt": "2026-12-11T00:35:45+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full Phần 1 | Kinh Dị: Ta Có Thể Quay Ngược Thời Gian Vô Hạn!",
+          "url": "https://www.youtube.com/watch?v=fxAK15IzqY4",
+          "id": "fxAK15IzqY4",
+          "duration": 21345,
+          "durationStr": "5:55:45",
+          "publishedAt": "2026-12-11T00:35:45+00:00",
+          "views": 4,
+          "likes": 1,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_26",
       "title": "Bị Nguyền Chết Tuổi 40, Ta Kết 3 Đan Vượt Tam Sắc Lôi Kiếp",
@@ -148192,7 +148271,7 @@
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 7200,
       "totalDurationStr": "2 giờ 00 phút",
-      "totalViews": 5529,
+      "totalViews": 5530,
       "totalLikes": 82,
       "review": "Today, let's explore the episode | Transmigrating to the Beast Taming World, Possessing an SSSS-Level God-Level Evolution System",
       "genres": [
@@ -148216,7 +148295,7 @@
           "duration": 7200,
           "durationStr": "2:00:00",
           "publishedAt": "2026-11-02T00:00:00+00:00",
-          "views": 5529,
+          "views": 5530,
           "likes": 82,
           "isRedundant": false
         }
