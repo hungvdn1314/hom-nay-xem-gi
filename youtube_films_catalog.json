@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 9733,
+    "totalFilms": 9735,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-11T12:01:07.188731+00:00",
+    "lastUpdated": "2026-12-11T12:16:01.972896+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -106,7 +106,7 @@
       "id": "tieumuoingontinh",
       "name": "Tiểu Muội Ngôn Tình",
       "url": "https://www.youtube.com/@TieuMuoiNgonTinh",
-      "filmCount": 102
+      "filmCount": 103
     },
     {
       "id": "cibiisub",
@@ -154,7 +154,7 @@
       "id": "daudauvietsub",
       "name": "Đậu Đậu Vietsub",
       "url": "https://www.youtube.com/@daudau.vietsub",
-      "filmCount": 426
+      "filmCount": 427
     },
     {
       "id": "godsub",
@@ -311,6 +311,182 @@
   ],
   "films": [
     {
+      "id": "film_10003",
+      "title": "Full P4 01~149 | Bị Khinh Là Tiểu Thư Bệnh Yếu, Nào Ngờ Diêm Vương Đích Thân Chống Lưng",
+      "channelId": "tieumuoingontinh",
+      "channelName": "Tiểu Muội Ngôn Tình",
+      "channelUrl": "https://www.youtube.com/@TieuMuoiNgonTinh",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 10562,
+      "totalDurationStr": "2 giờ 56 phút",
+      "totalViews": 44,
+      "totalLikes": 6,
+      "review": "Thiên tài Huyền môn Trì Vũ trọng sinh thành thiên kim tỷ phú mang tiếng thể chất bệnh nhược, chỉ muốn nằm ườn ăn bám. Nào ngờ biến cố liên tiếp kéo tới, buộc cô tung Ngũ Sắc Thiên Lôi trấn áp tà tu, hiệu triệu bách quỷ và được chính Diêm Vương xé cổng Âm giới chống lưng chấn động thiên hạ. ❖ Thể loại: Phim Hoạt Hình 3D, Donghua Thuyết Minh, Tiên Tôn...",
+      "genres": [
+        "Đô thị / Ngôn tình",
+        "Tu tiên / Huyền huyễn"
+      ],
+      "subGenres": [
+        "Tổng tài / Hào môn / Học đường",
+        "Đạo sĩ / Trừ tà / Đạo mộ",
+        "Thần hào / Vả mặt"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/sA0LoNB3rHY/hqdefault.jpg",
+      "publishedAt": "2026-12-11T12:07:29+00:00",
+      "updatedAt": "2026-12-11T12:07:29+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 4",
+          "title": "Full P4 01~149 | Bị Khinh Là Tiểu Thư Bệnh Yếu, Nào Ngờ Diêm Vương Đích Thân Chống Lưng",
+          "url": "https://www.youtube.com/watch?v=sA0LoNB3rHY",
+          "id": "sA0LoNB3rHY",
+          "duration": 10562,
+          "durationStr": "2:56:02",
+          "publishedAt": "2026-12-11T12:07:29+00:00",
+          "views": 44,
+          "likes": 6,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_10004",
+      "title": "Tận Thế Huyết Nguyệt: Mới Thức Tỉnh Chuỗi 9 Đã Bị 6 Vị Ngoại Thần Xếp Hàng Chơi Xỏ | Đậu Đậu Vietsub",
+      "channelId": "daudauvietsub",
+      "channelName": "Đậu Đậu Vietsub",
+      "channelUrl": "https://www.youtube.com/@daudau.vietsub",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 9558,
+      "totalDurationStr": "2 giờ 39 phút",
+      "totalViews": 102,
+      "totalLikes": 7,
+      "review": "Tận Thế Huyết Nguyệt: Mới Thức Tỉnh Chuỗi 9 Đã Bị 6 Vị Ngoại Thần Xếp Hàng Chơi Xỏ | Đậu Đậu Vietsub 📋 THÔNG ĐIỆP TÍCH CỰC * Dù bị người đời gắn mác hay rơi vào nghịch cảnh khắc nghiệt, giá trị của bạn vẫn do chính bạn định nghĩa. Giữ vững bản lĩnh, tinh thần đồng đội và chút lạc quan hài hước sẽ giúp bạn biến thử thách thành bàn đạp để vươn lên và bảo...",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "subGenres": [
+        "Kỷ băng hà / Thiên tai",
+        "Phản diện / Đọc tâm / Hài hước"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/JynLe1VKoKo/hqdefault.jpg",
+      "publishedAt": "2026-12-11T12:00:30+00:00",
+      "updatedAt": "2026-12-11T12:00:30+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Tận Thế Huyết Nguyệt: Mới Thức Tỉnh Chuỗi 9 Đã Bị 6 Vị Ngoại Thần Xếp Hàng Chơi Xỏ | Đậu Đậu Vietsub",
+          "url": "https://www.youtube.com/watch?v=JynLe1VKoKo",
+          "id": "JynLe1VKoKo",
+          "duration": 9558,
+          "durationStr": "2:39:18",
+          "publishedAt": "2026-12-11T12:00:30+00:00",
+          "views": 102,
+          "likes": 7,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_1358",
+      "title": "Toàn Dân Sinh Tồn Nhà Tù: Thức Tỉnh Thiên Phú Thần Cấp, Tù Nhân Của Ta Toàn Là Nữ Ma Đầu",
+      "channelId": "thienphatreview",
+      "channelName": "Thiên Phạt Review",
+      "channelUrl": "https://www.youtube.com/@thienphatreview",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLNnXT5mYnru8",
+      "totalParts": 4,
+      "partsStr": "4 phần",
+      "totalDurationSec": 42604,
+      "totalDurationStr": "11 giờ 50 phút",
+      "review": "Thức Tỉnh Thiên Phú Thần Cấp, Tù Nhân Của Ta Toàn Là Nữ Ma Đầu",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Trò chơi / Phó bản"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/tb7G8yrvDkg/hqdefault.jpg",
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Toàn Dân Sinh Tồn Nhà Tù: Thức Tỉnh Thiên Phú Thần Cấp, Tù Nhân Của Ta Toàn Là Nữ Ma Đầu | Phần 1",
+          "url": "https://www.youtube.com/watch?v=tb7G8yrvDkg",
+          "id": "tb7G8yrvDkg",
+          "duration": 19223,
+          "durationStr": "5:20:23",
+          "isRedundant": false,
+          "views": 9699,
+          "likes": 89,
+          "publishedAt": "2026-10-20T00:00:00+00:00",
+          "channelId": "thienphatreview",
+          "channelName": "Thiên Phạt Review"
+        },
+        {
+          "index": 2,
+          "label": "Phần 2",
+          "title": "Phần 2 | Toàn Dân Sinh Tồn Nhà Tù: Thức Tỉnh Thiên Phú Thần Cấp, Tù Nhân Của Ta Toàn Là Nữ Ma Đầu",
+          "url": "https://www.youtube.com/watch?v=lS9CkyGfBbU",
+          "id": "lS9CkyGfBbU",
+          "duration": 8719,
+          "durationStr": "2:25:19",
+          "isRedundant": false,
+          "views": 5543,
+          "likes": 66,
+          "publishedAt": "2026-10-21T00:00:00+00:00",
+          "channelId": "thienphatreview",
+          "channelName": "Thiên Phạt Review"
+        },
+        {
+          "index": 3,
+          "label": "Phần 3",
+          "title": "Phần 3 | Toàn Dân Sinh Tồn Nhà Tù: Thức Tỉnh Thiên Phú Thần Cấp, Tù Nhân Của Ta Toàn Là Nữ Ma Đầu",
+          "url": "https://www.youtube.com/watch?v=gh7Zo6ZXLUA",
+          "id": "gh7Zo6ZXLUA",
+          "duration": 6883,
+          "durationStr": "1:54:43",
+          "isRedundant": false,
+          "views": 3113,
+          "likes": 55,
+          "publishedAt": "2026-11-04T00:00:00+00:00",
+          "channelId": "thienphatreview",
+          "channelName": "Thiên Phạt Review"
+        },
+        {
+          "index": 4,
+          "label": "Phần 5",
+          "title": "Phần 5 | Toàn Dân Sinh Tồn Nhà Tù: Thức Tỉnh Thiên Phú Thần Cấp, Tù Nhân Của Ta Toàn Là Nữ Ma Đầu",
+          "url": "https://www.youtube.com/watch?v=t_bgRVBOmdg",
+          "id": "t_bgRVBOmdg",
+          "duration": 7779,
+          "durationStr": "2:09:39",
+          "publishedAt": "2026-12-11T12:00:10+00:00",
+          "views": 29,
+          "likes": 3,
+          "isRedundant": false,
+          "channelId": "thienphatreview",
+          "channelName": "Thiên Phạt Review"
+        }
+      ],
+      "totalViews": 18384,
+      "totalLikes": 213,
+      "publishedAt": "2026-10-20T00:00:00+00:00",
+      "updatedAt": "2026-12-11T12:00:10+00:00",
+      "isRecent24h": true,
+      "channelIds": [
+        "thienphatreview"
+      ],
+      "subGenres": [
+        "Toàn dân chuyển chức / Lãnh chúa"
+      ]
+    },
+    {
       "id": "film_10002",
       "title": "14 GIỜ 39 THỎA MÃN | Xuyên Không Thành Ngỗng - Sở Hữu Cực Phẩm Hỏa Linh Căn, Bái Sư Tu Tiên",
       "channelId": "2ksub",
@@ -321,8 +497,8 @@
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 52753,
       "totalDurationStr": "14 giờ 39 phút",
-      "totalViews": 0,
-      "totalLikes": 0,
+      "totalViews": 164,
+      "totalLikes": 15,
       "review": "( Cảnh giới : 📌 Tóm Tắt Phim: 🔥 Xuyên không đến thế giới tu tiên, nữ chính bất ngờ phát hiện bản thân đã biến thành một con ngỗng trắng đang nằm trong nồi chuẩn bị bị nấu chín. Không cam tâm trở thành món ngỗng hầm, nàng lập tức tìm cách trốn thoát. 🦢 Sau khi vô tình ăn một con cá yêu thú, nàng kích hoạt Hệ Thống Tinh Linh Nhiệm Vụ. Chỉ cần hoàn thành...",
       "genres": [
         "Tu tiên / Huyền huyễn",
@@ -345,8 +521,8 @@
           "duration": 52753,
           "durationStr": "14:39:13",
           "publishedAt": "2026-12-11T12:00:01+00:00",
-          "views": 0,
-          "likes": 0,
+          "views": 164,
+          "likes": 15,
           "isRedundant": false
         }
       ]
@@ -4160,7 +4336,7 @@
       "totalLikes": 399,
       "publishedAt": "2026-08-13T00:00:00+00:00",
       "updatedAt": "2026-12-10T12:13:28+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "channelIds": [
         "melacreview"
       ],
@@ -143843,82 +144019,6 @@
         "chiuchiusubtv"
       ],
       "subGenres": []
-    },
-    {
-      "id": "film_1358",
-      "title": "Toàn Dân Sinh Tồn Nhà Tù: Thức Tỉnh Thiên Phú Thần Cấp, Tù Nhân Của Ta Toàn Là Nữ Ma Đầu",
-      "channelId": "thienphatreview",
-      "channelName": "Thiên Phạt Review",
-      "channelUrl": "https://www.youtube.com/@thienphatreview",
-      "playlistUrl": "https://www.youtube.com/playlist?list=PLNnXT5mYnru8",
-      "totalParts": 3,
-      "partsStr": "3 phần",
-      "totalDurationSec": 34825,
-      "totalDurationStr": "9 giờ 40 phút",
-      "review": "Thức Tỉnh Thiên Phú Thần Cấp, Tù Nhân Của Ta Toàn Là Nữ Ma Đầu",
-      "genres": [
-        "Sinh tồn / Mạt thế",
-        "Trò chơi / Phó bản"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/tb7G8yrvDkg/hqdefault.jpg",
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 1",
-          "title": "Toàn Dân Sinh Tồn Nhà Tù: Thức Tỉnh Thiên Phú Thần Cấp, Tù Nhân Của Ta Toàn Là Nữ Ma Đầu | Phần 1",
-          "url": "https://www.youtube.com/watch?v=tb7G8yrvDkg",
-          "id": "tb7G8yrvDkg",
-          "duration": 19223,
-          "durationStr": "5:20:23",
-          "isRedundant": false,
-          "views": 9699,
-          "likes": 89,
-          "publishedAt": "2026-10-20T00:00:00+00:00",
-          "channelId": "thienphatreview",
-          "channelName": "Thiên Phạt Review"
-        },
-        {
-          "index": 2,
-          "label": "Phần 2",
-          "title": "Phần 2 | Toàn Dân Sinh Tồn Nhà Tù: Thức Tỉnh Thiên Phú Thần Cấp, Tù Nhân Của Ta Toàn Là Nữ Ma Đầu",
-          "url": "https://www.youtube.com/watch?v=lS9CkyGfBbU",
-          "id": "lS9CkyGfBbU",
-          "duration": 8719,
-          "durationStr": "2:25:19",
-          "isRedundant": false,
-          "views": 5543,
-          "likes": 66,
-          "publishedAt": "2026-10-21T00:00:00+00:00",
-          "channelId": "thienphatreview",
-          "channelName": "Thiên Phạt Review"
-        },
-        {
-          "index": 3,
-          "label": "Phần 3",
-          "title": "Phần 3 | Toàn Dân Sinh Tồn Nhà Tù: Thức Tỉnh Thiên Phú Thần Cấp, Tù Nhân Của Ta Toàn Là Nữ Ma Đầu",
-          "url": "https://www.youtube.com/watch?v=gh7Zo6ZXLUA",
-          "id": "gh7Zo6ZXLUA",
-          "duration": 6883,
-          "durationStr": "1:54:43",
-          "isRedundant": false,
-          "views": 3113,
-          "likes": 55,
-          "publishedAt": "2026-11-04T00:00:00+00:00",
-          "channelId": "thienphatreview",
-          "channelName": "Thiên Phạt Review"
-        }
-      ],
-      "totalViews": 18355,
-      "totalLikes": 210,
-      "publishedAt": "2026-10-20T00:00:00+00:00",
-      "updatedAt": "2026-11-04T00:00:00+00:00",
-      "isRecent24h": false,
-      "channelIds": [
-        "thienphatreview"
-      ],
-      "subGenres": [
-        "Toàn dân chuyển chức / Lãnh chúa"
-      ]
     },
     {
       "id": "film_1359",
