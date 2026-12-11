@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 9732,
+    "totalFilms": 9733,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-11T11:45:50.737720+00:00",
+    "lastUpdated": "2026-12-11T12:01:07.188731+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -130,7 +130,7 @@
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 804
+      "filmCount": 805
     },
     {
       "id": "naophangtutien",
@@ -311,6 +311,47 @@
   ],
   "films": [
     {
+      "id": "film_10002",
+      "title": "14 GIỜ 39 THỎA MÃN | Xuyên Không Thành Ngỗng - Sở Hữu Cực Phẩm Hỏa Linh Căn, Bái Sư Tu Tiên",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 52753,
+      "totalDurationStr": "14 giờ 39 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "( Cảnh giới : 📌 Tóm Tắt Phim: 🔥 Xuyên không đến thế giới tu tiên, nữ chính bất ngờ phát hiện bản thân đã biến thành một con ngỗng trắng đang nằm trong nồi chuẩn bị bị nấu chín. Không cam tâm trở thành món ngỗng hầm, nàng lập tức tìm cách trốn thoát. 🦢 Sau khi vô tình ăn một con cá yêu thú, nàng kích hoạt Hệ Thống Tinh Linh Nhiệm Vụ. Chỉ cần hoàn thành...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Xuyên không / Trọng sinh"
+      ],
+      "subGenres": [
+        "Kiếm tu / Tông môn / Cẩu đạo"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/jcBPu4G910s/hqdefault.jpg",
+      "publishedAt": "2026-12-11T12:00:01+00:00",
+      "updatedAt": "2026-12-11T12:00:01+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "14 GIỜ 39 THỎA MÃN | Xuyên Không Thành Ngỗng - Sở Hữu Cực Phẩm Hỏa Linh Căn, Bái Sư Tu Tiên",
+          "url": "https://www.youtube.com/watch?v=jcBPu4G910s",
+          "id": "jcBPu4G910s",
+          "duration": 52753,
+          "durationStr": "14:39:13",
+          "publishedAt": "2026-12-11T12:00:01+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
       "id": "film_10000",
       "title": "Full Phần 1 |【U Minh Độ: Thất Nghiệp Về Quê, Ta Trở Thành Sứ Giả Qua Lại Hai Cõi Âm Dương!】",
       "channelId": "vananhstudio",
@@ -321,8 +362,8 @@
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 23888,
       "totalDurationStr": "6 giờ 38 phút",
-      "totalViews": 0,
-      "totalLikes": 0,
+      "totalViews": 44,
+      "totalLikes": 7,
       "review": "🎬 【U Minh Độ: Thất Nghiệp Về Quê, Ta Trở Thành Sứ Giả Qua Lại Hai Cõi Âm Dương!】 🏮👻 Sau khi thất nghiệp trở về quê, nhân vật chính vốn chỉ muốn tìm kiếm một cuộc sống bình yên, nào ngờ lại bước vào con đường đầy huyền bí và trở thành sứ giả có khả năng qua lại giữa hai cõi âm dương! Từ một người bình thường, hắn dần tiếp xúc với những hiện tượng siêu...",
       "genres": [
         "Quỷ dị / Linh dị",
@@ -343,8 +384,8 @@
           "duration": 23888,
           "durationStr": "6:38:08",
           "publishedAt": "2026-12-11T11:44:54+00:00",
-          "views": 0,
-          "likes": 0,
+          "views": 44,
+          "likes": 7,
           "isRedundant": false
         }
       ]
@@ -4151,7 +4192,7 @@
       "thumbnail": "https://i1.ytimg.com/vi/DTExhlQH9rU/hqdefault.jpg",
       "publishedAt": "2026-12-10T12:00:30+00:00",
       "updatedAt": "2026-12-10T12:00:30+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -4192,7 +4233,7 @@
       "thumbnail": "https://i3.ytimg.com/vi/bIOAyBiBG5U/hqdefault.jpg",
       "publishedAt": "2026-12-10T12:00:03+00:00",
       "updatedAt": "2026-12-10T12:00:03+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -4234,7 +4275,7 @@
       "thumbnail": "https://i1.ytimg.com/vi/hlb2B4mAxYA/hqdefault.jpg",
       "publishedAt": "2026-12-10T11:55:21+00:00",
       "updatedAt": "2026-12-10T11:55:21+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -4276,7 +4317,7 @@
       "thumbnail": "https://i.ytimg.com/vi/fDcoWDVQNGs/hqdefault.jpg",
       "publishedAt": "2026-09-29T00:00:00+00:00",
       "updatedAt": "2026-12-10T11:54:30+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
