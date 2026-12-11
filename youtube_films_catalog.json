@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 9710,
+    "totalFilms": 9711,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-11T01:15:39.995612+00:00",
+    "lastUpdated": "2026-12-11T01:30:57.503718+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -282,7 +282,7 @@
       "id": "tieuhotutien",
       "name": "Tiểu Hồ Tu Tiên",
       "url": "https://www.youtube.com/@tieuhotutien",
-      "filmCount": 370
+      "filmCount": 371
     },
     {
       "id": "konreview",
@@ -310,6 +310,48 @@
     }
   ],
   "films": [
+    {
+      "id": "film_9980",
+      "title": "FULL 15H | Phế Vật Tạp Dịch Thức Tỉnh Hệ Thống Điểm Danh, Ta Gia Nhập Ma Giáo Cưới Luôn Nữ Ma Đầu!",
+      "channelId": "tieuhotutien",
+      "channelName": "Tiểu Hồ Tu Tiên",
+      "channelUrl": "https://www.youtube.com/@tieuhotutien",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 54989,
+      "totalDurationStr": "15 giờ 16 phút",
+      "totalViews": 93,
+      "totalLikes": 11,
+      "review": "Sở hữu hệ thống điểm danh nhận vô số phần thưởng quý giá, nam chính gia nhập Ma Giáo và nên duyên cùng nữ ma đầu cao lãnh. Càng đến gần nàng, thực lực của hắn càng trở nên mạnh mẽ. Từ đây, hành trình tu tiên xen lẫn những màn tình cảm ngọt ngào chính thức bắt đầu! Kênh chuyên chia sẻ truyện giải trí được sáng tạo và xây dựng bằng công nghệ AI. 🚫 Đề nghị...",
+      "genres": [
+        "Hệ thống / Thức tỉnh",
+        "Tu tiên / Huyền huyễn"
+      ],
+      "subGenres": [
+        "Đô thị âm nhạc / Showbiz",
+        "Kiếm tu / Tông môn / Cẩu đạo"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/zLCeMY7baqg/hqdefault.jpg",
+      "publishedAt": "2026-12-11T01:14:37+00:00",
+      "updatedAt": "2026-12-11T01:14:37+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "FULL 15H | Phế Vật Tạp Dịch Thức Tỉnh Hệ Thống Điểm Danh, Ta Gia Nhập Ma Giáo Cưới Luôn Nữ Ma Đầu!",
+          "url": "https://www.youtube.com/watch?v=zLCeMY7baqg",
+          "id": "zLCeMY7baqg",
+          "duration": 54989,
+          "durationStr": "15:16:29",
+          "publishedAt": "2026-12-11T01:14:37+00:00",
+          "views": 93,
+          "likes": 11,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_390",
       "title": "Cao Võ: Thức Tỉnh Trảm Long Kiếm SSS, Ta Một Bước Thành Thiên Tài!",
