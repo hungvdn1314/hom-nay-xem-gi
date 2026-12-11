@@ -6,7 +6,7 @@
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-11T04:15:56.550308+00:00",
+    "lastUpdated": "2026-12-11T04:31:15.302794+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -310,6 +310,122 @@
     }
   ],
   "films": [
+    {
+      "id": "film_8052",
+      "title": "Full Version 2 : Cô Gái Nhà Quê Bị Coi Thường, Ai Ngờ Là Bảo Bối Của Tước Gia Quyền Lực",
+      "channelId": "bestsub",
+      "channelName": "Best Sub",
+      "channelUrl": "https://www.youtube.com/@BestSub1",
+      "playlistUrl": null,
+      "totalParts": 6,
+      "partsStr": "6 phần",
+      "totalDurationSec": 49190,
+      "totalDurationStr": "13 giờ 39 phút",
+      "totalViews": 225898,
+      "totalLikes": 4012,
+      "review": "✨ Minh họa bằng AI:",
+      "genres": [
+        "Hoạt hình 3D Chọn Lọc"
+      ],
+      "subGenres": [],
+      "thumbnail": "https://i.ytimg.com/vi/OeAR1waMLHc/hqdefault.jpg",
+      "publishedAt": "2026-10-21T00:00:00+00:00",
+      "updatedAt": "2026-12-11T04:25:37+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full Version 1 : Cô Gái Nhà Quê Bị Coi Thường, Ai Ngờ Là Bảo Bối Của Tước Gia Quyền Lực",
+          "url": "https://www.youtube.com/watch?v=2yl3j3GyCT0",
+          "id": "2yl3j3GyCT0",
+          "duration": 8342,
+          "durationStr": "2:19:02",
+          "publishedAt": "2026-10-21T00:00:00+00:00",
+          "views": 144574,
+          "likes": 2379,
+          "isRedundant": false,
+          "channelId": "bestsub",
+          "channelName": "Best Sub"
+        },
+        {
+          "index": 2,
+          "label": "Phần 2",
+          "title": "Full Version 2 : Cô Gái Nhà Quê Bị Coi Thường, Ai Ngờ Là Bảo Bối Của Tước Gia Quyền Lực",
+          "url": "https://www.youtube.com/watch?v=OeAR1waMLHc",
+          "id": "OeAR1waMLHc",
+          "duration": 8098,
+          "durationStr": "2:14:58",
+          "publishedAt": "2026-11-01T00:00:00+00:00",
+          "views": 35444,
+          "likes": 697,
+          "isRedundant": false
+        },
+        {
+          "index": 3,
+          "label": "Phần 3",
+          "title": "Phần 3 : Cô Gái Nhà Quê Bị Coi Thường, Ai Ngờ Là Bảo Bối Của Tước Gia Quyền Lực",
+          "url": "https://www.youtube.com/watch?v=W73ds2rhm58",
+          "id": "W73ds2rhm58",
+          "duration": 8051,
+          "durationStr": "2:14:11",
+          "publishedAt": "2026-11-10T00:00:00+00:00",
+          "views": 26303,
+          "likes": 537,
+          "isRedundant": false,
+          "channelId": "bestsub",
+          "channelName": "Best Sub"
+        },
+        {
+          "index": 4,
+          "label": "Phần 4",
+          "title": "Phần 4 : Cô Gái Nhà Quê Bị Coi Thường, Ai Ngờ Là Bảo Bối Của Tước Gia Quyền Lực",
+          "url": "https://www.youtube.com/watch?v=SCEqMLCVxVQ",
+          "id": "SCEqMLCVxVQ",
+          "duration": 7879,
+          "durationStr": "2:11:19",
+          "publishedAt": "2026-11-24T00:00:24+00:00",
+          "views": 11653,
+          "likes": 243,
+          "isRedundant": false,
+          "channelId": "bestsub",
+          "channelName": "Best Sub"
+        },
+        {
+          "index": 5,
+          "label": "Phần 5",
+          "title": "Phần 5 : Cô Gái Nhà Quê Bị Coi Thường, Ai Ngờ Là Bảo Bối Của Tước Gia Quyền Lực",
+          "url": "https://www.youtube.com/watch?v=xm5kfyzXefQ",
+          "id": "xm5kfyzXefQ",
+          "duration": 8246,
+          "durationStr": "2:17:26",
+          "publishedAt": "2026-12-02T08:11:01+00:00",
+          "views": 7914,
+          "likes": 153,
+          "isRedundant": false,
+          "channelId": "bestsub",
+          "channelName": "Best Sub"
+        },
+        {
+          "index": 6,
+          "label": "Phần 6",
+          "title": "Phần 6 : Cô Gái Nhà Quê Bị Coi Thường, Ai Ngờ Là Bảo Bối Của Tước Gia Quyền Lực",
+          "url": "https://www.youtube.com/watch?v=J55ma_xNrO4",
+          "id": "J55ma_xNrO4",
+          "duration": 8574,
+          "durationStr": "2:22:54",
+          "publishedAt": "2026-12-11T04:25:37+00:00",
+          "views": 10,
+          "likes": 3,
+          "isRedundant": false,
+          "channelId": "bestsub",
+          "channelName": "Best Sub"
+        }
+      ],
+      "channelIds": [
+        "bestsub"
+      ]
+    },
     {
       "id": "film_9985",
       "title": "Full | Xuyên Không Vào Game Mạt Thế Tôi Dùng Hệ Thống \"Từ Khóa\" Để Trở Thành Kẻ Mạnh Nhất Tòa Nhà",
@@ -27725,107 +27841,6 @@
       "subGenres": [
         "Quy tắc quái đàm / Kinh dị",
         "Toàn dân chuyển chức / Lãnh chúa"
-      ]
-    },
-    {
-      "id": "film_8052",
-      "title": "Full Version 2 : Cô Gái Nhà Quê Bị Coi Thường, Ai Ngờ Là Bảo Bối Của Tước Gia Quyền Lực",
-      "channelId": "bestsub",
-      "channelName": "Best Sub",
-      "channelUrl": "https://www.youtube.com/@BestSub1",
-      "playlistUrl": null,
-      "totalParts": 5,
-      "partsStr": "5 phần",
-      "totalDurationSec": 40616,
-      "totalDurationStr": "11 giờ 16 phút",
-      "totalViews": 225888,
-      "totalLikes": 4009,
-      "review": "✨ Minh họa bằng AI:",
-      "genres": [
-        "Hoạt hình 3D Chọn Lọc"
-      ],
-      "subGenres": [],
-      "thumbnail": "https://i.ytimg.com/vi/OeAR1waMLHc/hqdefault.jpg",
-      "publishedAt": "2026-10-21T00:00:00+00:00",
-      "updatedAt": "2026-12-02T08:11:01+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 1",
-          "title": "Full Version 1 : Cô Gái Nhà Quê Bị Coi Thường, Ai Ngờ Là Bảo Bối Của Tước Gia Quyền Lực",
-          "url": "https://www.youtube.com/watch?v=2yl3j3GyCT0",
-          "id": "2yl3j3GyCT0",
-          "duration": 8342,
-          "durationStr": "2:19:02",
-          "publishedAt": "2026-10-21T00:00:00+00:00",
-          "views": 144574,
-          "likes": 2379,
-          "isRedundant": false,
-          "channelId": "bestsub",
-          "channelName": "Best Sub"
-        },
-        {
-          "index": 2,
-          "label": "Phần 2",
-          "title": "Full Version 2 : Cô Gái Nhà Quê Bị Coi Thường, Ai Ngờ Là Bảo Bối Của Tước Gia Quyền Lực",
-          "url": "https://www.youtube.com/watch?v=OeAR1waMLHc",
-          "id": "OeAR1waMLHc",
-          "duration": 8098,
-          "durationStr": "2:14:58",
-          "publishedAt": "2026-11-01T00:00:00+00:00",
-          "views": 35444,
-          "likes": 697,
-          "isRedundant": false
-        },
-        {
-          "index": 3,
-          "label": "Phần 3",
-          "title": "Phần 3 : Cô Gái Nhà Quê Bị Coi Thường, Ai Ngờ Là Bảo Bối Của Tước Gia Quyền Lực",
-          "url": "https://www.youtube.com/watch?v=W73ds2rhm58",
-          "id": "W73ds2rhm58",
-          "duration": 8051,
-          "durationStr": "2:14:11",
-          "publishedAt": "2026-11-10T00:00:00+00:00",
-          "views": 26303,
-          "likes": 537,
-          "isRedundant": false,
-          "channelId": "bestsub",
-          "channelName": "Best Sub"
-        },
-        {
-          "index": 4,
-          "label": "Phần 4",
-          "title": "Phần 4 : Cô Gái Nhà Quê Bị Coi Thường, Ai Ngờ Là Bảo Bối Của Tước Gia Quyền Lực",
-          "url": "https://www.youtube.com/watch?v=SCEqMLCVxVQ",
-          "id": "SCEqMLCVxVQ",
-          "duration": 7879,
-          "durationStr": "2:11:19",
-          "publishedAt": "2026-11-24T00:00:24+00:00",
-          "views": 11653,
-          "likes": 243,
-          "isRedundant": false,
-          "channelId": "bestsub",
-          "channelName": "Best Sub"
-        },
-        {
-          "index": 5,
-          "label": "Phần 5",
-          "title": "Phần 5 : Cô Gái Nhà Quê Bị Coi Thường, Ai Ngờ Là Bảo Bối Của Tước Gia Quyền Lực",
-          "url": "https://www.youtube.com/watch?v=xm5kfyzXefQ",
-          "id": "xm5kfyzXefQ",
-          "duration": 8246,
-          "durationStr": "2:17:26",
-          "publishedAt": "2026-12-02T08:11:01+00:00",
-          "views": 7914,
-          "likes": 153,
-          "isRedundant": false,
-          "channelId": "bestsub",
-          "channelName": "Best Sub"
-        }
-      ],
-      "channelIds": [
-        "bestsub"
       ]
     },
     {
