@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 9725,
+    "totalFilms": 9726,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-11T09:45:41.064938+00:00",
+    "lastUpdated": "2026-12-11T10:01:22.159568+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -282,7 +282,7 @@ window.FILMS_DATA = {
       "id": "tieuhotutien",
       "name": "Tiểu Hồ Tu Tiên",
       "url": "https://www.youtube.com/@tieuhotutien",
-      "filmCount": 374
+      "filmCount": 375
     },
     {
       "id": "konreview",
@@ -310,6 +310,106 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_7009",
+      "title": "Full Mùa 1+2 | Bị Gia Tộc Trục Xuất Ra Vùng Cấm Tôi Dẫn Quân Đoàn Côn Trùng San Bằng Cả Thành Phố",
+      "channelId": "daudauvietsub",
+      "channelName": "Đậu Đậu Vietsub",
+      "channelUrl": "https://www.youtube.com/@daudau.vietsub",
+      "playlistUrl": null,
+      "totalParts": 2,
+      "partsStr": "2 phần",
+      "totalDurationSec": 24921,
+      "totalDurationStr": "6 giờ 55 phút",
+      "totalViews": 61145,
+      "totalLikes": 537,
+      "review": "Full Mùa 1+2 | Bị Gia Tộc Trục Xuất Ra Vùng Cấm Tôi Dẫn Quân Đoàn Côn Trùng San Bằng Cả Thành Phố 📋 TÓM TẮT : 📋 THÔNG ĐIỆP TÍCH CỰC * Dù bị người đời gắn mác hay rơi vào nghịch cảnh khắc nghiệt, giá trị của bạn vẫn do chính bạn định nghĩa. Giữ vững bản lĩnh, tinh thần đồng đội và chút lạc quan hài hước sẽ giúp bạn biến thử thách thành bàn đạp để vươn lên...",
+      "genres": [
+        "Trò chơi / Phó bản"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/yqGx14UBj2M/hqdefault.jpg",
+      "publishedAt": "2026-11-30T13:00:04+00:00",
+      "updatedAt": "2026-12-11T10:00:25+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 1+2",
+          "title": "Full Mùa 1+2 | Bị Gia Tộc Trục Xuất Ra Vùng Cấm Tôi Dẫn Quân Đoàn Côn Trùng San Bằng Cả Thành Phố",
+          "url": "https://www.youtube.com/watch?v=yqGx14UBj2M",
+          "id": "yqGx14UBj2M",
+          "duration": 19391,
+          "durationStr": "5:23:11",
+          "publishedAt": "2026-11-30T13:00:04+00:00",
+          "views": 61145,
+          "likes": 537,
+          "isRedundant": false
+        },
+        {
+          "index": 2,
+          "label": "Mùa 3",
+          "title": "Full Mùa 3 | Bị Gia Tộc Trục Xuất Ra Vùng Cấm Tôi Dẫn Quân Đoàn Côn Trùng San Bằng Cả Thành Phố",
+          "url": "https://www.youtube.com/watch?v=_QsFSUYvhhI",
+          "id": "_QsFSUYvhhI",
+          "duration": 5530,
+          "durationStr": "1:32:10",
+          "publishedAt": "2026-12-11T10:00:25+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "daudauvietsub",
+          "channelName": "Đậu Đậu Vietsub"
+        }
+      ],
+      "subGenres": [
+        "Toàn dân chuyển chức / Lãnh chúa",
+        "Phản diện / Đọc tâm / Hài hước"
+      ],
+      "channelIds": [
+        "daudauvietsub"
+      ]
+    },
+    {
+      "id": "film_9995",
+      "title": "Mùa 1-3 | Sở Hữu Hệ Thống Vạn Giới, Biến Trăm Đại Yêu Thành NPC Khu Du Lịch!",
+      "channelId": "tieuhotutien",
+      "channelName": "Tiểu Hồ Tu Tiên",
+      "channelUrl": "https://www.youtube.com/@tieuhotutien",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 18657,
+      "totalDurationStr": "5 giờ 10 phút",
+      "totalViews": 0,
+      "totalLikes": 1,
+      "review": "Thiên đạo sụp đổ, Yêu Vương Cố Trì cùng hơn một trăm đại yêu bất ngờ xuyên về thế giới hiện đại. Nhờ thức tỉnh Hệ Thống Văn Hóa Du Lịch Vạn Giới, hắn bắt đầu hành trình xây dựng khu du lịch độc nhất vô nhị, biến những đại yêu hùng mạnh thành NPC phục vụ du khách. Một hành trình khởi nghiệp đầy hài hước, kỳ ảo và bất ngờ chính thức bắt đầu! Kênh chuyên...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "subGenres": [
+        "Phản diện / Đọc tâm / Hài hước"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/WeeqddGtu-A/hqdefault.jpg",
+      "publishedAt": "2026-12-11T10:00:10+00:00",
+      "updatedAt": "2026-12-11T10:00:10+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 1-3",
+          "title": "Mùa 1-3 | Sở Hữu Hệ Thống Vạn Giới, Biến Trăm Đại Yêu Thành NPC Khu Du Lịch!",
+          "url": "https://www.youtube.com/watch?v=WeeqddGtu-A",
+          "id": "WeeqddGtu-A",
+          "duration": 18657,
+          "durationStr": "5:10:57",
+          "publishedAt": "2026-12-11T10:00:10+00:00",
+          "views": 0,
+          "likes": 1,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_9994",
       "title": "PHẦN 17 | Tụ Bảo Tiên Bồn – Hành Trình Chinh Phục Thần Giới",
@@ -4064,7 +4164,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i2.ytimg.com/vi/Ebo1vJ2Dwm0/hqdefault.jpg",
       "publishedAt": "2026-12-10T10:00:18+00:00",
       "updatedAt": "2026-12-10T10:00:18+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -4105,7 +4205,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i1.ytimg.com/vi/x6XrA0hhPZA/hqdefault.jpg",
       "publishedAt": "2026-12-10T10:00:03+00:00",
       "updatedAt": "2026-12-10T10:00:03+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -34232,47 +34332,6 @@ window.FILMS_DATA = {
         }
       ],
       "subGenres": []
-    },
-    {
-      "id": "film_7009",
-      "title": "Full Mùa 1+2 | Bị Gia Tộc Trục Xuất Ra Vùng Cấm Tôi Dẫn Quân Đoàn Côn Trùng San Bằng Cả Thành Phố",
-      "channelId": "daudauvietsub",
-      "channelName": "Đậu Đậu Vietsub",
-      "channelUrl": "https://www.youtube.com/@daudau.vietsub",
-      "playlistUrl": null,
-      "totalParts": 1,
-      "partsStr": "1 phần (Phần 1)",
-      "totalDurationSec": 19391,
-      "totalDurationStr": "5 giờ 23 phút",
-      "totalViews": 61145,
-      "totalLikes": 537,
-      "review": "Full Mùa 1+2 | Bị Gia Tộc Trục Xuất Ra Vùng Cấm Tôi Dẫn Quân Đoàn Côn Trùng San Bằng Cả Thành Phố 📋 TÓM TẮT : 📋 THÔNG ĐIỆP TÍCH CỰC * Dù bị người đời gắn mác hay rơi vào nghịch cảnh khắc nghiệt, giá trị của bạn vẫn do chính bạn định nghĩa. Giữ vững bản lĩnh, tinh thần đồng đội và chút lạc quan hài hước sẽ giúp bạn biến thử thách thành bàn đạp để vươn lên...",
-      "genres": [
-        "Trò chơi / Phó bản"
-      ],
-      "thumbnail": "https://i2.ytimg.com/vi/yqGx14UBj2M/hqdefault.jpg",
-      "publishedAt": "2026-11-30T13:00:04+00:00",
-      "updatedAt": "2026-11-30T13:00:04+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Mùa 1+2",
-          "title": "Full Mùa 1+2 | Bị Gia Tộc Trục Xuất Ra Vùng Cấm Tôi Dẫn Quân Đoàn Côn Trùng San Bằng Cả Thành Phố",
-          "url": "https://www.youtube.com/watch?v=yqGx14UBj2M",
-          "id": "yqGx14UBj2M",
-          "duration": 19391,
-          "durationStr": "5:23:11",
-          "publishedAt": "2026-11-30T13:00:04+00:00",
-          "views": 61145,
-          "likes": 537,
-          "isRedundant": false
-        }
-      ],
-      "subGenres": [
-        "Toàn dân chuyển chức / Lãnh chúa",
-        "Phản diện / Đọc tâm / Hài hước"
-      ]
     },
     {
       "id": "film_6257",
@@ -149008,7 +149067,7 @@ window.FILMS_DATA = {
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 7200,
       "totalDurationStr": "2 giờ 00 phút",
-      "totalViews": 5539,
+      "totalViews": 5534,
       "totalLikes": 82,
       "review": "Today, let's explore the episode | Transmigrating to the Beast Taming World, Possessing an SSSS-Level God-Level Evolution System",
       "genres": [
@@ -149032,7 +149091,7 @@ window.FILMS_DATA = {
           "duration": 7200,
           "durationStr": "2:00:00",
           "publishedAt": "2026-11-02T00:00:00+00:00",
-          "views": 5539,
+          "views": 5534,
           "likes": 82,
           "isRedundant": false
         }
