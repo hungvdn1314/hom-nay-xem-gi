@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 9717,
+    "totalFilms": 9718,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-11T05:15:53.999218+00:00",
+    "lastUpdated": "2026-12-11T05:30:50.794995+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -154,7 +154,7 @@
       "id": "daudauvietsub",
       "name": "Đậu Đậu Vietsub",
       "url": "https://www.youtube.com/@daudau.vietsub",
-      "filmCount": 425
+      "filmCount": 426
     },
     {
       "id": "godsub",
@@ -310,6 +310,46 @@
     }
   ],
   "films": [
+    {
+      "id": "film_9987",
+      "title": "Full Mùa 1+ 2 |  Không Đến Phế Thổ: Cùng Đại Lão Cấp SS Chinh Phục Vùng Đất Chết | Đậu Đậu Vietsub",
+      "channelId": "daudauvietsub",
+      "channelName": "Đậu Đậu Vietsub",
+      "channelUrl": "https://www.youtube.com/@daudau.vietsub",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 18645,
+      "totalDurationStr": "5 giờ 10 phút",
+      "totalViews": 16,
+      "totalLikes": 2,
+      "review": "Full Mùa 1+ 2 | Không Đến Phế Thổ: Cùng Đại Lão Cấp SS Chinh Phục Vùng Đất Chết | Đậu Đậu Vietsub 📋 THÔNG ĐIỆP TÍCH CỰC * Dù bị người đời gắn mác hay rơi vào nghịch cảnh khắc nghiệt, giá trị của bạn vẫn do chính bạn định nghĩa. Giữ vững bản lĩnh, tinh thần đồng đội và chút lạc quan hài hước sẽ giúp bạn biến thử thách thành bàn đạp để vươn lên và bảo vệ...",
+      "genres": [
+        "Tu tiên / Huyền huyễn"
+      ],
+      "subGenres": [
+        "Phản diện / Đọc tâm / Hài hước"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/NkdKY8F4Hu8/hqdefault.jpg",
+      "publishedAt": "2026-12-11T05:19:09+00:00",
+      "updatedAt": "2026-12-11T05:19:09+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 1+2",
+          "title": "Full Mùa 1+ 2 |  Không Đến Phế Thổ: Cùng Đại Lão Cấp SS Chinh Phục Vùng Đất Chết | Đậu Đậu Vietsub",
+          "url": "https://www.youtube.com/watch?v=NkdKY8F4Hu8",
+          "id": "NkdKY8F4Hu8",
+          "duration": 18645,
+          "durationStr": "5:10:45",
+          "publishedAt": "2026-12-11T05:19:09+00:00",
+          "views": 16,
+          "likes": 2,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_9986",
       "title": "10 GIỜ 23 THỎA MÃN | Bị Kéo Lên Đoàn Tàu Tử Vong - Đọc Trộm Tin Nhắn Quỷ Dị, Liên Tục Phá Ải",
@@ -4269,7 +4309,7 @@
       "thumbnail": "https://i3.ytimg.com/vi/fIhwoP3EP1w/hqdefault.jpg",
       "publishedAt": "2026-12-10T05:30:20+00:00",
       "updatedAt": "2026-12-10T05:30:20+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -4311,7 +4351,7 @@
       "thumbnail": "https://i1.ytimg.com/vi/Pav7K3LLKrQ/hqdefault.jpg",
       "publishedAt": "2026-12-10T05:24:48+00:00",
       "updatedAt": "2026-12-10T05:24:48+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
