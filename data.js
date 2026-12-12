@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 9747,
+    "totalFilms": 9748,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-12T03:46:45.341708+00:00",
+    "lastUpdated": "2026-12-12T04:00:53.096856+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -130,7 +130,7 @@ window.FILMS_DATA = {
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 808
+      "filmCount": 809
     },
     {
       "id": "naophangtutien",
@@ -311,6 +311,47 @@ window.FILMS_DATA = {
   ],
   "films": [
     {
+      "id": "film_10017",
+      "title": "10 GIỜ 07 THỎA MÃN | SS1-SS3 | Mắc Kẹt Trong Nhà Ngục 7 Tầng - Dùng Trí Tuệ Vượt Trò Chơi Sinh Tử",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 36473,
+      "totalDurationStr": "10 giờ 07 phút",
+      "totalViews": 0,
+      "totalLikes": 1,
+      "review": "( Cảnh giới : 📌 Tóm Tắt Phim: 🔥 Bất ngờ tỉnh dậy trong một nhà ngục thần bí gồm bảy tầng, nhân vật chính phát hiện bản thân đã mất đi một phần ký ức. Không ai biết chính xác kẻ đứng sau nơi này là ai, chỉ biết rằng muốn sống sót thì phải tuân thủ những quy tắc khắc nghiệt. 🔑 Thức ăn mỗi ngày được vận chuyển từ tầng trên xuống tầng dưới. Những tù nhân ở...",
+      "genres": [
+        "Trò chơi / Phó bản",
+        "Quỷ dị / Linh dị"
+      ],
+      "subGenres": [
+        "Quy tắc quái đàm / Kinh dị"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/h9ZicSfFJKg/hqdefault.jpg",
+      "publishedAt": "2026-12-12T04:00:04+00:00",
+      "updatedAt": "2026-12-12T04:00:04+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 1",
+          "title": "10 GIỜ 07 THỎA MÃN | SS1-SS3 | Mắc Kẹt Trong Nhà Ngục 7 Tầng - Dùng Trí Tuệ Vượt Trò Chơi Sinh Tử",
+          "url": "https://www.youtube.com/watch?v=h9ZicSfFJKg",
+          "id": "h9ZicSfFJKg",
+          "duration": 36473,
+          "durationStr": "10:07:53",
+          "publishedAt": "2026-12-12T04:00:04+00:00",
+          "views": 0,
+          "likes": 1,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
       "id": "film_1618",
       "title": "Người Chơi Không Phản Hồi",
       "channelId": "thienanhstudio9",
@@ -366,15 +407,15 @@ window.FILMS_DATA = {
           "duration": 10645,
           "durationStr": "2:57:25",
           "publishedAt": "2026-12-12T03:33:28+00:00",
-          "views": 0,
-          "likes": 0,
+          "views": 108,
+          "likes": 9,
           "isRedundant": false,
           "channelId": "melacreview",
           "channelName": "Mễ Lạc Review"
         }
       ],
-      "totalViews": 25705,
-      "totalLikes": 444,
+      "totalViews": 25813,
+      "totalLikes": 453,
       "publishedAt": "2026-10-05T00:00:00+00:00",
       "updatedAt": "2026-12-12T03:33:28+00:00",
       "isRecent24h": true,
@@ -3337,7 +3378,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i3.ytimg.com/vi/jJbUBKv-3wc/hqdefault.jpg",
       "publishedAt": "2026-12-11T04:00:34+00:00",
       "updatedAt": "2026-12-11T04:00:34+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3378,7 +3419,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i3.ytimg.com/vi/j9qgajBC5f8/hqdefault.jpg",
       "publishedAt": "2026-12-11T04:00:02+00:00",
       "updatedAt": "2026-12-11T04:00:02+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3582,7 +3623,7 @@ window.FILMS_DATA = {
       "totalLikes": 1494,
       "publishedAt": "2026-10-16T00:00:00+00:00",
       "updatedAt": "2026-12-11T03:50:53+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "channelIds": [
         "melacreview"
       ],
