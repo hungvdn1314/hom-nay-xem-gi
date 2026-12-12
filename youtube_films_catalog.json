@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 9774,
+    "totalFilms": 9775,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-12T13:01:15.067599+00:00",
+    "lastUpdated": "2026-12-12T13:15:51.968070+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -130,7 +130,7 @@
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 818
+      "filmCount": 819
     },
     {
       "id": "naophangtutien",
@@ -310,6 +310,103 @@
     }
   ],
   "films": [
+    {
+      "id": "film_581",
+      "title": "Tự Liệt: Một Mình Ta Là Nghị Hội Hoàng Hôn",
+      "channelId": "melacreview",
+      "channelName": "Mễ Lạc Review",
+      "channelUrl": "https://www.youtube.com/@M%E1%BB%85L%E1%BA%A1cReview",
+      "playlistUrl": null,
+      "totalParts": 2,
+      "partsStr": "2 phần",
+      "totalDurationSec": 18742,
+      "totalDurationStr": "5 giờ 12 phút",
+      "totalViews": 5895,
+      "totalLikes": 36,
+      "review": "Lý Dạ Bạch — đứa con bị gia tộc họ Lý ruồng bỏ — chỉ thức tỉnh ngọn lửa cấp D hèn mọn, phải chịu đủ mọi lời nhạo báng, khinh khi từ thế nhân. Thế nhưng,.",
+      "genres": [
+        "Hệ thống / Thức tỉnh"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/wICookN9uRQ/hqdefault.jpg",
+      "publishedAt": "2026-11-14T00:00:00+00:00",
+      "updatedAt": "2026-12-12T13:14:03+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 3",
+          "title": "Mùa 3 | Tự Liệt: Một Mình Ta Là Nghị Hội Hoàng Hôn",
+          "url": "https://www.youtube.com/watch?v=wICookN9uRQ",
+          "id": "wICookN9uRQ",
+          "duration": 10050,
+          "durationStr": "2:47:30",
+          "publishedAt": "2026-11-14T00:00:00+00:00",
+          "views": 5895,
+          "likes": 36,
+          "isRedundant": false,
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        },
+        {
+          "index": 2,
+          "label": "Mùa 4",
+          "title": "Mùa 4 | Tự Liệt: Một Mình Ta Là Nghị Hội Hoàng Hôn",
+          "url": "https://www.youtube.com/watch?v=7VKBOtp4CP0",
+          "id": "7VKBOtp4CP0",
+          "duration": 8692,
+          "durationStr": "2:24:52",
+          "publishedAt": "2026-12-12T13:14:03+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        }
+      ],
+      "channelIds": [
+        "melacreview"
+      ],
+      "subGenres": []
+    },
+    {
+      "id": "film_10044",
+      "title": "11 GIỜ 46 THỎA MÃN | Bị Thần Linh Ruồng Bỏ - Thiếu Niên Thức Tỉnh Cái Bóng Quỷ Dị",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 42409,
+      "totalDurationStr": "11 giờ 46 phút",
+      "totalViews": 627,
+      "totalLikes": 36,
+      "review": "( Cảnh giới : 📌 Tóm Tắt Phim: 🔥 Phương Bạch là một thiếu niên mồ côi sống trong thế giới tồn tại thần linh và những hiện tượng ô nhiễm siêu nhiên. Để sinh tồn, hắn phải dựa vào sự thông minh, tinh quái và kinh nghiệm tích lũy suốt nhiều năm. 👻 Trong một đêm mưa kỳ lạ, Phương Bạch bất ngờ gặp phải quái vật. Sau khi sống sót qua biến cố, hắn phát hiện cái...",
+      "genres": [
+        "Quỷ dị / Linh dị",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "subGenres": [],
+      "thumbnail": "https://i1.ytimg.com/vi/l8dXzHjVGA8/hqdefault.jpg",
+      "publishedAt": "2026-12-12T13:00:40+00:00",
+      "updatedAt": "2026-12-12T13:00:40+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "11 GIỜ 46 THỎA MÃN | Bị Thần Linh Ruồng Bỏ - Thiếu Niên Thức Tỉnh Cái Bóng Quỷ Dị",
+          "url": "https://www.youtube.com/watch?v=l8dXzHjVGA8",
+          "id": "l8dXzHjVGA8",
+          "duration": 42409,
+          "durationStr": "11:46:49",
+          "publishedAt": "2026-12-12T13:00:40+00:00",
+          "views": 627,
+          "likes": 36,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_10043",
       "title": "FULL 14H | Phàm Nhân Tu Tiên: Linh Căn Phế Vật, Sở Hữu Năng Lực Tự Phục Hồi Nghịch Thiên!",
@@ -3704,7 +3801,7 @@
       "thumbnail": "https://i3.ytimg.com/vi/RQ2fKjjzmgw/hqdefault.jpg",
       "publishedAt": "2026-12-11T13:05:17+00:00",
       "updatedAt": "2026-12-11T13:05:17+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -101559,49 +101656,6 @@
       "subGenres": []
     },
     {
-      "id": "film_581",
-      "title": "Tự Liệt: Một Mình Ta Là Nghị Hội Hoàng Hôn",
-      "channelId": "melacreview",
-      "channelName": "Mễ Lạc Review",
-      "channelUrl": "https://www.youtube.com/@M%E1%BB%85L%E1%BA%A1cReview",
-      "playlistUrl": null,
-      "totalParts": 1,
-      "partsStr": "1 phần (Phần 1)",
-      "totalDurationSec": 10050,
-      "totalDurationStr": "2 giờ 47 phút",
-      "totalViews": 5895,
-      "totalLikes": 36,
-      "review": "Lý Dạ Bạch — đứa con bị gia tộc họ Lý ruồng bỏ — chỉ thức tỉnh ngọn lửa cấp D hèn mọn, phải chịu đủ mọi lời nhạo báng, khinh khi từ thế nhân. Thế nhưng,.",
-      "genres": [
-        "Hệ thống / Thức tỉnh"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/wICookN9uRQ/hqdefault.jpg",
-      "publishedAt": "2026-11-14T00:00:00+00:00",
-      "updatedAt": "2026-11-14T00:00:00+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Mùa 3",
-          "title": "Mùa 3 | Tự Liệt: Một Mình Ta Là Nghị Hội Hoàng Hôn",
-          "url": "https://www.youtube.com/watch?v=wICookN9uRQ",
-          "id": "wICookN9uRQ",
-          "duration": 10050,
-          "durationStr": "2:47:30",
-          "publishedAt": "2026-11-14T00:00:00+00:00",
-          "views": 5895,
-          "likes": 36,
-          "isRedundant": false,
-          "channelId": "melacreview",
-          "channelName": "Mễ Lạc Review"
-        }
-      ],
-      "channelIds": [
-        "melacreview"
-      ],
-      "subGenres": []
-    },
-    {
       "id": "film_582",
       "title": "TRỌNG SINH Trước Tận Thế, Nàng Mang Không Gian Trở Lại, Nào Ngờ Khiến Đám Phản Bội Khóc Thét!",
       "channelId": "zzzphim",
@@ -151529,7 +151583,7 @@
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 7200,
       "totalDurationStr": "2 giờ 00 phút",
-      "totalViews": 5559,
+      "totalViews": 5560,
       "totalLikes": 82,
       "review": "Today, let's explore the episode | Transmigrating to the Beast Taming World, Possessing an SSSS-Level God-Level Evolution System",
       "genres": [
@@ -151553,7 +151607,7 @@
           "duration": 7200,
           "durationStr": "2:00:00",
           "publishedAt": "2026-11-02T00:00:00+00:00",
-          "views": 5559,
+          "views": 5560,
           "likes": 82,
           "isRedundant": false
         }
