@@ -6,7 +6,7 @@ window.FILMS_DATA = {
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-12T02:01:21.518967+00:00",
+    "lastUpdated": "2026-12-12T02:15:43.308840+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -310,6 +310,97 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_154",
+      "title": "Toàn Dân Chuyển Chức, Nam Chính Hóa Mỹ Nữ Sở Hữu Hỏa Lực Vô Hạn!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 4,
+      "partsStr": "4 phần",
+      "totalDurationSec": 101687,
+      "totalDurationStr": "28 giờ 14 phút",
+      "totalViews": 43412,
+      "totalLikes": 455,
+      "review": "Toàn Dân Chuyển Chức, Nam Chính Hóa Mỹ Nữ Sở Hữu Hỏa Lực Vô Hạn! — Tuyển tập hoạt hình 3D đặc sắc từ kênh 2K Sub.",
+      "genres": [
+        "Trò chơi / Phó bản",
+        "Đô thị / Ngôn tình"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/0_TdGO5XlS4/hqdefault.jpg",
+      "publishedAt": "2026-11-20T00:00:00+00:00",
+      "updatedAt": "2026-12-12T02:00:27+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "17 GIỜ THỎA MÃN | Toàn Dân Chuyển Chức, Nam Chính Hóa Mỹ Nữ Sở Hữu Hỏa Lực Vô Hạn!",
+          "url": "https://www.youtube.com/watch?v=0_TdGO5XlS4",
+          "id": "0_TdGO5XlS4",
+          "duration": 61598,
+          "durationStr": "17:06:38",
+          "publishedAt": "2026-11-20T00:00:00+00:00",
+          "views": 19000,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "2ksub",
+          "channelName": "2K Sub"
+        },
+        {
+          "index": 2,
+          "label": "Mùa 4",
+          "title": "SS4 | Toàn Dân Chuyển Chức, Nam Chính Hóa Mỹ Nữ Sở Hữu Hỏa Lực Vô Hạn!",
+          "url": "https://www.youtube.com/watch?v=WTcgE2y9BUM",
+          "id": "WTcgE2y9BUM",
+          "duration": 13250,
+          "durationStr": "3:40:50",
+          "publishedAt": "2026-11-27T03:00:22+00:00",
+          "views": 24318,
+          "likes": 435,
+          "isRedundant": false,
+          "channelId": "2ksub",
+          "channelName": "2K Sub"
+        },
+        {
+          "index": 3,
+          "label": "Mùa 5",
+          "title": "SS5 | Toàn Dân Chuyển Chức, Nam Chính Hóa Mỹ Nữ Sở Hữu Hỏa Lực Vô Hạn!",
+          "url": "https://www.youtube.com/watch?v=wqFHdPnB2JQ",
+          "id": "wqFHdPnB2JQ",
+          "duration": 13382,
+          "durationStr": "3:43:02",
+          "publishedAt": "2026-12-05T03:00:03+00:00",
+          "views": 34,
+          "likes": 11,
+          "isRedundant": false,
+          "channelId": "2ksub",
+          "channelName": "2K Sub"
+        },
+        {
+          "index": 4,
+          "label": "Mùa 6",
+          "title": "SS6 | Toàn Dân Chuyển Chức, Nam Chính Hóa Mỹ Nữ Sở Hữu Hỏa Lực Vô Hạn!",
+          "url": "https://www.youtube.com/watch?v=FwDmFQUMkKs",
+          "id": "FwDmFQUMkKs",
+          "duration": 13457,
+          "durationStr": "3:44:17",
+          "publishedAt": "2026-12-12T02:00:27+00:00",
+          "views": 60,
+          "likes": 9,
+          "isRedundant": false,
+          "channelId": "2ksub",
+          "channelName": "2K Sub"
+        }
+      ],
+      "channelIds": [
+        "2ksub"
+      ],
+      "subGenres": [
+        "Toàn dân chuyển chức / Lãnh chúa"
+      ]
+    },
     {
       "id": "film_310",
       "title": "Hệ Thống Làm Ác: Công Tử Ăn Chơi Đỗ Giải Nguyên, Thơ Phế Văn Căn",
@@ -3449,7 +3540,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i1.ytimg.com/vi/pu93jFOhG3U/hqdefault.jpg",
       "publishedAt": "2026-12-11T02:01:54+00:00",
       "updatedAt": "2026-12-11T02:01:54+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -22669,82 +22760,6 @@ window.FILMS_DATA = {
         }
       ],
       "subGenres": []
-    },
-    {
-      "id": "film_154",
-      "title": "Toàn Dân Chuyển Chức, Nam Chính Hóa Mỹ Nữ Sở Hữu Hỏa Lực Vô Hạn!",
-      "channelId": "2ksub",
-      "channelName": "2K Sub",
-      "channelUrl": "https://www.youtube.com/@2KSUB2000",
-      "playlistUrl": null,
-      "totalParts": 3,
-      "partsStr": "3 phần",
-      "totalDurationSec": 88230,
-      "totalDurationStr": "24 giờ 30 phút",
-      "totalViews": 43352,
-      "totalLikes": 446,
-      "review": "Toàn Dân Chuyển Chức, Nam Chính Hóa Mỹ Nữ Sở Hữu Hỏa Lực Vô Hạn! — Tuyển tập hoạt hình 3D đặc sắc từ kênh 2K Sub.",
-      "genres": [
-        "Trò chơi / Phó bản",
-        "Đô thị / Ngôn tình"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/0_TdGO5XlS4/hqdefault.jpg",
-      "publishedAt": "2026-11-20T00:00:00+00:00",
-      "updatedAt": "2026-12-05T03:00:03+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 1",
-          "title": "17 GIỜ THỎA MÃN | Toàn Dân Chuyển Chức, Nam Chính Hóa Mỹ Nữ Sở Hữu Hỏa Lực Vô Hạn!",
-          "url": "https://www.youtube.com/watch?v=0_TdGO5XlS4",
-          "id": "0_TdGO5XlS4",
-          "duration": 61598,
-          "durationStr": "17:06:38",
-          "publishedAt": "2026-11-20T00:00:00+00:00",
-          "views": 19000,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "2ksub",
-          "channelName": "2K Sub"
-        },
-        {
-          "index": 2,
-          "label": "Mùa 4",
-          "title": "SS4 | Toàn Dân Chuyển Chức, Nam Chính Hóa Mỹ Nữ Sở Hữu Hỏa Lực Vô Hạn!",
-          "url": "https://www.youtube.com/watch?v=WTcgE2y9BUM",
-          "id": "WTcgE2y9BUM",
-          "duration": 13250,
-          "durationStr": "3:40:50",
-          "publishedAt": "2026-11-27T03:00:22+00:00",
-          "views": 24318,
-          "likes": 435,
-          "isRedundant": false,
-          "channelId": "2ksub",
-          "channelName": "2K Sub"
-        },
-        {
-          "index": 3,
-          "label": "Mùa 5",
-          "title": "SS5 | Toàn Dân Chuyển Chức, Nam Chính Hóa Mỹ Nữ Sở Hữu Hỏa Lực Vô Hạn!",
-          "url": "https://www.youtube.com/watch?v=wqFHdPnB2JQ",
-          "id": "wqFHdPnB2JQ",
-          "duration": 13382,
-          "durationStr": "3:43:02",
-          "publishedAt": "2026-12-05T03:00:03+00:00",
-          "views": 34,
-          "likes": 11,
-          "isRedundant": false,
-          "channelId": "2ksub",
-          "channelName": "2K Sub"
-        }
-      ],
-      "channelIds": [
-        "2ksub"
-      ],
-      "subGenres": [
-        "Toàn dân chuyển chức / Lãnh chúa"
-      ]
     },
     {
       "id": "film_7189",
