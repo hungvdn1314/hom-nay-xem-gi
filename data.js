@@ -6,7 +6,7 @@ window.FILMS_DATA = {
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-12T09:30:41.503262+00:00",
+    "lastUpdated": "2026-12-12T09:45:45.465507+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -310,6 +310,64 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_1728",
+      "title": "Hai Nhà Đều Không Hay Biết, Chúng Tôi Đã Kết Hôn Rồi",
+      "channelId": "akatsukireview",
+      "channelIds": [
+        "akatsukireview"
+      ],
+      "channelName": "Akatsuki Review",
+      "channelUrl": "https://www.youtube.com/@Akatsuki-KT",
+      "playlistUrl": null,
+      "totalParts": 2,
+      "partsStr": "2 phần",
+      "totalDurationSec": 19935,
+      "totalDurationStr": "5 giờ 32 phút",
+      "totalViews": 8720,
+      "totalLikes": 4,
+      "review": "Chúc mọi người có những phút giây xem phim vui vẻ, nhớ để lại bình luận và cho mình một like + subcribe nhé Mọi Người Ủng Hộ Mình 1 Ly Cafe☕ Để Mình Có Động Lực Làm Video Với Nha🥰🥰🥰 VCB:1026377599",
+      "genres": [
+        "Đô thị / Ngôn tình"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/1bNh2XmQQdw/hqdefault.jpg",
+      "publishedAt": "2026-10-26T00:00:00+00:00",
+      "updatedAt": "2026-12-12T09:38:10+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Tập 1-70",
+          "title": "Tập1-70 SS2 | Hai Nhà Đều Không Hay Biết, Chúng Tôi Đã Kết Hôn Rồi | Akatsuki Review",
+          "url": "https://www.youtube.com/watch?v=j0DYWFbPHYg",
+          "id": "j0DYWFbPHYg",
+          "duration": 5340,
+          "durationStr": "1:29:00",
+          "publishedAt": "2026-12-12T09:38:10+00:00",
+          "views": 20,
+          "likes": 4,
+          "isRedundant": false,
+          "channelId": "akatsukireview",
+          "channelName": "Akatsuki Review"
+        },
+        {
+          "index": 2,
+          "label": "Tập 1-169",
+          "title": "Tập 1-169 | Hai Nhà Đều Không Hay Biết, Chúng Tôi Đã Kết Hôn Rồi | Akatsuki Review",
+          "url": "https://www.youtube.com/watch?v=1bNh2XmQQdw",
+          "id": "1bNh2XmQQdw",
+          "duration": 14595,
+          "durationStr": "4:03:15",
+          "publishedAt": "2026-10-26T00:00:00+00:00",
+          "views": 8700,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "akatsukireview",
+          "channelName": "Akatsuki Review"
+        }
+      ],
+      "subGenres": []
+    },
     {
       "id": "film_10031",
       "title": "11 GIỜ 08 THỎA MÃN | Xuyên Về Cuối Thời Minh - Từ Hai Bàn Tay Trắng Xây Dựng Thế Lực Riêng",
@@ -3694,7 +3752,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i4.ytimg.com/vi/kdkDoTmaO0U/hqdefault.jpg",
       "publishedAt": "2026-12-11T09:32:46+00:00",
       "updatedAt": "2026-12-11T09:32:46+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -150940,7 +150998,7 @@ window.FILMS_DATA = {
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 7200,
       "totalDurationStr": "2 giờ 00 phút",
-      "totalViews": 5550,
+      "totalViews": 5556,
       "totalLikes": 82,
       "review": "Today, let's explore the episode | Transmigrating to the Beast Taming World, Possessing an SSSS-Level God-Level Evolution System",
       "genres": [
@@ -150964,7 +151022,7 @@ window.FILMS_DATA = {
           "duration": 7200,
           "durationStr": "2:00:00",
           "publishedAt": "2026-11-02T00:00:00+00:00",
-          "views": 5550,
+          "views": 5556,
           "likes": 82,
           "isRedundant": false
         }
@@ -176051,49 +176109,6 @@ window.FILMS_DATA = {
           "durationStr": "3:46:58",
           "publishedAt": "2026-10-26T00:00:00+00:00",
           "views": 2300,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "akatsukireview",
-          "channelName": "Akatsuki Review"
-        }
-      ],
-      "subGenres": []
-    },
-    {
-      "id": "film_1728",
-      "title": "Hai Nhà Đều Không Hay Biết, Chúng Tôi Đã Kết Hôn Rồi",
-      "channelId": "akatsukireview",
-      "channelIds": [
-        "akatsukireview"
-      ],
-      "channelName": "Akatsuki Review",
-      "channelUrl": "https://www.youtube.com/@Akatsuki-KT",
-      "playlistUrl": null,
-      "totalParts": 1,
-      "partsStr": "1 phần (Phần 1)",
-      "totalDurationSec": 14595,
-      "totalDurationStr": "4 giờ 03 phút",
-      "totalViews": 8700,
-      "totalLikes": 0,
-      "review": "Chúc mọi người có những phút giây xem phim vui vẻ, nhớ để lại bình luận và cho mình một like + subcribe nhé Mọi Người Ủng Hộ Mình 1 Ly Cafe☕ Để Mình Có Động Lực Làm Video Với Nha🥰🥰🥰 VCB:1026377599",
-      "genres": [
-        "Đô thị / Ngôn tình"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/1bNh2XmQQdw/hqdefault.jpg",
-      "publishedAt": "2026-10-26T00:00:00+00:00",
-      "updatedAt": "2026-10-26T00:00:00+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Tập 1-169",
-          "title": "Tập 1-169 | Hai Nhà Đều Không Hay Biết, Chúng Tôi Đã Kết Hôn Rồi | Akatsuki Review",
-          "url": "https://www.youtube.com/watch?v=1bNh2XmQQdw",
-          "id": "1bNh2XmQQdw",
-          "duration": 14595,
-          "durationStr": "4:03:15",
-          "publishedAt": "2026-10-26T00:00:00+00:00",
-          "views": 8700,
           "likes": 0,
           "isRedundant": false,
           "channelId": "akatsukireview",
