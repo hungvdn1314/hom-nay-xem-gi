@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 9777,
+    "totalFilms": 9778,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-12T14:15:39.575071+00:00",
+    "lastUpdated": "2026-12-12T14:30:58.301838+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -130,7 +130,7 @@ window.FILMS_DATA = {
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 821
+      "filmCount": 822
     },
     {
       "id": "naophangtutien",
@@ -310,6 +310,47 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_10047",
+      "title": "6 GIỜ 11 | Khởi Đầu Là Một Con Kiến - Thức Tỉnh Hệ Thống Quân Công, Nghịch Tập Thành Kiến Vương",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 22307,
+      "totalDurationStr": "6 giờ 11 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "( Cảnh giới : 📌 Tóm Tắt Phim: 🔥 Kiếp trước là Binh Vương mang mật danh Diêm Vương, nam chính bất ngờ trọng sinh thành một con kiến nhỏ bé ở tầng đáy của đàn kiến. 🐜 Ngay khi đối mặt với nguy hiểm, hắn kích hoạt Hệ Thống Thống Soái. Thông qua việc hoàn thành nhiệm vụ, hắn có thể nhận được điểm quân công, trang bị và những năng lực hỗ trợ chiến đấu đặc...",
+      "genres": [
+        "Đô thị / Ngôn tình",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "subGenres": [
+        "Đạo sĩ / Trừ tà / Đạo mộ"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/InzbVasir0A/hqdefault.jpg",
+      "publishedAt": "2026-12-12T14:30:01+00:00",
+      "updatedAt": "2026-12-12T14:30:01+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "6 GIỜ 11 | Khởi Đầu Là Một Con Kiến - Thức Tỉnh Hệ Thống Quân Công, Nghịch Tập Thành Kiến Vương",
+          "url": "https://www.youtube.com/watch?v=InzbVasir0A",
+          "id": "InzbVasir0A",
+          "duration": 22307,
+          "durationStr": "6:11:47",
+          "publishedAt": "2026-12-12T14:30:01+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_10046",
       "title": "7 GIỜ 41 | Bị Liệt Toàn Thân - Thức Tỉnh Hệ Thống Rèn Luyện, Chỉ Cần Nằm Cũng Mạnh Lên",
@@ -3854,7 +3895,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i4.ytimg.com/vi/W6g50cmb-UI/hqdefault.jpg",
       "publishedAt": "2026-12-11T14:16:53+00:00",
       "updatedAt": "2026-12-11T14:16:53+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -151680,7 +151721,7 @@ window.FILMS_DATA = {
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 7200,
       "totalDurationStr": "2 giờ 00 phút",
-      "totalViews": 5561,
+      "totalViews": 5560,
       "totalLikes": 82,
       "review": "Today, let's explore the episode | Transmigrating to the Beast Taming World, Possessing an SSSS-Level God-Level Evolution System",
       "genres": [
@@ -151704,7 +151745,7 @@ window.FILMS_DATA = {
           "duration": 7200,
           "durationStr": "2:00:00",
           "publishedAt": "2026-11-02T00:00:00+00:00",
-          "views": 5561,
+          "views": 5560,
           "likes": 82,
           "isRedundant": false
         }
