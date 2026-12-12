@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 9761,
+    "totalFilms": 9762,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-12T08:45:38.865585+00:00",
+    "lastUpdated": "2026-12-12T09:01:16.723164+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -130,7 +130,7 @@ window.FILMS_DATA = {
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 813
+      "filmCount": 814
     },
     {
       "id": "naophangtutien",
@@ -310,6 +310,44 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_10031",
+      "title": "11 GIỜ 08 THỎA MÃN | Xuyên Về Cuối Thời Minh - Từ Hai Bàn Tay Trắng Xây Dựng Thế Lực Riêng",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 40122,
+      "totalDurationStr": "11 giờ 08 phút",
+      "totalViews": 0,
+      "totalLikes": 1,
+      "review": "( Cảnh giới : 📌 Tóm Tắt Phim: 🔥 Xuyên không về cuối thời Đại Minh, Chu Tồn Tự bất ngờ trở thành hậu duệ hoàng tộc họ Chu giữa lúc thiên hạ đại loạn, dân chúng lầm than và các thế lực nổi dậy khắp nơi. ⚔️ Biết trước vận mệnh suy vong của Đại Minh, hắn quyết tâm thay đổi số phận. Khởi đầu với một nhóm dân lưu tán thiếu thốn lương thực và binh khí, hắn từng...",
+      "genres": [
+        "Xuyên không / Trọng sinh"
+      ],
+      "subGenres": [],
+      "thumbnail": "https://i2.ytimg.com/vi/Y1R2AEnhmGs/hqdefault.jpg",
+      "publishedAt": "2026-12-12T09:00:00+00:00",
+      "updatedAt": "2026-12-12T09:00:00+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "11 GIỜ 08 THỎA MÃN | Xuyên Về Cuối Thời Minh - Từ Hai Bàn Tay Trắng Xây Dựng Thế Lực Riêng",
+          "url": "https://www.youtube.com/watch?v=Y1R2AEnhmGs",
+          "id": "Y1R2AEnhmGs",
+          "duration": 40122,
+          "durationStr": "11:08:42",
+          "publishedAt": "2026-12-12T09:00:00+00:00",
+          "views": 0,
+          "likes": 1,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_10029",
       "title": "【Mùa 1】Mỗi Ngày Làm Mới Hàng Hóa: Quầy Hàng Nhỏ Của Tôi Toàn Nguyên Liệu Cực Phẩm!",
@@ -3699,7 +3737,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i3.ytimg.com/vi/VqibxVHTM5s/hqdefault.jpg",
       "publishedAt": "2026-12-11T09:00:05+00:00",
       "updatedAt": "2026-12-11T09:00:05+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3740,7 +3778,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i2.ytimg.com/vi/YIgkvO2Ojl4/hqdefault.jpg",
       "publishedAt": "2026-12-11T08:57:21+00:00",
       "updatedAt": "2026-12-11T08:57:21+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
