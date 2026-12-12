@@ -6,7 +6,7 @@ window.FILMS_DATA = {
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-12T23:01:21.992395+00:00",
+    "lastUpdated": "2026-12-12T23:15:41.706132+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -321,8 +321,8 @@ window.FILMS_DATA = {
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 25290,
       "totalDurationStr": "7 giờ 01 phút",
-      "totalViews": 0,
-      "totalLikes": 1,
+      "totalViews": 76,
+      "totalLikes": 9,
       "review": "Ngủ say suốt vạn năm giữa thế giới Hồng Hoang, một vị sư tôn bí ẩn tưởng chừng sẽ mãi sống trong cảnh ẩn thế. Thế nhưng, đệ tử lại vô tình tiết lộ thân phận của hắn, mở ra một câu chuyện đầy bất ngờ giữa thời đại thần ma và thánh nhân. Kênh chuyên chia sẻ truyện giải trí được sáng tạo và xây dựng bằng công nghệ AI. 🚫 Đề nghị người xem không bắt chước,...",
       "genres": [
         "Tu tiên / Huyền huyễn"
@@ -345,8 +345,8 @@ window.FILMS_DATA = {
           "duration": 25290,
           "durationStr": "7:01:30",
           "publishedAt": "2026-12-12T23:00:55+00:00",
-          "views": 0,
-          "likes": 1,
+          "views": 76,
+          "likes": 9,
           "isRedundant": false
         }
       ]
