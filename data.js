@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 9780,
+    "totalFilms": 9781,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-12T16:15:36.545211+00:00",
+    "lastUpdated": "2026-12-12T16:31:18.265214+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -230,7 +230,7 @@ window.FILMS_DATA = {
       "id": "mycherrysub2",
       "name": "Bản Tin Cherry",
       "url": "https://www.youtube.com/@MyCherrySub2",
-      "filmCount": 197,
+      "filmCount": 198,
       "groupId": "group_mycherrysub",
       "groupName": "Hệ Thống MyCherrySub"
     },
@@ -310,6 +310,47 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_10050",
+      "title": "[Full] Hẹn Solo Ngoài Đời Với Đồng Đội Gà Ai Ngờ Lại Là Nữ Tổng Tài Băng Sơn Chủ Nhà! | MyCherrySub",
+      "channelId": "mycherrysub2",
+      "channelName": "Bản Tin Cherry",
+      "channelUrl": "https://www.youtube.com/@MyCherrySub2",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 6100,
+      "totalDurationStr": "1 giờ 41 phút",
+      "totalViews": 1,
+      "totalLikes": 0,
+      "review": "📽Phim: [Full] Hẹn Solo Ngoài Đời Với Đồng Đội Gà Ai Ngờ Lại Là Nữ Tổng Tài Băng Sơn Chủ Nhà! | MyCherrySub Tóm tắt: Nam chính Lạc Hiên là một thiếu gia nhà giàu nhưng từ chối về kế thừa gia sản để tự lập phòng game theo đuổi đam mê Esports. Sau khi bị người quen cũ là Trần Tư Vũ đâm sau lưng, cướp sạch nhân viên và khiến các nhà đầu tư rút vốn, cậu rơi...",
+      "genres": [
+        "Đô thị / Ngôn tình",
+        "Trò chơi / Phó bản"
+      ],
+      "subGenres": [
+        "Tổng tài / Hào môn / Học đường"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/-PNitK9Olns/hqdefault.jpg",
+      "publishedAt": "2026-12-12T16:30:10+00:00",
+      "updatedAt": "2026-12-12T16:30:10+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "[Full] Hẹn Solo Ngoài Đời Với Đồng Đội Gà Ai Ngờ Lại Là Nữ Tổng Tài Băng Sơn Chủ Nhà! | MyCherrySub",
+          "url": "https://www.youtube.com/watch?v=-PNitK9Olns",
+          "id": "-PNitK9Olns",
+          "duration": 6100,
+          "durationStr": "1:41:40",
+          "publishedAt": "2026-12-12T16:30:10+00:00",
+          "views": 1,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_4970",
       "title": "Vũ Động Càn Khôn",
@@ -151833,7 +151874,7 @@ window.FILMS_DATA = {
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 7200,
       "totalDurationStr": "2 giờ 00 phút",
-      "totalViews": 5561,
+      "totalViews": 5562,
       "totalLikes": 82,
       "review": "Today, let's explore the episode | Transmigrating to the Beast Taming World, Possessing an SSSS-Level God-Level Evolution System",
       "genres": [
@@ -151857,7 +151898,7 @@ window.FILMS_DATA = {
           "duration": 7200,
           "durationStr": "2:00:00",
           "publishedAt": "2026-11-02T00:00:00+00:00",
-          "views": 5561,
+          "views": 5562,
           "likes": 82,
           "isRedundant": false
         }
