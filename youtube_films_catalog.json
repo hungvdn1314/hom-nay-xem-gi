@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 9765,
+    "totalFilms": 9766,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-12T10:45:35.650493+00:00",
+    "lastUpdated": "2026-12-12T11:00:49.679718+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -130,7 +130,7 @@
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 815
+      "filmCount": 816
     },
     {
       "id": "naophangtutien",
@@ -310,6 +310,45 @@
     }
   ],
   "films": [
+    {
+      "id": "film_10035",
+      "title": "12 GIỜ 39 THỎA MÃN | Xuyên Không Thành Lưu Dân - Cứu Nữ Cao Thủ, Bước Vào Giang Hồ",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 45592,
+      "totalDurationStr": "12 giờ 39 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "( Cảnh giới : 📌 Tóm Tắt Phim: 🔥 Xuyên không đến nước Tề suốt ba năm, Văn Triều Sinh vẫn chỉ là một kẻ lưu dân nghèo khổ, không tiền bạc, không nhà cửa và không có thân phận hợp pháp. ❄️ Trong một đêm tuyết lớn, hắn tình cờ cứu được A Thủy, một nữ nhân thần bí mang đầy thương tích. Không ngờ cuộc gặp gỡ này lại mở ra một con đường hoàn toàn khác cho cuộc...",
+      "genres": [
+        "Cao võ / Dị năng",
+        "Võ hiệp / Cổ trang"
+      ],
+      "subGenres": [],
+      "thumbnail": "https://i3.ytimg.com/vi/b1cqpUUxstQ/hqdefault.jpg",
+      "publishedAt": "2026-12-12T11:00:10+00:00",
+      "updatedAt": "2026-12-12T11:00:10+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "12 GIỜ 39 THỎA MÃN | Xuyên Không Thành Lưu Dân - Cứu Nữ Cao Thủ, Bước Vào Giang Hồ",
+          "url": "https://www.youtube.com/watch?v=b1cqpUUxstQ",
+          "id": "b1cqpUUxstQ",
+          "duration": 45592,
+          "durationStr": "12:39:52",
+          "publishedAt": "2026-12-12T11:00:10+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_10034",
       "title": "Phần 1 | Xuyên Vào Thế Giới Võ Hiệp, Ta Trở Thành Sư Đệ Của Đổng Thiên Bảo!",
@@ -3407,7 +3446,7 @@
       "thumbnail": "https://i2.ytimg.com/vi/9UflUQDYZzQ/hqdefault.jpg",
       "publishedAt": "2026-12-11T11:00:02+00:00",
       "updatedAt": "2026-12-11T11:00:02+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3445,7 +3484,7 @@
       "thumbnail": "https://i2.ytimg.com/vi/uFxfsn9GiX8/hqdefault.jpg",
       "publishedAt": "2026-11-30T03:00:39+00:00",
       "updatedAt": "2026-12-11T11:00:02+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3548,7 +3587,7 @@
       "totalLikes": 115,
       "publishedAt": "2026-09-29T00:00:00+00:00",
       "updatedAt": "2026-12-11T10:55:27+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "channelIds": [
         "melacreview"
       ],
