@@ -6,7 +6,7 @@ window.FILMS_DATA = {
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-12T15:45:51.207285+00:00",
+    "lastUpdated": "2026-12-12T16:01:55.655753+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -310,6 +310,80 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_4970",
+      "title": "Vũ Động Càn Khôn",
+      "channelId": "2ksub",
+      "channelIds": [
+        "2ksub",
+        "hhanime"
+      ],
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 3,
+      "partsStr": "3 phần",
+      "totalDurationSec": 151567,
+      "totalDurationStr": "42 giờ 06 phút",
+      "totalViews": 761008,
+      "totalLikes": 2,
+      "review": "Cộng Đồng Giao Lưu 2K Sub : / 409071248283823 Nội Dung :( Trọn Bộ Siêu Dài ) | Vũ Động Càn Khôn | 2K Sub ❌ ❌Liên hệ hỗ trợ: Phim được dịch bởi: 2K Sub -------------- All content on this channel is authorized, enjoy them now 本频道所有内容均已授权,请立即观看 All Music, Pictures, Videos and Sounds That Appear In This Video Are Owned By Their Respective Owners",
+      "genres": [
+        "Tu tiên / Huyền huyễn"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/h1VihPbNjvk/hqdefault.jpg",
+      "publishedAt": "2025-04-28T00:00:00+00:00",
+      "updatedAt": "2026-12-12T15:36:03+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "( Trọn Bộ Siêu Dài ) | Vũ Động Càn Khôn | 2K Sub",
+          "url": "https://www.youtube.com/watch?v=h1VihPbNjvk",
+          "id": "h1VihPbNjvk",
+          "duration": 145744,
+          "durationStr": "40:29:04",
+          "publishedAt": "2025-04-28T00:00:00+00:00",
+          "views": 761000,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "2ksub",
+          "channelName": "2K Sub"
+        },
+        {
+          "index": 2,
+          "label": "Phần 7",
+          "title": "Vũ Động Càn Khôn Phần 7 Tập 1 - 4 Thuyết Minh 4K SIÊU NÉT",
+          "url": "https://www.youtube.com/watch?v=fIIdPAYHLk8",
+          "id": "fIIdPAYHLk8",
+          "duration": 4618,
+          "durationStr": "1:16:58",
+          "publishedAt": "2026-12-06T12:07:31+00:00",
+          "views": 8,
+          "likes": 2,
+          "isRedundant": false,
+          "channelId": "hhanime",
+          "channelName": "HHANIME CHANNEL"
+        },
+        {
+          "index": 3,
+          "label": "Phần 7",
+          "title": "Vũ Động Càn Khôn Phần 7 Tập 5 Thuyết Minh 4K",
+          "url": "https://www.youtube.com/watch?v=5cyxKC_dPjw",
+          "id": "5cyxKC_dPjw",
+          "duration": 1205,
+          "durationStr": "20:05",
+          "publishedAt": "2026-12-12T15:36:03+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "hhanime",
+          "channelName": "HHANIME CHANNEL"
+        }
+      ],
+      "subGenres": []
+    },
     {
       "id": "film_10048",
       "title": "[Full] Kết Hôn 5 Năm Vợ Lại Đi Tươi Cười Với Bạch Nguyệt Quang Tôi Dứt Khoát Ly Hôn! | MyCherrySub",
@@ -3749,7 +3823,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i.ytimg.com/vi/4N1ohlu7_O8/hqdefault.jpg",
       "publishedAt": "2026-10-14T00:00:00+00:00",
       "updatedAt": "2026-12-11T15:47:32+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -20611,65 +20685,6 @@ window.FILMS_DATA = {
           "views": 10,
           "likes": 1,
           "isRedundant": false
-        }
-      ],
-      "subGenres": []
-    },
-    {
-      "id": "film_4970",
-      "title": "Vũ Động Càn Khôn",
-      "channelId": "2ksub",
-      "channelIds": [
-        "2ksub",
-        "hhanime"
-      ],
-      "channelName": "2K Sub",
-      "channelUrl": "https://www.youtube.com/@2KSUB2000",
-      "playlistUrl": null,
-      "totalParts": 2,
-      "partsStr": "2 phần",
-      "totalDurationSec": 150362,
-      "totalDurationStr": "41 giờ 46 phút",
-      "totalViews": 761008,
-      "totalLikes": 2,
-      "review": "Cộng Đồng Giao Lưu 2K Sub : / 409071248283823 Nội Dung :( Trọn Bộ Siêu Dài ) | Vũ Động Càn Khôn | 2K Sub ❌ ❌Liên hệ hỗ trợ: Phim được dịch bởi: 2K Sub -------------- All content on this channel is authorized, enjoy them now 本频道所有内容均已授权,请立即观看 All Music, Pictures, Videos and Sounds That Appear In This Video Are Owned By Their Respective Owners",
-      "genres": [
-        "Tu tiên / Huyền huyễn"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/h1VihPbNjvk/hqdefault.jpg",
-      "publishedAt": "2025-04-28T00:00:00+00:00",
-      "updatedAt": "2026-12-06T12:07:31+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 1",
-          "title": "( Trọn Bộ Siêu Dài ) | Vũ Động Càn Khôn | 2K Sub",
-          "url": "https://www.youtube.com/watch?v=h1VihPbNjvk",
-          "id": "h1VihPbNjvk",
-          "duration": 145744,
-          "durationStr": "40:29:04",
-          "publishedAt": "2025-04-28T00:00:00+00:00",
-          "views": 761000,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "2ksub",
-          "channelName": "2K Sub"
-        },
-        {
-          "index": 2,
-          "label": "Phần 7",
-          "title": "Vũ Động Càn Khôn Phần 7 Tập 1 - 4 Thuyết Minh 4K SIÊU NÉT",
-          "url": "https://www.youtube.com/watch?v=fIIdPAYHLk8",
-          "id": "fIIdPAYHLk8",
-          "duration": 4618,
-          "durationStr": "1:16:58",
-          "publishedAt": "2026-12-06T12:07:31+00:00",
-          "views": 8,
-          "likes": 2,
-          "isRedundant": false,
-          "channelId": "hhanime",
-          "channelName": "HHANIME CHANNEL"
         }
       ],
       "subGenres": []
