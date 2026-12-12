@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 9762,
+    "totalFilms": 9763,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-12T09:45:45.465507+00:00",
+    "lastUpdated": "2026-12-12T10:01:13.178209+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -282,7 +282,7 @@ window.FILMS_DATA = {
       "id": "tieuhotutien",
       "name": "Tiểu Hồ Tu Tiên",
       "url": "https://www.youtube.com/@tieuhotutien",
-      "filmCount": 382
+      "filmCount": 383
     },
     {
       "id": "konreview",
@@ -310,6 +310,49 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_10032",
+      "title": "FULL MÙA 1-3 | Đại Sư Huynh Cảnh Giới Đại Thừa, Không Nói Đạo Lý Chỉ Dùng Nắm Đấm!",
+      "channelId": "tieuhotutien",
+      "channelName": "Tiểu Hồ Tu Tiên",
+      "channelUrl": "https://www.youtube.com/@tieuhotutien",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 18950,
+      "totalDurationStr": "5 giờ 15 phút",
+      "totalViews": 74,
+      "totalLikes": 18,
+      "review": "Đại sư huynh sở hữu tu vi cảnh giới Đại Thừa, dùng phương thức giảng đạo lý vô cùng đặc biệt. Khi lời nói không thể giải quyết vấn đề, nắm đấm chính là chân lý! Cùng theo dõi hành trình tu tiên bá đạo, hài hước và đầy kịch tính qua trọn bộ mùa 1-3. Kênh chuyên chia sẻ truyện giải trí được sáng tạo và xây dựng bằng công nghệ AI. 🚫 Đề nghị người xem không...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Đô thị / Ngôn tình"
+      ],
+      "subGenres": [
+        "Đô thị âm nhạc / Showbiz",
+        "Tổng tài / Hào môn / Học đường",
+        "Kiếm tu / Tông môn / Cẩu đạo"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/RvPCpIH-cK4/hqdefault.jpg",
+      "publishedAt": "2026-12-12T09:54:13+00:00",
+      "updatedAt": "2026-12-12T09:54:13+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 1-3",
+          "title": "FULL MÙA 1-3 | Đại Sư Huynh Cảnh Giới Đại Thừa, Không Nói Đạo Lý Chỉ Dùng Nắm Đấm!",
+          "url": "https://www.youtube.com/watch?v=RvPCpIH-cK4",
+          "id": "RvPCpIH-cK4",
+          "duration": 18950,
+          "durationStr": "5:15:50",
+          "publishedAt": "2026-12-12T09:54:13+00:00",
+          "views": 74,
+          "likes": 18,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_1728",
       "title": "Hai Nhà Đều Không Hay Biết, Chúng Tôi Đã Kết Hôn Rồi",
@@ -3564,7 +3607,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i2.ytimg.com/vi/yqGx14UBj2M/hqdefault.jpg",
       "publishedAt": "2026-11-30T13:00:04+00:00",
       "updatedAt": "2026-12-11T10:00:25+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3627,7 +3670,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i4.ytimg.com/vi/WeeqddGtu-A/hqdefault.jpg",
       "publishedAt": "2026-12-11T10:00:10+00:00",
       "updatedAt": "2026-12-11T10:00:10+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3670,7 +3713,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i3.ytimg.com/vi/nLsjRIML4RA/hqdefault.jpg",
       "publishedAt": "2026-12-11T10:00:09+00:00",
       "updatedAt": "2026-12-11T10:00:09+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3711,7 +3754,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i1.ytimg.com/vi/ds4zDXa9KYQ/hqdefault.jpg",
       "publishedAt": "2026-12-11T09:53:33+00:00",
       "updatedAt": "2026-12-11T09:53:33+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
