@@ -6,7 +6,7 @@ window.FILMS_DATA = {
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-12T02:15:43.308840+00:00",
+    "lastUpdated": "2026-12-12T02:30:46.932645+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -310,6 +310,79 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_8818",
+      "title": "12 GIỜ THỎA MÃN | PHẦN 5 - 6 - 7 | THIÊN ĐẠO ĐÃ CHẾT! TA MỘT MÌNH VẤN ĐẠO, TÁI LẬP CÀN KHÔN!",
+      "channelId": "tieuhotutien",
+      "channelName": "Tiểu Hồ Tu Tiên",
+      "channelUrl": "https://www.youtube.com/@tieuhotutien",
+      "playlistUrl": null,
+      "totalParts": 3,
+      "partsStr": "3 phần",
+      "totalDurationSec": 108407,
+      "totalDurationStr": "30 giờ 06 phút",
+      "totalViews": 37577,
+      "totalLikes": 287,
+      "review": "Khi thiên đạo sụp đổ, trật tự tu tiên tan vỡ, vô số cường giả điên cuồng tranh đoạt những đạo tắc còn sót lại để tìm kiếm trường sinh bất tử. 🔥 Nhưng giữa thời đại hỗn loạn ấy, một người lại lựa chọn con đường hoàn toàn khác biệt! Không tranh đoạt tàn đạo, không chạy theo trường sinh, hắn quyết tâm tìm lại chân lý, khôi phục thiên đạo từ đống đổ nát!...",
+      "genres": [
+        "Tu tiên / Huyền huyễn"
+      ],
+      "subGenres": [
+        "Kiếm tu / Tông môn / Cẩu đạo"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/7Yx5YlFOopw/hqdefault.jpg",
+      "publishedAt": "2026-10-14T00:00:00+00:00",
+      "updatedAt": "2026-12-12T02:15:25+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1-2",
+          "title": "FULL 10H | THIÊN ĐẠO ĐÃ CHẾT! TA MỘT MÌNH VẤN ĐẠO, TÁI LẬP CÀN KHÔN! PHẦN 1-2",
+          "url": "https://www.youtube.com/watch?v=IrGWi8s3wbw",
+          "id": "IrGWi8s3wbw",
+          "duration": 35937,
+          "durationStr": "9:58:57",
+          "publishedAt": "2026-10-14T00:00:00+00:00",
+          "views": 24336,
+          "likes": 193,
+          "isRedundant": false,
+          "channelId": "tieuhotutien",
+          "channelName": "Tiểu Hồ Tu Tiên"
+        },
+        {
+          "index": 2,
+          "label": "Phần 6",
+          "title": "PHẦN 6  | Bản Đầy đủ Full HD | THIÊN ĐẠO ĐÃ CHẾT! TA MỘT MÌNH VẤN ĐẠO, TÁI LẬP CÀN KHÔN!",
+          "url": "https://www.youtube.com/watch?v=hXaNBjY5ios",
+          "id": "hXaNBjY5ios",
+          "duration": 28167,
+          "durationStr": "7:49:27",
+          "publishedAt": "2026-12-12T02:15:25+00:00",
+          "views": 40,
+          "likes": 7,
+          "isRedundant": false,
+          "channelId": "tieuhotutien",
+          "channelName": "Tiểu Hồ Tu Tiên"
+        },
+        {
+          "index": 3,
+          "label": "Phần 5-6-7",
+          "title": "12 GIỜ THỎA MÃN | PHẦN 5 - 6 - 7 | THIÊN ĐẠO ĐÃ CHẾT! TA MỘT MÌNH VẤN ĐẠO, TÁI LẬP CÀN KHÔN!",
+          "url": "https://www.youtube.com/watch?v=7Yx5YlFOopw",
+          "id": "7Yx5YlFOopw",
+          "duration": 44303,
+          "durationStr": "12:18:23",
+          "publishedAt": "2026-11-05T00:00:00+00:00",
+          "views": 13201,
+          "likes": 87,
+          "isRedundant": false
+        }
+      ],
+      "channelIds": [
+        "tieuhotutien"
+      ]
+    },
     {
       "id": "film_154",
       "title": "Toàn Dân Chuyển Chức, Nam Chính Hóa Mỹ Nữ Sở Hữu Hỏa Lực Vô Hạn!",
@@ -137348,64 +137421,6 @@ window.FILMS_DATA = {
           "likes": 117,
           "isRedundant": false
         }
-      ]
-    },
-    {
-      "id": "film_8818",
-      "title": "12 GIỜ THỎA MÃN | PHẦN 5 - 6 - 7 | THIÊN ĐẠO ĐÃ CHẾT! TA MỘT MÌNH VẤN ĐẠO, TÁI LẬP CÀN KHÔN!",
-      "channelId": "tieuhotutien",
-      "channelName": "Tiểu Hồ Tu Tiên",
-      "channelUrl": "https://www.youtube.com/@tieuhotutien",
-      "playlistUrl": null,
-      "totalParts": 2,
-      "partsStr": "2 phần",
-      "totalDurationSec": 80240,
-      "totalDurationStr": "22 giờ 17 phút",
-      "totalViews": 37537,
-      "totalLikes": 280,
-      "review": "Khi thiên đạo sụp đổ, trật tự tu tiên tan vỡ, vô số cường giả điên cuồng tranh đoạt những đạo tắc còn sót lại để tìm kiếm trường sinh bất tử. 🔥 Nhưng giữa thời đại hỗn loạn ấy, một người lại lựa chọn con đường hoàn toàn khác biệt! Không tranh đoạt tàn đạo, không chạy theo trường sinh, hắn quyết tâm tìm lại chân lý, khôi phục thiên đạo từ đống đổ nát!...",
-      "genres": [
-        "Tu tiên / Huyền huyễn"
-      ],
-      "subGenres": [
-        "Kiếm tu / Tông môn / Cẩu đạo"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/7Yx5YlFOopw/hqdefault.jpg",
-      "publishedAt": "2026-10-14T00:00:00+00:00",
-      "updatedAt": "2026-11-05T00:00:00+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 1-2",
-          "title": "FULL 10H | THIÊN ĐẠO ĐÃ CHẾT! TA MỘT MÌNH VẤN ĐẠO, TÁI LẬP CÀN KHÔN! PHẦN 1-2",
-          "url": "https://www.youtube.com/watch?v=IrGWi8s3wbw",
-          "id": "IrGWi8s3wbw",
-          "duration": 35937,
-          "durationStr": "9:58:57",
-          "publishedAt": "2026-10-14T00:00:00+00:00",
-          "views": 24336,
-          "likes": 193,
-          "isRedundant": false,
-          "channelId": "tieuhotutien",
-          "channelName": "Tiểu Hồ Tu Tiên"
-        },
-        {
-          "index": 2,
-          "label": "Phần 5-6-7",
-          "title": "12 GIỜ THỎA MÃN | PHẦN 5 - 6 - 7 | THIÊN ĐẠO ĐÃ CHẾT! TA MỘT MÌNH VẤN ĐẠO, TÁI LẬP CÀN KHÔN!",
-          "url": "https://www.youtube.com/watch?v=7Yx5YlFOopw",
-          "id": "7Yx5YlFOopw",
-          "duration": 44303,
-          "durationStr": "12:18:23",
-          "publishedAt": "2026-11-05T00:00:00+00:00",
-          "views": 13201,
-          "likes": 87,
-          "isRedundant": false
-        }
-      ],
-      "channelIds": [
-        "tieuhotutien"
       ]
     },
     {
