@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 9773,
+    "totalFilms": 9774,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-12T12:45:46.413171+00:00",
+    "lastUpdated": "2026-12-12T13:01:15.067599+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -282,7 +282,7 @@ window.FILMS_DATA = {
       "id": "tieuhotutien",
       "name": "Tiểu Hồ Tu Tiên",
       "url": "https://www.youtube.com/@tieuhotutien",
-      "filmCount": 384
+      "filmCount": 385
     },
     {
       "id": "konreview",
@@ -310,6 +310,47 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_10043",
+      "title": "FULL 14H | Phàm Nhân Tu Tiên: Linh Căn Phế Vật, Sở Hữu Năng Lực Tự Phục Hồi Nghịch Thiên!",
+      "channelId": "tieuhotutien",
+      "channelName": "Tiểu Hồ Tu Tiên",
+      "channelUrl": "https://www.youtube.com/@tieuhotutien",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 52575,
+      "totalDurationStr": "14 giờ 36 phút",
+      "totalViews": 94,
+      "totalLikes": 7,
+      "review": "Mang trong mình linh căn hạ phẩm, tưởng chừng con đường tu tiên vô cùng gian nan, nam chính bất ngờ thức tỉnh năng lực tự động phục hồi thương thế mỗi ngày. Nhờ khả năng đặc biệt này, hắn dám thử sức với những bí thuật nguy hiểm, chu toàn giữa các thế lực và từng bước nghịch thiên cải mệnh, theo đuổi con đường trường sinh. Kênh chuyên chia sẻ truyện giải...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Cao võ / Dị năng"
+      ],
+      "subGenres": [
+        "Kiếm tu / Tông môn / Cẩu đạo"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/nmMVt2yikDM/hqdefault.jpg",
+      "publishedAt": "2026-12-12T12:50:16+00:00",
+      "updatedAt": "2026-12-12T12:50:16+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "FULL 14H | Phàm Nhân Tu Tiên: Linh Căn Phế Vật, Sở Hữu Năng Lực Tự Phục Hồi Nghịch Thiên!",
+          "url": "https://www.youtube.com/watch?v=nmMVt2yikDM",
+          "id": "nmMVt2yikDM",
+          "duration": 52575,
+          "durationStr": "14:36:15",
+          "publishedAt": "2026-12-12T12:50:16+00:00",
+          "views": 94,
+          "likes": 7,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_283",
       "title": "Trò Chơi Xâm Lấn: Đòn Đánh Thường Tăng Máu, Một Tên Tỷ Sát Thương Đồ Sát Thần Minh",
@@ -411,8 +452,8 @@ window.FILMS_DATA = {
           "duration": 32749,
           "durationStr": "9:05:49",
           "publishedAt": "2026-12-12T12:44:39+00:00",
-          "views": 0,
-          "likes": 0,
+          "views": 61,
+          "likes": 4,
           "isRedundant": false,
           "channelId": "melacreview",
           "channelName": "Mễ Lạc Review"
@@ -448,8 +489,8 @@ window.FILMS_DATA = {
           "channelName": "Mễ Lạc Review"
         }
       ],
-      "totalViews": 70473,
-      "totalLikes": 367,
+      "totalViews": 70534,
+      "totalLikes": 371,
       "publishedAt": "2026-10-25T00:00:00+00:00",
       "updatedAt": "2026-12-12T12:44:39+00:00",
       "isRecent24h": true,
@@ -3705,7 +3746,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i4.ytimg.com/vi/KD1GjEqPW_k/hqdefault.jpg",
       "publishedAt": "2026-12-11T13:00:26+00:00",
       "updatedAt": "2026-12-11T13:00:26+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3746,7 +3787,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i1.ytimg.com/vi/leab60NZbuo/hqdefault.jpg",
       "publishedAt": "2026-12-11T13:00:05+00:00",
       "updatedAt": "2026-12-11T13:00:05+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
