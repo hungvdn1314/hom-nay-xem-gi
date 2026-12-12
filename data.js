@@ -6,7 +6,7 @@ window.FILMS_DATA = {
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-12T06:00:43.527090+00:00",
+    "lastUpdated": "2026-12-12T06:15:34.058704+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -321,8 +321,8 @@ window.FILMS_DATA = {
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 38820,
       "totalDurationStr": "10 giờ 47 phút",
-      "totalViews": 0,
-      "totalLikes": 0,
+      "totalViews": 195,
+      "totalLikes": 13,
       "review": "( Cảnh giới : 📌 Tóm Tắt Phim: 🔥 Kiếp trước, Tiểu Tình bị chồng phản bội, hãm hại đến mức trở thành người câm điếc. Khi thảm họa mạt thế giáng lâm, nàng còn bị đem ra trao đổi lấy vật tư, cuối cùng chết thảm trong dịch bệnh. ❄️ Bất ngờ trọng sinh trở về 31 ngày trước khi thảm họa cực hàn xảy ra, Tiểu Tình quyết tâm thay đổi vận mệnh, không còn tin tưởng...",
       "genres": [
         "Sinh tồn / Mạt thế",
@@ -332,8 +332,8 @@ window.FILMS_DATA = {
         "Kỷ băng hà / Thiên tai"
       ],
       "thumbnail": "https://i.ytimg.com/vi/sEj9R9F4ovo/hqdefault.jpg",
-      "publishedAt": "2026-12-12T06:00:17.060393+00:00",
-      "updatedAt": "2026-12-12T06:00:17.060393+00:00",
+      "publishedAt": "2026-12-12T06:00:17+00:00",
+      "updatedAt": "2026-12-12T06:00:17+00:00",
       "isRecent24h": true,
       "parts": [
         {
@@ -344,9 +344,9 @@ window.FILMS_DATA = {
           "id": "sEj9R9F4ovo",
           "duration": 38820,
           "durationStr": "10:47:00",
-          "publishedAt": "2026-12-12T06:00:17.060393+00:00",
-          "views": 0,
-          "likes": 0,
+          "publishedAt": "2026-12-12T06:00:17+00:00",
+          "views": 195,
+          "likes": 13,
           "isRedundant": false
         }
       ]
