@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 9778,
+    "totalFilms": 9780,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-12T15:00:49.247007+00:00",
+    "lastUpdated": "2026-12-12T15:15:38.158748+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -92,7 +92,7 @@
       "id": "mycherrysub",
       "name": "MyCherrySub",
       "url": "https://www.youtube.com/@MyCherrySub",
-      "filmCount": 518,
+      "filmCount": 519,
       "groupId": "group_mycherrysub",
       "groupName": "Hệ Thống MyCherrySub"
     },
@@ -130,7 +130,7 @@
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 822
+      "filmCount": 823
     },
     {
       "id": "naophangtutien",
@@ -310,6 +310,88 @@
     }
   ],
   "films": [
+    {
+      "id": "film_10048",
+      "title": "[Full] Kết Hôn 5 Năm Vợ Lại Đi Tươi Cười Với Bạch Nguyệt Quang Tôi Dứt Khoát Ly Hôn! | MyCherrySub",
+      "channelId": "mycherrysub",
+      "channelName": "MyCherrySub",
+      "channelUrl": "https://www.youtube.com/@MyCherrySub",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 11098,
+      "totalDurationStr": "3 giờ 04 phút",
+      "totalViews": 178,
+      "totalLikes": 17,
+      "review": "📽Phim: [Full] Kết Hôn 5 Năm Vợ Lại Đi Tươi Cười Với Bạch Nguyệt Quang Tôi Dứt Khoát Ly Hôn! | MyCherrySub Tóm tắt: Suốt 5 năm chung sống, tổng tài Tống Dương luôn hết mực yêu chiều người vợ lạnh lùng Giang Hiến và chăm sóc con gái nhỏ Tâm Duyệt. Anh cứ ngỡ bản tính cô vốn ít cười, cho đến một buổi sáng tận mắt chứng kiến Giang Hiến đưa con ra sân bay, nở...",
+      "genres": [
+        "Đô thị / Ngôn tình"
+      ],
+      "subGenres": [
+        "Tổng tài / Hào môn / Học đường"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/AeLslueL-yk/hqdefault.jpg",
+      "publishedAt": "2026-12-12T15:01:30+00:00",
+      "updatedAt": "2026-12-12T15:01:30+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "[Full] Kết Hôn 5 Năm Vợ Lại Đi Tươi Cười Với Bạch Nguyệt Quang Tôi Dứt Khoát Ly Hôn! | MyCherrySub",
+          "url": "https://www.youtube.com/watch?v=AeLslueL-yk",
+          "id": "AeLslueL-yk",
+          "duration": 11098,
+          "durationStr": "3:04:58",
+          "publishedAt": "2026-12-12T15:01:30+00:00",
+          "views": 178,
+          "likes": 17,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_10049",
+      "title": "8 GIỜ 21 | Quốc Vận Sinh Tồn - Cụ Ông Trăm Tuổi Mang Hệ Thống Tu Tiên Vào Cấm Địa",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 30079,
+      "totalDurationStr": "8 giờ 21 phút",
+      "totalViews": 308,
+      "totalLikes": 19,
+      "review": "( Cảnh giới : 📌 Tóm Tắt Phim: 🔥 Khi nền văn minh cấp cao phong tỏa tài nguyên Lam Tinh, trò chơi sinh tồn quốc vận chính thức mở ra và được phát sóng trực tiếp toàn cầu. Những tài nguyên mà thiên tuyển giả thu được có thể hoàn trả về quốc gia với số lượng gấp nhiều lần. 👴 Lâm Vĩnh Cường, một cụ ông 100 tuổi, bất ngờ được lựa chọn tham gia vòng thứ mười...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Sinh tồn / Mạt thế"
+      ],
+      "subGenres": [
+        "Kiếm tu / Tông môn / Cẩu đạo",
+        "Cơ giáp / Khoa huyễn / Tinh tế"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/iRkoUw1LFVs/hqdefault.jpg",
+      "publishedAt": "2026-12-12T15:00:22+00:00",
+      "updatedAt": "2026-12-12T15:00:22+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "8 GIỜ 21 | Quốc Vận Sinh Tồn - Cụ Ông Trăm Tuổi Mang Hệ Thống Tu Tiên Vào Cấm Địa",
+          "url": "https://www.youtube.com/watch?v=iRkoUw1LFVs",
+          "id": "iRkoUw1LFVs",
+          "duration": 30079,
+          "durationStr": "8:21:19",
+          "publishedAt": "2026-12-12T15:00:22+00:00",
+          "views": 308,
+          "likes": 19,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_135",
       "title": "Nhà có năm cô con gái, anh chàng xuyên không thâu đêm lập nghiệp",
@@ -3789,7 +3871,7 @@
       "thumbnail": "https://i1.ytimg.com/vi/DaKVjTMmd6k/hqdefault.jpg",
       "publishedAt": "2026-12-11T15:06:59+00:00",
       "updatedAt": "2026-12-11T15:06:59+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3830,7 +3912,7 @@
       "thumbnail": "https://i1.ytimg.com/vi/0Rx1UW2Eh2o/hqdefault.jpg",
       "publishedAt": "2026-12-11T15:06:21+00:00",
       "updatedAt": "2026-12-11T15:06:21+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
