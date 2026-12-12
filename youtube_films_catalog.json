@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 9746,
+    "totalFilms": 9747,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-12T00:30:46.280493+00:00",
+    "lastUpdated": "2026-12-12T00:46:08.976240+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -180,7 +180,7 @@
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 213,
+      "filmCount": 214,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -310,6 +310,45 @@
     }
   ],
   "films": [
+    {
+      "id": "film_10016",
+      "title": "Trọng Sinh Về Thập Niên 60: Sở Hữu Mắt Thấu Thị Và Không Gian Tùy Thân",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 11804,
+      "totalDurationStr": "3 giờ 16 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "🎬 【Trọng Sinh Về Thập Niên 60: Sở Hữu Mắt Thấu Thị Và Không Gian Tùy Thân, Mọi Bảo Vật Trong Núi Dưới Ruộng Đều Không Thoát Khỏi Tầm Mắt Tôi!】 🌾👁️ Bất ngờ trọng sinh trở về thập niên 60, thời đại còn nhiều khó khăn và vật tư khan hiếm, nhân vật chính lại sở hữu hai năng lực nghịch thiên: Mắt Thấu Thị và Không Gian Tùy Thân! Từ những bảo vật ẩn sâu trong...",
+      "genres": [
+        "Xuyên không / Trọng sinh",
+        "Tu tiên / Huyền huyễn"
+      ],
+      "subGenres": [],
+      "thumbnail": "https://i2.ytimg.com/vi/1tSVk62CsW4/hqdefault.jpg",
+      "publishedAt": "2026-12-12T00:37:49+00:00",
+      "updatedAt": "2026-12-12T00:37:49+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Trọng Sinh Về Thập Niên 60: Sở Hữu Mắt Thấu Thị Và Không Gian Tùy Thân",
+          "url": "https://www.youtube.com/watch?v=1tSVk62CsW4",
+          "id": "1tSVk62CsW4",
+          "duration": 11804,
+          "durationStr": "3:16:44",
+          "publishedAt": "2026-12-12T00:37:49+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_10015",
       "title": "Mùa 18 | Tụ Bảo Tiên Bồn: Tạp Linh Căn Nghịch Thiên, Hóa Thân Đại BOSS!",
@@ -3623,7 +3662,7 @@
       "thumbnail": "https://i3.ytimg.com/vi/fxAK15IzqY4/hqdefault.jpg",
       "publishedAt": "2026-12-11T00:35:45+00:00",
       "updatedAt": "2026-12-11T00:35:45+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
