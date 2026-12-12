@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 9769,
+    "totalFilms": 9771,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-12T11:46:36.801338+00:00",
+    "lastUpdated": "2026-12-12T12:00:49.247051+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -172,7 +172,7 @@ window.FILMS_DATA = {
       "id": "nhatanhstudio",
       "name": "Nhật Ảnh Studio",
       "url": "https://www.youtube.com/@StudioCitraMentari",
-      "filmCount": 39,
+      "filmCount": 40,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -194,7 +194,7 @@ window.FILMS_DATA = {
       "id": "mianhstudio",
       "name": "Mị Ảnh Studio",
       "url": "https://www.youtube.com/@M%E1%BB%8B%E1%BA%A2nhStudio",
-      "filmCount": 36,
+      "filmCount": 37,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -311,6 +311,47 @@ window.FILMS_DATA = {
   ],
   "films": [
     {
+      "id": "film_10040",
+      "title": "【Mùa 1】Thôn Linh: Vạn Khí Cộng Minh Vì Ta, Nuốt Chửng Khí Linh Để Trở Nên Mạnh Mẽ!",
+      "channelId": "mianhstudio",
+      "channelName": "Mị Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@M%E1%BB%8B%E1%BA%A2nhStudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 22817,
+      "totalDurationStr": "6 giờ 20 phút",
+      "totalViews": 5,
+      "totalLikes": 1,
+      "review": "🎬 【Mùa 1】Thôn Linh: Vạn Khí Cộng Minh Vì Ta, Nuốt Chửng Khí Linh Để Trở Nên Mạnh Mẽ! ⚔️🔥 Giữa thế giới tu luyện huyền huyễn, nơi thần binh và pháp bảo đều ẩn chứa những Khí Linh mang sức mạnh phi thường, nhân vật chính lại sở hữu một năng lực nghịch thiên: khiến vạn khí cộng minh và nuốt chửng Khí Linh để nâng cao thực lực! Trong khi người khác phải khổ...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Ngự thú / Tiến hóa"
+      ],
+      "subGenres": [
+        "Tiến hóa quái thú / Ngự thú"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/sUhN4SY1r9g/hqdefault.jpg",
+      "publishedAt": "2026-12-12T11:49:33+00:00",
+      "updatedAt": "2026-12-12T11:49:33+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 1",
+          "title": "【Mùa 1】Thôn Linh: Vạn Khí Cộng Minh Vì Ta, Nuốt Chửng Khí Linh Để Trở Nên Mạnh Mẽ!",
+          "url": "https://www.youtube.com/watch?v=sUhN4SY1r9g",
+          "id": "sUhN4SY1r9g",
+          "duration": 22817,
+          "durationStr": "6:20:17",
+          "publishedAt": "2026-12-12T11:49:33+00:00",
+          "views": 5,
+          "likes": 1,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
       "id": "film_10038",
       "title": "Anh Chàng Bán Đồ Nướng: Thức Tỉnh Hệ Thống Giải Trí, Viết Thần Khúc Đưa Nữ Ca Sĩ Lên Ngôi Thiên Hậu",
       "channelId": "vananhstudio",
@@ -321,8 +362,8 @@ window.FILMS_DATA = {
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 8649,
       "totalDurationStr": "2 giờ 24 phút",
-      "totalViews": 0,
-      "totalLikes": 0,
+      "totalViews": 79,
+      "totalLikes": 7,
       "review": "🎬 【Anh Chàng Bán Đồ Nướng: Thức Tỉnh Hệ Thống Giải Trí, Viết Thần Khúc Đưa Nữ Ca Sĩ Lên Ngôi Thiên Hậu!】 🍢🎶 Vốn chỉ là một anh chàng bán đồ nướng bình thường, nhân vật chính bất ngờ thức tỉnh Hệ Thống Giải Trí, mở ra cơ hội thay đổi hoàn toàn cuộc đời! Từ những ngày tháng mưu sinh bên bếp than hồng, anh bắt đầu bước chân vào thế giới âm nhạc bằng tài...",
       "genres": [
         "Đô thị / Ngôn tình",
@@ -345,8 +386,46 @@ window.FILMS_DATA = {
           "duration": 8649,
           "durationStr": "2:24:09",
           "publishedAt": "2026-12-12T11:40:43+00:00",
-          "views": 0,
-          "likes": 0,
+          "views": 79,
+          "likes": 7,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_10039",
+      "title": "Trù Thần Cơm Chiên: Tiếp Quản Nhà Hàng Cũ Của Ông Nội, Tôi Dựa Vào Mỹ Thực Để Gầy Dựng Lại",
+      "channelId": "nhatanhstudio",
+      "channelName": "Nhật Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@StudioCitraMentari",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 10629,
+      "totalDurationStr": "2 giờ 57 phút",
+      "totalViews": 7,
+      "totalLikes": 2,
+      "review": "🎬 【Trù Thần Cơm Chiên Trứng: Tiếp Quản Nhà Hàng Cũ Của Ông Nội, Tôi Dựa Vào Mỹ Thực Để Gầy Dựng Lại Danh Tiếng!】 🍳🍚 Sau khi tiếp quản nhà hàng cũ của ông nội, nhân vật chính quyết tâm khôi phục danh tiếng và gìn giữ tâm huyết mà thế hệ trước để lại. Bắt đầu từ món cơm chiên trứng tưởng chừng vô cùng bình dị, anh dựa vào tài nghệ nấu nướng để chinh phục...",
+      "genres": [
+        "Hoạt hình 3D Chọn Lọc"
+      ],
+      "subGenres": [],
+      "thumbnail": "https://i2.ytimg.com/vi/eiZ1aEt4uTY/hqdefault.jpg",
+      "publishedAt": "2026-12-12T11:39:16+00:00",
+      "updatedAt": "2026-12-12T11:39:16+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Trù Thần Cơm Chiên: Tiếp Quản Nhà Hàng Cũ Của Ông Nội, Tôi Dựa Vào Mỹ Thực Để Gầy Dựng Lại",
+          "url": "https://www.youtube.com/watch?v=eiZ1aEt4uTY",
+          "id": "eiZ1aEt4uTY",
+          "duration": 10629,
+          "durationStr": "2:57:09",
+          "publishedAt": "2026-12-12T11:39:16+00:00",
+          "views": 7,
+          "likes": 2,
           "isRedundant": false
         }
       ]
@@ -362,8 +441,8 @@ window.FILMS_DATA = {
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 60900,
       "totalDurationStr": "16 giờ 55 phút",
-      "totalViews": 0,
-      "totalLikes": 0,
+      "totalViews": 1079,
+      "totalLikes": 83,
       "review": "( Cảnh giới : 📌 Tóm Tắt Phim: 🔥 Ba năm trước, ông nội Lục Phi ra ngoài thu thập tà vật rồi bất ngờ mất tích. Trước khi rời đi, ông để lại lời dặn cháu trai mở lại tiệm cầm đồ sau ba năm, đồng thời phải thu được ba món tà vật trong vòng một tháng nếu muốn tiếp tục kinh doanh. 👻 Sau nửa tháng không có khách, Lục Phi cuối cùng cũng tiếp nhận một vị khách...",
       "genres": [
         "Quỷ dị / Linh dị"
@@ -383,8 +462,8 @@ window.FILMS_DATA = {
           "duration": 60900,
           "durationStr": "16:55:00",
           "publishedAt": "2026-12-12T11:30:30+00:00",
-          "views": 0,
-          "likes": 0,
+          "views": 1079,
+          "likes": 83,
           "isRedundant": false
         }
       ]
@@ -3317,7 +3396,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i3.ytimg.com/vi/JynLe1VKoKo/hqdefault.jpg",
       "publishedAt": "2026-12-11T12:00:30+00:00",
       "updatedAt": "2026-12-11T12:00:30+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3417,7 +3496,7 @@ window.FILMS_DATA = {
       "totalLikes": 213,
       "publishedAt": "2026-10-20T00:00:00+00:00",
       "updatedAt": "2026-12-11T12:00:10+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "channelIds": [
         "thienphatreview"
       ],
@@ -3449,7 +3528,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i3.ytimg.com/vi/jcBPu4G910s/hqdefault.jpg",
       "publishedAt": "2026-12-11T12:00:01+00:00",
       "updatedAt": "2026-12-11T12:00:01+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
