@@ -6,7 +6,7 @@ window.FILMS_DATA = {
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-12T21:30:42.187014+00:00",
+    "lastUpdated": "2026-12-12T21:45:32.868409+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -3366,7 +3366,7 @@ window.FILMS_DATA = {
         }
       ],
       "updatedAt": "2026-12-11T21:33:59+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "publishedAt": "2026-10-05T00:00:00+00:00",
       "totalViews": 44663,
       "totalLikes": 330,
