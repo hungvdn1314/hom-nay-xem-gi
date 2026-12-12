@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 9763,
+    "totalFilms": 9764,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-12T10:01:13.178209+00:00",
+    "lastUpdated": "2026-12-12T10:13:10.593981+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -130,7 +130,7 @@ window.FILMS_DATA = {
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 814
+      "filmCount": 815
     },
     {
       "id": "naophangtutien",
@@ -310,6 +310,47 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_10033",
+      "title": "20 GIỜ 41 THỎA MÃN | Cực Hàn Giáng Lâm - Nữ Chính Sở Hữu Không Gian, Sống An Nhàn Giữa Mạt Thế",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 74472,
+      "totalDurationStr": "20 giờ 41 phút",
+      "totalViews": 290,
+      "totalLikes": 26,
+      "review": "( Cảnh giới : 📌 Tóm Tắt Phim: 🔥 Kiếp trước, Lâm Thư sở hữu không gian tích trữ vật tư nhưng lại bị những người thân tham lam lợi dụng và đối xử tàn nhẫn. Sau khi bất ngờ trọng sinh, nàng quyết tâm thay đổi vận mệnh, không để bi kịch kiếp trước tái diễn. ❄️ Trở về trước khi thảm họa cực hàn giáng lâm, Lâm Thư chỉ còn khoảng 40 ngày để chuẩn bị. Nàng lập...",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Đô thị / Ngôn tình"
+      ],
+      "subGenres": [
+        "Kỷ băng hà / Thiên tai"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/jaA2uuj8oVQ/hqdefault.jpg",
+      "publishedAt": "2026-12-12T10:00:22+00:00",
+      "updatedAt": "2026-12-12T10:00:22+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "20 GIỜ 41 THỎA MÃN | Cực Hàn Giáng Lâm - Nữ Chính Sở Hữu Không Gian, Sống An Nhàn Giữa Mạt Thế",
+          "url": "https://www.youtube.com/watch?v=jaA2uuj8oVQ",
+          "id": "jaA2uuj8oVQ",
+          "duration": 74472,
+          "durationStr": "20:41:12",
+          "publishedAt": "2026-12-12T10:00:22+00:00",
+          "views": 290,
+          "likes": 26,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_10032",
       "title": "FULL MÙA 1-3 | Đại Sư Huynh Cảnh Giới Đại Thừa, Không Nói Đạo Lý Chỉ Dùng Nắm Đấm!",
