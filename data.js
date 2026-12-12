@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 9781,
+    "totalFilms": 9782,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-12T22:45:56.053589+00:00",
+    "lastUpdated": "2026-12-12T23:01:21.992395+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -282,7 +282,7 @@ window.FILMS_DATA = {
       "id": "tieuhotutien",
       "name": "Tiểu Hồ Tu Tiên",
       "url": "https://www.youtube.com/@tieuhotutien",
-      "filmCount": 385
+      "filmCount": 386
     },
     {
       "id": "konreview",
@@ -310,6 +310,47 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_10051",
+      "title": "Hồng Hoang: Ngủ Say Hàng Vạn Năm, Thân Phận Đại Năng Của Ta Bất Ngờ Bại Lộ!",
+      "channelId": "tieuhotutien",
+      "channelName": "Tiểu Hồ Tu Tiên",
+      "channelUrl": "https://www.youtube.com/@tieuhotutien",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 25290,
+      "totalDurationStr": "7 giờ 01 phút",
+      "totalViews": 0,
+      "totalLikes": 1,
+      "review": "Ngủ say suốt vạn năm giữa thế giới Hồng Hoang, một vị sư tôn bí ẩn tưởng chừng sẽ mãi sống trong cảnh ẩn thế. Thế nhưng, đệ tử lại vô tình tiết lộ thân phận của hắn, mở ra một câu chuyện đầy bất ngờ giữa thời đại thần ma và thánh nhân. Kênh chuyên chia sẻ truyện giải trí được sáng tạo và xây dựng bằng công nghệ AI. 🚫 Đề nghị người xem không bắt chước,...",
+      "genres": [
+        "Tu tiên / Huyền huyễn"
+      ],
+      "subGenres": [
+        "Đô thị âm nhạc / Showbiz",
+        "Kiếm tu / Tông môn / Cẩu đạo"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/VYcD16dwZ0s/hqdefault.jpg",
+      "publishedAt": "2026-12-12T23:00:55+00:00",
+      "updatedAt": "2026-12-12T23:00:55+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Hồng Hoang: Ngủ Say Hàng Vạn Năm, Thân Phận Đại Năng Của Ta Bất Ngờ Bại Lộ!",
+          "url": "https://www.youtube.com/watch?v=VYcD16dwZ0s",
+          "id": "VYcD16dwZ0s",
+          "duration": 25290,
+          "durationStr": "7:01:30",
+          "publishedAt": "2026-12-12T23:00:55+00:00",
+          "views": 0,
+          "likes": 1,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_10050",
       "title": "[Full] Hẹn Solo Ngoài Đời Với Đồng Đội Gà Ai Ngờ Lại Là Nữ Tổng Tài Băng Sơn Chủ Nhà! | MyCherrySub",
