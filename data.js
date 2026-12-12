@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 9767,
+    "totalFilms": 9768,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-12T11:15:36.694304+00:00",
+    "lastUpdated": "2026-12-12T11:32:03.837286+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -130,7 +130,7 @@ window.FILMS_DATA = {
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 816
+      "filmCount": 817
     },
     {
       "id": "naophangtutien",
@@ -310,6 +310,44 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_10037",
+      "title": "16 GIỜ 54 THỎA MÃN | Kế Thừa Tiệm Cầm Đồ Thần Bí - Chuyên Thu Tà Vật, Trấn Áp Quỷ Dị",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 60900,
+      "totalDurationStr": "16 giờ 55 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "( Cảnh giới : 📌 Tóm Tắt Phim: 🔥 Ba năm trước, ông nội Lục Phi ra ngoài thu thập tà vật rồi bất ngờ mất tích. Trước khi rời đi, ông để lại lời dặn cháu trai mở lại tiệm cầm đồ sau ba năm, đồng thời phải thu được ba món tà vật trong vòng một tháng nếu muốn tiếp tục kinh doanh. 👻 Sau nửa tháng không có khách, Lục Phi cuối cùng cũng tiếp nhận một vị khách...",
+      "genres": [
+        "Quỷ dị / Linh dị"
+      ],
+      "subGenres": [],
+      "thumbnail": "https://i4.ytimg.com/vi/_4pwLyC4RpY/hqdefault.jpg",
+      "publishedAt": "2026-12-12T11:30:30+00:00",
+      "updatedAt": "2026-12-12T11:30:30+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "16 GIỜ 54 THỎA MÃN | Kế Thừa Tiệm Cầm Đồ Thần Bí - Chuyên Thu Tà Vật, Trấn Áp Quỷ Dị",
+          "url": "https://www.youtube.com/watch?v=_4pwLyC4RpY",
+          "id": "_4pwLyC4RpY",
+          "duration": 60900,
+          "durationStr": "16:55:00",
+          "publishedAt": "2026-12-12T11:30:30+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_10036",
       "title": "Full Tập 01~147 | Anh Ba Trọng Sinh Tưởng Cả Nhà Sắp Diệt Vong, Nào Ngờ Em Út Mở Cửa Âm Giới",
