@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 9753,
+    "totalFilms": 9754,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-12T05:45:38.056852+00:00",
+    "lastUpdated": "2026-12-12T06:00:43.527090+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -130,7 +130,7 @@
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 810
+      "filmCount": 811
     },
     {
       "id": "naophangtutien",
@@ -310,6 +310,47 @@
     }
   ],
   "films": [
+    {
+      "id": "film_10023",
+      "title": "10 GIỜ 46 THỎA MÃN | Trọng Sinh Trước Mạt Thế 31 Ngày - Chỉ Cần Nhìn Ảnh Là Có Vật Tư",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 38820,
+      "totalDurationStr": "10 giờ 47 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "( Cảnh giới : 📌 Tóm Tắt Phim: 🔥 Kiếp trước, Tiểu Tình bị chồng phản bội, hãm hại đến mức trở thành người câm điếc. Khi thảm họa mạt thế giáng lâm, nàng còn bị đem ra trao đổi lấy vật tư, cuối cùng chết thảm trong dịch bệnh. ❄️ Bất ngờ trọng sinh trở về 31 ngày trước khi thảm họa cực hàn xảy ra, Tiểu Tình quyết tâm thay đổi vận mệnh, không còn tin tưởng...",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Xuyên không / Trọng sinh"
+      ],
+      "subGenres": [
+        "Kỷ băng hà / Thiên tai"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/sEj9R9F4ovo/hqdefault.jpg",
+      "publishedAt": "2026-12-12T06:00:17.060393+00:00",
+      "updatedAt": "2026-12-12T06:00:17.060393+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "10 GIỜ 46 THỎA MÃN | Trọng Sinh Trước Mạt Thế 31 Ngày - Chỉ Cần Nhìn Ảnh Là Có Vật Tư",
+          "url": "https://www.youtube.com/watch?v=sEj9R9F4ovo",
+          "id": "sEj9R9F4ovo",
+          "duration": 38820,
+          "durationStr": "10:47:00",
+          "publishedAt": "2026-12-12T06:00:17.060393+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_10022",
       "title": "Mùa 6 | Trọng Sinh Năm 1977: Săn Núi, Dùng Quãng Đời Còn Lại Chuộc Lỗi",
@@ -3592,7 +3633,7 @@
       "thumbnail": "https://i2.ytimg.com/vi/mQlwN45KaZk/hqdefault.jpg",
       "publishedAt": "2026-12-11T06:00:05+00:00",
       "updatedAt": "2026-12-11T06:00:05+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
