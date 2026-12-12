@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 9756,
+    "totalFilms": 9759,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-12T07:45:40.900382+00:00",
+    "lastUpdated": "2026-12-12T08:00:50.238975+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -130,7 +130,7 @@
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 812
+      "filmCount": 813
     },
     {
       "id": "naophangtutien",
@@ -188,13 +188,13 @@
       "id": "akatsukireview",
       "name": "Akatsuki Review",
       "url": "https://www.youtube.com/@Akatsuki-KT",
-      "filmCount": 132
+      "filmCount": 133
     },
     {
       "id": "mianhstudio",
       "name": "Mị Ảnh Studio",
       "url": "https://www.youtube.com/@M%E1%BB%8B%E1%BA%A2nhStudio",
-      "filmCount": 35,
+      "filmCount": 36,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -311,6 +311,125 @@
   ],
   "films": [
     {
+      "id": "film_10026",
+      "title": "8 GIỜ 31 | Hai Anh Em Nghèo Chỉ Còn 150 Tệ - Mua Kho Hàng Bỏ Hoang, Bất Ngờ Đào Được Chí Bảo",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 30696,
+      "totalDurationStr": "8 giờ 31 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "( Cảnh giới : 📌 Tóm Tắt Phim: 🔥 Hai anh em Tô Thần và Trần Tử rơi vào cảnh túng thiếu, trong túi chỉ còn tổng cộng 150 tệ. Để kiếm tiền trang trải cuộc sống, cả hai tham gia đấu giá những kho hàng bị chủ cũ bỏ lại. 💎 Không ngờ Hệ Thống Hộp Mù Kho Hàng mang tên Tiểu Nãi bất ngờ xuất hiện, cung cấp khả năng nhìn thấu giá trị thực sự của các kho hàng bỏ...",
+      "genres": [
+        "Trò chơi / Phó bản",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "subGenres": [],
+      "thumbnail": "https://i1.ytimg.com/vi/87ZdpD1cIWc/hqdefault.jpg",
+      "publishedAt": "2026-12-12T08:00:13+00:00",
+      "updatedAt": "2026-12-12T08:00:13+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "8 GIỜ 31 | Hai Anh Em Nghèo Chỉ Còn 150 Tệ - Mua Kho Hàng Bỏ Hoang, Bất Ngờ Đào Được Chí Bảo",
+          "url": "https://www.youtube.com/watch?v=87ZdpD1cIWc",
+          "id": "87ZdpD1cIWc",
+          "duration": 30696,
+          "durationStr": "8:31:36",
+          "publishedAt": "2026-12-12T08:00:13+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_10028",
+      "title": "【Xuyên Không Thành Mèo Béo Nhà Hào Môn: Nào Ngờ Cả Gia Đình Đều Nghe Được Tiếng Lòng Của Tôi!】",
+      "channelId": "mianhstudio",
+      "channelName": "Mị Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@M%E1%BB%8B%E1%BA%A2nhStudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 8002,
+      "totalDurationStr": "2 giờ 13 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "🎬 【Xuyên Không Thành Mèo Béo Nhà Hào Môn: Nào Ngờ Cả Gia Đình Đều Nghe Được Tiếng Lòng Của Tôi!】 🐱💎 Bất ngờ xuyên không thành một chú mèo béo trong gia đình hào môn, nhân vật chính cứ ngỡ từ nay có thể sống những ngày tháng sung sướng, ăn ngon ngủ kỹ mà chẳng cần lo nghĩ! Nào ngờ, một chuyện khó tin lại xảy ra: tất cả thành viên trong gia đình đều có thể...",
+      "genres": [
+        "Đô thị / Ngôn tình",
+        "Xuyên không / Trọng sinh"
+      ],
+      "subGenres": [
+        "Tổng tài / Hào môn / Học đường",
+        "Phản diện / Đọc tâm / Hài hước"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/sABVYfE21Fs/hqdefault.jpg",
+      "publishedAt": "2026-12-12T07:59:35+00:00",
+      "updatedAt": "2026-12-12T07:59:35+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "【Xuyên Không Thành Mèo Béo Nhà Hào Môn: Nào Ngờ Cả Gia Đình Đều Nghe Được Tiếng Lòng Của Tôi!】",
+          "url": "https://www.youtube.com/watch?v=sABVYfE21Fs",
+          "id": "sABVYfE21Fs",
+          "duration": 8002,
+          "durationStr": "2:13:22",
+          "publishedAt": "2026-12-12T07:59:35+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_10027",
+      "title": "Ngoại Truyện END | Mối Duyên Tình Của Những Đứa Trẻ Đáng Yêu | Akatsuki Review",
+      "channelId": "akatsukireview",
+      "channelName": "Akatsuki Review",
+      "channelUrl": "https://www.youtube.com/@Akatsuki-KT",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 2691,
+      "totalDurationStr": "44 phút 51 giây",
+      "totalViews": 24,
+      "totalLikes": 2,
+      "review": "Chúc mọi người có những phút giây xem phim vui vẻ, nhớ để lại bình luận và cho mình một like + subcribe nhé Mọi Người Ủng Hộ Mình 1 Ly Cafe☕ Để Mình Có Động Lực Làm Video Với Nha🥰🥰🥰 VCB:1026377599",
+      "genres": [
+        "Hoạt hình 3D Chọn Lọc"
+      ],
+      "subGenres": [],
+      "thumbnail": "https://i4.ytimg.com/vi/__i4ki-Pxow/hqdefault.jpg",
+      "publishedAt": "2026-12-12T07:47:26+00:00",
+      "updatedAt": "2026-12-12T07:47:26+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Ngoại Truyện END | Mối Duyên Tình Của Những Đứa Trẻ Đáng Yêu | Akatsuki Review",
+          "url": "https://www.youtube.com/watch?v=__i4ki-Pxow",
+          "id": "__i4ki-Pxow",
+          "duration": 2691,
+          "durationStr": "44:51",
+          "publishedAt": "2026-12-12T07:47:26+00:00",
+          "views": 24,
+          "likes": 2,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
       "id": "film_10025",
       "title": "6 GIỜ 28 | Tu Tiên 5000 Năm Thành Ma Tôn - Độ Kiếp Thất Bại, Trọng Sinh Về Đô Thị Báo Thù",
       "channelId": "2ksub",
@@ -332,8 +451,8 @@
         "Kiếm tu / Tông môn / Cẩu đạo"
       ],
       "thumbnail": "https://i.ytimg.com/vi/KXZ1ufkgiZA/hqdefault.jpg",
-      "publishedAt": "2026-12-12T07:01:25.349682+00:00",
-      "updatedAt": "2026-12-12T07:01:25.349682+00:00",
+      "publishedAt": "2026-12-12T07:00:31+00:00",
+      "updatedAt": "2026-12-12T07:00:31+00:00",
       "isRecent24h": true,
       "parts": [
         {
@@ -344,7 +463,7 @@
           "id": "KXZ1ufkgiZA",
           "duration": 23317,
           "durationStr": "6:28:37",
-          "publishedAt": "2026-12-12T07:01:25.349682+00:00",
+          "publishedAt": "2026-12-12T07:00:31+00:00",
           "views": 243,
           "likes": 19,
           "isRedundant": false
@@ -373,7 +492,7 @@
       ],
       "thumbnail": "https://i.ytimg.com/vi/5HjHuuXru6I/hqdefault.jpg",
       "publishedAt": "2026-11-20T13:49:56+00:00",
-      "updatedAt": "2026-12-12T06:35:26.604512+00:00",
+      "updatedAt": "2026-12-12T06:34:55+00:00",
       "isRecent24h": true,
       "parts": [
         {
@@ -399,7 +518,7 @@
           "id": "oLhISYEzNx0",
           "duration": 8472,
           "durationStr": "2:21:12",
-          "publishedAt": "2026-12-12T06:35:26.604512+00:00",
+          "publishedAt": "2026-12-12T06:34:55+00:00",
           "views": 10,
           "likes": 0,
           "isRedundant": false,
@@ -429,8 +548,8 @@
       ],
       "subGenres": [],
       "thumbnail": "https://i.ytimg.com/vi/MYTvrFXj7wQ/hqdefault.jpg",
-      "publishedAt": "2026-12-12T06:20:31.523403+00:00",
-      "updatedAt": "2026-12-12T06:20:31.523403+00:00",
+      "publishedAt": "2026-12-12T06:20:25+00:00",
+      "updatedAt": "2026-12-12T06:20:25+00:00",
       "isRecent24h": true,
       "parts": [
         {
@@ -441,7 +560,7 @@
           "id": "MYTvrFXj7wQ",
           "duration": 42517,
           "durationStr": "11:48:37",
-          "publishedAt": "2026-12-12T06:20:31.523403+00:00",
+          "publishedAt": "2026-12-12T06:20:25+00:00",
           "views": 66,
           "likes": 0,
           "isRedundant": false
@@ -508,8 +627,8 @@
       ],
       "subGenres": [],
       "thumbnail": "https://i.ytimg.com/vi/z0ZGn9UXkpw/hqdefault.jpg",
-      "publishedAt": "2026-12-12T05:20:22.662511+00:00",
-      "updatedAt": "2026-12-12T05:20:22.662511+00:00",
+      "publishedAt": "2026-12-12T05:20:18+00:00",
+      "updatedAt": "2026-12-12T05:20:18+00:00",
       "isRecent24h": true,
       "parts": [
         {
@@ -520,7 +639,7 @@
           "id": "z0ZGn9UXkpw",
           "duration": 12516,
           "durationStr": "3:28:36",
-          "publishedAt": "2026-12-12T05:20:22.662511+00:00",
+          "publishedAt": "2026-12-12T05:20:18+00:00",
           "views": 24,
           "likes": 0,
           "isRedundant": false
@@ -3584,7 +3703,7 @@
       "thumbnail": "https://i3.ytimg.com/vi/bvZHKyBxDYI/hqdefault.jpg",
       "publishedAt": "2026-12-11T08:00:27+00:00",
       "updatedAt": "2026-12-11T08:00:27+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -150704,7 +150823,7 @@
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 7200,
       "totalDurationStr": "2 giờ 00 phút",
-      "totalViews": 5555,
+      "totalViews": 5556,
       "totalLikes": 82,
       "review": "Today, let's explore the episode | Transmigrating to the Beast Taming World, Possessing an SSSS-Level God-Level Evolution System",
       "genres": [
@@ -150728,7 +150847,7 @@
           "duration": 7200,
           "durationStr": "2:00:00",
           "publishedAt": "2026-11-02T00:00:00+00:00",
-          "views": 5555,
+          "views": 5556,
           "likes": 82,
           "isRedundant": false
         }
