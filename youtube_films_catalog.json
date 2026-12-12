@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 9772,
+    "totalFilms": 9773,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-12T12:31:12.008039+00:00",
+    "lastUpdated": "2026-12-12T12:45:46.413171+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -130,7 +130,7 @@
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 817
+      "filmCount": 818
     },
     {
       "id": "naophangtutien",
@@ -310,6 +310,192 @@
     }
   ],
   "films": [
+    {
+      "id": "film_283",
+      "title": "Trò Chơi Xâm Lấn: Đòn Đánh Thường Tăng Máu, Một Tên Tỷ Sát Thương Đồ Sát Thần Minh",
+      "channelId": "melacreview",
+      "channelName": "Mễ Lạc Review",
+      "channelUrl": "https://www.youtube.com/@M%E1%BB%85L%E1%BA%A1cReview",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLXfF8SKPqAEs",
+      "totalParts": 8,
+      "partsStr": "8 phần",
+      "totalDurationSec": 184509,
+      "totalDurationStr": "51 giờ 15 phút",
+      "review": "Đòn Đánh Thường Tăng Máu, Một Tên Tỷ Sát Thương Đồ Sát Thần Minh",
+      "genres": [
+        "Trò chơi / Phó bản"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/H4V2sJxYuhc/hqdefault.jpg",
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 3",
+          "title": "Mùa 3 | Trò Chơi Xâm Lấn: Đòn Đánh Thường Tăng Máu, Một Tên Tỷ Sát Thương Đồ Sát Thần Minh",
+          "url": "https://www.youtube.com/watch?v=KPNEeE3rNm4",
+          "id": "KPNEeE3rNm4",
+          "duration": 37713,
+          "durationStr": "10:28:33",
+          "isRedundant": false,
+          "views": 11473,
+          "likes": 63,
+          "publishedAt": "2026-11-08T00:00:00+00:00",
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        },
+        {
+          "index": 2,
+          "label": "Mùa 4",
+          "title": "Mùa 4 | Trò Chơi Xâm Lấn: Đòn Đánh Thường Tăng Máu, Một Tên Tỷ Sát Thương Đồ Sát Thần Minh",
+          "url": "https://www.youtube.com/watch?v=0-OLEmfYicc",
+          "id": "0-OLEmfYicc",
+          "duration": 15183,
+          "durationStr": "4:13:03",
+          "publishedAt": "2026-11-17T10:15:02+00:00",
+          "views": 9370,
+          "likes": 47,
+          "isRedundant": false,
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        },
+        {
+          "index": 3,
+          "label": "Mùa 5",
+          "title": "Mùa 5 | Trò Chơi Xâm Lấn: Đòn Đánh Thường Tăng Máu, Một Tên Tỷ Sát Thương Đồ Sát Thần Minh",
+          "url": "https://www.youtube.com/watch?v=c8ofCbyZR_M",
+          "id": "c8ofCbyZR_M",
+          "duration": 13567,
+          "durationStr": "3:46:07",
+          "publishedAt": "2026-11-19T05:31:52+00:00",
+          "views": 6080,
+          "likes": 39,
+          "isRedundant": false,
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        },
+        {
+          "index": 4,
+          "label": "Mùa 6",
+          "title": "Mùa 6| Trò Chơi Xâm Lấn: Đòn Đánh Thường Tăng Máu, Một Tên Tỷ Sát Thương Đồ Sát Thần Minh",
+          "url": "https://www.youtube.com/watch?v=Tbq0rXf3stc",
+          "id": "Tbq0rXf3stc",
+          "duration": 15972,
+          "durationStr": "4:26:12",
+          "publishedAt": "2026-11-28T00:00:00+00:00",
+          "views": 11057,
+          "likes": 50,
+          "isRedundant": false,
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        },
+        {
+          "index": 5,
+          "label": "Mùa 7",
+          "title": "Mùa 7 | Trò Chơi Xâm Lấn: Đòn Đánh Thường Tăng Máu, Một Tên Tỷ Sát Thương Đồ Sát Thần Minh",
+          "url": "https://www.youtube.com/watch?v=CYKZHiT8qzg",
+          "id": "CYKZHiT8qzg",
+          "duration": 24440,
+          "durationStr": "6:47:20",
+          "publishedAt": "2026-12-05T07:39:40+00:00",
+          "views": 10,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        },
+        {
+          "index": 6,
+          "label": "Mùa 8",
+          "title": "Mùa 8 | Trò Chơi Xâm Lấn: Đòn Đánh Thường Tăng Máu, Một Tên Tỷ Sát Thương Đồ Sát Thần Minh",
+          "url": "https://www.youtube.com/watch?v=5UdfnGljs28",
+          "id": "5UdfnGljs28",
+          "duration": 32749,
+          "durationStr": "9:05:49",
+          "publishedAt": "2026-12-12T12:44:39+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        },
+        {
+          "index": 7,
+          "label": "Mùa 2 - P1",
+          "title": "Mùa 2 - P1 | Trò Chơi Xâm Lấn: Đòn Đánh Thường Tăng Máu, Một Tên Tỷ Sát Thương Đồ Sát Thần Minh",
+          "url": "https://www.youtube.com/watch?v=H4V2sJxYuhc",
+          "id": "H4V2sJxYuhc",
+          "duration": 22439,
+          "durationStr": "6:13:59",
+          "isRedundant": false,
+          "views": 18453,
+          "likes": 113,
+          "publishedAt": "2026-10-25T00:00:00+00:00",
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        },
+        {
+          "index": 8,
+          "label": "Mùa 2 - P2",
+          "title": "Mùa 2 - P2 | Trò Chơi Xâm Lấn: Đòn Đánh Thường Tăng Máu, Một Tên Tỷ Sát Thương Đồ Sát Thần Minh",
+          "url": "https://www.youtube.com/watch?v=fFiiYaoaBHg",
+          "id": "fFiiYaoaBHg",
+          "duration": 22446,
+          "durationStr": "6:14:06",
+          "isRedundant": false,
+          "views": 14030,
+          "likes": 55,
+          "publishedAt": "2026-10-25T00:00:00+00:00",
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        }
+      ],
+      "totalViews": 70473,
+      "totalLikes": 367,
+      "publishedAt": "2026-10-25T00:00:00+00:00",
+      "updatedAt": "2026-12-12T12:44:39+00:00",
+      "isRecent24h": true,
+      "channelIds": [
+        "melacreview"
+      ],
+      "subGenres": []
+    },
+    {
+      "id": "film_10042",
+      "title": "10 GIỜ 02 THỎA MÃN | Cảnh Sát Xuyên Không Thành Quan Tham - Dùng Nghiệp Vụ Hiện Đại Phá Kỳ Án",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 36153,
+      "totalDurationStr": "10 giờ 02 phút",
+      "totalViews": 272,
+      "totalLikes": 23,
+      "review": "( Cảnh giới : 📌 Tóm Tắt Phim: 🔥 Diệp Long vốn là cảnh sát thời hiện đại, bất ngờ xuyên không về năm Hồng Vũ thứ 11 của Đại Minh, trở thành huyện lệnh Đông Sơn mang tiếng quan tham, thường xuyên nịnh bợ quyền quý. ⚖️ Ngay khi tỉnh lại, hắn phải xét xử vụ án một ông lão bán bánh bao bị vu cáo trộm 50 lượng bạc. Nhờ kiến thức điều tra hình sự, hắn phát hiện...",
+      "genres": [
+        "Xuyên không / Trọng sinh"
+      ],
+      "subGenres": [],
+      "thumbnail": "https://i1.ytimg.com/vi/lMPlx8V6Cns/hqdefault.jpg",
+      "publishedAt": "2026-12-12T12:30:04+00:00",
+      "updatedAt": "2026-12-12T12:30:04+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "10 GIỜ 02 THỎA MÃN | Cảnh Sát Xuyên Không Thành Quan Tham - Dùng Nghiệp Vụ Hiện Đại Phá Kỳ Án",
+          "url": "https://www.youtube.com/watch?v=lMPlx8V6Cns",
+          "id": "lMPlx8V6Cns",
+          "duration": 36153,
+          "durationStr": "10:02:33",
+          "publishedAt": "2026-12-12T12:30:04+00:00",
+          "views": 272,
+          "likes": 23,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_71",
       "title": "Mua Hàng 0 Đồng: Ta Là Khoản Nợ Xấu Duy Nhất Của Ngân Hàng Minh Phủ",
@@ -23448,139 +23634,6 @@
       ],
       "channelIds": [
         "hh3dtrungquoc"
-      ],
-      "subGenres": []
-    },
-    {
-      "id": "film_283",
-      "title": "Trò Chơi Xâm Lấn: Đòn Đánh Thường Tăng Máu, Một Tên Tỷ Sát Thương Đồ Sát Thần Minh",
-      "channelId": "melacreview",
-      "channelName": "Mễ Lạc Review",
-      "channelUrl": "https://www.youtube.com/@M%E1%BB%85L%E1%BA%A1cReview",
-      "playlistUrl": "https://www.youtube.com/playlist?list=PLXfF8SKPqAEs",
-      "totalParts": 7,
-      "partsStr": "7 phần",
-      "totalDurationSec": 151760,
-      "totalDurationStr": "42 giờ 09 phút",
-      "review": "Đòn Đánh Thường Tăng Máu, Một Tên Tỷ Sát Thương Đồ Sát Thần Minh",
-      "genres": [
-        "Trò chơi / Phó bản"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/H4V2sJxYuhc/hqdefault.jpg",
-      "parts": [
-        {
-          "index": 1,
-          "label": "Mùa 3",
-          "title": "Mùa 3 | Trò Chơi Xâm Lấn: Đòn Đánh Thường Tăng Máu, Một Tên Tỷ Sát Thương Đồ Sát Thần Minh",
-          "url": "https://www.youtube.com/watch?v=KPNEeE3rNm4",
-          "id": "KPNEeE3rNm4",
-          "duration": 37713,
-          "durationStr": "10:28:33",
-          "isRedundant": false,
-          "views": 11473,
-          "likes": 63,
-          "publishedAt": "2026-11-08T00:00:00+00:00",
-          "channelId": "melacreview",
-          "channelName": "Mễ Lạc Review"
-        },
-        {
-          "index": 2,
-          "label": "Mùa 4",
-          "title": "Mùa 4 | Trò Chơi Xâm Lấn: Đòn Đánh Thường Tăng Máu, Một Tên Tỷ Sát Thương Đồ Sát Thần Minh",
-          "url": "https://www.youtube.com/watch?v=0-OLEmfYicc",
-          "id": "0-OLEmfYicc",
-          "duration": 15183,
-          "durationStr": "4:13:03",
-          "publishedAt": "2026-11-17T10:15:02+00:00",
-          "views": 9370,
-          "likes": 47,
-          "isRedundant": false,
-          "channelId": "melacreview",
-          "channelName": "Mễ Lạc Review"
-        },
-        {
-          "index": 3,
-          "label": "Mùa 5",
-          "title": "Mùa 5 | Trò Chơi Xâm Lấn: Đòn Đánh Thường Tăng Máu, Một Tên Tỷ Sát Thương Đồ Sát Thần Minh",
-          "url": "https://www.youtube.com/watch?v=c8ofCbyZR_M",
-          "id": "c8ofCbyZR_M",
-          "duration": 13567,
-          "durationStr": "3:46:07",
-          "publishedAt": "2026-11-19T05:31:52+00:00",
-          "views": 6080,
-          "likes": 39,
-          "isRedundant": false,
-          "channelId": "melacreview",
-          "channelName": "Mễ Lạc Review"
-        },
-        {
-          "index": 4,
-          "label": "Mùa 6",
-          "title": "Mùa 6| Trò Chơi Xâm Lấn: Đòn Đánh Thường Tăng Máu, Một Tên Tỷ Sát Thương Đồ Sát Thần Minh",
-          "url": "https://www.youtube.com/watch?v=Tbq0rXf3stc",
-          "id": "Tbq0rXf3stc",
-          "duration": 15972,
-          "durationStr": "4:26:12",
-          "publishedAt": "2026-11-28T00:00:00+00:00",
-          "views": 11057,
-          "likes": 50,
-          "isRedundant": false,
-          "channelId": "melacreview",
-          "channelName": "Mễ Lạc Review"
-        },
-        {
-          "index": 5,
-          "label": "Mùa 7",
-          "title": "Mùa 7 | Trò Chơi Xâm Lấn: Đòn Đánh Thường Tăng Máu, Một Tên Tỷ Sát Thương Đồ Sát Thần Minh",
-          "url": "https://www.youtube.com/watch?v=CYKZHiT8qzg",
-          "id": "CYKZHiT8qzg",
-          "duration": 24440,
-          "durationStr": "6:47:20",
-          "publishedAt": "2026-12-05T07:39:40+00:00",
-          "views": 10,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "melacreview",
-          "channelName": "Mễ Lạc Review"
-        },
-        {
-          "index": 6,
-          "label": "Mùa 2 - P1",
-          "title": "Mùa 2 - P1 | Trò Chơi Xâm Lấn: Đòn Đánh Thường Tăng Máu, Một Tên Tỷ Sát Thương Đồ Sát Thần Minh",
-          "url": "https://www.youtube.com/watch?v=H4V2sJxYuhc",
-          "id": "H4V2sJxYuhc",
-          "duration": 22439,
-          "durationStr": "6:13:59",
-          "isRedundant": false,
-          "views": 18453,
-          "likes": 113,
-          "publishedAt": "2026-10-25T00:00:00+00:00",
-          "channelId": "melacreview",
-          "channelName": "Mễ Lạc Review"
-        },
-        {
-          "index": 7,
-          "label": "Mùa 2 - P2",
-          "title": "Mùa 2 - P2 | Trò Chơi Xâm Lấn: Đòn Đánh Thường Tăng Máu, Một Tên Tỷ Sát Thương Đồ Sát Thần Minh",
-          "url": "https://www.youtube.com/watch?v=fFiiYaoaBHg",
-          "id": "fFiiYaoaBHg",
-          "duration": 22446,
-          "durationStr": "6:14:06",
-          "isRedundant": false,
-          "views": 14030,
-          "likes": 55,
-          "publishedAt": "2026-10-25T00:00:00+00:00",
-          "channelId": "melacreview",
-          "channelName": "Mễ Lạc Review"
-        }
-      ],
-      "totalViews": 70473,
-      "totalLikes": 367,
-      "publishedAt": "2026-10-25T00:00:00+00:00",
-      "updatedAt": "2026-12-05T07:39:40+00:00",
-      "isRecent24h": false,
-      "channelIds": [
-        "melacreview"
       ],
       "subGenres": []
     },
