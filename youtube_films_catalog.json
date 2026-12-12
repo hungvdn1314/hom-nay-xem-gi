@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 9775,
+    "totalFilms": 9776,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-12T13:30:54.001010+00:00",
+    "lastUpdated": "2026-12-12T13:45:41.140203+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -130,7 +130,7 @@
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 819
+      "filmCount": 820
     },
     {
       "id": "naophangtutien",
@@ -310,6 +310,47 @@
     }
   ],
   "films": [
+    {
+      "id": "film_10045",
+      "title": "16 GIỜ 24 THỎA MÃN | Xuyên Không Thành Hoàng Đế Bù Nhìn - Trấn Áp Quyền Thần, Giành Lại Thực Quyền",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 59057,
+      "totalDurationStr": "16 giờ 24 phút",
+      "totalViews": 346,
+      "totalLikes": 21,
+      "review": "( Cảnh giới : 📌 Tóm Tắt Phim: 🔥 Sau một tai nạn điện bất ngờ, chủ quán nướng thời hiện đại xuyên không thành hoàng đế của một vương triều cổ đại. Tuy ngồi trên ngai vàng, hắn lại bị Thái hậu và quyền thần chèn ép, không thể tự do quyết định triều chính. 👑 Không chấp nhận tiếp tục làm hoàng đế bù nhìn, hắn lập tức phản kháng, sử dụng luật pháp để lập uy...",
+      "genres": [
+        "Võ hiệp / Cổ trang",
+        "Xuyên không / Trọng sinh"
+      ],
+      "subGenres": [
+        "Cung đấu / Triều đình / Cổ đại"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/7otPy3Ptjtk/hqdefault.jpg",
+      "publishedAt": "2026-12-12T13:30:22+00:00",
+      "updatedAt": "2026-12-12T13:30:22+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "16 GIỜ 24 THỎA MÃN | Xuyên Không Thành Hoàng Đế Bù Nhìn - Trấn Áp Quyền Thần, Giành Lại Thực Quyền",
+          "url": "https://www.youtube.com/watch?v=7otPy3Ptjtk",
+          "id": "7otPy3Ptjtk",
+          "duration": 59057,
+          "durationStr": "16:24:17",
+          "publishedAt": "2026-12-12T13:30:22+00:00",
+          "views": 346,
+          "likes": 21,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_581",
       "title": "Tự Liệt: Một Mình Ta Là Nghị Hội Hoàng Hôn",
@@ -3759,7 +3800,7 @@
       "thumbnail": "https://i3.ytimg.com/vi/VOY_l1mtZJM/hqdefault.jpg",
       "publishedAt": "2026-12-11T13:35:56+00:00",
       "updatedAt": "2026-12-11T13:35:56+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
