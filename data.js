@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 9748,
+    "totalFilms": 9749,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-12T04:15:52.914613+00:00",
+    "lastUpdated": "2026-12-12T04:31:06.883238+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -282,7 +282,7 @@ window.FILMS_DATA = {
       "id": "tieuhotutien",
       "name": "Tiểu Hồ Tu Tiên",
       "url": "https://www.youtube.com/@tieuhotutien",
-      "filmCount": 380
+      "filmCount": 381
     },
     {
       "id": "konreview",
@@ -310,6 +310,103 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_10018",
+      "title": "FULL 10H | MÙA 1-5 | Quỷ Dị Giáng Thế, Ta Triệu Hồi Chư Thần Thiên Đình Trấn Áp Vạn Quỷ!",
+      "channelId": "tieuhotutien",
+      "channelName": "Tiểu Hồ Tu Tiên",
+      "channelUrl": "https://www.youtube.com/@tieuhotutien",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 38560,
+      "totalDurationStr": "10 giờ 42 phút",
+      "totalViews": 228,
+      "totalLikes": 25,
+      "review": "Thời đại quỷ dị hồi sinh, yêu ma xuất hiện khiến nhân gian chìm trong hỗn loạn. Thế nhưng, khi người người khiếp sợ quỷ dị, nam chính lại có cả chư thần Thiên Đình chống lưng. Một hành trình trấn áp yêu ma, đối đầu quỷ dị đầy kịch tính bắt đầu! Kênh chuyên chia sẻ truyện giải trí được sáng tạo và xây dựng bằng công nghệ AI. 🚫 Đề nghị người xem không bắt...",
+      "genres": [
+        "Quỷ dị / Linh dị",
+        "Trò chơi / Phó bản"
+      ],
+      "subGenres": [
+        "Đô thị âm nhạc / Showbiz"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/GLe_V87eb2c/hqdefault.jpg",
+      "publishedAt": "2026-12-12T04:15:51+00:00",
+      "updatedAt": "2026-12-12T04:15:51+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 1-5",
+          "title": "FULL 10H | MÙA 1-5 | Quỷ Dị Giáng Thế, Ta Triệu Hồi Chư Thần Thiên Đình Trấn Áp Vạn Quỷ!",
+          "url": "https://www.youtube.com/watch?v=GLe_V87eb2c",
+          "id": "GLe_V87eb2c",
+          "duration": 38560,
+          "durationStr": "10:42:40",
+          "publishedAt": "2026-12-12T04:15:51+00:00",
+          "views": 228,
+          "likes": 25,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_7257",
+      "title": "Mùa 10 | Vua Chống Lưng Thời Mạt Thế: Chơi Bẩn Mới Đứng Vững",
+      "channelId": "melacreview",
+      "channelName": "Mễ Lạc Review",
+      "channelUrl": "https://www.youtube.com/@M%E1%BB%85L%E1%BA%A1cReview",
+      "playlistUrl": null,
+      "totalParts": 2,
+      "partsStr": "2 phần",
+      "totalDurationSec": 15665,
+      "totalDurationStr": "4 giờ 21 phút",
+      "totalViews": 52,
+      "totalLikes": 1,
+      "review": "..",
+      "genres": [
+        "Sinh tồn / Mạt thế"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/iXw0L7WFTik/hqdefault.jpg",
+      "publishedAt": "2026-12-06T22:18:21+00:00",
+      "updatedAt": "2026-12-12T04:11:04+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 10",
+          "title": "Mùa 10 | Vua Chống Lưng Thời Mạt Thế: Chơi Bẩn Mới Đứng Vững",
+          "url": "https://www.youtube.com/watch?v=iXw0L7WFTik",
+          "id": "iXw0L7WFTik",
+          "duration": 7706,
+          "durationStr": "2:08:26",
+          "publishedAt": "2026-12-06T22:18:21+00:00",
+          "views": 13,
+          "likes": 0,
+          "isRedundant": false
+        },
+        {
+          "index": 2,
+          "label": "Mùa 11",
+          "title": "Mùa 11 | Vua Chống Lưng Thời Mạt Thế: Chơi Bẩn Mới Đứng Vững",
+          "url": "https://www.youtube.com/watch?v=p_ElmQH3a00",
+          "id": "p_ElmQH3a00",
+          "duration": 7959,
+          "durationStr": "2:12:39",
+          "publishedAt": "2026-12-12T04:11:04+00:00",
+          "views": 39,
+          "likes": 1,
+          "isRedundant": false,
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        }
+      ],
+      "subGenres": [],
+      "channelIds": [
+        "melacreview"
+      ]
+    },
     {
       "id": "film_10017",
       "title": "10 GIỜ 07 THỎA MÃN | SS1-SS3 | Mắc Kẹt Trong Nhà Ngục 7 Tầng - Dùng Trí Tuệ Vượt Trò Chơi Sinh Tử",
@@ -3259,7 +3356,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i.ytimg.com/vi/OeAR1waMLHc/hqdefault.jpg",
       "publishedAt": "2026-10-21T00:00:00+00:00",
       "updatedAt": "2026-12-11T04:25:37+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -17550,44 +17647,6 @@ window.FILMS_DATA = {
       "channelIds": [
         "tieuhotutien"
       ]
-    },
-    {
-      "id": "film_7257",
-      "title": "Mùa 10 | Vua Chống Lưng Thời Mạt Thế: Chơi Bẩn Mới Đứng Vững",
-      "channelId": "melacreview",
-      "channelName": "Mễ Lạc Review",
-      "channelUrl": "https://www.youtube.com/@M%E1%BB%85L%E1%BA%A1cReview",
-      "playlistUrl": null,
-      "totalParts": 1,
-      "partsStr": "1 phần (Phần 1)",
-      "totalDurationSec": 7706,
-      "totalDurationStr": "2 giờ 08 phút",
-      "totalViews": 13,
-      "totalLikes": 0,
-      "review": "..",
-      "genres": [
-        "Sinh tồn / Mạt thế"
-      ],
-      "thumbnail": "https://i2.ytimg.com/vi/iXw0L7WFTik/hqdefault.jpg",
-      "publishedAt": "2026-12-06T22:18:21+00:00",
-      "updatedAt": "2026-12-06T22:18:21+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Mùa 10",
-          "title": "Mùa 10 | Vua Chống Lưng Thời Mạt Thế: Chơi Bẩn Mới Đứng Vững",
-          "url": "https://www.youtube.com/watch?v=iXw0L7WFTik",
-          "id": "iXw0L7WFTik",
-          "duration": 7706,
-          "durationStr": "2:08:26",
-          "publishedAt": "2026-12-06T22:18:21+00:00",
-          "views": 13,
-          "likes": 0,
-          "isRedundant": false
-        }
-      ],
-      "subGenres": []
     },
     {
       "id": "film_29",
