@@ -6,7 +6,7 @@ window.FILMS_DATA = {
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-12T03:00:53.222014+00:00",
+    "lastUpdated": "2026-12-12T03:15:37.549708+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -321,8 +321,8 @@ window.FILMS_DATA = {
       "partsStr": "2 phần",
       "totalDurationSec": 23684,
       "totalDurationStr": "6 giờ 34 phút",
-      "totalViews": 19000,
-      "totalLikes": 0,
+      "totalViews": 19122,
+      "totalLikes": 8,
       "review": "( Cảnh giới : 📌 Tóm Tắt Phim: *LUYỆN KHÍ THỜI MẠT THẾ – TA LUYỆN VẠN HỒN PHIÊN, TRỞ THÀNH CƯỜNG GIẢ! | SS1–SS2 | 5H07* ⚔️ *Trần Phàm* sống trong thế giới mạt thế, nơi sương mù quái dị bao phủ toàn cầu, vô số quái vật ăn thịt người xuất hiện. Là người bình thường chưa thức tỉnh dị năng, hắn liên tục bị chèn ép, phải đi tìm lương thực để được theo đoàn xe...",
       "genres": [
         "Sinh tồn / Mạt thế",
@@ -357,8 +357,8 @@ window.FILMS_DATA = {
           "duration": 5219,
           "durationStr": "1:26:59",
           "publishedAt": "2026-12-12T03:00:11+00:00",
-          "views": 0,
-          "likes": 0,
+          "views": 122,
+          "likes": 8,
           "isRedundant": false,
           "channelId": "2ksub",
           "channelName": "2K Sub"
