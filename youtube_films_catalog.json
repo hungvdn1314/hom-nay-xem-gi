@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 9754,
+    "totalFilms": 9755,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-12T06:15:34.058704+00:00",
+    "lastUpdated": "2026-12-12T06:31:45.036798+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -282,7 +282,7 @@
       "id": "tieuhotutien",
       "name": "Tiểu Hồ Tu Tiên",
       "url": "https://www.youtube.com/@tieuhotutien",
-      "filmCount": 381
+      "filmCount": 382
     },
     {
       "id": "konreview",
@@ -310,6 +310,45 @@
     }
   ],
   "films": [
+    {
+      "id": "film_10024",
+      "title": "FULL PHẦN 1 | Đếm Ngược Xâm Lăng, Ta Thức Tỉnh Hệ Thống Người Chơi Duy Nhất!",
+      "channelId": "tieuhotutien",
+      "channelName": "Tiểu Hồ Tu Tiên",
+      "channelUrl": "https://www.youtube.com/@tieuhotutien",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 42517,
+      "totalDurationStr": "11 giờ 48 phút",
+      "totalViews": 66,
+      "totalLikes": 0,
+      "review": "Đếm Ngược Xâm Lăng, Ta Thức Tỉnh Hệ Thống Người Chơi Duy Nhất! — Tuyển tập hoạt hình 3D đặc sắc từ kênh Tiểu Hồ Tu Tiên.",
+      "genres": [
+        "Trò chơi / Phó bản",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "subGenres": [],
+      "thumbnail": "https://i.ytimg.com/vi/MYTvrFXj7wQ/hqdefault.jpg",
+      "publishedAt": "2026-12-12T06:20:31.523403+00:00",
+      "updatedAt": "2026-12-12T06:20:31.523403+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "FULL PHẦN 1 | Đếm Ngược Xâm Lăng, Ta Thức Tỉnh Hệ Thống Người Chơi Duy Nhất!",
+          "url": "https://www.youtube.com/watch?v=MYTvrFXj7wQ",
+          "id": "MYTvrFXj7wQ",
+          "duration": 42517,
+          "durationStr": "11:48:37",
+          "publishedAt": "2026-12-12T06:20:31.523403+00:00",
+          "views": 66,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_10023",
       "title": "10 GIỜ 46 THỎA MÃN | Trọng Sinh Trước Mạt Thế 31 Ngày - Chỉ Cần Nhìn Ảnh Là Có Vật Tư",
@@ -3591,7 +3630,7 @@
       "thumbnail": "https://i2.ytimg.com/vi/u9ZlfxnvndI/hqdefault.jpg",
       "publishedAt": "2026-12-11T06:24:05+00:00",
       "updatedAt": "2026-12-11T06:24:05+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
