@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 9771,
+    "totalFilms": 9772,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-12T12:00:49.247051+00:00",
+    "lastUpdated": "2026-12-12T12:15:58.176475+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -14,7 +14,7 @@ window.FILMS_DATA = {
       "id": "thienphatreview",
       "name": "Thiên Phạt Review",
       "url": "https://www.youtube.com/@thienphatreview",
-      "filmCount": 289
+      "filmCount": 290
     },
     {
       "id": "tieuho_review",
@@ -310,6 +310,120 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_10041",
+      "title": "Phần 2 | Sinh Tồn Mạt Thế: Trùng Sinh Trước Tận Thế, Ta Tích Trữ Vật Tư Cùng Mèo Biến Dị Xưng Bá",
+      "channelId": "thienphatreview",
+      "channelName": "Thiên Phạt Review",
+      "channelUrl": "https://www.youtube.com/@thienphatreview",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 10157,
+      "totalDurationStr": "2 giờ 49 phút",
+      "totalViews": 15,
+      "totalLikes": 0,
+      "review": "Sinh Tồn Mạt Thế: Trùng Sinh Trước Tận Thế, Ta Tích Trữ Vật Tư Cùng Mèo Biến Dị Xưng Bá Phân tích các nhân vật, tình tiết và những màn chiến đấu hấp dẫn. Cập nhật những bộ phim, hoạt hình và truyện mới nhất. Gợi ý những tác phẩm đáng xem dành cho người yêu thích thế giới tu tiên và huyền huyễn. Nếu bạn đam mê những câu chuyện về tu luyện nghịch thiên,...",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Tu tiên / Huyền huyễn"
+      ],
+      "subGenres": [
+        "Kỷ băng hà / Thiên tai",
+        "Kiếm tu / Tông môn / Cẩu đạo"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/LnQel5w-q1M/hqdefault.jpg",
+      "publishedAt": "2026-12-12T12:00:27+00:00",
+      "updatedAt": "2026-12-12T12:00:27+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 2",
+          "title": "Phần 2 | Sinh Tồn Mạt Thế: Trùng Sinh Trước Tận Thế, Ta Tích Trữ Vật Tư Cùng Mèo Biến Dị Xưng Bá",
+          "url": "https://www.youtube.com/watch?v=LnQel5w-q1M",
+          "id": "LnQel5w-q1M",
+          "duration": 10157,
+          "durationStr": "2:49:17",
+          "publishedAt": "2026-12-12T12:00:27+00:00",
+          "views": 15,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_7163",
+      "title": "14 GIỜ THỎA MÃN | Sinh Tồn Cáp Treo: Mỗi Lần Lên Cấp Được Chọn 1 Trong 3 Thiên Phú!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 3,
+      "partsStr": "3 phần",
+      "totalDurationSec": 79406,
+      "totalDurationStr": "22 giờ 03 phút",
+      "totalViews": 72439,
+      "totalLikes": 1015,
+      "review": "Cảnh giới : 📌 Tóm Tắt Phim: ⚔️ **Tô Mộc** cùng 10 tỷ người trên toàn cầu bất ngờ bị dịch chuyển vào trò chơi sinh tồn cáp treo **Lãm Tinh**. Mỗi người chỉ có một chiếc cáp treo nhỏ bé, phải xuống mặt đất tìm vật tư, săn quái và nâng cấp phương tiện để sống sót. Đặc biệt, ban đêm quỷ vật xuất hiện khiến hành...",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Trò chơi / Phó bản"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/q-BDWimjGOc/hqdefault.jpg",
+      "publishedAt": "2026-12-04T09:00:23+00:00",
+      "updatedAt": "2026-12-12T12:00:25+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "14 GIỜ THỎA MÃN | Sinh Tồn Cáp Treo: Mỗi Lần Lên Cấp Được Chọn 1 Trong 3 Thiên Phú!",
+          "url": "https://www.youtube.com/watch?v=q-BDWimjGOc",
+          "id": "q-BDWimjGOc",
+          "duration": 51367,
+          "durationStr": "14:16:07",
+          "publishedAt": "2026-12-04T09:00:23+00:00",
+          "views": 72100,
+          "likes": 989,
+          "isRedundant": false
+        },
+        {
+          "index": 2,
+          "label": "Mùa 5",
+          "title": "SS5-SS6 | Sinh Tồn Cáp Treo: Mỗi Lần Lên Cấp Được Chọn 1 Trong 3 Thiên Phú!",
+          "url": "https://www.youtube.com/watch?v=-z4RWE9XMVo",
+          "id": "-z4RWE9XMVo",
+          "duration": 19005,
+          "durationStr": "5:16:45",
+          "publishedAt": "2026-12-09T03:00:25+00:00",
+          "views": 172,
+          "likes": 16,
+          "isRedundant": false,
+          "channelId": "2ksub",
+          "channelName": "2K Sub"
+        },
+        {
+          "index": 3,
+          "label": "Mùa 7",
+          "title": "SS7 | Sinh Tồn Cáp Treo: Mỗi Lần Lên Cấp Được Chọn 1 Trong 3 Thiên Phú!",
+          "url": "https://www.youtube.com/watch?v=t3B38Y1gkw4",
+          "id": "t3B38Y1gkw4",
+          "duration": 9034,
+          "durationStr": "2:30:34",
+          "publishedAt": "2026-12-12T12:00:25+00:00",
+          "views": 167,
+          "likes": 10,
+          "isRedundant": false,
+          "channelId": "2ksub",
+          "channelName": "2K Sub"
+        }
+      ],
+      "subGenres": [],
+      "channelIds": [
+        "2ksub"
+      ]
+    },
     {
       "id": "film_10040",
       "title": "【Mùa 1】Thôn Linh: Vạn Khí Cộng Minh Vì Ta, Nuốt Chửng Khí Linh Để Trở Nên Mạnh Mẽ!",
@@ -3354,7 +3468,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i4.ytimg.com/vi/sA0LoNB3rHY/hqdefault.jpg",
       "publishedAt": "2026-12-11T12:07:29+00:00",
       "updatedAt": "2026-12-11T12:07:29+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -11244,63 +11358,6 @@ window.FILMS_DATA = {
           "likes": 9,
           "isRedundant": false
         }
-      ]
-    },
-    {
-      "id": "film_7163",
-      "title": "14 GIỜ THỎA MÃN | Sinh Tồn Cáp Treo: Mỗi Lần Lên Cấp Được Chọn 1 Trong 3 Thiên Phú!",
-      "channelId": "2ksub",
-      "channelName": "2K Sub",
-      "channelUrl": "https://www.youtube.com/@2KSUB2000",
-      "playlistUrl": null,
-      "totalParts": 2,
-      "partsStr": "2 phần",
-      "totalDurationSec": 70372,
-      "totalDurationStr": "19 giờ 32 phút",
-      "totalViews": 72272,
-      "totalLikes": 1005,
-      "review": "Cảnh giới : 📌 Tóm Tắt Phim: ⚔️ **Tô Mộc** cùng 10 tỷ người trên toàn cầu bất ngờ bị dịch chuyển vào trò chơi sinh tồn cáp treo **Lãm Tinh**. Mỗi người chỉ có một chiếc cáp treo nhỏ bé, phải xuống mặt đất tìm vật tư, săn quái và nâng cấp phương tiện để sống sót. Đặc biệt, ban đêm quỷ vật xuất hiện khiến hành...",
-      "genres": [
-        "Sinh tồn / Mạt thế",
-        "Trò chơi / Phó bản"
-      ],
-      "thumbnail": "https://i2.ytimg.com/vi/q-BDWimjGOc/hqdefault.jpg",
-      "publishedAt": "2026-12-04T09:00:23+00:00",
-      "updatedAt": "2026-12-09T03:00:25+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 1",
-          "title": "14 GIỜ THỎA MÃN | Sinh Tồn Cáp Treo: Mỗi Lần Lên Cấp Được Chọn 1 Trong 3 Thiên Phú!",
-          "url": "https://www.youtube.com/watch?v=q-BDWimjGOc",
-          "id": "q-BDWimjGOc",
-          "duration": 51367,
-          "durationStr": "14:16:07",
-          "publishedAt": "2026-12-04T09:00:23+00:00",
-          "views": 72100,
-          "likes": 989,
-          "isRedundant": false
-        },
-        {
-          "index": 2,
-          "label": "Mùa 5",
-          "title": "SS5-SS6 | Sinh Tồn Cáp Treo: Mỗi Lần Lên Cấp Được Chọn 1 Trong 3 Thiên Phú!",
-          "url": "https://www.youtube.com/watch?v=-z4RWE9XMVo",
-          "id": "-z4RWE9XMVo",
-          "duration": 19005,
-          "durationStr": "5:16:45",
-          "publishedAt": "2026-12-09T03:00:25+00:00",
-          "views": 172,
-          "likes": 16,
-          "isRedundant": false,
-          "channelId": "2ksub",
-          "channelName": "2K Sub"
-        }
-      ],
-      "subGenres": [],
-      "channelIds": [
-        "2ksub"
       ]
     },
     {
@@ -151363,7 +151420,7 @@ window.FILMS_DATA = {
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 7200,
       "totalDurationStr": "2 giờ 00 phút",
-      "totalViews": 5557,
+      "totalViews": 5556,
       "totalLikes": 82,
       "review": "Today, let's explore the episode | Transmigrating to the Beast Taming World, Possessing an SSSS-Level God-Level Evolution System",
       "genres": [
@@ -151387,7 +151444,7 @@ window.FILMS_DATA = {
           "duration": 7200,
           "durationStr": "2:00:00",
           "publishedAt": "2026-11-02T00:00:00+00:00",
-          "views": 5557,
+          "views": 5556,
           "likes": 82,
           "isRedundant": false
         }
