@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 9752,
+    "totalFilms": 9753,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-12T05:15:40.723827+00:00",
+    "lastUpdated": "2026-12-12T05:30:55.511475+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -32,7 +32,7 @@
       "id": "melacreview",
       "name": "Mễ Lạc Review",
       "url": "https://www.youtube.com/@M%E1%BB%85L%E1%BA%A1cReview",
-      "filmCount": 172
+      "filmCount": 173
     },
     {
       "id": "thienanhstudio9",
@@ -310,6 +310,44 @@
     }
   ],
   "films": [
+    {
+      "id": "film_10022",
+      "title": "Mùa 6 | Trọng Sinh Năm 1977: Săn Núi, Dùng Quãng Đời Còn Lại Chuộc Lỗi",
+      "channelId": "melacreview",
+      "channelName": "Mễ Lạc Review",
+      "channelUrl": "https://www.youtube.com/@M%E1%BB%85L%E1%BA%A1cReview",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 12516,
+      "totalDurationStr": "3 giờ 28 phút",
+      "totalViews": 24,
+      "totalLikes": 0,
+      "review": "Mùa 6 | Trọng Sinh Năm 1977: Săn Núi, Dùng Quãng Đời Còn Lại Chuộc LỗiTrọng sinh trở về đúng đêm bi kịch xảy ra, Trần Dương quyết tâm sửa chữa lỗi lầm, một lòng bù đắp cho Lâm An Ngư và gia đình hai bên. Anh dựa vào ná cao su cùng dụng cụ săn bắn để lên núi kiếm sống, chạy vạy khắp các khu chợ gom đủ 200 đồng tiền sính lễ, dùng hành động thực tế để thay...",
+      "genres": [
+        "Xuyên không / Trọng sinh"
+      ],
+      "subGenres": [],
+      "thumbnail": "https://i.ytimg.com/vi/z0ZGn9UXkpw/hqdefault.jpg",
+      "publishedAt": "2026-12-12T05:20:22.662511+00:00",
+      "updatedAt": "2026-12-12T05:20:22.662511+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 6",
+          "title": "Mùa 6 | Trọng Sinh Năm 1977: Săn Núi, Dùng Quãng Đời Còn Lại Chuộc Lỗi",
+          "url": "https://www.youtube.com/watch?v=z0ZGn9UXkpw",
+          "id": "z0ZGn9UXkpw",
+          "duration": 12516,
+          "durationStr": "3:28:36",
+          "publishedAt": "2026-12-12T05:20:22.662511+00:00",
+          "views": 24,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_10020",
       "title": "7 GIỜ 06 | Ba Huynh Đệ Bái Nhập Tông Môn - Trưởng Lão Tưởng Gặp Thiên Tài, Nào Ngờ Toàn Báo Thủ",
@@ -3594,7 +3632,7 @@
       "thumbnail": "https://i3.ytimg.com/vi/NkdKY8F4Hu8/hqdefault.jpg",
       "publishedAt": "2026-12-11T05:19:09+00:00",
       "updatedAt": "2026-12-11T05:19:09+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
