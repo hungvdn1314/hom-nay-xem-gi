@@ -6,7 +6,7 @@
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-12T14:30:58.301838+00:00",
+    "lastUpdated": "2026-12-12T14:45:54.765979+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -311,98 +311,16 @@
   ],
   "films": [
     {
-      "id": "film_10047",
-      "title": "6 GIỜ 11 | Khởi Đầu Là Một Con Kiến - Thức Tỉnh Hệ Thống Quân Công, Nghịch Tập Thành Kiến Vương",
-      "channelId": "2ksub",
-      "channelName": "2K Sub",
-      "channelUrl": "https://www.youtube.com/@2KSUB2000",
-      "playlistUrl": null,
-      "totalParts": 1,
-      "partsStr": "1 phần (Phần 1)",
-      "totalDurationSec": 22307,
-      "totalDurationStr": "6 giờ 11 phút",
-      "totalViews": 0,
-      "totalLikes": 0,
-      "review": "( Cảnh giới : 📌 Tóm Tắt Phim: 🔥 Kiếp trước là Binh Vương mang mật danh Diêm Vương, nam chính bất ngờ trọng sinh thành một con kiến nhỏ bé ở tầng đáy của đàn kiến. 🐜 Ngay khi đối mặt với nguy hiểm, hắn kích hoạt Hệ Thống Thống Soái. Thông qua việc hoàn thành nhiệm vụ, hắn có thể nhận được điểm quân công, trang bị và những năng lực hỗ trợ chiến đấu đặc...",
-      "genres": [
-        "Đô thị / Ngôn tình",
-        "Hệ thống / Thức tỉnh"
-      ],
-      "subGenres": [
-        "Đạo sĩ / Trừ tà / Đạo mộ"
-      ],
-      "thumbnail": "https://i2.ytimg.com/vi/InzbVasir0A/hqdefault.jpg",
-      "publishedAt": "2026-12-12T14:30:01+00:00",
-      "updatedAt": "2026-12-12T14:30:01+00:00",
-      "isRecent24h": true,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 1",
-          "title": "6 GIỜ 11 | Khởi Đầu Là Một Con Kiến - Thức Tỉnh Hệ Thống Quân Công, Nghịch Tập Thành Kiến Vương",
-          "url": "https://www.youtube.com/watch?v=InzbVasir0A",
-          "id": "InzbVasir0A",
-          "duration": 22307,
-          "durationStr": "6:11:47",
-          "publishedAt": "2026-12-12T14:30:01+00:00",
-          "views": 0,
-          "likes": 0,
-          "isRedundant": false
-        }
-      ]
-    },
-    {
-      "id": "film_10046",
-      "title": "7 GIỜ 41 | Bị Liệt Toàn Thân - Thức Tỉnh Hệ Thống Rèn Luyện, Chỉ Cần Nằm Cũng Mạnh Lên",
-      "channelId": "2ksub",
-      "channelName": "2K Sub",
-      "channelUrl": "https://www.youtube.com/@2KSUB2000",
-      "playlistUrl": null,
-      "totalParts": 1,
-      "partsStr": "1 phần (Phần 1)",
-      "totalDurationSec": 27690,
-      "totalDurationStr": "7 giờ 41 phút",
-      "totalViews": 614,
-      "totalLikes": 62,
-      "review": "( Cảnh giới : 📌 Tóm Tắt Phim: 🔥 Thần Thần là một thanh niên 20 tuổi bị liệt toàn thân, sống trong thế giới siêu phàm đầy rẫy dị thú và yêu ma quỷ quái. Khi số tiền nằm viện chỉ còn đủ ba ngày, hắn bất ngờ thức tỉnh Hệ Thống Rèn Luyện Là Mạnh Lên. 💎 Chỉ cần điểm rèn luyện của một bộ phận cơ thể đạt 100, hắn có thể đổi lấy dị năng tương ứng. Điều khiến hắn...",
-      "genres": [
-        "Hệ thống / Thức tỉnh",
-        "Cao võ / Dị năng"
-      ],
-      "subGenres": [
-        "Tiến hóa quái thú / Ngự thú"
-      ],
-      "thumbnail": "https://i4.ytimg.com/vi/G994aiaHD1o/hqdefault.jpg",
-      "publishedAt": "2026-12-12T14:00:04+00:00",
-      "updatedAt": "2026-12-12T14:00:04+00:00",
-      "isRecent24h": true,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 1",
-          "title": "7 GIỜ 41 | Bị Liệt Toàn Thân - Thức Tỉnh Hệ Thống Rèn Luyện, Chỉ Cần Nằm Cũng Mạnh Lên",
-          "url": "https://www.youtube.com/watch?v=G994aiaHD1o",
-          "id": "G994aiaHD1o",
-          "duration": 27690,
-          "durationStr": "7:41:30",
-          "publishedAt": "2026-12-12T14:00:04+00:00",
-          "views": 614,
-          "likes": 62,
-          "isRedundant": false
-        }
-      ]
-    },
-    {
       "id": "film_135",
       "title": "Nhà có năm cô con gái, anh chàng xuyên không thâu đêm lập nghiệp",
       "channelId": "melacreview",
       "channelName": "Mễ Lạc Review",
       "channelUrl": "https://www.youtube.com/@M%E1%BB%85L%E1%BA%A1cReview",
       "playlistUrl": "https://www.youtube.com/playlist?list=PLPhCFoGMkwZ8",
-      "totalParts": 7,
-      "partsStr": "7 phần",
-      "totalDurationSec": 126600,
-      "totalDurationStr": "35 giờ 10 phút",
+      "totalParts": 8,
+      "partsStr": "8 phần",
+      "totalDurationSec": 129937,
+      "totalDurationStr": "36 giờ 05 phút",
       "review": "Nhà có năm cô con gái, anh chàng xuyên không thâu đêm lập nghiệp",
       "genres": [
         "Xuyên không / Trọng sinh"
@@ -513,17 +431,114 @@
           "isRedundant": false,
           "channelId": "melacreview",
           "channelName": "Mễ Lạc Review"
+        },
+        {
+          "index": 8,
+          "label": "Mùa 2 - P5",
+          "title": "Mùa 2 - P5 (EP973-1000) | Nhà có năm cô con gái, anh chàng xuyên không thâu đêm lập nghiệp",
+          "url": "https://www.youtube.com/watch?v=aNUZVsJgfeY",
+          "id": "aNUZVsJgfeY",
+          "duration": 3337,
+          "durationStr": "55:37",
+          "publishedAt": "2026-12-12T14:31:24+00:00",
+          "views": 108,
+          "likes": 9,
+          "isRedundant": false,
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
         }
       ],
-      "totalViews": 126697,
-      "totalLikes": 1127,
+      "totalViews": 126805,
+      "totalLikes": 1136,
       "publishedAt": "2026-10-08T00:00:00+00:00",
-      "updatedAt": "2026-12-12T13:50:52+00:00",
+      "updatedAt": "2026-12-12T14:31:24+00:00",
       "isRecent24h": true,
       "channelIds": [
         "melacreview"
       ],
       "subGenres": []
+    },
+    {
+      "id": "film_10047",
+      "title": "6 GIỜ 11 | Khởi Đầu Là Một Con Kiến - Thức Tỉnh Hệ Thống Quân Công, Nghịch Tập Thành Kiến Vương",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 22307,
+      "totalDurationStr": "6 giờ 11 phút",
+      "totalViews": 279,
+      "totalLikes": 13,
+      "review": "( Cảnh giới : 📌 Tóm Tắt Phim: 🔥 Kiếp trước là Binh Vương mang mật danh Diêm Vương, nam chính bất ngờ trọng sinh thành một con kiến nhỏ bé ở tầng đáy của đàn kiến. 🐜 Ngay khi đối mặt với nguy hiểm, hắn kích hoạt Hệ Thống Thống Soái. Thông qua việc hoàn thành nhiệm vụ, hắn có thể nhận được điểm quân công, trang bị và những năng lực hỗ trợ chiến đấu đặc...",
+      "genres": [
+        "Đô thị / Ngôn tình",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "subGenres": [
+        "Đạo sĩ / Trừ tà / Đạo mộ"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/InzbVasir0A/hqdefault.jpg",
+      "publishedAt": "2026-12-12T14:30:01+00:00",
+      "updatedAt": "2026-12-12T14:30:01+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "6 GIỜ 11 | Khởi Đầu Là Một Con Kiến - Thức Tỉnh Hệ Thống Quân Công, Nghịch Tập Thành Kiến Vương",
+          "url": "https://www.youtube.com/watch?v=InzbVasir0A",
+          "id": "InzbVasir0A",
+          "duration": 22307,
+          "durationStr": "6:11:47",
+          "publishedAt": "2026-12-12T14:30:01+00:00",
+          "views": 279,
+          "likes": 13,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_10046",
+      "title": "7 GIỜ 41 | Bị Liệt Toàn Thân - Thức Tỉnh Hệ Thống Rèn Luyện, Chỉ Cần Nằm Cũng Mạnh Lên",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 27690,
+      "totalDurationStr": "7 giờ 41 phút",
+      "totalViews": 614,
+      "totalLikes": 62,
+      "review": "( Cảnh giới : 📌 Tóm Tắt Phim: 🔥 Thần Thần là một thanh niên 20 tuổi bị liệt toàn thân, sống trong thế giới siêu phàm đầy rẫy dị thú và yêu ma quỷ quái. Khi số tiền nằm viện chỉ còn đủ ba ngày, hắn bất ngờ thức tỉnh Hệ Thống Rèn Luyện Là Mạnh Lên. 💎 Chỉ cần điểm rèn luyện của một bộ phận cơ thể đạt 100, hắn có thể đổi lấy dị năng tương ứng. Điều khiến hắn...",
+      "genres": [
+        "Hệ thống / Thức tỉnh",
+        "Cao võ / Dị năng"
+      ],
+      "subGenres": [
+        "Tiến hóa quái thú / Ngự thú"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/G994aiaHD1o/hqdefault.jpg",
+      "publishedAt": "2026-12-12T14:00:04+00:00",
+      "updatedAt": "2026-12-12T14:00:04+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "7 GIỜ 41 | Bị Liệt Toàn Thân - Thức Tỉnh Hệ Thống Rèn Luyện, Chỉ Cần Nằm Cũng Mạnh Lên",
+          "url": "https://www.youtube.com/watch?v=G994aiaHD1o",
+          "id": "G994aiaHD1o",
+          "duration": 27690,
+          "durationStr": "7:41:30",
+          "publishedAt": "2026-12-12T14:00:04+00:00",
+          "views": 614,
+          "likes": 62,
+          "isRedundant": false
+        }
+      ]
     },
     {
       "id": "film_10045",
@@ -151721,7 +151736,7 @@
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 7200,
       "totalDurationStr": "2 giờ 00 phút",
-      "totalViews": 5560,
+      "totalViews": 5559,
       "totalLikes": 82,
       "review": "Today, let's explore the episode | Transmigrating to the Beast Taming World, Possessing an SSSS-Level God-Level Evolution System",
       "genres": [
@@ -151745,7 +151760,7 @@
           "duration": 7200,
           "durationStr": "2:00:00",
           "publishedAt": "2026-11-02T00:00:00+00:00",
-          "views": 5560,
+          "views": 5559,
           "likes": 82,
           "isRedundant": false
         }
