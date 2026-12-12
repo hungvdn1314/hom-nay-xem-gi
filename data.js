@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 9766,
+    "totalFilms": 9767,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-12T11:00:49.679718+00:00",
+    "lastUpdated": "2026-12-12T11:15:36.694304+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -106,7 +106,7 @@ window.FILMS_DATA = {
       "id": "tieumuoingontinh",
       "name": "Tiểu Muội Ngôn Tình",
       "url": "https://www.youtube.com/@TieuMuoiNgonTinh",
-      "filmCount": 103
+      "filmCount": 104
     },
     {
       "id": "cibiisub",
@@ -311,6 +311,49 @@ window.FILMS_DATA = {
   ],
   "films": [
     {
+      "id": "film_10036",
+      "title": "Full Tập 01~147 | Anh Ba Trọng Sinh Tưởng Cả Nhà Sắp Diệt Vong, Nào Ngờ Em Út Mở Cửa Âm Giới",
+      "channelId": "tieumuoingontinh",
+      "channelName": "Tiểu Muội Ngôn Tình",
+      "channelUrl": "https://www.youtube.com/@TieuMuoiNgonTinh",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 8885,
+      "totalDurationStr": "2 giờ 28 phút",
+      "totalViews": 40,
+      "totalLikes": 7,
+      "review": "Sau hai mươi năm học huyền thuật trên núi, đại thiên sư Trì Vũ được gia đình tỷ phú đón về nhận thân. Vốn chỉ muốn nằm ườn dưỡng già, cô đành liên tiếp trừ tà, bắt ma nghèo, phá trận độc, bảo vệ các anh trai và cứu cả hào môn khỏi họa diệt tộc. ❖ Thể loại: Phim Hoạt Hình 3D, Donghua Thuyết Minh, Tiên Tôn Trùng Sinh Đô Thị, Cơ Giáp Mạt Nhật, Phim Ngôn...",
+      "genres": [
+        "Quỷ dị / Linh dị",
+        "Đô thị / Ngôn tình"
+      ],
+      "subGenres": [
+        "Đạo sĩ / Trừ tà / Đạo mộ",
+        "Thần hào / Vả mặt",
+        "Tổng tài / Hào môn / Học đường"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/DrJdexEfLd0/hqdefault.jpg",
+      "publishedAt": "2026-12-12T11:09:44+00:00",
+      "updatedAt": "2026-12-12T11:09:44+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Tập 1",
+          "title": "Full Tập 01~147 | Anh Ba Trọng Sinh Tưởng Cả Nhà Sắp Diệt Vong, Nào Ngờ Em Út Mở Cửa Âm Giới",
+          "url": "https://www.youtube.com/watch?v=DrJdexEfLd0",
+          "id": "DrJdexEfLd0",
+          "duration": 8885,
+          "durationStr": "2:28:05",
+          "publishedAt": "2026-12-12T11:09:44+00:00",
+          "views": 40,
+          "likes": 7,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
       "id": "film_10035",
       "title": "12 GIỜ 39 THỎA MÃN | Xuyên Không Thành Lưu Dân - Cứu Nữ Cao Thủ, Bước Vào Giang Hồ",
       "channelId": "2ksub",
@@ -321,8 +364,8 @@ window.FILMS_DATA = {
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 45592,
       "totalDurationStr": "12 giờ 39 phút",
-      "totalViews": 0,
-      "totalLikes": 0,
+      "totalViews": 302,
+      "totalLikes": 18,
       "review": "( Cảnh giới : 📌 Tóm Tắt Phim: 🔥 Xuyên không đến nước Tề suốt ba năm, Văn Triều Sinh vẫn chỉ là một kẻ lưu dân nghèo khổ, không tiền bạc, không nhà cửa và không có thân phận hợp pháp. ❄️ Trong một đêm tuyết lớn, hắn tình cờ cứu được A Thủy, một nữ nhân thần bí mang đầy thương tích. Không ngờ cuộc gặp gỡ này lại mở ra một con đường hoàn toàn khác cho cuộc...",
       "genres": [
         "Cao võ / Dị năng",
@@ -343,8 +386,8 @@ window.FILMS_DATA = {
           "duration": 45592,
           "durationStr": "12:39:52",
           "publishedAt": "2026-12-12T11:00:10+00:00",
-          "views": 0,
-          "likes": 0,
+          "views": 302,
+          "likes": 18,
           "isRedundant": false
         }
       ]
