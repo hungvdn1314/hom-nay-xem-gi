@@ -6,7 +6,7 @@ window.FILMS_DATA = {
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-12T00:46:08.976240+00:00",
+    "lastUpdated": "2026-12-12T01:00:52.387584+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -311,6 +311,110 @@ window.FILMS_DATA = {
   ],
   "films": [
     {
+      "id": "film_310",
+      "title": "Hệ Thống Làm Ác: Công Tử Ăn Chơi Đỗ Giải Nguyên, Thơ Phế Văn Căn",
+      "channelId": "2ksub",
+      "channelIds": [
+        "2ksub"
+      ],
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 5,
+      "partsStr": "5 phần",
+      "totalDurationSec": 180307,
+      "totalDurationStr": "50 giờ 05 phút",
+      "totalViews": 349000,
+      "totalLikes": 0,
+      "review": "( Cảnh giới : 📌 Tóm Tắt Phim: *TÓM TẮT – HỆ THỐNG BẮT TA LÀM ÁC!* Âu Dương Xung Thiên xuyên không đến Đại Lương, trở thành nhị công tử của một gia tộc danh giá. Vừa tỉnh dậy, hắn đã thức tỉnh **Hệ Thống Ác Quán Mãn Doanh**, càng làm chuyện xấu càng nhận được nhiều điểm thưởng để đổi công pháp, đan dược và bảo vật! Từ một công tử ăn chơi chuyên gây rắc...",
+      "genres": [
+        "Hệ thống / Thức tỉnh",
+        "Xuyên không / Trọng sinh"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/eArrzXuKxz4/hqdefault.jpg",
+      "publishedAt": "2026-10-29T00:00:00+00:00",
+      "updatedAt": "2026-12-12T01:00:19+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "15 GIỜ 30 THỎA MÃN | Hệ Thống Làm Ác: Công Tử Ăn Chơi Đỗ Giải Nguyên, Thơ Phế Văn Căn",
+          "url": "https://www.youtube.com/watch?v=eArrzXuKxz4",
+          "id": "eArrzXuKxz4",
+          "duration": 55691,
+          "durationStr": "15:28:11",
+          "publishedAt": "2026-10-29T00:00:00+00:00",
+          "views": 236000,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "2ksub",
+          "channelName": "2K Sub"
+        },
+        {
+          "index": 2,
+          "label": "Phần 1",
+          "title": "23 GIỜ 30 THỎA MÃN | Hệ Thống Làm Ác: Công Tử Ăn Chơi Đỗ Giải Nguyên, Thơ Phế Văn Căn",
+          "url": "https://www.youtube.com/watch?v=KsrWERrhnmg",
+          "id": "KsrWERrhnmg",
+          "duration": 84370,
+          "durationStr": "23:26:10",
+          "publishedAt": "2026-11-17T00:00:00+00:00",
+          "views": 57000,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "2ksub",
+          "channelName": "2K Sub"
+        },
+        {
+          "index": 3,
+          "label": "Mùa 4",
+          "title": "SS4 | Hệ Thống Làm Ác: Công Tử Ăn Chơi Đỗ Giải Nguyên, Thơ Phế Văn Căn",
+          "url": "https://www.youtube.com/watch?v=cN9Uxt4aEZU",
+          "id": "cN9Uxt4aEZU",
+          "duration": 14905,
+          "durationStr": "4:08:25",
+          "publishedAt": "2026-11-10T00:00:00+00:00",
+          "views": 34000,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "2ksub",
+          "channelName": "2K Sub"
+        },
+        {
+          "index": 4,
+          "label": "Mùa 5",
+          "title": "SS5 | Hệ Thống Làm Ác: Công Tử Ăn Chơi Đỗ Giải Nguyên, Thơ Phế Văn Căn",
+          "url": "https://www.youtube.com/watch?v=EpYwi5vsEzc",
+          "id": "EpYwi5vsEzc",
+          "duration": 13775,
+          "durationStr": "3:49:35",
+          "publishedAt": "2026-11-16T00:00:00+00:00",
+          "views": 22000,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "2ksub",
+          "channelName": "2K Sub"
+        },
+        {
+          "index": 5,
+          "label": "Mùa 6",
+          "title": "SS6 | Hệ Thống Làm Ác: Công Tử Ăn Chơi Đỗ Giải Nguyên, Thơ Phế Văn Căn",
+          "url": "https://www.youtube.com/watch?v=TtEP6cERL2M",
+          "id": "TtEP6cERL2M",
+          "duration": 11566,
+          "durationStr": "3:12:46",
+          "publishedAt": "2026-12-12T01:00:19+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "2ksub",
+          "channelName": "2K Sub"
+        }
+      ],
+      "subGenres": []
+    },
+    {
       "id": "film_10016",
       "title": "Trọng Sinh Về Thập Niên 60: Sở Hữu Mắt Thấu Thị Và Không Gian Tùy Thân",
       "channelId": "vananhstudio",
@@ -321,8 +425,8 @@ window.FILMS_DATA = {
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 11804,
       "totalDurationStr": "3 giờ 16 phút",
-      "totalViews": 0,
-      "totalLikes": 0,
+      "totalViews": 11,
+      "totalLikes": 1,
       "review": "🎬 【Trọng Sinh Về Thập Niên 60: Sở Hữu Mắt Thấu Thị Và Không Gian Tùy Thân, Mọi Bảo Vật Trong Núi Dưới Ruộng Đều Không Thoát Khỏi Tầm Mắt Tôi!】 🌾👁️ Bất ngờ trọng sinh trở về thập niên 60, thời đại còn nhiều khó khăn và vật tư khan hiếm, nhân vật chính lại sở hữu hai năng lực nghịch thiên: Mắt Thấu Thị và Không Gian Tùy Thân! Từ những bảo vật ẩn sâu trong...",
       "genres": [
         "Xuyên không / Trọng sinh",
@@ -343,8 +447,8 @@ window.FILMS_DATA = {
           "duration": 11804,
           "durationStr": "3:16:44",
           "publishedAt": "2026-12-12T00:37:49+00:00",
-          "views": 0,
-          "likes": 0,
+          "views": 11,
+          "likes": 1,
           "isRedundant": false
         }
       ]
@@ -3530,7 +3634,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i.ytimg.com/vi/0URFYq4oKSc/hqdefault.jpg",
       "publishedAt": "2026-11-16T00:00:00+00:00",
       "updatedAt": "2026-12-11T01:00:33+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3621,7 +3725,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i1.ytimg.com/vi/xwZ0axnkEAY/hqdefault.jpg",
       "publishedAt": "2026-12-11T01:00:18+00:00",
       "updatedAt": "2026-12-11T01:00:18+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -85733,95 +85837,6 @@ window.FILMS_DATA = {
       "subGenres": [
         "Kiếm tu / Tông môn / Cẩu đạo"
       ]
-    },
-    {
-      "id": "film_310",
-      "title": "Hệ Thống Làm Ác: Công Tử Ăn Chơi Đỗ Giải Nguyên, Thơ Phế Văn Căn",
-      "channelId": "2ksub",
-      "channelIds": [
-        "2ksub"
-      ],
-      "channelName": "2K Sub",
-      "channelUrl": "https://www.youtube.com/@2KSUB2000",
-      "playlistUrl": null,
-      "totalParts": 4,
-      "partsStr": "4 phần",
-      "totalDurationSec": 168741,
-      "totalDurationStr": "46 giờ 52 phút",
-      "totalViews": 349000,
-      "totalLikes": 0,
-      "review": "( Cảnh giới : 📌 Tóm Tắt Phim: *TÓM TẮT – HỆ THỐNG BẮT TA LÀM ÁC!* Âu Dương Xung Thiên xuyên không đến Đại Lương, trở thành nhị công tử của một gia tộc danh giá. Vừa tỉnh dậy, hắn đã thức tỉnh **Hệ Thống Ác Quán Mãn Doanh**, càng làm chuyện xấu càng nhận được nhiều điểm thưởng để đổi công pháp, đan dược và bảo vật! Từ một công tử ăn chơi chuyên gây rắc...",
-      "genres": [
-        "Hệ thống / Thức tỉnh",
-        "Xuyên không / Trọng sinh"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/eArrzXuKxz4/hqdefault.jpg",
-      "publishedAt": "2026-10-29T00:00:00+00:00",
-      "updatedAt": "2026-11-17T00:00:00+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 1",
-          "title": "15 GIỜ 30 THỎA MÃN | Hệ Thống Làm Ác: Công Tử Ăn Chơi Đỗ Giải Nguyên, Thơ Phế Văn Căn",
-          "url": "https://www.youtube.com/watch?v=eArrzXuKxz4",
-          "id": "eArrzXuKxz4",
-          "duration": 55691,
-          "durationStr": "15:28:11",
-          "publishedAt": "2026-10-29T00:00:00+00:00",
-          "views": 236000,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "2ksub",
-          "channelName": "2K Sub"
-        },
-        {
-          "index": 2,
-          "label": "Phần 1",
-          "title": "23 GIỜ 30 THỎA MÃN | Hệ Thống Làm Ác: Công Tử Ăn Chơi Đỗ Giải Nguyên, Thơ Phế Văn Căn",
-          "url": "https://www.youtube.com/watch?v=KsrWERrhnmg",
-          "id": "KsrWERrhnmg",
-          "duration": 84370,
-          "durationStr": "23:26:10",
-          "publishedAt": "2026-11-17T00:00:00+00:00",
-          "views": 57000,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "2ksub",
-          "channelName": "2K Sub"
-        },
-        {
-          "index": 3,
-          "label": "Mùa 4",
-          "title": "SS4 | Hệ Thống Làm Ác: Công Tử Ăn Chơi Đỗ Giải Nguyên, Thơ Phế Văn Căn",
-          "url": "https://www.youtube.com/watch?v=cN9Uxt4aEZU",
-          "id": "cN9Uxt4aEZU",
-          "duration": 14905,
-          "durationStr": "4:08:25",
-          "publishedAt": "2026-11-10T00:00:00+00:00",
-          "views": 34000,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "2ksub",
-          "channelName": "2K Sub"
-        },
-        {
-          "index": 4,
-          "label": "Mùa 5",
-          "title": "SS5 | Hệ Thống Làm Ác: Công Tử Ăn Chơi Đỗ Giải Nguyên, Thơ Phế Văn Căn",
-          "url": "https://www.youtube.com/watch?v=EpYwi5vsEzc",
-          "id": "EpYwi5vsEzc",
-          "duration": 13775,
-          "durationStr": "3:49:35",
-          "publishedAt": "2026-11-16T00:00:00+00:00",
-          "views": 22000,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "2ksub",
-          "channelName": "2K Sub"
-        }
-      ],
-      "subGenres": []
     },
     {
       "id": "film_314",
