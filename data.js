@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 9750,
+    "totalFilms": 9752,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-12T04:45:47.435698+00:00",
+    "lastUpdated": "2026-12-12T05:00:46.366345+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -130,7 +130,7 @@ window.FILMS_DATA = {
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 809
+      "filmCount": 810
     },
     {
       "id": "naophangtutien",
@@ -188,7 +188,7 @@ window.FILMS_DATA = {
       "id": "akatsukireview",
       "name": "Akatsuki Review",
       "url": "https://www.youtube.com/@Akatsuki-KT",
-      "filmCount": 131
+      "filmCount": 132
     },
     {
       "id": "mianhstudio",
@@ -310,6 +310,147 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_10020",
+      "title": "7 GIỜ 06 | Ba Huynh Đệ Bái Nhập Tông Môn - Trưởng Lão Tưởng Gặp Thiên Tài, Nào Ngờ Toàn Báo Thủ",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 25588,
+      "totalDurationStr": "7 giờ 06 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "( Cảnh giới : 📌 Tóm Tắt Phim: 🔥 Từ Dã cùng hai huynh đệ kết nghĩa tham gia đại điển tuyển chọn đệ tử của Đạo Đức Tông. Trong quá trình kiểm tra linh căn, cả ba khiến thánh thú Lôi Ngọc Kỳ Lân và các trưởng lão kinh ngạc khi liên tiếp được xác định sở hữu linh căn tiên thiên hiếm có. 💎 Tưởng rằng tông môn đã thu nhận được những thiên tài tuyệt thế, các...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Cao võ / Dị năng"
+      ],
+      "subGenres": [
+        "Kiếm tu / Tông môn / Cẩu đạo"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/kp5XCV5mLRE/hqdefault.jpg",
+      "publishedAt": "2026-12-12T05:00:22.078263+00:00",
+      "updatedAt": "2026-12-12T05:00:22.078263+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "7 GIỜ 06 | Ba Huynh Đệ Bái Nhập Tông Môn - Trưởng Lão Tưởng Gặp Thiên Tài, Nào Ngờ Toàn Báo Thủ",
+          "url": "https://www.youtube.com/watch?v=kp5XCV5mLRE",
+          "id": "kp5XCV5mLRE",
+          "duration": 25588,
+          "durationStr": "7:06:28",
+          "publishedAt": "2026-12-12T05:00:22.078263+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_8972",
+      "title": "MÙA 5 | TRỌNG SINH TRƯỚC TẬN THẾ! TÍCH TRỮ VẬT TƯ 20 NĂM, XÂY PHÁO ĐÀI XƯNG BÁ MẠT THẾ",
+      "channelId": "tieuhotutien",
+      "channelName": "Tiểu Hồ Tu Tiên",
+      "channelUrl": "https://www.youtube.com/@tieuhotutien",
+      "playlistUrl": null,
+      "totalParts": 2,
+      "partsStr": "2 phần",
+      "totalDurationSec": 18495,
+      "totalDurationStr": "5 giờ 08 phút",
+      "totalViews": 7455,
+      "totalLikes": 73,
+      "review": "Sau 20 năm vật lộn sinh tồn trong thời kỳ tận thế, nhân vật chính bất ngờ được trọng sinh trở về thời điểm trước khi thảm họa giáng xuống. Mang theo ký ức của kiếp trước, hắn quyết định thay đổi vận mệnh, âm thầm tích trữ lượng lớn vật tư, xây dựng pháo đài kiên cố và chuẩn bị mọi thứ để sống sót giữa ngày tận thế! Kênh chuyên chia sẻ truyện giải trí...",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Xuyên không / Trọng sinh"
+      ],
+      "subGenres": [
+        "Kỷ băng hà / Thiên tai",
+        "Đô thị âm nhạc / Showbiz"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/D-7fMYWvQf4/hqdefault.jpg",
+      "publishedAt": "2026-11-28T00:00:00+00:00",
+      "updatedAt": "2026-12-12T05:00:22+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 5",
+          "title": "MÙA 5 | TRỌNG SINH TRƯỚC TẬN THẾ! TÍCH TRỮ VẬT TƯ 20 NĂM, XÂY PHÁO ĐÀI XƯNG BÁ MẠT THẾ",
+          "url": "https://www.youtube.com/watch?v=D-7fMYWvQf4",
+          "id": "D-7fMYWvQf4",
+          "duration": 8736,
+          "durationStr": "2:25:36",
+          "publishedAt": "2026-11-28T00:00:00+00:00",
+          "views": 7455,
+          "likes": 72,
+          "isRedundant": false
+        },
+        {
+          "index": 2,
+          "label": "Phần 6",
+          "title": "PHẦN 6 | TRỌNG SINH TRƯỚC TẬN THẾ! TÍCH TRỮ VẬT TƯ 20 NĂM, XÂY PHÁO ĐÀI XƯNG BÁ MẠT TH",
+          "url": "https://www.youtube.com/watch?v=_zcX_FD7gR0",
+          "id": "_zcX_FD7gR0",
+          "duration": 9759,
+          "durationStr": "2:42:39",
+          "publishedAt": "2026-12-12T05:00:22+00:00",
+          "views": 0,
+          "likes": 1,
+          "isRedundant": false,
+          "channelId": "tieuhotutien",
+          "channelName": "Tiểu Hồ Tu Tiên"
+        }
+      ],
+      "channelIds": [
+        "tieuhotutien"
+      ]
+    },
+    {
+      "id": "film_10021",
+      "title": "Full SS1-2 | Ông Bố Toàn Năng, Bắt Đầu Từ Lời Tỏ TÌnh Với Nữ Tổng Tài Kiêu Ngạo | Akatsuki Reivew",
+      "channelId": "akatsukireview",
+      "channelName": "Akatsuki Review",
+      "channelUrl": "https://www.youtube.com/@Akatsuki-KT",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 18331,
+      "totalDurationStr": "5 giờ 05 phút",
+      "totalViews": 68,
+      "totalLikes": 10,
+      "review": "Chúc mọi người có những phút giây xem phim vui vẻ, nhớ để lại bình luận và cho mình một like + subcribe nhé Mọi Người Ủng Hộ Mình 1 Ly Cafe☕ Để Mình Có Động Lực Làm Video Với Nha🥰🥰🥰 VCB:1026377599",
+      "genres": [
+        "Đô thị / Ngôn tình"
+      ],
+      "subGenres": [
+        "Tổng tài / Hào môn / Học đường"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/Qg1MmeXpY60/hqdefault.jpg",
+      "publishedAt": "2026-12-12T04:47:29.043754+00:00",
+      "updatedAt": "2026-12-12T04:47:29.043754+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 1-2",
+          "title": "Full SS1-2 | Ông Bố Toàn Năng, Bắt Đầu Từ Lời Tỏ TÌnh Với Nữ Tổng Tài Kiêu Ngạo | Akatsuki Reivew",
+          "url": "https://www.youtube.com/watch?v=Qg1MmeXpY60",
+          "id": "Qg1MmeXpY60",
+          "duration": 18331,
+          "durationStr": "5:05:31",
+          "publishedAt": "2026-12-12T04:47:29.043754+00:00",
+          "views": 68,
+          "likes": 10,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_278",
       "title": "Tro Tàn Cửu Châu Ta Xuyên Không Về Cổ Đại Dùng Kiến Thức Hiện Đại Xoay Chuyển Càn Khôn",
@@ -3495,7 +3636,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i4.ytimg.com/vi/SJxwckoNHS4/hqdefault.jpg",
       "publishedAt": "2026-12-11T05:00:31+00:00",
       "updatedAt": "2026-12-11T05:00:31+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3533,7 +3674,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i1.ytimg.com/vi/PvUmyij1gJQ/hqdefault.jpg",
       "publishedAt": "2026-11-26T00:10:24+00:00",
       "updatedAt": "2026-12-11T04:59:08+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -46934,48 +47075,6 @@ window.FILMS_DATA = {
           "publishedAt": "2026-11-28T00:00:00+00:00",
           "views": 8138,
           "likes": 54,
-          "isRedundant": false
-        }
-      ]
-    },
-    {
-      "id": "film_8972",
-      "title": "MÙA 5 | TRỌNG SINH TRƯỚC TẬN THẾ! TÍCH TRỮ VẬT TƯ 20 NĂM, XÂY PHÁO ĐÀI XƯNG BÁ MẠT THẾ",
-      "channelId": "tieuhotutien",
-      "channelName": "Tiểu Hồ Tu Tiên",
-      "channelUrl": "https://www.youtube.com/@tieuhotutien",
-      "playlistUrl": null,
-      "totalParts": 1,
-      "partsStr": "1 phần (Phần 1)",
-      "totalDurationSec": 8736,
-      "totalDurationStr": "2 giờ 25 phút",
-      "totalViews": 7455,
-      "totalLikes": 72,
-      "review": "Sau 20 năm vật lộn sinh tồn trong thời kỳ tận thế, nhân vật chính bất ngờ được trọng sinh trở về thời điểm trước khi thảm họa giáng xuống. Mang theo ký ức của kiếp trước, hắn quyết định thay đổi vận mệnh, âm thầm tích trữ lượng lớn vật tư, xây dựng pháo đài kiên cố và chuẩn bị mọi thứ để sống sót giữa ngày tận thế! Kênh chuyên chia sẻ truyện giải trí...",
-      "genres": [
-        "Sinh tồn / Mạt thế",
-        "Xuyên không / Trọng sinh"
-      ],
-      "subGenres": [
-        "Kỷ băng hà / Thiên tai",
-        "Đô thị âm nhạc / Showbiz"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/D-7fMYWvQf4/hqdefault.jpg",
-      "publishedAt": "2026-11-28T00:00:00+00:00",
-      "updatedAt": "2026-11-28T00:00:00+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Mùa 5",
-          "title": "MÙA 5 | TRỌNG SINH TRƯỚC TẬN THẾ! TÍCH TRỮ VẬT TƯ 20 NĂM, XÂY PHÁO ĐÀI XƯNG BÁ MẠT THẾ",
-          "url": "https://www.youtube.com/watch?v=D-7fMYWvQf4",
-          "id": "D-7fMYWvQf4",
-          "duration": 8736,
-          "durationStr": "2:25:36",
-          "publishedAt": "2026-11-28T00:00:00+00:00",
-          "views": 7455,
-          "likes": 72,
           "isRedundant": false
         }
       ]
