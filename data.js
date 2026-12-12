@@ -6,7 +6,7 @@ window.FILMS_DATA = {
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-12T12:15:58.176475+00:00",
+    "lastUpdated": "2026-12-12T12:31:12.008039+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -310,6 +310,141 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_71",
+      "title": "Mua Hàng 0 Đồng: Ta Là Khoản Nợ Xấu Duy Nhất Của Ngân Hàng Minh Phủ",
+      "channelId": "melacreview",
+      "channelName": "Mễ Lạc Review",
+      "channelUrl": "https://www.youtube.com/@M%E1%BB%85L%E1%BA%A1cReview",
+      "playlistUrl": null,
+      "totalParts": 7,
+      "partsStr": "7 phần",
+      "totalDurationSec": 70712,
+      "totalDurationStr": "19 giờ 38 phút",
+      "totalViews": 170,
+      "totalLikes": 5,
+      "review": "Mua Hàng 0 Đồng: Ta Là Khoản Nợ Xấu Duy Nhất Của Ngân Hàng Minh Phủ — Tuyển tập hoạt hình 3D đặc sắc từ kênh Mễ Lạc Review.",
+      "genres": [
+        "Hoạt hình 3D Chọn Lọc"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/OtgS5rtdaGQ/hqdefault.jpg",
+      "publishedAt": "2026-11-23T02:32:33+00:00",
+      "updatedAt": "2026-12-12T12:15:30+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 3",
+          "title": "Mùa 3 | Mua Hàng 0 Đồng: Ta Là Khoản Nợ Xấu Duy Nhất Của Ngân Hàng Minh Phủ",
+          "url": "https://www.youtube.com/watch?v=OtgS5rtdaGQ",
+          "id": "OtgS5rtdaGQ",
+          "duration": 10165,
+          "durationStr": "2:49:25",
+          "publishedAt": "2026-11-23T02:32:33+00:00",
+          "views": 29,
+          "likes": 3,
+          "isRedundant": false,
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        },
+        {
+          "index": 2,
+          "label": "Mùa 4",
+          "title": "Mùa 4 | Mua Hàng 0 Đồng: Ta Là Khoản Nợ Xấu Duy Nhất Của Ngân Hàng Minh Phủ",
+          "url": "https://www.youtube.com/watch?v=R-r2AvcBVe4",
+          "id": "R-r2AvcBVe4",
+          "duration": 10860,
+          "durationStr": "3:01:00",
+          "publishedAt": "2026-11-23T02:32:36+00:00",
+          "views": 20,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        },
+        {
+          "index": 3,
+          "label": "Mùa 5",
+          "title": "Mùa 5 | Mua Hàng 0 Đồng: Ta Là Khoản Nợ Xấu Duy Nhất Của Ngân Hàng Minh Phủ",
+          "url": "https://www.youtube.com/watch?v=Jbo4HHlj7EQ",
+          "id": "Jbo4HHlj7EQ",
+          "duration": 9190,
+          "durationStr": "2:33:10",
+          "publishedAt": "2026-11-23T02:32:40+00:00",
+          "views": 13,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        },
+        {
+          "index": 4,
+          "label": "Mùa 6",
+          "title": "Mùa 6 | Mua Hàng 0 Đồng: Ta Là Khoản Nợ Xấu Duy Nhất Của Ngân Hàng Minh Phủ",
+          "url": "https://www.youtube.com/watch?v=-oC5FYVUEPU",
+          "id": "-oC5FYVUEPU",
+          "duration": 9875,
+          "durationStr": "2:44:35",
+          "publishedAt": "2026-11-30T16:18:29+00:00",
+          "views": 54,
+          "likes": 1,
+          "isRedundant": false,
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        },
+        {
+          "index": 5,
+          "label": "Mùa 7",
+          "title": "Mùa 7 | Mua Hàng 0 Đồng: Ta Là Khoản Nợ Xấu Duy Nhất Của Ngân Hàng Minh Phủ",
+          "url": "https://www.youtube.com/watch?v=PnDDTfSKLv4",
+          "id": "PnDDTfSKLv4",
+          "duration": 9724,
+          "durationStr": "2:42:04",
+          "publishedAt": "2026-11-30T16:18:33+00:00",
+          "views": 20,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        },
+        {
+          "index": 6,
+          "label": "Mùa 8",
+          "title": "Mùa 8 | Mua Hàng 0 Đồng: Ta Là Khoản Nợ Xấu Duy Nhất Của Ngân Hàng Minh Phủ",
+          "url": "https://www.youtube.com/watch?v=4kYVmTHKrww",
+          "id": "4kYVmTHKrww",
+          "duration": 10727,
+          "durationStr": "2:58:47",
+          "publishedAt": "2026-12-01T03:12:05+00:00",
+          "views": 9,
+          "likes": 1,
+          "isRedundant": false,
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        },
+        {
+          "index": 7,
+          "label": "Mùa 9",
+          "title": "Mùa 9 | Mua Hàng 0 Đồng: Ta Là Khoản Nợ Xấu Duy Nhất Của Ngân Hàng Minh Phủ",
+          "url": "https://www.youtube.com/watch?v=Ug-mbu2W5FE",
+          "id": "Ug-mbu2W5FE",
+          "duration": 10171,
+          "durationStr": "2:49:31",
+          "publishedAt": "2026-12-12T12:15:30+00:00",
+          "views": 25,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        }
+      ],
+      "channelIds": [
+        "melacreview"
+      ],
+      "subGenres": [
+        "Cơ giáp / Khoa huyễn / Tinh tế"
+      ]
+    },
     {
       "id": "film_10041",
       "title": "Phần 2 | Sinh Tồn Mạt Thế: Trùng Sinh Trước Tận Thế, Ta Tích Trữ Vật Tư Cùng Mèo Biến Dị Xưng Bá",
@@ -36630,126 +36765,6 @@ window.FILMS_DATA = {
         }
       ],
       "subGenres": []
-    },
-    {
-      "id": "film_71",
-      "title": "Mua Hàng 0 Đồng: Ta Là Khoản Nợ Xấu Duy Nhất Của Ngân Hàng Minh Phủ",
-      "channelId": "melacreview",
-      "channelName": "Mễ Lạc Review",
-      "channelUrl": "https://www.youtube.com/@M%E1%BB%85L%E1%BA%A1cReview",
-      "playlistUrl": null,
-      "totalParts": 6,
-      "partsStr": "6 phần",
-      "totalDurationSec": 60541,
-      "totalDurationStr": "16 giờ 49 phút",
-      "totalViews": 145,
-      "totalLikes": 5,
-      "review": "Mua Hàng 0 Đồng: Ta Là Khoản Nợ Xấu Duy Nhất Của Ngân Hàng Minh Phủ — Tuyển tập hoạt hình 3D đặc sắc từ kênh Mễ Lạc Review.",
-      "genres": [
-        "Hoạt hình 3D Chọn Lọc"
-      ],
-      "thumbnail": "https://i4.ytimg.com/vi/OtgS5rtdaGQ/hqdefault.jpg",
-      "publishedAt": "2026-11-23T02:32:33+00:00",
-      "updatedAt": "2026-12-01T03:12:05+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Mùa 3",
-          "title": "Mùa 3 | Mua Hàng 0 Đồng: Ta Là Khoản Nợ Xấu Duy Nhất Của Ngân Hàng Minh Phủ",
-          "url": "https://www.youtube.com/watch?v=OtgS5rtdaGQ",
-          "id": "OtgS5rtdaGQ",
-          "duration": 10165,
-          "durationStr": "2:49:25",
-          "publishedAt": "2026-11-23T02:32:33+00:00",
-          "views": 29,
-          "likes": 3,
-          "isRedundant": false,
-          "channelId": "melacreview",
-          "channelName": "Mễ Lạc Review"
-        },
-        {
-          "index": 2,
-          "label": "Mùa 4",
-          "title": "Mùa 4 | Mua Hàng 0 Đồng: Ta Là Khoản Nợ Xấu Duy Nhất Của Ngân Hàng Minh Phủ",
-          "url": "https://www.youtube.com/watch?v=R-r2AvcBVe4",
-          "id": "R-r2AvcBVe4",
-          "duration": 10860,
-          "durationStr": "3:01:00",
-          "publishedAt": "2026-11-23T02:32:36+00:00",
-          "views": 20,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "melacreview",
-          "channelName": "Mễ Lạc Review"
-        },
-        {
-          "index": 3,
-          "label": "Mùa 5",
-          "title": "Mùa 5 | Mua Hàng 0 Đồng: Ta Là Khoản Nợ Xấu Duy Nhất Của Ngân Hàng Minh Phủ",
-          "url": "https://www.youtube.com/watch?v=Jbo4HHlj7EQ",
-          "id": "Jbo4HHlj7EQ",
-          "duration": 9190,
-          "durationStr": "2:33:10",
-          "publishedAt": "2026-11-23T02:32:40+00:00",
-          "views": 13,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "melacreview",
-          "channelName": "Mễ Lạc Review"
-        },
-        {
-          "index": 4,
-          "label": "Mùa 6",
-          "title": "Mùa 6 | Mua Hàng 0 Đồng: Ta Là Khoản Nợ Xấu Duy Nhất Của Ngân Hàng Minh Phủ",
-          "url": "https://www.youtube.com/watch?v=-oC5FYVUEPU",
-          "id": "-oC5FYVUEPU",
-          "duration": 9875,
-          "durationStr": "2:44:35",
-          "publishedAt": "2026-11-30T16:18:29+00:00",
-          "views": 54,
-          "likes": 1,
-          "isRedundant": false,
-          "channelId": "melacreview",
-          "channelName": "Mễ Lạc Review"
-        },
-        {
-          "index": 5,
-          "label": "Mùa 7",
-          "title": "Mùa 7 | Mua Hàng 0 Đồng: Ta Là Khoản Nợ Xấu Duy Nhất Của Ngân Hàng Minh Phủ",
-          "url": "https://www.youtube.com/watch?v=PnDDTfSKLv4",
-          "id": "PnDDTfSKLv4",
-          "duration": 9724,
-          "durationStr": "2:42:04",
-          "publishedAt": "2026-11-30T16:18:33+00:00",
-          "views": 20,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "melacreview",
-          "channelName": "Mễ Lạc Review"
-        },
-        {
-          "index": 6,
-          "label": "Mùa 8",
-          "title": "Mùa 8 | Mua Hàng 0 Đồng: Ta Là Khoản Nợ Xấu Duy Nhất Của Ngân Hàng Minh Phủ",
-          "url": "https://www.youtube.com/watch?v=4kYVmTHKrww",
-          "id": "4kYVmTHKrww",
-          "duration": 10727,
-          "durationStr": "2:58:47",
-          "publishedAt": "2026-12-01T03:12:05+00:00",
-          "views": 9,
-          "likes": 1,
-          "isRedundant": false,
-          "channelId": "melacreview",
-          "channelName": "Mễ Lạc Review"
-        }
-      ],
-      "channelIds": [
-        "melacreview"
-      ],
-      "subGenres": [
-        "Cơ giáp / Khoa huyễn / Tinh tế"
-      ]
     },
     {
       "id": "film_7021",
@@ -151420,7 +151435,7 @@ window.FILMS_DATA = {
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 7200,
       "totalDurationStr": "2 giờ 00 phút",
-      "totalViews": 5556,
+      "totalViews": 5559,
       "totalLikes": 82,
       "review": "Today, let's explore the episode | Transmigrating to the Beast Taming World, Possessing an SSSS-Level God-Level Evolution System",
       "genres": [
@@ -151444,7 +151459,7 @@ window.FILMS_DATA = {
           "duration": 7200,
           "durationStr": "2:00:00",
           "publishedAt": "2026-11-02T00:00:00+00:00",
-          "views": 5556,
+          "views": 5559,
           "likes": 82,
           "isRedundant": false
         }
