@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 9768,
+    "totalFilms": 9769,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-12T11:32:03.837286+00:00",
+    "lastUpdated": "2026-12-12T11:46:36.801338+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -180,7 +180,7 @@ window.FILMS_DATA = {
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 216,
+      "filmCount": 217,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -310,6 +310,47 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_10038",
+      "title": "Anh Chàng Bán Đồ Nướng: Thức Tỉnh Hệ Thống Giải Trí, Viết Thần Khúc Đưa Nữ Ca Sĩ Lên Ngôi Thiên Hậu",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 8649,
+      "totalDurationStr": "2 giờ 24 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "🎬 【Anh Chàng Bán Đồ Nướng: Thức Tỉnh Hệ Thống Giải Trí, Viết Thần Khúc Đưa Nữ Ca Sĩ Lên Ngôi Thiên Hậu!】 🍢🎶 Vốn chỉ là một anh chàng bán đồ nướng bình thường, nhân vật chính bất ngờ thức tỉnh Hệ Thống Giải Trí, mở ra cơ hội thay đổi hoàn toàn cuộc đời! Từ những ngày tháng mưu sinh bên bếp than hồng, anh bắt đầu bước chân vào thế giới âm nhạc bằng tài...",
+      "genres": [
+        "Đô thị / Ngôn tình",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "subGenres": [
+        "Đô thị âm nhạc / Showbiz"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/0oddkSC5PIU/hqdefault.jpg",
+      "publishedAt": "2026-12-12T11:40:43+00:00",
+      "updatedAt": "2026-12-12T11:40:43+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Anh Chàng Bán Đồ Nướng: Thức Tỉnh Hệ Thống Giải Trí, Viết Thần Khúc Đưa Nữ Ca Sĩ Lên Ngôi Thiên Hậu",
+          "url": "https://www.youtube.com/watch?v=0oddkSC5PIU",
+          "id": "0oddkSC5PIU",
+          "duration": 8649,
+          "durationStr": "2:24:09",
+          "publishedAt": "2026-12-12T11:40:43+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_10037",
       "title": "16 GIỜ 54 THỎA MÃN | Kế Thừa Tiệm Cầm Đồ Thần Bí - Chuyên Thu Tà Vật, Trấn Áp Quỷ Dị",
@@ -3447,7 +3488,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i1.ytimg.com/vi/4xjP39qclbs/hqdefault.jpg",
       "publishedAt": "2026-12-11T11:44:54+00:00",
       "updatedAt": "2026-12-11T11:44:54+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3487,7 +3528,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i1.ytimg.com/vi/x4T1jYXBXF8/hqdefault.jpg",
       "publishedAt": "2026-12-11T11:41:50+00:00",
       "updatedAt": "2026-12-11T11:41:50+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
