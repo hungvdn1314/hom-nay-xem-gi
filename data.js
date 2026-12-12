@@ -6,7 +6,7 @@ window.FILMS_DATA = {
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-12T16:01:55.655753+00:00",
+    "lastUpdated": "2026-12-12T16:15:36.545211+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -325,8 +325,8 @@ window.FILMS_DATA = {
       "partsStr": "3 phần",
       "totalDurationSec": 151567,
       "totalDurationStr": "42 giờ 06 phút",
-      "totalViews": 761008,
-      "totalLikes": 2,
+      "totalViews": 761045,
+      "totalLikes": 5,
       "review": "Cộng Đồng Giao Lưu 2K Sub : / 409071248283823 Nội Dung :( Trọn Bộ Siêu Dài ) | Vũ Động Càn Khôn | 2K Sub ❌ ❌Liên hệ hỗ trợ: Phim được dịch bởi: 2K Sub -------------- All content on this channel is authorized, enjoy them now 本频道所有内容均已授权,请立即观看 All Music, Pictures, Videos and Sounds That Appear In This Video Are Owned By Their Respective Owners",
       "genres": [
         "Tu tiên / Huyền huyễn"
@@ -375,8 +375,8 @@ window.FILMS_DATA = {
           "duration": 1205,
           "durationStr": "20:05",
           "publishedAt": "2026-12-12T15:36:03+00:00",
-          "views": 0,
-          "likes": 0,
+          "views": 37,
+          "likes": 3,
           "isRedundant": false,
           "channelId": "hhanime",
           "channelName": "HHANIME CHANNEL"
@@ -151833,7 +151833,7 @@ window.FILMS_DATA = {
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 7200,
       "totalDurationStr": "2 giờ 00 phút",
-      "totalViews": 5559,
+      "totalViews": 5561,
       "totalLikes": 82,
       "review": "Today, let's explore the episode | Transmigrating to the Beast Taming World, Possessing an SSSS-Level God-Level Evolution System",
       "genres": [
@@ -151857,7 +151857,7 @@ window.FILMS_DATA = {
           "duration": 7200,
           "durationStr": "2:00:00",
           "publishedAt": "2026-11-02T00:00:00+00:00",
-          "views": 5559,
+          "views": 5561,
           "likes": 82,
           "isRedundant": false
         }
