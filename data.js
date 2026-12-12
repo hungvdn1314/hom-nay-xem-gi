@@ -6,7 +6,7 @@ window.FILMS_DATA = {
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-12T14:01:02.098666+00:00",
+    "lastUpdated": "2026-12-12T14:15:39.575071+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -321,8 +321,8 @@ window.FILMS_DATA = {
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 27690,
       "totalDurationStr": "7 giờ 41 phút",
-      "totalViews": 0,
-      "totalLikes": 1,
+      "totalViews": 614,
+      "totalLikes": 62,
       "review": "( Cảnh giới : 📌 Tóm Tắt Phim: 🔥 Thần Thần là một thanh niên 20 tuổi bị liệt toàn thân, sống trong thế giới siêu phàm đầy rẫy dị thú và yêu ma quỷ quái. Khi số tiền nằm viện chỉ còn đủ ba ngày, hắn bất ngờ thức tỉnh Hệ Thống Rèn Luyện Là Mạnh Lên. 💎 Chỉ cần điểm rèn luyện của một bộ phận cơ thể đạt 100, hắn có thể đổi lấy dị năng tương ứng. Điều khiến hắn...",
       "genres": [
         "Hệ thống / Thức tỉnh",
@@ -345,8 +345,8 @@ window.FILMS_DATA = {
           "duration": 27690,
           "durationStr": "7:41:30",
           "publishedAt": "2026-12-12T14:00:04+00:00",
-          "views": 0,
-          "likes": 1,
+          "views": 614,
+          "likes": 62,
           "isRedundant": false
         }
       ]
@@ -151680,7 +151680,7 @@ window.FILMS_DATA = {
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 7200,
       "totalDurationStr": "2 giờ 00 phút",
-      "totalViews": 5557,
+      "totalViews": 5561,
       "totalLikes": 82,
       "review": "Today, let's explore the episode | Transmigrating to the Beast Taming World, Possessing an SSSS-Level God-Level Evolution System",
       "genres": [
@@ -151704,7 +151704,7 @@ window.FILMS_DATA = {
           "duration": 7200,
           "durationStr": "2:00:00",
           "publishedAt": "2026-11-02T00:00:00+00:00",
-          "views": 5557,
+          "views": 5561,
           "likes": 82,
           "isRedundant": false
         }
