@@ -6,7 +6,7 @@
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-12T02:45:45.797622+00:00",
+    "lastUpdated": "2026-12-12T03:00:53.222014+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -310,6 +310,67 @@
     }
   ],
   "films": [
+    {
+      "id": "film_155",
+      "title": "Mạt Thế Sương Mù, Trần Phàm Thức Tỉnh Khí Đạo Tiên Sư, Thu Hồn Luyện Pháp Bảo!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 2,
+      "partsStr": "2 phần",
+      "totalDurationSec": 23684,
+      "totalDurationStr": "6 giờ 34 phút",
+      "totalViews": 19000,
+      "totalLikes": 0,
+      "review": "( Cảnh giới : 📌 Tóm Tắt Phim: *LUYỆN KHÍ THỜI MẠT THẾ – TA LUYỆN VẠN HỒN PHIÊN, TRỞ THÀNH CƯỜNG GIẢ! | SS1–SS2 | 5H07* ⚔️ *Trần Phàm* sống trong thế giới mạt thế, nơi sương mù quái dị bao phủ toàn cầu, vô số quái vật ăn thịt người xuất hiện. Là người bình thường chưa thức tỉnh dị năng, hắn liên tục bị chèn ép, phải đi tìm lương thực để được theo đoàn xe...",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Tu tiên / Huyền huyễn"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/TKXp19ZFoBo/hqdefault.jpg",
+      "publishedAt": "2026-11-20T00:00:00+00:00",
+      "updatedAt": "2026-12-12T03:00:11+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "5 GIỜ | Mạt Thế Sương Mù, Trần Phàm Thức Tỉnh Khí Đạo Tiên Sư, Thu Hồn Luyện Pháp Bảo!",
+          "url": "https://www.youtube.com/watch?v=TKXp19ZFoBo",
+          "id": "TKXp19ZFoBo",
+          "duration": 18465,
+          "durationStr": "5:07:45",
+          "publishedAt": "2026-11-20T00:00:00+00:00",
+          "views": 19000,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "2ksub",
+          "channelName": "2K Sub"
+        },
+        {
+          "index": 2,
+          "label": "Mùa 3",
+          "title": "SS3 | Mạt Thế Sương Mù, Trần Phàm Thức Tỉnh Khí Đạo Tiên Sư, Thu Hồn Luyện Pháp Bảo!",
+          "url": "https://www.youtube.com/watch?v=TFXGV35cUr8",
+          "id": "TFXGV35cUr8",
+          "duration": 5219,
+          "durationStr": "1:26:59",
+          "publishedAt": "2026-12-12T03:00:11+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "2ksub",
+          "channelName": "2K Sub"
+        }
+      ],
+      "channelIds": [
+        "2ksub"
+      ],
+      "subGenres": [
+        "Kỷ băng hà / Thiên tai"
+      ]
+    },
     {
       "id": "film_8818",
       "title": "12 GIỜ THỎA MÃN | PHẦN 5 - 6 - 7 | THIÊN ĐẠO ĐÃ CHẾT! TA MỘT MÌNH VẤN ĐẠO, TÁI LẬP CÀN KHÔN!",
@@ -3514,7 +3575,7 @@
       "thumbnail": "https://i1.ytimg.com/vi/p90sqzVpVsQ/hqdefault.jpg",
       "publishedAt": "2026-12-11T03:00:24+00:00",
       "updatedAt": "2026-12-11T03:00:24+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3551,7 +3612,7 @@
       "thumbnail": "https://i.ytimg.com/vi/v3WBU19wo7E/hqdefault.jpg",
       "publishedAt": "2026-11-22T00:00:00+00:00",
       "updatedAt": "2026-12-11T03:00:08+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -72922,52 +72983,6 @@
       ],
       "subGenres": [
         "Tổng tài / Hào môn / Học đường"
-      ]
-    },
-    {
-      "id": "film_155",
-      "title": "Mạt Thế Sương Mù, Trần Phàm Thức Tỉnh Khí Đạo Tiên Sư, Thu Hồn Luyện Pháp Bảo!",
-      "channelId": "2ksub",
-      "channelName": "2K Sub",
-      "channelUrl": "https://www.youtube.com/@2KSUB2000",
-      "playlistUrl": null,
-      "totalParts": 1,
-      "partsStr": "1 phần (Phần 1)",
-      "totalDurationSec": 18465,
-      "totalDurationStr": "5 giờ 07 phút",
-      "totalViews": 19000,
-      "totalLikes": 0,
-      "review": "( Cảnh giới : 📌 Tóm Tắt Phim: *LUYỆN KHÍ THỜI MẠT THẾ – TA LUYỆN VẠN HỒN PHIÊN, TRỞ THÀNH CƯỜNG GIẢ! | SS1–SS2 | 5H07* ⚔️ *Trần Phàm* sống trong thế giới mạt thế, nơi sương mù quái dị bao phủ toàn cầu, vô số quái vật ăn thịt người xuất hiện. Là người bình thường chưa thức tỉnh dị năng, hắn liên tục bị chèn ép, phải đi tìm lương thực để được theo đoàn xe...",
-      "genres": [
-        "Sinh tồn / Mạt thế",
-        "Tu tiên / Huyền huyễn"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/TKXp19ZFoBo/hqdefault.jpg",
-      "publishedAt": "2026-11-20T00:00:00+00:00",
-      "updatedAt": "2026-11-20T00:00:00+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 1",
-          "title": "5 GIỜ | Mạt Thế Sương Mù, Trần Phàm Thức Tỉnh Khí Đạo Tiên Sư, Thu Hồn Luyện Pháp Bảo!",
-          "url": "https://www.youtube.com/watch?v=TKXp19ZFoBo",
-          "id": "TKXp19ZFoBo",
-          "duration": 18465,
-          "durationStr": "5:07:45",
-          "publishedAt": "2026-11-20T00:00:00+00:00",
-          "views": 19000,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "2ksub",
-          "channelName": "2K Sub"
-        }
-      ],
-      "channelIds": [
-        "2ksub"
-      ],
-      "subGenres": [
-        "Kỷ băng hà / Thiên tai"
       ]
     },
     {
