@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 9764,
+    "totalFilms": 9765,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-12T10:15:42.677738+00:00",
+    "lastUpdated": "2026-12-12T10:30:46.513357+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -282,7 +282,7 @@ window.FILMS_DATA = {
       "id": "tieuhotutien",
       "name": "Tiểu Hồ Tu Tiên",
       "url": "https://www.youtube.com/@tieuhotutien",
-      "filmCount": 383
+      "filmCount": 384
     },
     {
       "id": "konreview",
@@ -310,6 +310,47 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_10034",
+      "title": "Phần 1 | Xuyên Vào Thế Giới Võ Hiệp, Ta Trở Thành Sư Đệ Của Đổng Thiên Bảo!",
+      "channelId": "tieuhotutien",
+      "channelName": "Tiểu Hồ Tu Tiên",
+      "channelUrl": "https://www.youtube.com/@tieuhotutien",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 7577,
+      "totalDurationStr": "2 giờ 06 phút",
+      "totalViews": 25,
+      "totalLikes": 2,
+      "review": "Câu chuyện võ hiệp xoay quanh nhân vật chính và vị sư huynh mang tên Đổng Thiên Bảo, mở ra hành trình đầy ân oán, tranh đấu và những biến cố chốn giang hồ. Kênh chuyên chia sẻ truyện giải trí được sáng tạo và xây dựng bằng công nghệ AI. 🚫 Đề nghị người xem không bắt chước, làm theo hoặc áp dụng các hành động trong nội dung vào thực tế. 🔞 NỘI DUNG DÀNH...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Võ hiệp / Cổ trang"
+      ],
+      "subGenres": [
+        "Đô thị âm nhạc / Showbiz"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/me7osg2eGJs/hqdefault.jpg",
+      "publishedAt": "2026-12-12T10:26:44+00:00",
+      "updatedAt": "2026-12-12T10:26:44+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Phần 1 | Xuyên Vào Thế Giới Võ Hiệp, Ta Trở Thành Sư Đệ Của Đổng Thiên Bảo!",
+          "url": "https://www.youtube.com/watch?v=me7osg2eGJs",
+          "id": "me7osg2eGJs",
+          "duration": 7577,
+          "durationStr": "2:06:17",
+          "publishedAt": "2026-12-12T10:26:44+00:00",
+          "views": 25,
+          "likes": 2,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_10033",
       "title": "20 GIỜ 41 THỎA MÃN | Cực Hàn Giáng Lâm - Nữ Chính Sở Hữu Không Gian, Sống An Nhàn Giữa Mạt Thế",
@@ -3622,7 +3663,7 @@ window.FILMS_DATA = {
       "totalLikes": 444,
       "publishedAt": "2026-11-06T00:00:00+00:00",
       "updatedAt": "2026-12-11T10:27:00+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "channelIds": [
         "melacreview"
       ],
@@ -151082,7 +151123,7 @@ window.FILMS_DATA = {
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 7200,
       "totalDurationStr": "2 giờ 00 phút",
-      "totalViews": 5556,
+      "totalViews": 5557,
       "totalLikes": 82,
       "review": "Today, let's explore the episode | Transmigrating to the Beast Taming World, Possessing an SSSS-Level God-Level Evolution System",
       "genres": [
@@ -151106,7 +151147,7 @@ window.FILMS_DATA = {
           "duration": 7200,
           "durationStr": "2:00:00",
           "publishedAt": "2026-11-02T00:00:00+00:00",
-          "views": 5556,
+          "views": 5557,
           "likes": 82,
           "isRedundant": false
         }
