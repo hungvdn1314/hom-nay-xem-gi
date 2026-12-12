@@ -6,7 +6,7 @@ window.FILMS_DATA = {
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-12T05:00:46.366345+00:00",
+    "lastUpdated": "2026-12-12T05:15:40.723827+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -321,8 +321,8 @@ window.FILMS_DATA = {
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 25588,
       "totalDurationStr": "7 giờ 06 phút",
-      "totalViews": 0,
-      "totalLikes": 0,
+      "totalViews": 182,
+      "totalLikes": 12,
       "review": "( Cảnh giới : 📌 Tóm Tắt Phim: 🔥 Từ Dã cùng hai huynh đệ kết nghĩa tham gia đại điển tuyển chọn đệ tử của Đạo Đức Tông. Trong quá trình kiểm tra linh căn, cả ba khiến thánh thú Lôi Ngọc Kỳ Lân và các trưởng lão kinh ngạc khi liên tiếp được xác định sở hữu linh căn tiên thiên hiếm có. 💎 Tưởng rằng tông môn đã thu nhận được những thiên tài tuyệt thế, các...",
       "genres": [
         "Tu tiên / Huyền huyễn",
@@ -332,8 +332,8 @@ window.FILMS_DATA = {
         "Kiếm tu / Tông môn / Cẩu đạo"
       ],
       "thumbnail": "https://i.ytimg.com/vi/kp5XCV5mLRE/hqdefault.jpg",
-      "publishedAt": "2026-12-12T05:00:22.078263+00:00",
-      "updatedAt": "2026-12-12T05:00:22.078263+00:00",
+      "publishedAt": "2026-12-12T05:00:22+00:00",
+      "updatedAt": "2026-12-12T05:00:22+00:00",
       "isRecent24h": true,
       "parts": [
         {
@@ -344,9 +344,9 @@ window.FILMS_DATA = {
           "id": "kp5XCV5mLRE",
           "duration": 25588,
           "durationStr": "7:06:28",
-          "publishedAt": "2026-12-12T05:00:22.078263+00:00",
-          "views": 0,
-          "likes": 0,
+          "publishedAt": "2026-12-12T05:00:22+00:00",
+          "views": 182,
+          "likes": 12,
           "isRedundant": false
         }
       ]
@@ -362,8 +362,8 @@ window.FILMS_DATA = {
       "partsStr": "2 phần",
       "totalDurationSec": 18495,
       "totalDurationStr": "5 giờ 08 phút",
-      "totalViews": 7455,
-      "totalLikes": 73,
+      "totalViews": 7508,
+      "totalLikes": 80,
       "review": "Sau 20 năm vật lộn sinh tồn trong thời kỳ tận thế, nhân vật chính bất ngờ được trọng sinh trở về thời điểm trước khi thảm họa giáng xuống. Mang theo ký ức của kiếp trước, hắn quyết định thay đổi vận mệnh, âm thầm tích trữ lượng lớn vật tư, xây dựng pháo đài kiên cố và chuẩn bị mọi thứ để sống sót giữa ngày tận thế! Kênh chuyên chia sẻ truyện giải trí...",
       "genres": [
         "Sinh tồn / Mạt thế",
@@ -400,8 +400,8 @@ window.FILMS_DATA = {
           "duration": 9759,
           "durationStr": "2:42:39",
           "publishedAt": "2026-12-12T05:00:22+00:00",
-          "views": 0,
-          "likes": 1,
+          "views": 53,
+          "likes": 8,
           "isRedundant": false,
           "channelId": "tieuhotutien",
           "channelName": "Tiểu Hồ Tu Tiên"
@@ -432,8 +432,8 @@ window.FILMS_DATA = {
         "Tổng tài / Hào môn / Học đường"
       ],
       "thumbnail": "https://i.ytimg.com/vi/Qg1MmeXpY60/hqdefault.jpg",
-      "publishedAt": "2026-12-12T04:47:29.043754+00:00",
-      "updatedAt": "2026-12-12T04:47:29.043754+00:00",
+      "publishedAt": "2026-12-12T04:46:37+00:00",
+      "updatedAt": "2026-12-12T04:46:37+00:00",
       "isRecent24h": true,
       "parts": [
         {
@@ -444,7 +444,7 @@ window.FILMS_DATA = {
           "id": "Qg1MmeXpY60",
           "duration": 18331,
           "durationStr": "5:05:31",
-          "publishedAt": "2026-12-12T04:47:29.043754+00:00",
+          "publishedAt": "2026-12-12T04:46:37+00:00",
           "views": 68,
           "likes": 10,
           "isRedundant": false
@@ -627,7 +627,7 @@ window.FILMS_DATA = {
           "id": "eal71xm241w",
           "duration": 7410,
           "durationStr": "2:03:30",
-          "publishedAt": "2026-12-12T04:35:25.521056+00:00",
+          "publishedAt": "2026-12-12T04:34:41+00:00",
           "views": 117,
           "likes": 14,
           "isRedundant": false,
@@ -638,7 +638,7 @@ window.FILMS_DATA = {
       "totalViews": 642698,
       "totalLikes": 4638,
       "publishedAt": "2026-07-06T00:00:00+00:00",
-      "updatedAt": "2026-12-12T04:35:25.521056+00:00",
+      "updatedAt": "2026-12-12T04:34:41+00:00",
       "isRecent24h": true,
       "channelIds": [
         "melacreview"
@@ -669,8 +669,8 @@ window.FILMS_DATA = {
         "Tổng tài / Hào môn / Học đường"
       ],
       "thumbnail": "https://i.ytimg.com/vi/A1IlYZ77yKA/hqdefault.jpg",
-      "publishedAt": "2026-12-12T04:31:28.290318+00:00",
-      "updatedAt": "2026-12-12T04:31:28.290318+00:00",
+      "publishedAt": "2026-12-12T04:30:47+00:00",
+      "updatedAt": "2026-12-12T04:30:47+00:00",
       "isRecent24h": true,
       "parts": [
         {
@@ -681,7 +681,7 @@ window.FILMS_DATA = {
           "id": "A1IlYZ77yKA",
           "duration": 11474,
           "durationStr": "3:11:14",
-          "publishedAt": "2026-12-12T04:31:28.290318+00:00",
+          "publishedAt": "2026-12-12T04:30:47+00:00",
           "views": 22,
           "likes": 3,
           "isRedundant": false
