@@ -6,7 +6,7 @@ window.FILMS_DATA = {
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-12T09:01:16.723164+00:00",
+    "lastUpdated": "2026-12-12T09:15:35.644882+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -321,8 +321,8 @@ window.FILMS_DATA = {
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 40122,
       "totalDurationStr": "11 giờ 08 phút",
-      "totalViews": 0,
-      "totalLikes": 1,
+      "totalViews": 236,
+      "totalLikes": 15,
       "review": "( Cảnh giới : 📌 Tóm Tắt Phim: 🔥 Xuyên không về cuối thời Đại Minh, Chu Tồn Tự bất ngờ trở thành hậu duệ hoàng tộc họ Chu giữa lúc thiên hạ đại loạn, dân chúng lầm than và các thế lực nổi dậy khắp nơi. ⚔️ Biết trước vận mệnh suy vong của Đại Minh, hắn quyết tâm thay đổi số phận. Khởi đầu với một nhóm dân lưu tán thiếu thốn lương thực và binh khí, hắn từng...",
       "genres": [
         "Xuyên không / Trọng sinh"
@@ -342,8 +342,8 @@ window.FILMS_DATA = {
           "duration": 40122,
           "durationStr": "11:08:42",
           "publishedAt": "2026-12-12T09:00:00+00:00",
-          "views": 0,
-          "likes": 1,
+          "views": 236,
+          "likes": 15,
           "isRedundant": false
         }
       ]
@@ -150940,7 +150940,7 @@ window.FILMS_DATA = {
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 7200,
       "totalDurationStr": "2 giờ 00 phút",
-      "totalViews": 5556,
+      "totalViews": 5550,
       "totalLikes": 82,
       "review": "Today, let's explore the episode | Transmigrating to the Beast Taming World, Possessing an SSSS-Level God-Level Evolution System",
       "genres": [
@@ -150964,7 +150964,7 @@ window.FILMS_DATA = {
           "duration": 7200,
           "durationStr": "2:00:00",
           "publishedAt": "2026-11-02T00:00:00+00:00",
-          "views": 5556,
+          "views": 5550,
           "likes": 82,
           "isRedundant": false
         }
