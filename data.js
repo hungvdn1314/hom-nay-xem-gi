@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 9745,
+    "totalFilms": 9746,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-12T00:01:02.369318+00:00",
+    "lastUpdated": "2026-12-12T00:15:47.650248+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -282,7 +282,7 @@ window.FILMS_DATA = {
       "id": "tieuhotutien",
       "name": "Tiểu Hồ Tu Tiên",
       "url": "https://www.youtube.com/@tieuhotutien",
-      "filmCount": 379
+      "filmCount": 380
     },
     {
       "id": "konreview",
@@ -310,6 +310,48 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_10015",
+      "title": "Mùa 18 | Tụ Bảo Tiên Bồn: Tạp Linh Căn Nghịch Thiên, Hóa Thân Đại BOSS!",
+      "channelId": "tieuhotutien",
+      "channelName": "Tiểu Hồ Tu Tiên",
+      "channelUrl": "https://www.youtube.com/@tieuhotutien",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 12433,
+      "totalDurationStr": "3 giờ 27 phút",
+      "totalViews": 11,
+      "totalLikes": 4,
+      "review": "Tạp linh căn vốn bị xem là tư chất thấp kém trong giới tu tiên, nhưng ai ngờ đây mới chính là tiềm năng nghịch thiên thực sự. Sở hữu Tụ Bảo Tiên Bồn, hành trình tu luyện tiếp tục mở ra những cơ duyên mới, từng bước phá vỡ giới hạn và nghịch thiên cải mệnh. Kênh chuyên chia sẻ truyện giải trí được sáng tạo và xây dựng bằng công nghệ AI. 🚫 Đề nghị người...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Trò chơi / Phó bản"
+      ],
+      "subGenres": [
+        "Kiếm tu / Tông môn / Cẩu đạo",
+        "Đô thị âm nhạc / Showbiz"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/twmVorBZEHY/hqdefault.jpg",
+      "publishedAt": "2026-12-12T00:09:48+00:00",
+      "updatedAt": "2026-12-12T00:09:48+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 18",
+          "title": "Mùa 18 | Tụ Bảo Tiên Bồn: Tạp Linh Căn Nghịch Thiên, Hóa Thân Đại BOSS!",
+          "url": "https://www.youtube.com/watch?v=twmVorBZEHY",
+          "id": "twmVorBZEHY",
+          "duration": 12433,
+          "durationStr": "3:27:13",
+          "publishedAt": "2026-12-12T00:09:48+00:00",
+          "views": 11,
+          "likes": 4,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_9011",
       "title": "PHẦN 6 | NGỰ THIÊN SỨ VÔ ĐỊCH! KẺ KHÁC NGỰ THÚ, TA TRIỆU HỒI THIÊN SỨ",
