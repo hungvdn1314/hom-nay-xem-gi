@@ -6,7 +6,7 @@ window.FILMS_DATA = {
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-12T13:15:51.968070+00:00",
+    "lastUpdated": "2026-12-12T13:30:54.001010+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -321,8 +321,8 @@ window.FILMS_DATA = {
       "partsStr": "2 phần",
       "totalDurationSec": 18742,
       "totalDurationStr": "5 giờ 12 phút",
-      "totalViews": 5895,
-      "totalLikes": 36,
+      "totalViews": 5982,
+      "totalLikes": 42,
       "review": "Lý Dạ Bạch — đứa con bị gia tộc họ Lý ruồng bỏ — chỉ thức tỉnh ngọn lửa cấp D hèn mọn, phải chịu đủ mọi lời nhạo báng, khinh khi từ thế nhân. Thế nhưng,.",
       "genres": [
         "Hệ thống / Thức tỉnh"
@@ -356,8 +356,8 @@ window.FILMS_DATA = {
           "duration": 8692,
           "durationStr": "2:24:52",
           "publishedAt": "2026-12-12T13:14:03+00:00",
-          "views": 0,
-          "likes": 0,
+          "views": 87,
+          "likes": 6,
           "isRedundant": false,
           "channelId": "melacreview",
           "channelName": "Mễ Lạc Review"
