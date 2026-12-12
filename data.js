@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 9755,
+    "totalFilms": 9756,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-12T07:00:54.697002+00:00",
+    "lastUpdated": "2026-12-12T07:15:38.456457+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -130,7 +130,7 @@ window.FILMS_DATA = {
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 811
+      "filmCount": 812
     },
     {
       "id": "naophangtutien",
@@ -310,6 +310,47 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_10025",
+      "title": "6 GIỜ 28 | Tu Tiên 5000 Năm Thành Ma Tôn - Độ Kiếp Thất Bại, Trọng Sinh Về Đô Thị Báo Thù",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 23317,
+      "totalDurationStr": "6 giờ 28 phút",
+      "totalViews": 243,
+      "totalLikes": 19,
+      "review": "( Cảnh giới : 📌 Tóm Tắt Phim: 🔥 Kiếp trước, Diệp Phong vì xuất thân nghèo khó mà bị kẻ thù đánh gãy hai chân, hại chết mẹ và chị gái. Sau khi rơi vào đường cùng, hắn đến dị giới tu tiên suốt 5.000 năm, trở thành Độ Kiếp Ma Tôn. ⚡ Trong quá trình độ kiếp, Diệp Phong thất bại trước Cửu Cửu Huyết Long Thiên Kiếp, bất ngờ trọng sinh trở về năm 22 tuổi. Được...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Đô thị / Ngôn tình"
+      ],
+      "subGenres": [
+        "Kiếm tu / Tông môn / Cẩu đạo"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/KXZ1ufkgiZA/hqdefault.jpg",
+      "publishedAt": "2026-12-12T07:01:25.349682+00:00",
+      "updatedAt": "2026-12-12T07:01:25.349682+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "6 GIỜ 28 | Tu Tiên 5000 Năm Thành Ma Tôn - Độ Kiếp Thất Bại, Trọng Sinh Về Đô Thị Báo Thù",
+          "url": "https://www.youtube.com/watch?v=KXZ1ufkgiZA",
+          "id": "KXZ1ufkgiZA",
+          "duration": 23317,
+          "durationStr": "6:28:37",
+          "publishedAt": "2026-12-12T07:01:25.349682+00:00",
+          "views": 243,
+          "likes": 19,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_170",
       "title": "Rung Động Muộn Màng, Chúng Ta Lại Bắt Đầu",
@@ -150663,7 +150704,7 @@ window.FILMS_DATA = {
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 7200,
       "totalDurationStr": "2 giờ 00 phút",
-      "totalViews": 5552,
+      "totalViews": 5550,
       "totalLikes": 82,
       "review": "Today, let's explore the episode | Transmigrating to the Beast Taming World, Possessing an SSSS-Level God-Level Evolution System",
       "genres": [
@@ -150687,7 +150728,7 @@ window.FILMS_DATA = {
           "duration": 7200,
           "durationStr": "2:00:00",
           "publishedAt": "2026-11-02T00:00:00+00:00",
-          "views": 5552,
+          "views": 5550,
           "likes": 82,
           "isRedundant": false
         }
