@@ -6,7 +6,7 @@ window.FILMS_DATA = {
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-12T01:00:52.387584+00:00",
+    "lastUpdated": "2026-12-12T01:15:48.605794+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -324,8 +324,8 @@ window.FILMS_DATA = {
       "partsStr": "5 phần",
       "totalDurationSec": 180307,
       "totalDurationStr": "50 giờ 05 phút",
-      "totalViews": 349000,
-      "totalLikes": 0,
+      "totalViews": 349082,
+      "totalLikes": 4,
       "review": "( Cảnh giới : 📌 Tóm Tắt Phim: *TÓM TẮT – HỆ THỐNG BẮT TA LÀM ÁC!* Âu Dương Xung Thiên xuyên không đến Đại Lương, trở thành nhị công tử của một gia tộc danh giá. Vừa tỉnh dậy, hắn đã thức tỉnh **Hệ Thống Ác Quán Mãn Doanh**, càng làm chuyện xấu càng nhận được nhiều điểm thưởng để đổi công pháp, đan dược và bảo vật! Từ một công tử ăn chơi chuyên gây rắc...",
       "genres": [
         "Hệ thống / Thức tỉnh",
@@ -405,8 +405,8 @@ window.FILMS_DATA = {
           "duration": 11566,
           "durationStr": "3:12:46",
           "publishedAt": "2026-12-12T01:00:19+00:00",
-          "views": 0,
-          "likes": 0,
+          "views": 82,
+          "likes": 4,
           "isRedundant": false,
           "channelId": "2ksub",
           "channelName": "2K Sub"
@@ -3596,7 +3596,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i3.ytimg.com/vi/zLCeMY7baqg/hqdefault.jpg",
       "publishedAt": "2026-12-11T01:14:37+00:00",
       "updatedAt": "2026-12-11T01:14:37+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
