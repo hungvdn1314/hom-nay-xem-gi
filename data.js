@@ -6,7 +6,7 @@ window.FILMS_DATA = {
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-12T03:30:41.375968+00:00",
+    "lastUpdated": "2026-12-12T03:46:45.341708+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -310,6 +310,80 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_1618",
+      "title": "Người Chơi Không Phản Hồi",
+      "channelId": "thienanhstudio9",
+      "channelName": "Thiên Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@thienanhstudio9",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLFSb8Om98upQ",
+      "totalParts": 3,
+      "partsStr": "3 phần",
+      "totalDurationSec": 28677,
+      "totalDurationStr": "7 giờ 57 phút",
+      "review": ". (1 video (Mùa 1))",
+      "genres": [
+        "Trò chơi / Phó bản"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/6oHQN_VunfY/hqdefault.jpg",
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 1",
+          "title": "【Người Chơi Không Phản Hồi – Mùa 1】Trịnh Tuần Mãn Cấp Xuất Sơn,",
+          "url": "https://www.youtube.com/watch?v=6oHQN_VunfY",
+          "id": "6oHQN_VunfY",
+          "duration": 8555,
+          "durationStr": "2:22:35",
+          "isRedundant": false,
+          "views": 10991,
+          "likes": 282,
+          "publishedAt": "2026-10-05T00:00:00+00:00",
+          "channelId": "thienanhstudio9",
+          "channelName": "Thiên Ảnh Studio"
+        },
+        {
+          "index": 2,
+          "label": "Mùa 1",
+          "title": "Mùa 1 | Người Chơi Không Phản Hồi",
+          "url": "https://www.youtube.com/watch?v=UppyuQgQ1gY",
+          "id": "UppyuQgQ1gY",
+          "duration": 9477,
+          "durationStr": "2:37:57",
+          "isRedundant": false,
+          "views": 14714,
+          "likes": 162,
+          "publishedAt": "2026-10-31T00:00:00+00:00",
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        },
+        {
+          "index": 3,
+          "label": "Mùa 3",
+          "title": "Mùa 3 | Người Chơi Không Phản Hồi",
+          "url": "https://www.youtube.com/watch?v=NbjLPZJ7YiY",
+          "id": "NbjLPZJ7YiY",
+          "duration": 10645,
+          "durationStr": "2:57:25",
+          "publishedAt": "2026-12-12T03:33:28+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "melacreview",
+          "channelName": "Mễ Lạc Review"
+        }
+      ],
+      "totalViews": 25705,
+      "totalLikes": 444,
+      "publishedAt": "2026-10-05T00:00:00+00:00",
+      "updatedAt": "2026-12-12T03:33:28+00:00",
+      "isRecent24h": true,
+      "channelIds": [
+        "thienanhstudio9",
+        "melacreview"
+      ],
+      "subGenres": []
+    },
     {
       "id": "film_155",
       "title": "Mạt Thế Sương Mù, Trần Phàm Thức Tỉnh Khí Đạo Tiên Sư, Thu Hồn Luyện Pháp Bảo!",
@@ -159210,65 +159284,6 @@ window.FILMS_DATA = {
       "updatedAt": "2026-10-31T00:00:00+00:00",
       "isRecent24h": false,
       "channelIds": [
-        "melacreview"
-      ],
-      "subGenres": []
-    },
-    {
-      "id": "film_1618",
-      "title": "Người Chơi Không Phản Hồi",
-      "channelId": "thienanhstudio9",
-      "channelName": "Thiên Ảnh Studio",
-      "channelUrl": "https://www.youtube.com/@thienanhstudio9",
-      "playlistUrl": "https://www.youtube.com/playlist?list=PLFSb8Om98upQ",
-      "totalParts": 2,
-      "partsStr": "2 phần",
-      "totalDurationSec": 18032,
-      "totalDurationStr": "5 giờ 00 phút",
-      "review": ". (1 video (Mùa 1))",
-      "genres": [
-        "Trò chơi / Phó bản"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/6oHQN_VunfY/hqdefault.jpg",
-      "parts": [
-        {
-          "index": 1,
-          "label": "Mùa 1",
-          "title": "【Người Chơi Không Phản Hồi – Mùa 1】Trịnh Tuần Mãn Cấp Xuất Sơn,",
-          "url": "https://www.youtube.com/watch?v=6oHQN_VunfY",
-          "id": "6oHQN_VunfY",
-          "duration": 8555,
-          "durationStr": "2:22:35",
-          "isRedundant": false,
-          "views": 10991,
-          "likes": 282,
-          "publishedAt": "2026-10-05T00:00:00+00:00",
-          "channelId": "thienanhstudio9",
-          "channelName": "Thiên Ảnh Studio"
-        },
-        {
-          "index": 2,
-          "label": "Mùa 1",
-          "title": "Mùa 1 | Người Chơi Không Phản Hồi",
-          "url": "https://www.youtube.com/watch?v=UppyuQgQ1gY",
-          "id": "UppyuQgQ1gY",
-          "duration": 9477,
-          "durationStr": "2:37:57",
-          "isRedundant": false,
-          "views": 14714,
-          "likes": 162,
-          "publishedAt": "2026-10-31T00:00:00+00:00",
-          "channelId": "melacreview",
-          "channelName": "Mễ Lạc Review"
-        }
-      ],
-      "totalViews": 25705,
-      "totalLikes": 444,
-      "publishedAt": "2026-10-05T00:00:00+00:00",
-      "updatedAt": "2026-10-31T00:00:00+00:00",
-      "isRecent24h": false,
-      "channelIds": [
-        "thienanhstudio9",
         "melacreview"
       ],
       "subGenres": []
