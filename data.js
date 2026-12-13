@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 9797,
+    "totalFilms": 9799,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-13T07:31:49.556019+00:00",
+    "lastUpdated": "2026-12-13T07:45:51.790010+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -172,7 +172,7 @@ window.FILMS_DATA = {
       "id": "nhatanhstudio",
       "name": "Nhật Ảnh Studio",
       "url": "https://www.youtube.com/@StudioCitraMentari",
-      "filmCount": 42,
+      "filmCount": 43,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -180,7 +180,7 @@ window.FILMS_DATA = {
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 220,
+      "filmCount": 221,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -310,6 +310,82 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_10067",
+      "title": "Full Phần 1 | Quỷ Dị Báo Thù",
+      "channelId": "nhatanhstudio",
+      "channelName": "Nhật Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@StudioCitraMentari",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 21366,
+      "totalDurationStr": "5 giờ 56 phút",
+      "totalViews": 2,
+      "totalLikes": 0,
+      "review": "🎬 【Quỷ Dị Báo Thù】 👻🌑 Khi màn đêm buông xuống, những hiện tượng quỷ dị dần xuất hiện, kéo theo hàng loạt bí ẩn đáng sợ. Đằng sau những linh hồn mang đầy oán niệm là những ân oán chưa được giải quyết và những sự thật bị chôn vùi. Khi vòng xoáy báo thù bắt đầu, ranh giới giữa con người và quỷ dị ngày càng trở nên mong manh, mở ra một câu chuyện kinh hoàng...",
+      "genres": [
+        "Quỷ dị / Linh dị"
+      ],
+      "subGenres": [],
+      "thumbnail": "https://i.ytimg.com/vi/hfRcIb-zcfI/hqdefault.jpg",
+      "publishedAt": "2026-12-13T07:38:25.414786+00:00",
+      "updatedAt": "2026-12-13T07:38:25.414786+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full Phần 1 | Quỷ Dị Báo Thù",
+          "url": "https://www.youtube.com/watch?v=hfRcIb-zcfI",
+          "id": "hfRcIb-zcfI",
+          "duration": 21366,
+          "durationStr": "5:56:06",
+          "publishedAt": "2026-12-13T07:38:25.414786+00:00",
+          "views": 2,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_10068",
+      "title": "【Bạn Cùng Phòng Thích Chém Gió: Vừa Bắt Đầu, Tôi Đã Nhận Được 10 Tòa Nhà Và 10 Tỷ Tệ Tiền Mặt!】",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 10763,
+      "totalDurationStr": "2 giờ 59 phút",
+      "totalViews": 21,
+      "totalLikes": 0,
+      "review": "🎬 【Bạn Cùng Phòng Thích Chém Gió: Vừa Bắt Đầu, Tôi Đã Nhận Được 10 Tòa Nhà Và 10 Tỷ Tệ Tiền Mặt!】 💰🏙️ Tưởng chừng những lời chém gió của bạn cùng phòng chỉ là những câu chuyện khoác lác để mua vui, nào ngờ cuộc đời nhân vật chính lại bất ngờ bước sang một trang hoàn toàn mới! Ngay từ khi bắt đầu, anh đã nhận được 10 tòa nhà cùng 10 tỷ tệ tiền mặt, sở hữu...",
+      "genres": [
+        "Hoạt hình 3D Chọn Lọc"
+      ],
+      "subGenres": [],
+      "thumbnail": "https://i.ytimg.com/vi/iMoI4knr6S0/hqdefault.jpg",
+      "publishedAt": "2026-12-13T07:37:25.598026+00:00",
+      "updatedAt": "2026-12-13T07:37:25.598026+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "【Bạn Cùng Phòng Thích Chém Gió: Vừa Bắt Đầu, Tôi Đã Nhận Được 10 Tòa Nhà Và 10 Tỷ Tệ Tiền Mặt!】",
+          "url": "https://www.youtube.com/watch?v=iMoI4knr6S0",
+          "id": "iMoI4knr6S0",
+          "duration": 10763,
+          "durationStr": "2:59:23",
+          "publishedAt": "2026-12-13T07:37:25.598026+00:00",
+          "views": 21,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_10066",
       "title": "14 GIỜ 46 THỎA MÃN | Thiên Tài Bị Phế Đan Điền - Thần Tháp Nhận Chủ, Thức Tỉnh Vạn Đạo Thần Thể",
