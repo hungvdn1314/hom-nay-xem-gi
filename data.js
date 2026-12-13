@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 9806,
+    "totalFilms": 9808,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-13T11:30:43.832927+00:00",
+    "lastUpdated": "2026-12-13T11:45:49.298764+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -32,7 +32,7 @@ window.FILMS_DATA = {
       "id": "melacreview",
       "name": "Mễ Lạc Review",
       "url": "https://www.youtube.com/@M%E1%BB%85L%E1%BA%A1cReview",
-      "filmCount": 174
+      "filmCount": 175
     },
     {
       "id": "thienanhstudio9",
@@ -282,7 +282,7 @@ window.FILMS_DATA = {
       "id": "tieuhotutien",
       "name": "Tiểu Hồ Tu Tiên",
       "url": "https://www.youtube.com/@tieuhotutien",
-      "filmCount": 392
+      "filmCount": 393
     },
     {
       "id": "konreview",
@@ -310,6 +310,88 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_10076",
+      "title": "Mùa 1 + Mùa 2 | Làm BOSS Bắt Đầu Từ Con Số Không",
+      "channelId": "melacreview",
+      "channelName": "Mễ Lạc Review",
+      "channelUrl": "https://www.youtube.com/@M%E1%BB%85L%E1%BA%A1cReview",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 30390,
+      "totalDurationStr": "8 giờ 26 phút",
+      "totalViews": 72,
+      "totalLikes": 10,
+      "review": "Mùa 1 + Mùa 2 | Làm BOSS Bắt Đầu Từ Con Số Không Cựu đạo diễn Dư Sơ vì vướng vào một âm mưu mà thân bại danh liệt, không còn cơ hội cầm trịch máy quay. Ngay lúc cận kề cái chết, cô chủ động bước vào thế giới vô hạn lưu. Dựa vào thiên phú \"xem quảng cáo 30 giây hồi sinh tại chỗ\", cô một đường càn quét ngang dọc khắp giới người chơi. Thế nhưng lần này cô...",
+      "genres": [
+        "Trò chơi / Phó bản",
+        "Đô thị / Ngôn tình"
+      ],
+      "subGenres": [
+        "Đô thị âm nhạc / Showbiz"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/1lEbEikjmsM/hqdefault.jpg",
+      "publishedAt": "2026-12-13T11:39:59+00:00",
+      "updatedAt": "2026-12-13T11:39:59+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 1+2",
+          "title": "Mùa 1 + Mùa 2 | Làm BOSS Bắt Đầu Từ Con Số Không",
+          "url": "https://www.youtube.com/watch?v=1lEbEikjmsM",
+          "id": "1lEbEikjmsM",
+          "duration": 30390,
+          "durationStr": "8:26:30",
+          "publishedAt": "2026-12-13T11:39:59+00:00",
+          "views": 72,
+          "likes": 10,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_10077",
+      "title": "FULL 10H | Tam Hoàng Tử Hồi Kinh, Chiêu Mộ Hiền Tài, Kết Duyên Nữ Tướng!",
+      "channelId": "tieuhotutien",
+      "channelName": "Tiểu Hồ Tu Tiên",
+      "channelUrl": "https://www.youtube.com/@tieuhotutien",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 39068,
+      "totalDurationStr": "10 giờ 51 phút",
+      "totalViews": 125,
+      "totalLikes": 17,
+      "review": "Đại Càn Nhàn Vương Tam hoàng tử Đại Càn – Diệp Kiêu, sau mười năm du ngoạn thiên hạ, trở về đế đô và đối mặt với cuộc tranh giành ngôi thái tử đầy sóng gió. Hắn chiêu mộ hiền tài, chỉnh đốn binh mã, dùng mưu trí đối phó với các thế lực hoàng tử. Phụng chỉ kết duyên cùng nữ tướng Lương Tình, hai người tâm đầu ý hợp, trở thành trợ thủ đắc lực của nhau trên...",
+      "genres": [
+        "Võ hiệp / Cổ trang",
+        "Xuyên không / Trọng sinh"
+      ],
+      "subGenres": [
+        "Cung đấu / Triều đình / Cổ đại"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/Cs8JrZY29O4/hqdefault.jpg",
+      "publishedAt": "2026-12-13T11:31:23+00:00",
+      "updatedAt": "2026-12-13T11:31:23+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "FULL 10H | Tam Hoàng Tử Hồi Kinh, Chiêu Mộ Hiền Tài, Kết Duyên Nữ Tướng!",
+          "url": "https://www.youtube.com/watch?v=Cs8JrZY29O4",
+          "id": "Cs8JrZY29O4",
+          "duration": 39068,
+          "durationStr": "10:51:08",
+          "publishedAt": "2026-12-13T11:31:23+00:00",
+          "views": 125,
+          "likes": 17,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_10075",
       "title": "12 GIỜ 10 THỎA MÃN | Đại Sư Giả Thức Tỉnh Hệ Thống Chư Thiên - Phá Bỏ Giới Hạn, Mạnh Lên Vô Hạn",
@@ -3567,7 +3649,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i1.ytimg.com/vi/0oddkSC5PIU/hqdefault.jpg",
       "publishedAt": "2026-12-12T11:40:43+00:00",
       "updatedAt": "2026-12-12T11:40:43+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3605,7 +3687,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i2.ytimg.com/vi/eiZ1aEt4uTY/hqdefault.jpg",
       "publishedAt": "2026-12-12T11:39:16+00:00",
       "updatedAt": "2026-12-12T11:39:16+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
