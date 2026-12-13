@@ -6,7 +6,7 @@ window.FILMS_DATA = {
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-13T07:00:55.766544+00:00",
+    "lastUpdated": "2026-12-13T07:15:50.165847+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -321,8 +321,8 @@ window.FILMS_DATA = {
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 53217,
       "totalDurationStr": "14 giờ 46 phút",
-      "totalViews": 0,
-      "totalLikes": 1,
+      "totalViews": 232,
+      "totalLikes": 13,
       "review": "( Cảnh giới : 📌 Tóm Tắt Phim: Táng Thiên Tháp 🔥 Tần Huyền vốn là thiếu chủ Thiên Tinh Môn, sở hữu thiên phú võ đạo xuất chúng. Không ngờ trong một lần thực hiện nhiệm vụ, hắn bị đồng môn ám toán, đánh nát đan điền và mất hết tu vi. ⚔️ Sau khi bị tông môn trục xuất, gia tộc ruồng bỏ và vị hôn thê từ hôn, Tần Huyền rơi vào đường cùng. Ngay cả việc cầu xin...",
       "genres": [
         "Tu tiên / Huyền huyễn",
@@ -346,8 +346,8 @@ window.FILMS_DATA = {
           "duration": 53217,
           "durationStr": "14:46:57",
           "publishedAt": "2026-12-13T07:00:02.056700+00:00",
-          "views": 0,
-          "likes": 1,
+          "views": 232,
+          "likes": 13,
           "isRedundant": false
         }
       ]
@@ -152739,7 +152739,7 @@ window.FILMS_DATA = {
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 7200,
       "totalDurationStr": "2 giờ 00 phút",
-      "totalViews": 5575,
+      "totalViews": 5578,
       "totalLikes": 82,
       "review": "Today, let's explore the episode | Transmigrating to the Beast Taming World, Possessing an SSSS-Level God-Level Evolution System",
       "genres": [
@@ -152763,7 +152763,7 @@ window.FILMS_DATA = {
           "duration": 7200,
           "durationStr": "2:00:00",
           "publishedAt": "2026-11-02T00:00:00+00:00",
-          "views": 5575,
+          "views": 5578,
           "likes": 82,
           "isRedundant": false
         }
