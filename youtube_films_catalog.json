@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 9820,
+    "totalFilms": 9821,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-13T23:01:57.100561+00:00",
+    "lastUpdated": "2026-12-13T23:15:44.285840+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -282,7 +282,7 @@
       "id": "tieuhotutien",
       "name": "Tiểu Hồ Tu Tiên",
       "url": "https://www.youtube.com/@tieuhotutien",
-      "filmCount": 394
+      "filmCount": 395
     },
     {
       "id": "konreview",
@@ -310,6 +310,47 @@
     }
   ],
   "films": [
+    {
+      "id": "film_10090",
+      "title": "MÙA 1-2 | Thất Hoàng Tử Giả Làm Phế Vật, Các Hoàng Huynh Tin Thật, Nào Ngờ Ta Mưu Đồ Thiên Hạ!",
+      "channelId": "tieuhotutien",
+      "channelName": "Tiểu Hồ Tu Tiên",
+      "channelUrl": "https://www.youtube.com/@tieuhotutien",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 23086,
+      "totalDurationStr": "6 giờ 24 phút",
+      "totalViews": 10,
+      "totalLikes": 3,
+      "review": "Thất hoàng tử cố tình giả làm một công tử ăn chơi, không màng quyền lực khiến các hoàng huynh tin rằng hắn chẳng có chút chí tiến thủ. Thế nhưng, đằng sau vẻ ngoài bất tài ấy lại là một con người đầy mưu trí, biết che giấu năng lực và chờ đợi thời cơ. Giữa chốn hoàng cung đầy âm mưu và tranh đấu quyền lực, liệu thất hoàng tử có thể xoay chuyển cục diện,...",
+      "genres": [
+        "Võ hiệp / Cổ trang",
+        "Cao võ / Dị năng"
+      ],
+      "subGenres": [
+        "Cung đấu / Triều đình / Cổ đại"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/VOyfwRPKVuo/hqdefault.jpg",
+      "publishedAt": "2026-12-13T23:12:39+00:00",
+      "updatedAt": "2026-12-13T23:12:39+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 1-2",
+          "title": "MÙA 1-2 | Thất Hoàng Tử Giả Làm Phế Vật, Các Hoàng Huynh Tin Thật, Nào Ngờ Ta Mưu Đồ Thiên Hạ!",
+          "url": "https://www.youtube.com/watch?v=VOyfwRPKVuo",
+          "id": "VOyfwRPKVuo",
+          "duration": 23086,
+          "durationStr": "6:24:46",
+          "publishedAt": "2026-12-13T23:12:39+00:00",
+          "views": 10,
+          "likes": 3,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_300",
       "title": "Mạt Lộ Sinh Tồn: Tận Cùng Tuyến Lộ",
@@ -3296,7 +3337,7 @@
       "thumbnail": "https://i3.ytimg.com/vi/VYcD16dwZ0s/hqdefault.jpg",
       "publishedAt": "2026-12-12T23:00:55+00:00",
       "updatedAt": "2026-12-12T23:00:55+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -330799,6 +330840,67 @@
       ]
     },
     {
+      "id": "film_4347",
+      "title": "Trò chơi thế giới quái vật bí ẩn xuất hiện",
+      "channelId": "phimzooai",
+      "channelName": "Phim Zoo AI",
+      "channelUrl": "https://www.youtube.com/@PhimZooAI",
+      "playlistUrl": null,
+      "totalParts": 2,
+      "partsStr": "2 phần",
+      "totalDurationSec": 7610,
+      "totalDurationStr": "2 giờ 06 phút",
+      "totalViews": 18271,
+      "totalLikes": 99,
+      "review": "🔥 *Một lần trọng sinh, một cơ hội làm lại tất cả!* Sau khi bị chính những người đồng đội mà mình tin tưởng nhất phản bội và đẩy vào chỗ chết trong tận thế zombie, nam chính bất ngờ sống lại vào thời điểm trước khi thảm họa bắt đầu. Mang theo ký ức của kiếp trước, anh quyết định không đi vào vết xe đổ cũ. Lần này, mục tiêu duy nhất là: 🏗️ Xây dựng căn cứ...",
+      "genres": [
+        "Trò chơi / Phó bản",
+        "Sinh tồn / Mạt thế"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/dWnWWlLpjls/hqdefault.jpg",
+      "publishedAt": "2026-06-02T00:00:00+00:00",
+      "updatedAt": "2026-07-29T15:00:32+00:00",
+      "isRecent24h": false,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Trò chơi thế giới quái vật bí ẩn xuất hiện phần 1 | Phim Zoo AI",
+          "url": "https://www.youtube.com/watch?v=dWnWWlLpjls",
+          "id": "dWnWWlLpjls",
+          "duration": 3663,
+          "durationStr": "1:01:03",
+          "publishedAt": "2026-06-02T00:00:00+00:00",
+          "views": 7800,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "phimzooai",
+          "channelName": "Phim Zoo AI"
+        },
+        {
+          "index": 2,
+          "label": "Phần 2",
+          "title": "Trò chơi thế giới quái vật bí ẩn xuất hiện phần 2 | Phim Zoo AI | Phimkinhdi",
+          "url": "https://www.youtube.com/watch?v=n6uE03sou58",
+          "id": "n6uE03sou58",
+          "duration": 3947,
+          "durationStr": "1:05:47",
+          "publishedAt": "2026-07-29T15:00:32+00:00",
+          "views": 10471,
+          "likes": 99,
+          "isRedundant": false,
+          "channelId": "phimzooai",
+          "channelName": "Phim Zoo AI"
+        }
+      ],
+      "channelIds": [
+        "phimzooai"
+      ],
+      "subGenres": [
+        "Zombie / Tang thi"
+      ]
+    },
+    {
       "id": "film_7399",
       "title": "[Phần 1-2]Xuyên Thành Thiếu Chủ Phế Vật Ta Kích Hoạt Hệ Thống Lưu Manh Vô Địch Vạn Giới |MQV Vietsub",
       "channelId": "mqvvietsub",
@@ -371564,52 +371666,6 @@
       ],
       "subGenres": [
         "Tiến hóa quái thú / Ngự thú"
-      ]
-    },
-    {
-      "id": "film_4347",
-      "title": "Trò chơi thế giới quái vật bí ẩn xuất hiện",
-      "channelId": "phimzooai",
-      "channelName": "Phim Zoo AI",
-      "channelUrl": "https://www.youtube.com/@PhimZooAI",
-      "playlistUrl": null,
-      "totalParts": 1,
-      "partsStr": "1 phần (Phần 1)",
-      "totalDurationSec": 3663,
-      "totalDurationStr": "1 giờ 01 phút",
-      "totalViews": 7800,
-      "totalLikes": 0,
-      "review": "🔥 *Một lần trọng sinh, một cơ hội làm lại tất cả!* Sau khi bị chính những người đồng đội mà mình tin tưởng nhất phản bội và đẩy vào chỗ chết trong tận thế zombie, nam chính bất ngờ sống lại vào thời điểm trước khi thảm họa bắt đầu. Mang theo ký ức của kiếp trước, anh quyết định không đi vào vết xe đổ cũ. Lần này, mục tiêu duy nhất là: 🏗️ Xây dựng căn cứ...",
-      "genres": [
-        "Trò chơi / Phó bản",
-        "Sinh tồn / Mạt thế"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/dWnWWlLpjls/hqdefault.jpg",
-      "publishedAt": "2026-06-02T00:00:00+00:00",
-      "updatedAt": "2026-06-02T00:00:00+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 1",
-          "title": "Trò chơi thế giới quái vật bí ẩn xuất hiện phần 1 | Phim Zoo AI",
-          "url": "https://www.youtube.com/watch?v=dWnWWlLpjls",
-          "id": "dWnWWlLpjls",
-          "duration": 3663,
-          "durationStr": "1:01:03",
-          "publishedAt": "2026-06-02T00:00:00+00:00",
-          "views": 7800,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "phimzooai",
-          "channelName": "Phim Zoo AI"
-        }
-      ],
-      "channelIds": [
-        "phimzooai"
-      ],
-      "subGenres": [
-        "Zombie / Tang thi"
       ]
     },
     {
