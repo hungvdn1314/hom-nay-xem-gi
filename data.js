@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 9794,
+    "totalFilms": 9795,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-13T05:31:12.660780+00:00",
+    "lastUpdated": "2026-12-13T05:45:34.120063+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -282,7 +282,7 @@ window.FILMS_DATA = {
       "id": "tieuhotutien",
       "name": "Tiểu Hồ Tu Tiên",
       "url": "https://www.youtube.com/@tieuhotutien",
-      "filmCount": 390
+      "filmCount": 391
     },
     {
       "id": "konreview",
@@ -310,6 +310,44 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_10064",
+      "title": "FULL 10H | MÙA 1-3 | Cứu Nữ Nhân Bí Ẩn Trong Miếu Hoang, Vô Tình Hé Lộ Bí Mật Kinh Thiên!",
+      "channelId": "tieuhotutien",
+      "channelName": "Tiểu Hồ Tu Tiên",
+      "channelUrl": "https://www.youtube.com/@tieuhotutien",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 36627,
+      "totalDurationStr": "10 giờ 10 phút",
+      "totalViews": 47,
+      "totalLikes": 3,
+      "review": "rong một đêm tuyết lạnh giá tại huyện Khổ Hải, nhân vật chính tình cờ gặp một nữ nhân bí ẩn bị thương nặng trong ngôi miếu hoang. Tưởng chừng chỉ là một lần cứu người bình thường, nào ngờ lại vô tình hé mở một bí mật kinh thiên động địa. Thân phận thực sự của nữ nhân ấy là gì? Bí mật nào đang bị che giấu phía sau cuộc gặp gỡ định mệnh? Khi màn đêm dần...",
+      "genres": [
+        "Hoạt hình 3D Chọn Lọc"
+      ],
+      "subGenres": [],
+      "thumbnail": "https://i4.ytimg.com/vi/WzRizzIgBIA/hqdefault.jpg",
+      "publishedAt": "2026-12-13T05:35:28+00:00",
+      "updatedAt": "2026-12-13T05:35:28+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 1-3",
+          "title": "FULL 10H | MÙA 1-3 | Cứu Nữ Nhân Bí Ẩn Trong Miếu Hoang, Vô Tình Hé Lộ Bí Mật Kinh Thiên!",
+          "url": "https://www.youtube.com/watch?v=WzRizzIgBIA",
+          "id": "WzRizzIgBIA",
+          "duration": 36627,
+          "durationStr": "10:10:27",
+          "publishedAt": "2026-12-13T05:35:28+00:00",
+          "views": 47,
+          "likes": 3,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_10062",
       "title": "14 GIỜ 24 THỎA MÃN | Bị Kéo Vào Trò Chơi Kinh Dị - Thức Tỉnh Hệ Thống, Tiêu Tiền Tăng Quỷ Khí",
@@ -152618,7 +152656,7 @@ window.FILMS_DATA = {
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 7200,
       "totalDurationStr": "2 giờ 00 phút",
-      "totalViews": 5571,
+      "totalViews": 5575,
       "totalLikes": 82,
       "review": "Today, let's explore the episode | Transmigrating to the Beast Taming World, Possessing an SSSS-Level God-Level Evolution System",
       "genres": [
@@ -152642,7 +152680,7 @@ window.FILMS_DATA = {
           "duration": 7200,
           "durationStr": "2:00:00",
           "publishedAt": "2026-11-02T00:00:00+00:00",
-          "views": 5571,
+          "views": 5575,
           "likes": 82,
           "isRedundant": false
         }
