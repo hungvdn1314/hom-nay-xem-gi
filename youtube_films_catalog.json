@@ -6,7 +6,7 @@
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-13T10:15:39.730625+00:00",
+    "lastUpdated": "2026-12-13T10:30:42.046937+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -310,6 +310,95 @@
     }
   ],
   "films": [
+    {
+      "id": "film_879",
+      "title": "Phần 1, Ông Bố Thức Tỉnh Hệ Thống Trở Thành Võ Giả, Tu Vi Vĩnh Viễn Cao Hơn Con Trai 5 Cảnh Giới",
+      "channelId": "hh3dtrungquoc",
+      "channelName": "Anime 3D Trung Quốc",
+      "channelUrl": "https://www.youtube.com/@HH3dTrungQuocAI",
+      "playlistUrl": null,
+      "totalParts": 4,
+      "partsStr": "4 phần",
+      "totalDurationSec": 34140,
+      "totalDurationStr": "9 giờ 29 phút",
+      "totalViews": 106715,
+      "totalLikes": 2275,
+      "review": "Ông Bố Thức Tỉnh Hệ Thống Trở Thành Võ Giả, Tu Vi Vĩnh Viễn Cao Hơn Con Trai 5 Cảnh Giới — Tuyển tập hoạt hình 3D đặc sắc từ kênh Anime 3D Trung Quốc.",
+      "genres": [
+        "Cao võ / Dị năng",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/VwgK9LdDGZM/hqdefault.jpg",
+      "publishedAt": "2026-11-11T04:53:59.404293+00:00",
+      "updatedAt": "2026-12-13T10:24:43+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Phần 1, Ông Bố Thức Tỉnh Hệ Thống Trở Thành Võ Giả, Tu Vi Vĩnh Viễn Cao Hơn Con Trai 5 Cảnh Giới",
+          "url": "https://www.youtube.com/watch?v=VwgK9LdDGZM",
+          "id": "VwgK9LdDGZM",
+          "duration": 8783,
+          "durationStr": "2:26:23",
+          "publishedAt": "2026-11-11T04:53:59.404293+00:00",
+          "views": 106477,
+          "likes": 2231,
+          "isRedundant": false,
+          "channelId": "hh3dtrungquoc",
+          "channelName": "Anime 3D Trung Quốc"
+        },
+        {
+          "index": 2,
+          "label": "Phần 2",
+          "title": "Phần 2, Ông Bố Thức Tỉnh Hệ Thống Trở Thành Võ Giả, Tu Vi Vĩnh Viễn Cao Hơn Con Trai 5 Cảnh Giới",
+          "url": "https://www.youtube.com/watch?v=8rmsfBRvTSk",
+          "id": "8rmsfBRvTSk",
+          "duration": 8867,
+          "durationStr": "2:27:47",
+          "publishedAt": "2026-11-28T07:57:04+00:00",
+          "views": 18,
+          "likes": 3,
+          "isRedundant": false,
+          "channelId": "hh3dtrungquoc",
+          "channelName": "Anime 3D Trung Quốc"
+        },
+        {
+          "index": 3,
+          "label": "Phần 3",
+          "title": "Phần 3, Ông Bố Thức Tỉnh Hệ Thống Trở Thành Võ Giả, Tu Vi Vĩnh Viễn Cao Hơn Con Trai 5 Cảnh Giới",
+          "url": "https://www.youtube.com/watch?v=kfLMemYrBrI",
+          "id": "kfLMemYrBrI",
+          "duration": 8539,
+          "durationStr": "2:22:19",
+          "publishedAt": "2026-12-05T07:46:51+00:00",
+          "views": 136,
+          "likes": 28,
+          "isRedundant": false,
+          "channelId": "hh3dtrungquoc",
+          "channelName": "Anime 3D Trung Quốc"
+        },
+        {
+          "index": 4,
+          "label": "Phần 4",
+          "title": "Phần 4, Ông Bố Thức Tỉnh Hệ Thống Trở Thành Võ Giả, Tu Vi Vĩnh Viễn Cao Hơn Con Trai 5 Cảnh Giới",
+          "url": "https://www.youtube.com/watch?v=uGEJD8WwzQQ",
+          "id": "uGEJD8WwzQQ",
+          "duration": 7951,
+          "durationStr": "2:12:31",
+          "publishedAt": "2026-12-13T10:24:43+00:00",
+          "views": 84,
+          "likes": 13,
+          "isRedundant": false,
+          "channelId": "hh3dtrungquoc",
+          "channelName": "Anime 3D Trung Quốc"
+        }
+      ],
+      "channelIds": [
+        "hh3dtrungquoc"
+      ],
+      "subGenres": []
+    },
     {
       "id": "film_10073",
       "title": "23 GIỜ 28 THỎA MÃN | Xuyên Không Thành Thư Sinh - Dùng Tài Học Làm Giàu, Khuấy Đảo Quan Trường",
@@ -3598,7 +3687,7 @@
       "thumbnail": "https://i2.ytimg.com/vi/me7osg2eGJs/hqdefault.jpg",
       "publishedAt": "2026-12-12T10:26:44+00:00",
       "updatedAt": "2026-12-12T10:26:44+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -25297,80 +25386,6 @@
           "likes": 687,
           "isRedundant": false
         }
-      ],
-      "subGenres": []
-    },
-    {
-      "id": "film_879",
-      "title": "Phần 1, Ông Bố Thức Tỉnh Hệ Thống Trở Thành Võ Giả, Tu Vi Vĩnh Viễn Cao Hơn Con Trai 5 Cảnh Giới",
-      "channelId": "hh3dtrungquoc",
-      "channelName": "Anime 3D Trung Quốc",
-      "channelUrl": "https://www.youtube.com/@HH3dTrungQuocAI",
-      "playlistUrl": null,
-      "totalParts": 3,
-      "partsStr": "3 phần",
-      "totalDurationSec": 26189,
-      "totalDurationStr": "7 giờ 16 phút",
-      "totalViews": 106631,
-      "totalLikes": 2262,
-      "review": "Ông Bố Thức Tỉnh Hệ Thống Trở Thành Võ Giả, Tu Vi Vĩnh Viễn Cao Hơn Con Trai 5 Cảnh Giới — Tuyển tập hoạt hình 3D đặc sắc từ kênh Anime 3D Trung Quốc.",
-      "genres": [
-        "Cao võ / Dị năng",
-        "Hệ thống / Thức tỉnh"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/VwgK9LdDGZM/hqdefault.jpg",
-      "publishedAt": "2026-11-11T04:53:59.404293+00:00",
-      "updatedAt": "2026-12-05T07:46:51+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 1",
-          "title": "Phần 1, Ông Bố Thức Tỉnh Hệ Thống Trở Thành Võ Giả, Tu Vi Vĩnh Viễn Cao Hơn Con Trai 5 Cảnh Giới",
-          "url": "https://www.youtube.com/watch?v=VwgK9LdDGZM",
-          "id": "VwgK9LdDGZM",
-          "duration": 8783,
-          "durationStr": "2:26:23",
-          "publishedAt": "2026-11-11T04:53:59.404293+00:00",
-          "views": 106477,
-          "likes": 2231,
-          "isRedundant": false,
-          "channelId": "hh3dtrungquoc",
-          "channelName": "Anime 3D Trung Quốc"
-        },
-        {
-          "index": 2,
-          "label": "Phần 2",
-          "title": "Phần 2, Ông Bố Thức Tỉnh Hệ Thống Trở Thành Võ Giả, Tu Vi Vĩnh Viễn Cao Hơn Con Trai 5 Cảnh Giới",
-          "url": "https://www.youtube.com/watch?v=8rmsfBRvTSk",
-          "id": "8rmsfBRvTSk",
-          "duration": 8867,
-          "durationStr": "2:27:47",
-          "publishedAt": "2026-11-28T07:57:04+00:00",
-          "views": 18,
-          "likes": 3,
-          "isRedundant": false,
-          "channelId": "hh3dtrungquoc",
-          "channelName": "Anime 3D Trung Quốc"
-        },
-        {
-          "index": 3,
-          "label": "Phần 3",
-          "title": "Phần 3, Ông Bố Thức Tỉnh Hệ Thống Trở Thành Võ Giả, Tu Vi Vĩnh Viễn Cao Hơn Con Trai 5 Cảnh Giới",
-          "url": "https://www.youtube.com/watch?v=kfLMemYrBrI",
-          "id": "kfLMemYrBrI",
-          "duration": 8539,
-          "durationStr": "2:22:19",
-          "publishedAt": "2026-12-05T07:46:51+00:00",
-          "views": 136,
-          "likes": 28,
-          "isRedundant": false,
-          "channelId": "hh3dtrungquoc",
-          "channelName": "Anime 3D Trung Quốc"
-        }
-      ],
-      "channelIds": [
-        "hh3dtrungquoc"
       ],
       "subGenres": []
     },
@@ -153022,7 +153037,7 @@
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 7200,
       "totalDurationStr": "2 giờ 00 phút",
-      "totalViews": 5582,
+      "totalViews": 5580,
       "totalLikes": 82,
       "review": "Today, let's explore the episode | Transmigrating to the Beast Taming World, Possessing an SSSS-Level God-Level Evolution System",
       "genres": [
@@ -153046,7 +153061,7 @@
           "duration": 7200,
           "durationStr": "2:00:00",
           "publishedAt": "2026-11-02T00:00:00+00:00",
-          "views": 5582,
+          "views": 5580,
           "likes": 82,
           "isRedundant": false
         }
