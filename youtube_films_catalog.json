@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 9819,
+    "totalFilms": 9820,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-13T16:30:53.564810+00:00",
+    "lastUpdated": "2026-12-13T16:45:54.835837+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -92,7 +92,7 @@
       "id": "mycherrysub",
       "name": "MyCherrySub",
       "url": "https://www.youtube.com/@MyCherrySub",
-      "filmCount": 519,
+      "filmCount": 520,
       "groupId": "group_mycherrysub",
       "groupName": "Hệ Thống MyCherrySub"
     },
@@ -310,6 +310,47 @@
     }
   ],
   "films": [
+    {
+      "id": "film_10089",
+      "title": "[Full 1] Xuyên Không Diễn Vai Phản Diện Rồi Giả Chớt Nghỉ Hưu Ai Ngờ Nữ Chính Biết Hết | MyCherrySub",
+      "channelId": "mycherrysub",
+      "channelName": "MyCherrySub",
+      "channelUrl": "https://www.youtube.com/@MyCherrySub",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 10313,
+      "totalDurationStr": "2 giờ 51 phút",
+      "totalViews": 192,
+      "totalLikes": 18,
+      "review": "📽Phim: [Full 1] Xuyên Không Diễn Vai Phản Diện Rồi Giả Chớt Nghỉ Hưu Ai Ngờ Nữ Chính Biết Hết! | MyCherrySub Tóm tắt: Nam chính Lục Yến Từ bị trói buộc với hệ thống \"Giả Chết Giữ Mạng\", bắt buộc phải duy trì hình tượng ác thiếu ngang ngược ở Kinh Hải suốt 5 năm. Anh chỉ cần đi hết các tình tiết cốt lõi, chờ nam chính nguyên tác Diệp Thần xuống núi rồi...",
+      "genres": [
+        "Đô thị / Ngôn tình",
+        "Xuyên không / Trọng sinh"
+      ],
+      "subGenres": [
+        "Phản diện / Đọc tâm / Hài hước"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/RKQ31zDjz7g/hqdefault.jpg",
+      "publishedAt": "2026-12-13T16:31:53+00:00",
+      "updatedAt": "2026-12-13T16:31:53+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "[Full 1] Xuyên Không Diễn Vai Phản Diện Rồi Giả Chớt Nghỉ Hưu Ai Ngờ Nữ Chính Biết Hết | MyCherrySub",
+          "url": "https://www.youtube.com/watch?v=RKQ31zDjz7g",
+          "id": "RKQ31zDjz7g",
+          "duration": 10313,
+          "durationStr": "2:51:53",
+          "publishedAt": "2026-12-13T16:31:53+00:00",
+          "views": 192,
+          "likes": 18,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_10088",
       "title": "8 GIỜ 05 | Công Chúa Phế Vật Sở Hữu Hai Linh Hồn - Tỷ Muội Cùng Nhau Nghịch Thiên Tu Tiên!",
