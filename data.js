@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 9805,
+    "totalFilms": 9806,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-13T11:01:12.638231+00:00",
+    "lastUpdated": "2026-12-13T11:15:38.946035+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -130,7 +130,7 @@ window.FILMS_DATA = {
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 831
+      "filmCount": 832
     },
     {
       "id": "naophangtutien",
@@ -310,6 +310,47 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_10075",
+      "title": "12 GIỜ 10 THỎA MÃN | Đại Sư Giả Thức Tỉnh Hệ Thống Chư Thiên - Phá Bỏ Giới Hạn, Mạnh Lên Vô Hạn",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 43845,
+      "totalDurationStr": "12 giờ 10 phút",
+      "totalViews": 556,
+      "totalLikes": 35,
+      "review": "( Cảnh giới : 📌 Tóm Tắt Phim: Tế Bào Của Ta Thôn Phệ Vạn Giới 🔥 Nam chính vốn là một đại sư võ thuật trên mạng, không ngờ lại bị người khác tìm đến khiêu chiến với số tiền cược lên tới một triệu. Ngay khi đứng trước nguy cơ mất hết danh tiếng, hắn bất ngờ thức tỉnh hệ thống thần bí. 💎 Hệ Thống Cải Mệnh Chư Thiên cho phép hắn tiến vào những thế giới khác...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "subGenres": [
+        "Tiến hóa quái thú / Ngự thú"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/mjF31BdzXSI/hqdefault.jpg",
+      "publishedAt": "2026-12-13T11:00:28+00:00",
+      "updatedAt": "2026-12-13T11:00:28+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "12 GIỜ 10 THỎA MÃN | Đại Sư Giả Thức Tỉnh Hệ Thống Chư Thiên - Phá Bỏ Giới Hạn, Mạnh Lên Vô Hạn",
+          "url": "https://www.youtube.com/watch?v=mjF31BdzXSI",
+          "id": "mjF31BdzXSI",
+          "duration": 43845,
+          "durationStr": "12:10:45",
+          "publishedAt": "2026-12-13T11:00:28+00:00",
+          "views": 556,
+          "likes": 35,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_10074",
       "title": "【Xuyên Không Đến Dị Giới: Ta Không Muốn Làm Quân Cờ Của Chư Thần, Dùng Vĩnh Hằng, Lật Đổ Cả Bàn Cờ!】",
@@ -3645,7 +3686,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i1.ytimg.com/vi/DrJdexEfLd0/hqdefault.jpg",
       "publishedAt": "2026-12-12T11:09:44+00:00",
       "updatedAt": "2026-12-12T11:09:44+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -153075,7 +153116,7 @@ window.FILMS_DATA = {
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 7200,
       "totalDurationStr": "2 giờ 00 phút",
-      "totalViews": 5578,
+      "totalViews": 5582,
       "totalLikes": 82,
       "review": "Today, let's explore the episode | Transmigrating to the Beast Taming World, Possessing an SSSS-Level God-Level Evolution System",
       "genres": [
@@ -153099,7 +153140,7 @@ window.FILMS_DATA = {
           "duration": 7200,
           "durationStr": "2:00:00",
           "publishedAt": "2026-11-02T00:00:00+00:00",
-          "views": 5578,
+          "views": 5582,
           "likes": 82,
           "isRedundant": false
         }
