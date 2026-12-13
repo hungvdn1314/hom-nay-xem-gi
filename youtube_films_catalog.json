@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 9792,
+    "totalFilms": 9794,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-13T04:45:43.264769+00:00",
+    "lastUpdated": "2026-12-13T05:00:49.250383+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -130,7 +130,7 @@
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 825
+      "filmCount": 826
     },
     {
       "id": "naophangtutien",
@@ -194,7 +194,7 @@
       "id": "mianhstudio",
       "name": "Mị Ảnh Studio",
       "url": "https://www.youtube.com/@M%E1%BB%8B%E1%BA%A2nhStudio",
-      "filmCount": 37,
+      "filmCount": 38,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -310,6 +310,88 @@
     }
   ],
   "films": [
+    {
+      "id": "film_10062",
+      "title": "14 GIỜ 24 THỎA MÃN | Bị Kéo Vào Trò Chơi Kinh Dị - Thức Tỉnh Hệ Thống, Tiêu Tiền Tăng Quỷ Khí",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 51873,
+      "totalDurationStr": "14 giờ 24 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "( Cảnh giới : 📌 Tóm Tắt Phim: 🔥 Trần Tầm bất ngờ bị trò chơi kinh dị lựa chọn, đưa vào thế giới tồn tại vô số quỷ vật và những quy tắc sinh tử. Để tìm kiếm tung tích cha mẹ mất tích, hắn quyết tâm khám phá bí mật của thế giới này. 💰 May mắn sở hữu hệ thống cung cấp 9 vạn ức quỷ tệ, Trần Tầm phát hiện mỗi lần tiêu tiền đúng điều kiện đều có thể nhận thêm...",
+      "genres": [
+        "Quỷ dị / Linh dị",
+        "Trò chơi / Phó bản"
+      ],
+      "subGenres": [
+        "Quy tắc quái đàm / Kinh dị"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/EzuY2-IKG4Q/hqdefault.jpg",
+      "publishedAt": "2026-12-13T05:00:03+00:00",
+      "updatedAt": "2026-12-13T05:00:03+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "14 GIỜ 24 THỎA MÃN | Bị Kéo Vào Trò Chơi Kinh Dị - Thức Tỉnh Hệ Thống, Tiêu Tiền Tăng Quỷ Khí",
+          "url": "https://www.youtube.com/watch?v=EzuY2-IKG4Q",
+          "id": "EzuY2-IKG4Q",
+          "duration": 51873,
+          "durationStr": "14:24:33",
+          "publishedAt": "2026-12-13T05:00:03+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_10063",
+      "title": "Full Phần 1 |【Cuộc Đời Còn Có Cách Chơi Khác: Tôi Dựa Vào Danh Sách Nhiệm Vụ Để Nghịch Tập Đổi Đời!】",
+      "channelId": "mianhstudio",
+      "channelName": "Mị Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@M%E1%BB%8B%E1%BA%A2nhStudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 8557,
+      "totalDurationStr": "2 giờ 22 phút",
+      "totalViews": 13,
+      "totalLikes": 0,
+      "review": "🎬 【Cuộc Đời Còn Có Cách Chơi Khác: Tôi Dựa Vào Danh Sách Nhiệm Vụ Để Nghịch Tập Đổi Đời!】 📋✨ Nếu cuộc đời cũng giống như một trò chơi, nơi mỗi nhiệm vụ hoàn thành đều mang đến cơ hội thay đổi vận mệnh thì sẽ ra sao? Nhân vật chính bất ngờ có được một danh sách nhiệm vụ đặc biệt, mở ra con đường phát triển hoàn toàn khác biệt. Thay vì chấp nhận cuộc sống...",
+      "genres": [
+        "Đô thị / Ngôn tình",
+        "Trò chơi / Phó bản"
+      ],
+      "subGenres": [
+        "Thần hào / Vả mặt"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/aPUXHbOD2J8/hqdefault.jpg",
+      "publishedAt": "2026-12-13T04:37:54+00:00",
+      "updatedAt": "2026-12-13T04:37:54+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full Phần 1 |【Cuộc Đời Còn Có Cách Chơi Khác: Tôi Dựa Vào Danh Sách Nhiệm Vụ Để Nghịch Tập Đổi Đời!】",
+          "url": "https://www.youtube.com/watch?v=aPUXHbOD2J8",
+          "id": "aPUXHbOD2J8",
+          "duration": 8557,
+          "durationStr": "2:22:37",
+          "publishedAt": "2026-12-13T04:37:54+00:00",
+          "views": 13,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_10061",
       "title": "FULL 13H | MÙA 1- 6 | Tiệm Cầm Đồ Tà Vật, Ta Chỉ Thu Nhận Những Món Đồ Mang Lời Nguyền!",
@@ -3748,7 +3830,7 @@
       "thumbnail": "https://i.ytimg.com/vi/kp5XCV5mLRE/hqdefault.jpg",
       "publishedAt": "2026-12-12T05:00:22+00:00",
       "updatedAt": "2026-12-12T05:00:22+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3790,7 +3872,7 @@
       "thumbnail": "https://i.ytimg.com/vi/D-7fMYWvQf4/hqdefault.jpg",
       "publishedAt": "2026-11-28T00:00:00+00:00",
       "updatedAt": "2026-12-12T05:00:22+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3848,7 +3930,7 @@
       "thumbnail": "https://i.ytimg.com/vi/Qg1MmeXpY60/hqdefault.jpg",
       "publishedAt": "2026-12-12T04:46:37+00:00",
       "updatedAt": "2026-12-12T04:46:37+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -152536,7 +152618,7 @@
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 7200,
       "totalDurationStr": "2 giờ 00 phút",
-      "totalViews": 5564,
+      "totalViews": 5562,
       "totalLikes": 82,
       "review": "Today, let's explore the episode | Transmigrating to the Beast Taming World, Possessing an SSSS-Level God-Level Evolution System",
       "genres": [
@@ -152560,7 +152642,7 @@
           "duration": 7200,
           "durationStr": "2:00:00",
           "publishedAt": "2026-11-02T00:00:00+00:00",
-          "views": 5564,
+          "views": 5562,
           "likes": 82,
           "isRedundant": false
         }
