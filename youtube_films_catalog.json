@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 9804,
+    "totalFilms": 9805,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-13T10:30:42.046937+00:00",
+    "lastUpdated": "2026-12-13T10:45:42.557554+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -194,7 +194,7 @@
       "id": "mianhstudio",
       "name": "Mị Ảnh Studio",
       "url": "https://www.youtube.com/@M%E1%BB%8B%E1%BA%A2nhStudio",
-      "filmCount": 38,
+      "filmCount": 39,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -310,6 +310,44 @@
     }
   ],
   "films": [
+    {
+      "id": "film_10074",
+      "title": "【Xuyên Không Đến Dị Giới: Ta Không Muốn Làm Quân Cờ Của Chư Thần, Dùng Vĩnh Hằng, Lật Đổ Cả Bàn Cờ!】",
+      "channelId": "mianhstudio",
+      "channelName": "Mị Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@M%E1%BB%8B%E1%BA%A2nhStudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 8236,
+      "totalDurationStr": "2 giờ 17 phút",
+      "totalViews": 3,
+      "totalLikes": 1,
+      "review": "🎬 【Xuyên Không Đến Dị Giới: Ta Không Muốn Làm Quân Cờ Của Chư Thần, Dùng Vĩnh Hằng Làm Tiền Cược, Lật Đổ Cả Bàn Cờ!】 ⚔️🌌 Bất ngờ xuyên không đến một thế giới huyền bí nằm dưới sự chi phối của chư thần, nhân vật chính nhận ra vận mệnh của mình chẳng khác nào một quân cờ trên bàn cờ quyền lực. Không cam tâm trở thành công cụ để các vị thần tùy ý thao túng,...",
+      "genres": [
+        "Xuyên không / Trọng sinh"
+      ],
+      "subGenres": [],
+      "thumbnail": "https://i1.ytimg.com/vi/pNUFOTTrRTY/hqdefault.jpg",
+      "publishedAt": "2026-12-13T10:34:27+00:00",
+      "updatedAt": "2026-12-13T10:34:27+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "【Xuyên Không Đến Dị Giới: Ta Không Muốn Làm Quân Cờ Của Chư Thần, Dùng Vĩnh Hằng, Lật Đổ Cả Bàn Cờ!】",
+          "url": "https://www.youtube.com/watch?v=pNUFOTTrRTY",
+          "id": "pNUFOTTrRTY",
+          "duration": 8236,
+          "durationStr": "2:17:16",
+          "publishedAt": "2026-12-13T10:34:27+00:00",
+          "views": 3,
+          "likes": 1,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_879",
       "title": "Phần 1, Ông Bố Thức Tỉnh Hệ Thống Trở Thành Võ Giả, Tu Vi Vĩnh Viễn Cao Hơn Con Trai 5 Cảnh Giới",
@@ -153037,7 +153075,7 @@
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 7200,
       "totalDurationStr": "2 giờ 00 phút",
-      "totalViews": 5580,
+      "totalViews": 5582,
       "totalLikes": 82,
       "review": "Today, let's explore the episode | Transmigrating to the Beast Taming World, Possessing an SSSS-Level God-Level Evolution System",
       "genres": [
@@ -153061,7 +153099,7 @@
           "duration": 7200,
           "durationStr": "2:00:00",
           "publishedAt": "2026-11-02T00:00:00+00:00",
-          "views": 5580,
+          "views": 5582,
           "likes": 82,
           "isRedundant": false
         }
