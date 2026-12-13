@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 9803,
+    "totalFilms": 9804,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-13T10:00:51.114305+00:00",
+    "lastUpdated": "2026-12-13T10:15:39.730625+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -130,7 +130,7 @@
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 830
+      "filmCount": 831
     },
     {
       "id": "naophangtutien",
@@ -310,6 +310,48 @@
     }
   ],
   "films": [
+    {
+      "id": "film_10073",
+      "title": "23 GIỜ 28 THỎA MÃN | Xuyên Không Thành Thư Sinh - Dùng Tài Học Làm Giàu, Khuấy Đảo Quan Trường",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 84491,
+      "totalDurationStr": "23 giờ 28 phút",
+      "totalViews": 321,
+      "totalLikes": 25,
+      "review": "( Cảnh giới : 📌 Tóm Tắt Phim: Tiêu Dao Tiểu Thư Sinh 🔥 Lâm Uyên bất ngờ xuyên không về thời cổ đại, tình cờ cứu được Tô Thanh Nguyệt, đệ nhất tài nữ phủ Giang Ninh. Không ngờ vừa cứu người xong, hắn đã bị hiểu lầm là hái hoa tặc, mở đầu cho hàng loạt tình huống dở khóc dở cười. 📜 Nhờ kiến thức hiện đại cùng tài học và khả năng ứng biến, Lâm Uyên từng...",
+      "genres": [
+        "Xuyên không / Trọng sinh",
+        "Đô thị / Ngôn tình"
+      ],
+      "subGenres": [
+        "Tổng tài / Hào môn / Học đường",
+        "Cung đấu / Triều đình / Cổ đại"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/YbVsTlqdOA0/hqdefault.jpg",
+      "publishedAt": "2026-12-13T10:00:10+00:00",
+      "updatedAt": "2026-12-13T10:00:10+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "23 GIỜ 28 THỎA MÃN | Xuyên Không Thành Thư Sinh - Dùng Tài Học Làm Giàu, Khuấy Đảo Quan Trường",
+          "url": "https://www.youtube.com/watch?v=YbVsTlqdOA0",
+          "id": "YbVsTlqdOA0",
+          "duration": 84491,
+          "durationStr": "23:28:11",
+          "publishedAt": "2026-12-13T10:00:10+00:00",
+          "views": 321,
+          "likes": 25,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_10072",
       "title": "10 GIỜ 32 THỎA MÃN | Xuyên Không Sở Hữu Luyện Đan Thánh Thể - Kỹ Năng Viên Mãn Có Thể Tiến Hóa",
@@ -152980,7 +153022,7 @@
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 7200,
       "totalDurationStr": "2 giờ 00 phút",
-      "totalViews": 5575,
+      "totalViews": 5582,
       "totalLikes": 82,
       "review": "Today, let's explore the episode | Transmigrating to the Beast Taming World, Possessing an SSSS-Level God-Level Evolution System",
       "genres": [
@@ -153004,7 +153046,7 @@
           "duration": 7200,
           "durationStr": "2:00:00",
           "publishedAt": "2026-11-02T00:00:00+00:00",
-          "views": 5575,
+          "views": 5582,
           "likes": 82,
           "isRedundant": false
         }
