@@ -1,7 +1,7 @@
-# Brand & Design System: Hôm Nay Xem Gì (Ambient Cinema · Hybrid A + B)
+# Brand & Design System: Hôm Nay Xem Gì (Ambient Cinema · PA 1 Clean Gallery)
 
-> Version: 5.2.0 (Official Production Release)  
-> Aesthetic Persona: Ambient Cinema (Editorial Dark Obsidian + Frosted Command Dock + Sticky Sidebar Rail)  
+> Version: 5.3.0 (Official Production Release)  
+> Aesthetic Persona: Ambient Cinema (Editorial Dark Obsidian + Calm Command Dock + 4-Tab Popover Filter Drawer + Full-Width 3-Column Gallery)  
 > Brand Mark: Custom Clapperboard 3D · Play-AI Emblem (`logo.svg` + `icons/`)
 
 ---
@@ -31,9 +31,9 @@
    - **Full-Screen `100dvh` MUBI Minimalist Cinema Hero (`#spotlightHeroShell`)**: Dual-layer cross-fading full-bleed artwork + `18s` Ken Burns drift, unboxed top-left Clapperboard 3D brand signature (`.hero-brand-mark`), lower-left editorial column (kicker + 2-line title + 4–5 line extracted `extractCleanPlotSummary` plot synopsis + solo `[ ▶ Xem Ngay ]` CTA), MUBI 6-title hairline rail (`#spotlightTitleRail`) with `7s` crimson tick progress & accessible pause control (`#btnSpotlightPause`), and bare bottom scroll cue (`Cuộn xuống để xem thêm nội dung ↓`).
    - **2-Zone Compositor Scroll & Scroll-Revealed Header**: `#siteHeader` & `.mobile-bottom-bar` stay hidden (`is-hero-hidden` + `inert`) while viewing Hero (`scrollY < 0.52 * H`) and slide cleanly into view upon scrolling down into `#browseWorkspace` (`#continueShelf` + `#catalogSection`). Decisive `scrollToCinemaZone` snaps Hero ↔ Browse without getting stuck midway while keeping catalog scrolling 100% free.
    - **Catalog Workspace (`#catalogSection`)**:
-     - **Option B Horizontal Sticky Command Dock (`#commandDock`)**: Quick scopes (`Tất Cả`, `Mới 24h`, `Bảng XH`, `Cày Đêm >6h`, `Series Dài`, `Phim 1 Tập`, `Tủ Phim`) + result count + Sort & Timeframe selects.
-     - **Option A Sticky Left Attribute Sidebar (`248px`, `#appSidebar`)**: `Thể Loại 3D` with tabular mono counts + `Bất kỳ`/`Tất cả` multi-genre toggle, searchable 16-niche `CHỦ ĐỀ CHI TIẾT` micro-genre chips (`Sinh tồn xa lộ / Xe cộ`, `Đô thị âm nhạc / Showbiz`, etc., floating parent-matching niches to top), `Thời Lượng` chips, `Nguồn Studio` popover trigger. Collapses into native Popover `#mobileFilterDrawer` at `<= 1024px`.
-     - **Right 3-Column Cinema Grid (`#cardsWidescreenGrid`)**: Clean 16:9 posters, concise mono metadata, hover-reveal bottom strip (`Xem Tập 1` + `Chi Tiết`), locked `min-height: 780px; overflow-anchor: none;`.
-6. **Component Style**: `10px` card radius, `6px` crisp button radius, `>= 44px` hero CTAs, native `popover="auto"` Studio Directory & Filter Drawers.
+     - **Calm Horizontal Sticky Command Dock (`#commandDock`)**: 4 core modes (`Tất Cả`, `Mới 24h`, `Bảng XH`, `Tủ Phim`) + live result count + single `XẾP` select + primary `Bộ Lọc` trigger (`popovertarget="mobileFilterDrawer"`) with active condition count pill (`#filterActiveCount`).
+     - **Unified 4-Tab Native Popover Filter Drawer (`#mobileFilterDrawer`)**: Replaces both the static left sidebar and separate studio drawer with one clean 4-tab drawer (`Thể Loại` | `Ngách` | `Thời Lượng` | `Kênh`). Only one panel is visible at a time (`[hidden]`-switched), keeping 10-genre multi-select (`Bất kỳ`/`Tất cả`), searchable 16-niche `CHỦ ĐỀ CHI TIẾT`, Duration/Format/Timeframe chips, and 46-channel studio directory organized cleanly. Context triggers (`#btnChannelsDrawer`, `#btnLbChannels`, `#mobileBottomBar` `46 Kênh`) open the drawer directly on the matching tab via `data-open-filter-tab`.
+     - **Full-Width 3-Column Cinema Gallery (`#cardsWidescreenGrid`)**: Full-container-width 3-column grid on desktop (2-col tablet, 1-col mobile) with clean framed `#111116` cards: zero overlaid badges/buttons on the 16:9 poster (`card-thumbnail-box` contains only crisp `<img>` + fallback + slim `3px` progress track if watching), dedicated `.card-top-meta` bar above titles (`MỚI`/rank/time left, duration + `Chi Tiết` info + `Lưu` bookmark right), **100% unclipped full `.card-title`**, and quiet channel/views/parts footer. Continue Watching cards (`.continue-card`), Leaderboard chart rows (`.chart-row-card` with segmented crimson controls, Top 1/2/3 Gold/Silver/Bronze ranks, zero-overlay thumbnails, unclipped titles, and inline Info/Save buttons), `#randomModal` (`random` / `detail` modes), `#theaterModal` (pinned header, 2-group toolbar, inline telemetry/tags/inset synopsis, Obsidian episode capsules, zero-overlay related cards), `#notificationPopover`, `#qrModal`, empty states, and `.mobile-bottom-bar` all strictly share the same `#060608`/`#111116`/`#F43F5E` tokens and clean poster-first anatomy.
+6. **Component Style**: `--radius-card: 12px`, `--radius-btn: 8px`, `--radius-modal: 16px`, `>= 44px` hero/modal CTAs, native `popover="auto"` Unified 4-Tab Filter Drawer.
 7. **Mood & Vibe**: Obsidian Cinema Screening Room (Apple TV+ / Criterion / MUBI restraint).
-8. **Density**: 4 / 10 (Airy 3-column 16:9 gallery frames paired with scannable tabular metadata).
+8. **Density**: 3 / 10 (Uncluttered 3-column 16:9 gallery frames, zero poster overlays, progressive tabbed filtering).

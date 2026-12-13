@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="style.css?v=20261208_135848">
+  <link rel="stylesheet" href="style.css?v=20261213_184500">
   <link rel="icon" type="image/svg+xml" href="icons/favicon.svg">
   <link rel="icon" href="icons/favicon.ico" sizes="48x48">
   <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
@@ -55,7 +55,7 @@
           <kbd class="key-hint" title="Bấm phím '/' để tìm nhanh">/</kbd>
         </div>
 
-        <button type="button" class="hdr-act-btn" id="btnChannelsDrawer" popovertarget="channelDrawer" aria-controls="channelDrawer">
+        <button type="button" class="hdr-act-btn" id="btnChannelsDrawer" popovertarget="mobileFilterDrawer" aria-controls="mobileFilterDrawer" data-open-filter-tab="channels">
           <svg class="icon hdr-icon" viewBox="0 0 24 24"><rect x="3" y="3" width="7.5" height="7.5" rx="2"></rect><rect x="13.5" y="3" width="7.5" height="7.5" rx="2"></rect><rect x="3" y="13.5" width="7.5" height="7.5" rx="2"></rect><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="2"></rect></svg>
           <span id="channelLabel">46 Kênh</span>
         </button>
@@ -101,44 +101,123 @@
     </div>
   </header>
 
-  <!-- NATIVE POPOVER: STUDIO DIRECTORY (MULTI-SELECT & GROUPED CHANNELS) -->
-  <aside id="channelDrawer" class="v3-drawer" popover="auto" aria-label="Danh sách kênh 3D">
+  <!-- NATIVE POPOVER: UNIFIED 4-TAB FILTER DRAWER -->
+  <aside id="mobileFilterDrawer" class="v3-drawer" popover="auto" aria-label="Bộ lọc kho phim 3D">
     <div class="v3-drawer-head">
       <div>
-        <div class="v3-drawer-kicker">CHỌN NHIỀU STUDIO NGUỒN</div>
-        <h2 class="v3-drawer-title">Chọn Kênh Phát Hành</h2>
-      </div>
-      <button type="button" class="v3-icon-btn" popovertarget="channelDrawer" popovertargetaction="hide" aria-label="Đóng danh sách kênh">
-        <svg class="icon icon-sm" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
-      </button>
-    </div>
-    <input type="search" id="channelSearchInput" class="v3-drawer-search" placeholder="Lọc nhanh tên kênh hoặc studio con..." aria-label="Lọc nhanh tên kênh">
-    <div class="v3-drawer-toolbar" id="channelDrawerToolbar">
-      <span id="channelSelectionSummary">Đang hiện: Tất cả kênh</span>
-      <button type="button" class="v3-clear-link hidden" id="btnClearChannels">Bỏ chọn</button>
-    </div>
-    <nav class="v3-drawer-list" id="channelNavList" aria-label="Danh sách kênh"></nav>
-    <div class="v3-drawer-foot">
-      <button type="button" class="v3-apply-btn" id="btnApplyChannels" popovertarget="channelDrawer" popovertargetaction="hide">Xem kết quả</button>
-    </div>
-  </aside>
-
-  <!-- NATIVE POPOVER: MULTI-SELECT GENRE & DURATION DRAWER -->
-  <aside id="mobileFilterDrawer" class="v3-drawer v3-drawer-left" popover="auto" aria-label="Bộ lọc kho phim">
-    <div class="v3-drawer-head">
-      <div>
-        <div class="v3-drawer-kicker">CHỌN NHIỀU THỂ LOẠI</div>
-        <h2 class="v3-drawer-title">Thể Loại &amp; Thời Lượng</h2>
+        <div class="v3-drawer-kicker">BỘ LỌC KHO PHIM</div>
+        <h2 class="v3-drawer-title">Lọc Phim 3D</h2>
       </div>
       <button type="button" class="v3-icon-btn" popovertarget="mobileFilterDrawer" popovertargetaction="hide" aria-label="Đóng bộ lọc">
         <svg class="icon icon-sm" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
       </button>
     </div>
-    <div class="v3-drawer-toolbar" id="mobileFilterToolbar">
-      <span id="mobileFilterSummary">Tích chọn nhiều thể loại cùng lúc</span>
-      <button type="button" class="v3-clear-link hidden" id="btnClearGenresDrawer">Bỏ chọn</button>
+
+    <div class="v3-filter-tabs" id="filterDrawerTabs" role="tablist" aria-label="Nhóm bộ lọc">
+      <button type="button" class="v3-filter-tab active" data-filter-tab="genres" role="tab" aria-selected="true">
+        <span>Thể Loại</span>
+        <span class="ftab-badge hidden" data-ftab-badge="genres">0</span>
+      </button>
+      <button type="button" class="v3-filter-tab" data-filter-tab="subgenres" role="tab" aria-selected="false">
+        <span>Ngách</span>
+        <span class="ftab-badge hidden" data-ftab-badge="subgenres">0</span>
+      </button>
+      <button type="button" class="v3-filter-tab" data-filter-tab="format" role="tab" aria-selected="false">
+        <span>Thời Lượng</span>
+        <span class="ftab-badge hidden" data-ftab-badge="format">0</span>
+      </button>
+      <button type="button" class="v3-filter-tab" data-filter-tab="channels" role="tab" aria-selected="false">
+        <span>Kênh</span>
+        <span class="ftab-badge hidden" data-ftab-badge="channels">0</span>
+      </button>
     </div>
-    <div class="v3-mobile-filter-body" id="mobileFilterBody"></div>
+
+    <div class="v3-drawer-toolbar" id="mobileFilterToolbar">
+      <span id="mobileFilterSummary">Chọn bộ lọc theo từng nhóm</span>
+      <button type="button" class="v3-clear-link hidden" id="btnClearGenresDrawer">Đặt lại tất cả</button>
+    </div>
+
+    <div class="v3-mobile-filter-body" id="mobileFilterBody">
+      <!-- TAB 1: THỂ LOẠI CHÍNH -->
+      <div class="v3-filter-panel" data-filter-panel="genres" role="tabpanel">
+        <div class="side-head-row">
+          <h3 class="side-kicker">THỂ LOẠI 3D</h3>
+          <div class="genre-mode-toggle hidden" id="genreMatchModeToggle" role="group" aria-label="Kiểu khớp nhiều thể loại">
+            <button type="button" class="genre-mode-btn active" data-genre-mode="or" title="Hiện phim thuộc ít nhất 1 thể loại đã chọn">Bất kỳ</button>
+            <button type="button" class="genre-mode-btn" data-genre-mode="and" title="Chỉ hiện phim có đủ tất cả thể loại đã chọn">Tất cả</button>
+          </div>
+        </div>
+        <nav class="side-list" id="genreNavList" aria-label="Danh mục thể loại"></nav>
+      </div>
+
+      <!-- TAB 2: 16 CHỦ ĐỀ NGÁCH -->
+      <div class="v3-filter-panel" data-filter-panel="subgenres" role="tabpanel" hidden>
+        <div class="side-head-row">
+          <h3 class="side-kicker">CHỦ ĐỀ CHI TIẾT</h3>
+          <button type="button" class="side-clear-mini hidden" data-clear-subgenres="1">Bỏ chọn</button>
+        </div>
+        <div class="side-mini-search">
+          <svg class="icon icon-xs side-search-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+          <input type="search" class="subgenre-search-input" data-subgenre-search="1" placeholder="Tìm ngách (xa lộ, âm nhạc...)" aria-label="Tìm chủ đề chi tiết" autocomplete="off">
+        </div>
+        <div class="side-subgenre-chips" id="subGenreNavList" data-subgenre-list="1" aria-label="Danh mục chủ đề chi tiết"></div>
+      </div>
+
+      <!-- TAB 3: THỜI LƯỢNG, ĐỊNH DẠNG & THỜI GIAN ĐĂNG -->
+      <div class="v3-filter-panel" data-filter-panel="format" role="tabpanel" hidden>
+        <section class="side-group">
+          <h3 class="side-kicker">THỜI LƯỢNG</h3>
+          <div class="filter-chip-grid" id="sidebarDurationChips">
+            <button type="button" class="side-dur-chip active" data-duration="all">Tất cả</button>
+            <button type="button" class="side-dur-chip" data-duration="short">&lt; 1.5h</button>
+            <button type="button" class="side-dur-chip" data-duration="medium">1.5h - 3h</button>
+            <button type="button" class="side-dur-chip" data-duration="long">3h - 6h</button>
+            <button type="button" class="side-dur-chip" data-duration="marathon">&gt; 6h Cày đêm</button>
+          </div>
+          <select id="durationSelect" class="sr-only" aria-label="Lọc theo thời lượng phim">
+            <option value="all">Mọi thời lượng</option>
+            <option value="short">Ngắn (dưới 1,5 giờ)</option>
+            <option value="medium">Vừa (1,5 - 3 giờ)</option>
+            <option value="long">Dài (3 - 6 giờ)</option>
+            <option value="marathon">Cày đêm (trên 6 giờ)</option>
+          </select>
+        </section>
+
+        <section class="side-group">
+          <h3 class="side-kicker">ĐỊNH DẠNG PHẦN</h3>
+          <div class="filter-chip-grid" id="filterFormatChips">
+            <button type="button" class="side-dur-chip active" data-format="all">Tất cả</button>
+            <button type="button" class="side-dur-chip" data-format="multipart">Series nhiều phần</button>
+            <button type="button" class="side-dur-chip" data-format="single">Phim 1 tập Full</button>
+          </div>
+        </section>
+
+        <section class="side-group">
+          <h3 class="side-kicker">THỜI GIAN ĐĂNG</h3>
+          <div class="filter-chip-grid" id="filterTimeChips">
+            <button type="button" class="side-dur-chip active" data-time-range="all">Mọi lúc</button>
+            <button type="button" class="side-dur-chip" data-time-range="day">24 giờ</button>
+            <button type="button" class="side-dur-chip" data-time-range="week">7 ngày</button>
+            <button type="button" class="side-dur-chip" data-time-range="month">30 ngày</button>
+            <button type="button" class="side-dur-chip" data-time-range="year">Năm nay</button>
+          </div>
+          <select id="timeRangeSelect" class="sr-only" aria-label="Khoảng thời gian">
+            <option value="all">Mọi lúc</option>
+            <option value="day">24 giờ</option>
+            <option value="week">7 ngày</option>
+            <option value="month">30 ngày</option>
+            <option value="year">Năm nay</option>
+          </select>
+        </section>
+      </div>
+
+      <!-- TAB 4: KÊNH STUDIO -->
+      <div class="v3-filter-panel" data-filter-panel="channels" role="tabpanel" hidden>
+        <input type="search" id="channelSearchInput" class="v3-drawer-search" placeholder="Lọc nhanh tên kênh hoặc studio con..." aria-label="Lọc nhanh tên kênh">
+        <nav class="v3-drawer-list" id="channelNavList" aria-label="Danh sách kênh"></nav>
+      </div>
+    </div>
+
     <div class="v3-drawer-foot">
       <button type="button" class="v3-apply-btn" id="btnApplyMobileFilter" popovertarget="mobileFilterDrawer" popovertargetaction="hide">Xem kết quả</button>
     </div>
@@ -202,7 +281,7 @@
     <!-- HYBRID A+B CATALOG WORKSPACE (COMMAND DOCK + STICKY ATTRIBUTE SIDEBAR + 3-COL GRID) -->
     <section class="container catalog-section" id="catalogSection" aria-label="Kho phim hoạt hình 3D">
 
-      <!-- OPTION B: STICKY HORIZONTAL COMMAND DOCK (Quick Modes + Count + Sort/Time) -->
+      <!-- CALM STICKY COMMAND DOCK (4 Core Modes + Count + Sort + 4-Tab Bộ Lọc Trigger) -->
       <div class="command-dock" id="commandDock">
         <div class="category-tabs-group" id="categoryTabsGroup" role="tablist" aria-label="Chế độ xem kho phim">
           <button type="button" class="tab-pill active" data-tab="all">Tất Cả</button>
@@ -211,18 +290,10 @@
             <span class="tab-badge-recent" id="tabRecentBadge">0</span>
           </button>
           <button type="button" class="tab-pill" data-tab="leaderboard">Bảng XH</button>
-          <button type="button" class="tab-pill" data-tab="hot">Cày Đêm &gt;6h</button>
-          <button type="button" class="tab-pill" data-tab="multipart">Series Dài</button>
-          <button type="button" class="tab-pill" data-tab="single">Phim 1 Tập</button>
           <button type="button" class="tab-pill" data-tab="favorites">Tủ Phim</button>
         </div>
 
         <div class="dock-right-tools">
-          <button type="button" class="mobile-filter-trigger" id="btnMobileFilterDrawer" popovertarget="mobileFilterDrawer">
-            <svg class="icon icon-xs" viewBox="0 0 24 24"><line x1="4" y1="21" x2="4" y2="14"></line><line x1="4" y1="10" x2="4" y2="3"></line><line x1="12" y1="21" x2="12" y2="12"></line><line x1="12" y1="8" x2="12" y2="3"></line><line x1="20" y1="21" x2="20" y2="16"></line><line x1="20" y1="12" x2="20" y2="3"></line></svg>
-            <span>Lọc Thể Loại</span>
-          </button>
-
           <span class="feed-count-summary" id="feedCountSummary">Đang nạp kho phim...</span>
 
           <div class="dock-selects" id="inlineFilterBar">
@@ -235,77 +306,18 @@
                 <option value="duration">Cày đêm (Dài nhất)</option>
               </select>
             </label>
-            <label class="select-pill">
-              <span class="select-lbl">LÚC</span>
-              <select id="timeRangeSelect" aria-label="Khoảng thời gian">
-                <option value="all">Mọi lúc</option>
-                <option value="day">24 giờ</option>
-                <option value="week">7 ngày</option>
-                <option value="month">30 ngày</option>
-                <option value="year">Năm nay</option>
-              </select>
-            </label>
           </div>
+
+          <button type="button" class="mobile-filter-trigger" id="btnMobileFilterDrawer" popovertarget="mobileFilterDrawer" aria-controls="mobileFilterDrawer" data-open-filter-tab="genres">
+            <svg class="icon icon-xs" viewBox="0 0 24 24"><polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"></polygon></svg>
+            <span>Bộ Lọc</span>
+            <span class="filter-active-badge hidden" id="filterActiveCount">0</span>
+          </button>
         </div>
       </div>
 
-      <!-- 2-COLUMN WORKSPACE: OPTION A STICKY SIDEBAR + 3-COLUMN CATALOG FEED -->
+      <!-- PA 1: FULL-WIDTH 3-COLUMN CATALOG WORKSPACE -->
       <div class="app-layout">
-
-        <!-- OPTION A: STICKY ATTRIBUTE SIDEBAR (Genres · Duration · Studio) -->
-        <aside class="app-sidebar" id="appSidebar" aria-label="Bộ lọc thuộc tính">
-          <section class="side-group">
-            <div class="side-head-row">
-              <h2 class="side-kicker">THỂ LOẠI 3D</h2>
-              <div class="genre-mode-toggle hidden" id="genreMatchModeToggle" role="group" aria-label="Kiểu khớp nhiều thể loại">
-                <button type="button" class="genre-mode-btn active" data-genre-mode="or" title="Hiện phim thuộc ít nhất 1 thể loại đã chọn">Bất kỳ</button>
-                <button type="button" class="genre-mode-btn" data-genre-mode="and" title="Chỉ hiện phim có đủ tất cả thể loại đã chọn">Tất cả</button>
-              </div>
-            </div>
-            <nav class="side-list" id="genreNavList" aria-label="Danh mục thể loại"></nav>
-          </section>
-
-          <section class="side-group side-subgenre-group">
-            <div class="side-head-row">
-              <h2 class="side-kicker">CHỦ ĐỀ CHI TIẾT</h2>
-              <button type="button" class="side-clear-mini hidden" data-clear-subgenres="1">Bỏ chọn</button>
-            </div>
-            <div class="side-mini-search">
-              <svg class="icon icon-xs side-search-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
-              <input type="search" class="subgenre-search-input" data-subgenre-search="1" placeholder="Tìm ngách (xa lộ, âm nhạc...)" aria-label="Tìm chủ đề chi tiết" autocomplete="off">
-            </div>
-            <div class="side-subgenre-chips" id="subGenreNavList" data-subgenre-list="1" aria-label="Danh mục chủ đề chi tiết"></div>
-            <button type="button" class="side-expand-btn hidden" data-toggle-subgenres="1">Xem tất cả chủ đề</button>
-          </section>
-
-          <section class="side-group">
-            <h2 class="side-kicker">THỜI LƯỢNG</h2>
-            <div class="side-duration-chips" id="sidebarDurationChips">
-              <button type="button" class="side-dur-chip active" data-duration="all">Tất cả</button>
-              <button type="button" class="side-dur-chip" data-duration="short">&lt; 1.5h</button>
-              <button type="button" class="side-dur-chip" data-duration="medium">1.5h - 3h</button>
-              <button type="button" class="side-dur-chip" data-duration="long">3h - 6h</button>
-              <button type="button" class="side-dur-chip" data-duration="marathon">&gt; 6h</button>
-            </div>
-            <select id="durationSelect" class="sr-only" aria-label="Lọc theo thời lượng phim">
-              <option value="all">Mọi thời lượng</option>
-              <option value="short">Ngắn (dưới 1,5 giờ)</option>
-              <option value="medium">Vừa (1,5 - 3 giờ)</option>
-              <option value="long">Dài (3 - 6 giờ)</option>
-              <option value="marathon">Cày đêm (trên 6 giờ)</option>
-            </select>
-          </section>
-
-          <section class="side-group">
-            <h2 class="side-kicker">NGUỒN STUDIO</h2>
-            <button type="button" class="side-studio-btn" id="sidebarStudioBtn" popovertarget="channelDrawer">
-              <span id="sidebarStudioLabel">Tất cả 46 kênh</span>
-              <svg class="icon icon-xs" viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"></polyline></svg>
-            </button>
-          </section>
-        </aside>
-
-        <!-- RIGHT 3-COLUMN CATALOG FEED -->
         <section class="app-feed" id="appFeed">
           <div class="active-scope-badges hidden" id="activeScopeBadges"></div>
 
@@ -333,11 +345,11 @@
               </div>
 
               <div class="lb-scope-selects">
-                <button type="button" class="lb-scope-btn" id="btnLbChannels" popovertarget="channelDrawer">
+                <button type="button" class="lb-scope-btn" id="btnLbChannels" popovertarget="mobileFilterDrawer" data-open-filter-tab="channels">
                   <span id="lbChannelBtnLabel">Tất cả 46 kênh</span>
                   <svg class="icon icon-xs" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"></polyline></svg>
                 </button>
-                <button type="button" class="lb-scope-btn" id="btnLbGenres" popovertarget="mobileFilterDrawer">
+                <button type="button" class="lb-scope-btn" id="btnLbGenres" popovertarget="mobileFilterDrawer" data-open-filter-tab="genres">
                   <span id="lbGenreBtnLabel">Tất cả thể loại</span>
                   <svg class="icon icon-xs" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"></polyline></svg>
                 </button>
@@ -380,13 +392,13 @@
     </div>
   </footer>
 
-  <!-- SCREENING ROOM MODAL PLAYER -->
+  <!-- SCREENING ROOM MODAL PLAYER (PA 1 Obsidian Clean Anatomy) -->
   <div class="cinema-modal" id="theaterModal" role="dialog" aria-modal="true" aria-labelledby="modalFilmTitle">
     <div class="modal-dim-backdrop" id="modalBackdrop"></div>
     <div class="cinema-dialog-shell">
       <div class="cinema-dialog-head">
         <div class="cinema-title-stack">
-          <span class="cinema-channel-kicker" id="modalChannelKicker">REVIEW PHIM</span>
+          <span class="cinema-channel-kicker" id="modalChannelKicker">ĐANG PHÁT</span>
           <h2 class="cinema-film-title" id="modalFilmTitle">Tên phim đang chiếu</h2>
         </div>
         <button type="button" class="cinema-close-circle" id="modalCloseBtn" aria-label="Đóng rạp chiếu">
@@ -394,135 +406,176 @@
         </button>
       </div>
 
-      <div class="cinema-screen-wrap">
-        <button type="button" class="btn-ambient-undim hidden" id="btnAmbientUndim" title="Bật lại đèn rạp">
-          <svg class="icon icon-xs" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line></svg>
-          <span>Bật đèn</span>
-        </button>
-        <div class="auto-next-overlay hidden" id="autoNextOverlay">
-          <div class="auto-next-card">
-            <div class="auto-next-header">
-              <span class="auto-next-pill">TỰ ĐỘNG CHUYỂN TẬP</span>
-              <span class="auto-next-timer" id="autoNextTimer">5s</span>
-            </div>
-            <p class="auto-next-title" id="autoNextTitle">Đang chuyển sang tập tiếp theo...</p>
-            <div class="auto-next-actions">
-              <button type="button" class="btn-autonext-cancel" id="btnAutoNextCancel">Hủy</button>
-              <button type="button" class="btn-autonext-now" id="btnAutoNextNow">Xem Ngay</button>
-            </div>
-          </div>
-        </div>
-        <iframe
-          id="youtubeIframe"
-          src=""
-          title="YouTube Video Player"
-          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-          allowfullscreen
-        ></iframe>
-      </div>
-
-      <div class="cinema-dialog-body">
-        <div class="player-toolbar">
-          <button type="button" class="player-nav-btn" id="btnPrevEp"><svg class="icon icon-xs" viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"></polyline></svg><span>Tập trước</span></button>
-          <button type="button" class="player-nav-btn is-primary" id="btnNextEp"><span>Tập tiếp</span><svg class="icon icon-xs" viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"></polyline></svg></button>
-          <button type="button" class="player-nav-btn is-toggle active" id="btnToggleAutoNext"><svg class="icon icon-xs" viewBox="0 0 24 24"><polygon points="5 4 15 12 5 20 5 4"></polygon><line x1="19" y1="5" x2="19" y2="19"></line></svg><span>Tự chuyển tập</span></button>
-          <button type="button" class="player-nav-btn is-toggle" id="btnTheaterWide"><svg class="icon icon-xs" viewBox="0 0 24 24"><polyline points="15 3 21 3 21 9"></polyline><polyline points="9 21 3 21 3 15"></polyline><line x1="21" y1="3" x2="14" y2="10"></line><line x1="3" y1="21" x2="10" y2="14"></line></svg><span>Rạp rộng</span></button>
-          <button type="button" class="player-nav-btn is-toggle" id="btnAmbientDim"><svg class="icon icon-xs" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg><span>Tắt đèn</span></button>
-          <button type="button" class="player-nav-btn" id="btnQrCode"><svg class="icon icon-xs" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect></svg><span>TV / Mobile</span></button>
-          <button type="button" class="player-nav-btn" id="btnShareFilm"><svg class="icon icon-xs" viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line></svg><span>Chia sẻ</span></button>
-          <a class="player-nav-btn" id="btnOpenYoutube" href="#" target="_blank" rel="noopener noreferrer"><svg class="icon icon-xs" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg><span>YouTube</span></a>
-        </div>
-
-        <div class="player-info">
-          <div class="player-tags" id="modalTags"></div>
-          <p class="player-synopsis" id="modalSynopsis"></p>
-        </div>
-
-        <div class="episodes-bar-head">
-          <div class="episodes-heading">
-            <svg class="icon icon-xs" viewBox="0 0 24 24"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
-            <span>DANH SÁCH TẬP PHIM</span>
-            <span class="episodes-badge-count" id="modalEpCounter">1 Tập</span>
-          </div>
-          <button type="button" class="btn-modal-bookmark" id="btnModalBookmark">
-            <svg class="icon icon-xs" viewBox="0 0 24 24"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path></svg>
-            <span>Lưu Vào Tủ Phim</span>
+      <div class="cinema-dialog-scroll">
+        <div class="cinema-screen-wrap">
+          <button type="button" class="btn-ambient-undim hidden" id="btnAmbientUndim" title="Bật lại đèn rạp">
+            <svg class="icon icon-xs" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line></svg>
+            <span>Bật đèn</span>
           </button>
+          <div class="auto-next-overlay hidden" id="autoNextOverlay">
+            <div class="auto-next-card">
+              <div class="auto-next-header">
+                <span class="auto-next-pill">TỰ ĐỘNG CHUYỂN TẬP</span>
+                <span class="auto-next-timer" id="autoNextTimer">5s</span>
+              </div>
+              <p class="auto-next-title" id="autoNextTitle">Đang chuyển sang tập tiếp theo...</p>
+              <div class="auto-next-actions">
+                <button type="button" class="btn-autonext-cancel" id="btnAutoNextCancel">Hủy</button>
+                <button type="button" class="btn-autonext-now" id="btnAutoNextNow">Xem Ngay</button>
+              </div>
+            </div>
+          </div>
+          <iframe
+            id="youtubeIframe"
+            src=""
+            title="YouTube Video Player"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowfullscreen
+          ></iframe>
         </div>
 
-        <div class="episode-capsules-grid" id="modalEpMatrix"></div>
+        <div class="cinema-dialog-body">
+          <div class="player-toolbar">
+            <div class="player-nav-group">
+              <button type="button" class="player-nav-btn" id="btnPrevEp"><svg class="icon icon-xs" viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"></polyline></svg><span>Tập trước</span></button>
+              <button type="button" class="player-nav-btn is-primary" id="btnNextEp"><span>Tập tiếp</span><svg class="icon icon-xs" viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"></polyline></svg></button>
+              <button type="button" class="btn-modal-bookmark" id="btnModalBookmark">
+                <svg class="icon icon-xs" viewBox="0 0 24 24"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path></svg>
+                <span>Lưu</span>
+              </button>
+            </div>
+            <div class="player-util-group">
+              <button type="button" class="player-nav-btn is-toggle active" id="btnToggleAutoNext"><svg class="icon icon-xs" viewBox="0 0 24 24"><polygon points="5 4 15 12 5 20 5 4"></polygon><line x1="19" y1="5" x2="19" y2="19"></line></svg><span>Tự chuyển</span></button>
+              <button type="button" class="player-nav-btn is-toggle hide-mobile" id="btnTheaterWide"><svg class="icon icon-xs" viewBox="0 0 24 24"><polyline points="15 3 21 3 21 9"></polyline><polyline points="9 21 3 21 3 15"></polyline><line x1="21" y1="3" x2="14" y2="10"></line><line x1="3" y1="21" x2="10" y2="14"></line></svg><span>Rạp rộng</span></button>
+              <button type="button" class="player-nav-btn is-toggle" id="btnAmbientDim"><svg class="icon icon-xs" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg><span>Tắt đèn</span></button>
+              <button type="button" class="player-nav-btn" id="btnQrCode"><svg class="icon icon-xs" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect></svg><span>QR</span></button>
+              <button type="button" class="player-nav-btn" id="btnShareFilm"><svg class="icon icon-xs" viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line></svg><span>Chia sẻ</span></button>
+              <a class="player-nav-btn" id="btnOpenYoutube" href="#" target="_blank" rel="noopener noreferrer"><svg class="icon icon-xs" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg><span>YouTube</span></a>
+            </div>
+          </div>
 
-        <div class="related-block" id="relatedBlock">
-          <div class="episodes-heading"><span id="relatedTitle">PHIM 3D CÙNG THỂ LOẠI</span></div>
-          <div class="related-row" id="relatedRow"></div>
+          <div class="player-info">
+            <div class="random-sub-meta player-sub-meta">
+              <div class="player-sub-left">
+                <button type="button" class="random-channel-chip" id="modalChannelChip" data-scope-channel="">—</button>
+                <span class="card-duration-inline" id="modalStatDuration">—</span>
+                <span class="card-duration-inline" id="modalStatParts">—</span>
+              </div>
+              <div class="random-metrics-inline">
+                <span class="random-metric-item" id="modalStatViewsWrap">
+                  <svg class="icon icon-xs" viewBox="0 0 24 24"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path><circle cx="12" cy="12" r="3"></circle></svg>
+                  <span id="modalStatViews">0</span>
+                  <span>xem</span>
+                </span>
+                <span class="random-metric-item" id="modalStatLikesWrap">
+                  <svg class="icon icon-xs" viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+                  <span id="modalStatLikes">0</span>
+                  <span>thích</span>
+                </span>
+              </div>
+            </div>
+
+            <div class="player-tags" id="modalTags"></div>
+
+            <div class="random-synopsis-wrap">
+              <div class="random-synopsis-label">TÓM TẮT NỘI DUNG</div>
+              <p class="random-synopsis-text" id="modalSynopsis"></p>
+            </div>
+          </div>
+
+          <section class="episodes-section" id="episodesSection" aria-label="Danh sách tập phim">
+            <div class="episodes-bar-head">
+              <div class="episodes-heading">
+                <svg class="icon icon-xs" viewBox="0 0 24 24"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
+                <span>DANH SÁCH TẬP PHIM</span>
+                <span class="episodes-badge-count" id="modalEpCounter">1 Tập</span>
+              </div>
+            </div>
+
+            <div class="episode-capsules-grid" id="modalEpMatrix"></div>
+          </section>
+
+          <div class="related-block" id="relatedBlock">
+            <div class="episodes-heading"><span id="relatedTitle">PHIM 3D CÙNG THỂ LOẠI</span></div>
+            <div class="related-row" id="relatedRow"></div>
+          </div>
         </div>
       </div>
     </div>
   </div>
 
-  <!-- DETAIL / RANDOMIZER SPOTLIGHT MODAL -->
-  <div class="random-modal" id="randomModal" role="dialog" aria-modal="true" aria-labelledby="randomFilmTitle">
+  <!-- DETAIL / RANDOMIZER SPOTLIGHT MODAL (PA 1 Obsidian Clean Anatomy) -->
+  <div class="random-modal" id="randomModal" role="dialog" aria-modal="true" aria-labelledby="randomFilmTitle" data-mode="random">
     <div class="random-backdrop" id="randomBackdrop"></div>
     <div class="random-dialog">
       <div class="random-modal-head">
-        <span class="random-kicker">
-          <svg class="icon icon-xs" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><circle cx="9" cy="9" r="1.5" fill="currentColor"></circle><circle cx="15" cy="15" r="1.5" fill="currentColor"></circle></svg>
-          <span>CHI TIẾT &amp; ĐỀ CỬ PHIM 3D</span>
+        <span class="random-kicker" id="randomModalKicker">
+          <span class="random-kicker-icon" id="randomKickerIcon" aria-hidden="true">
+            <svg class="icon icon-xs" viewBox="0 0 24 24"><path d="M12 2.5C12.8 7.5 16.5 11.2 21.5 12C16.5 12.8 12.8 16.5 12 21.5C11.2 16.5 7.5 12.8 2.5 12C7.5 11.2 11.2 7.5 12 2.5Z" fill="currentColor" stroke="none"></path></svg>
+          </span>
+          <span id="randomKickerText">ĐỀ CỬ NGẪU NHIÊN</span>
         </span>
         <button type="button" class="cinema-close-circle" id="btnCloseRandom" aria-label="Đóng chi tiết phim">
           <svg class="icon icon-sm" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
         </button>
       </div>
 
-      <div class="random-thumb-box">
-        <img id="randomThumbImg" class="random-thumb-img" src="" alt="Poster phim gợi ý">
-        <div class="card-vignette"></div>
-        <div class="card-parts-stamp" id="randomPartsBadge">1 Phần</div>
-        <div class="card-update-pill hidden" id="randomTimeBadge"></div>
-        <div class="card-duration-badge" id="randomDurationBadge">
-          <svg class="icon icon-xs clock-icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
-          <span>Đang cập nhật</span>
-        </div>
-      </div>
-
-      <div class="random-card-body">
-        <h3 class="random-film-title" id="randomFilmTitle">Đang chọn phim...</h3>
-        <div class="random-tags-row" id="randomTagsRow"></div>
-
-        <div class="random-stats-grid" id="randomStatsGrid">
-          <div class="random-stat-box">
-            <span class="rs-label">Thời lượng</span>
-            <strong class="rs-value" id="randomStatDuration">-</strong>
-          </div>
-          <div class="random-stat-box">
-            <span class="rs-label">Số tập</span>
-            <strong class="rs-value" id="randomStatParts">-</strong>
-          </div>
-          <div class="random-stat-box">
-            <span class="rs-label">Lượt xem</span>
-            <strong class="rs-value" id="randomStatViews">-</strong>
-          </div>
-          <div class="random-stat-box">
-            <span class="rs-label">Lượt thích</span>
-            <strong class="rs-value" id="randomStatLikes">-</strong>
+      <div class="random-dialog-scroll">
+        <div class="random-thumb-box">
+          <img id="randomThumbImg" class="random-thumb-img" src="" alt="Poster phim">
+          <div class="card-thumb-fallback" id="randomThumbFallback" aria-hidden="true">
+            <svg class="icon icon-md" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="3" rx="2"></rect><polygon points="10 8 16 12 10 16 10 8" fill="currentColor"></polygon></svg>
           </div>
         </div>
 
-        <div class="random-synopsis-wrap">
-          <div class="random-synopsis-label">Tóm tắt nội dung</div>
-          <p class="random-synopsis-text" id="randomFilmSynopsis"></p>
-        </div>
+        <div class="random-card-body">
+          <div class="card-top-meta random-top-meta">
+            <div class="card-top-left" id="randomMetaLeft"></div>
+            <div class="card-top-right">
+              <span class="card-duration-inline" id="randomStatDuration">—</span>
+              <span class="card-duration-inline" id="randomStatParts">—</span>
+            </div>
+          </div>
 
-        <div class="random-actions">
-          <button type="button" class="btn-play-suggestion" id="btnRandomWatchNow">
-            <svg class="icon icon-sm" viewBox="0 0 24 24"><polygon points="5 3 19 12 5 21 5 3" fill="currentColor"></polygon></svg>
-            <span>Xem Ngay Tập 1</span>
-          </button>
-          <button type="button" class="btn-roll-again" id="btnRandomRollAgain">Đổi Phim Khác</button>
-          <button type="button" class="btn-random-bookmark" id="btnRandomBookmark" title="Lưu theo dõi phim">
-            <svg class="icon icon-sm" viewBox="0 0 24 24"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path></svg>
-            <span>Lưu</span>
-          </button>
+          <h3 class="random-film-title" id="randomFilmTitle">Đang chọn phim...</h3>
+
+          <div class="random-sub-meta">
+            <button type="button" class="random-channel-chip" id="randomChannelChip" data-scope-channel="">—</button>
+            <div class="random-metrics-inline">
+              <span class="random-metric-item" id="randomStatViewsWrap">
+                <svg class="icon icon-xs" viewBox="0 0 24 24"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path><circle cx="12" cy="12" r="3"></circle></svg>
+                <span id="randomStatViews">0</span>
+                <span>xem</span>
+              </span>
+              <span class="random-metric-item" id="randomStatLikesWrap">
+                <svg class="icon icon-xs" viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+                <span id="randomStatLikes">0</span>
+                <span>thích</span>
+              </span>
+            </div>
+          </div>
+
+          <div class="random-tags-row" id="randomTagsRow"></div>
+
+          <div class="random-synopsis-wrap">
+            <div class="random-synopsis-label">TÓM TẮT NỘI DUNG</div>
+            <p class="random-synopsis-text" id="randomFilmSynopsis"></p>
+          </div>
+
+          <div class="random-actions">
+            <button type="button" class="btn-play-suggestion" id="btnRandomWatchNow">
+              <svg class="icon icon-sm" viewBox="0 0 24 24"><polygon points="5 3 19 12 5 21 5 3" fill="currentColor"></polygon></svg>
+              <span>Xem Ngay</span>
+            </button>
+            <button type="button" class="btn-roll-again" id="btnRandomRollAgain">
+              <svg class="icon icon-xs" viewBox="0 0 24 24"><polyline points="23 4 23 10 17 10"></polyline><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"></path></svg>
+              <span>Đổi Phim Khác</span>
+            </button>
+            <button type="button" class="btn-random-bookmark" id="btnRandomBookmark" title="Lưu theo dõi phim">
+              <svg class="icon icon-sm" viewBox="0 0 24 24"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path></svg>
+              <span>Lưu</span>
+            </button>
+          </div>
         </div>
       </div>
     </div>
@@ -568,7 +621,7 @@
       <svg class="icon icon-sm" viewBox="0 0 24 24"><line x1="18" y1="20" x2="18" y2="10"></line><line x1="12" y1="20" x2="12" y2="4"></line><line x1="6" y1="20" x2="6" y2="14"></line></svg>
       <span>Bảng XH</span>
     </button>
-    <button type="button" class="dock-item" popovertarget="channelDrawer">
+    <button type="button" class="dock-item" popovertarget="mobileFilterDrawer" data-open-filter-tab="channels">
       <svg class="icon icon-sm" viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="14" rx="2"></rect><polyline points="17 2 12 6 7 2"></polyline></svg>
       <span id="mobileDockChannelLabel">46 Kênh</span>
     </button>
@@ -579,6 +632,6 @@
   </nav>
 
   <script src="data.js?v=20261208_140500"></script>
-  <script src="app.js?v=20261208_140500"></script>
+  <script src="app.js?v=20261213_183500"></script>
 </body>
 </html>

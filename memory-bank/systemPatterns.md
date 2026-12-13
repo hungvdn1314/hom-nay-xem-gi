@@ -1,7 +1,7 @@
 # System Patterns — Hôm Nay Xem Gì (24h Live Feed & Notification Engine Edition)
 
 ## Architecture
-- **Design Philosophy**: Ambient Cinema Hybrid (`#060608` Obsidian Cinema + Sticky Horizontal Command Dock + Sticky Vertical Attribute Sidebar + 3-Column Cinema Grid) with bespoke `logo.svg` 3D Cinema Prism brand mark.
+- **Design Philosophy**: Ambient Cinema (`#060608` Obsidian Cinema + Full-Width 3-Column Clean Gallery + Calm 4-Tab Command Dock + Unified 4-Tab Native Popover Filter Drawer) with bespoke `logo.svg` Clapperboard 3D emblem.
 - **Core Design Tokens**:
   - Background Canvas: Obsidian `#060608` (`--bg-surface: #111116`, `--bg-elevated: #1A1A22`)
   - Primary Accent: Cinema Crimson `#F43F5E`, High-Contrast CTA `#FFFFFF` on `#060608`
@@ -9,7 +9,9 @@
   - Typography: `Space Grotesk` (display headings), `Be Vietnam Pro` (body), `JetBrains Mono` (metadata & tabular counts)
 - **Catalog Filtering & Zero-Jump Architecture**:
   - `#spotlightHeroShell` remains mounted permanently (never toggled off on filter clicks).
-  - Horizontal `#commandDock` holds mode tabs (`all`, `recent24h`, `leaderboard`, `hot`, `multipart`, `single`, `favorites`), result count, Sort & Timeframe selects; vertical `#appSidebar` holds `Thể Loại 3D`, `Thời Lượng`, and `Nguồn Studio` (`popovertarget="channelDrawer"`), collapsing into `#mobileFilterDrawer` at `<= 1024px`.
+  - Horizontal `#commandDock` holds 4 core mode tabs (`all`, `recent24h`, `leaderboard`, `favorites`), live count, Sort select (`#sortBySelect`), and unified `Bộ Lọc` trigger (`#btnMobileFilterDrawer` opening `#mobileFilterDrawer`).
+  - Unified `#mobileFilterDrawer` (`popover="auto"`) organizes all filters into **4 exclusive tabs** (`#filterDrawerTabs`: `genres`, `subgenres`, `format`, `channels` via `setFilterDrawerTab`) with `[data-open-filter-tab]` deep tab routing from header `46 Kênh`, Leaderboard buttons, and `#mobileBottomBar`.
+  - **Uniform Component System (`v5.3.0`)**: `--radius-card: 12px`, `--radius-btn: 8px`, `--radius-modal: 16px`. Continue Watching `.continue-card`, Leaderboard `.chart-row-card` (segmented crimson controls, Gold/Silver/Bronze rank accents, zero-overlay thumbnails, full titles, stacked mobile cards), `#randomModal` (`random`/`detail`), `#theaterModal` (pinned header, `.cinema-dialog-scroll`, 2-group toolbar), `#qrModal` (`z-index: 992`), `#notificationPopover`, and `.empty-state-box` all share Obsidian surfaces and native thumbnail fallbacks (`__hmxgThumbLoad`/`__hmxgThumbError`).
 
 ## New Feature Subsystems (Full-Screen Cinema Hero + Scroll-Revealed Navigation)
 - **Full-Screen `100dvh` MUBI Spotlight Hero (`#spotlightHeroShell`, `.cinema-stage`)**: Dual-layer `#spotlightBgA` / `#spotlightBgB` cross-fade backdrop (`contain: layout paint style`), `18s` Ken Burns drift (auto-paused during scrolling via `body.is-scroll-gliding` and when `body.is-hero-paused`), unboxed `.hero-brand-mark` top-left logo fading out smoothly on browse scroll, clean story synopsis extracted via `extractCleanPlotSummary` (prioritizing rich-story films in `getSpotlightCandidates`), single `Xem Ngay` CTA (`data-spotlight-watch`), MUBI 6-title hairline rail (`#spotlightTitleRail`), `#btnSpotlightPause` (WCAG 2.2.2), and `#btnHeroExplore` (`Cuộn xuống để xem thêm nội dung`).

@@ -39,6 +39,8 @@
     history: [],
     progress: {},
     durationFilter: 'all',
+    formatFilter: 'all',
+    activeFilterTab: 'genres',
     currentPlayingFilm: null,
     currentPlayingPartIndex: 1,
     randomCandidate: null,
@@ -88,7 +90,7 @@
     if (el.randomModal?.classList.contains('active')) return true;
     if (el.qrModal?.classList.contains('active')) return true;
     try {
-      if (el.channelDrawer?.matches(':popover-open') || el.mobileFilterDrawer?.matches(':popover-open')) return true;
+      if (el.mobileFilterDrawer?.matches(':popover-open')) return true;
     } catch (e) {}
     return false;
   }
@@ -312,15 +314,15 @@
   function cacheDomElements() {
     el.siteHeader = document.getElementById('siteHeader');
     el.catalogSection = document.getElementById('catalogSection');
-    el.channelDrawer = document.getElementById('channelDrawer');
     el.channelSearchInput = document.getElementById('channelSearchInput');
-    el.channelSelectionSummary = document.getElementById('channelSelectionSummary');
-    el.btnClearChannels = document.getElementById('btnClearChannels');
-    el.btnApplyChannels = document.getElementById('btnApplyChannels');
     el.channelLabel = document.getElementById('channelLabel');
-    el.sidebarStudioLabel = document.getElementById('sidebarStudioLabel');
     el.sidebarDurationChips = document.getElementById('sidebarDurationChips');
+    el.filterFormatChips = document.getElementById('filterFormatChips');
+    el.filterTimeChips = document.getElementById('filterTimeChips');
     el.mobileFilterDrawer = document.getElementById('mobileFilterDrawer');
+    el.filterDrawerTabs = document.getElementById('filterDrawerTabs');
+    el.btnMobileFilterDrawer = document.getElementById('btnMobileFilterDrawer');
+    el.filterActiveCount = document.getElementById('filterActiveCount');
     el.mobileFilterSummary = document.getElementById('mobileFilterSummary');
     el.btnClearGenresDrawer = document.getElementById('btnClearGenresDrawer');
     el.btnApplyMobileFilter = document.getElementById('btnApplyMobileFilter');
@@ -394,6 +396,14 @@
     el.modalCloseBtn = document.getElementById('modalCloseBtn');
     el.modalFilmTitle = document.getElementById('modalFilmTitle');
     el.modalChannelKicker = document.getElementById('modalChannelKicker');
+    el.modalChannelChip = document.getElementById('modalChannelChip');
+    el.modalStatDuration = document.getElementById('modalStatDuration');
+    el.modalStatParts = document.getElementById('modalStatParts');
+    el.modalStatViewsWrap = document.getElementById('modalStatViewsWrap');
+    el.modalStatViews = document.getElementById('modalStatViews');
+    el.modalStatLikesWrap = document.getElementById('modalStatLikesWrap');
+    el.modalStatLikes = document.getElementById('modalStatLikes');
+    el.episodesSection = document.getElementById('episodesSection');
     el.youtubeIframe = document.getElementById('youtubeIframe');
     el.modalEpCounter = document.getElementById('modalEpCounter');
     el.modalEpMatrix = document.getElementById('modalEpMatrix');
@@ -418,18 +428,22 @@
     el.btnCopyQrUrl = document.getElementById('btnCopyQrUrl');
     el.btnCopyQrUrlText = document.getElementById('btnCopyQrUrlText');
 
-    // Random Modal
+    // Random / Detail Modal
     el.randomModal = document.getElementById('randomModal');
     el.randomBackdrop = document.getElementById('randomBackdrop');
     el.btnCloseRandom = document.getElementById('btnCloseRandom');
+    el.randomKickerIcon = document.getElementById('randomKickerIcon');
+    el.randomKickerText = document.getElementById('randomKickerText');
     el.randomThumbImg = document.getElementById('randomThumbImg');
-    el.randomPartsBadge = document.getElementById('randomPartsBadge');
-    el.randomTimeBadge = document.getElementById('randomTimeBadge');
-    el.randomDurationBadge = document.getElementById('randomDurationBadge');
+    el.randomThumbFallback = document.getElementById('randomThumbFallback');
+    el.randomMetaLeft = document.getElementById('randomMetaLeft');
     el.randomFilmTitle = document.getElementById('randomFilmTitle');
+    el.randomChannelChip = document.getElementById('randomChannelChip');
     el.randomTagsRow = document.getElementById('randomTagsRow');
     el.randomStatDuration = document.getElementById('randomStatDuration');
     el.randomStatParts = document.getElementById('randomStatParts');
+    el.randomStatViewsWrap = document.getElementById('randomStatViewsWrap');
+    el.randomStatLikesWrap = document.getElementById('randomStatLikesWrap');
     el.randomStatViews = document.getElementById('randomStatViews');
     el.randomStatLikes = document.getElementById('randomStatLikes');
     el.randomFilmSynopsis = document.getElementById('randomFilmSynopsis');
@@ -1372,11 +1386,11 @@
     if (!state.notifications || state.notifications.length === 0) {
       el.notifListContainer.innerHTML = `
         <div class="notif-empty">
-          <div style="display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; border-radius: 12px; background: var(--sky-50); color: var(--sky-500); margin-bottom: 0.65rem;">
+          <div class="notif-empty-icon">
             <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path><path d="M13.73 21a2 2 0 0 1-3.46 0"></path></svg>
           </div>
           <p style="font-weight: 700; color: var(--text-primary); margin-bottom: 0.25rem;">Chưa có thông báo tập mới</p>
-          <p style="font-size: 0.75rem;">Hãy bấm nút trái tim để theo dõi các bộ phim bạn yêu thích. Khi có tập mới, bạn sẽ nhận được thông báo ngay tại đây!</p>
+          <p style="font-size: 0.75rem;">Hãy bấm nút Lưu (bookmark) trên phim bạn thích để nhận thông báo ngay khi có tập mới.</p>
         </div>
       `;
       return;
@@ -1384,12 +1398,12 @@
 
     const html = state.notifications.map(item => `
       <div class="notif-item ${item.isRead ? '' : 'unread'}" data-notif-id="${item.id}" data-film-id="${item.filmId}" data-part-index="${item.partIndex}" data-video-id="${escapeHtml(item.videoId || '')}">
-        <img class="notif-thumb" src="${escapeHtml(item.thumbnailUrl)}" alt="${escapeHtml(item.filmTitle)}" onerror="this.src='https://images.unsplash.com/photo-1534447677768-be436bb09401?w=200&auto=format&fit=crop&q=80'">
+        <img class="notif-thumb" src="${escapeHtml(item.thumbnailUrl)}" alt="${escapeHtml(item.filmTitle)}" data-video-id="${escapeHtml(item.videoId || '')}" onload="window.__hmxgThumbLoad && window.__hmxgThumbLoad(this)" onerror="window.__hmxgThumbError && window.__hmxgThumbError(this)">
         <div class="notif-body">
-          <h4 class="notif-title">${escapeHtml(item.filmTitle)}</h4>
+          <h4 class="notif-title">${escapeHtml(cleanCoreTitleClient(item.filmTitle) || item.filmTitle)}</h4>
           <div class="notif-badge-row">
             <span class="notif-part-pill">Vừa ra ${escapeHtml(item.partLabel)}</span>
-            <span>•</span>
+            <span>·</span>
             <span class="notif-channel">${escapeHtml(item.channelName)}</span>
           </div>
           <span class="notif-time">${item.timeAgo}</span>
@@ -1544,17 +1558,7 @@
       });
     }
 
-    const forceAll = Boolean(q || state.showAllSubGenres);
-    let visible = forceAll ? sorted : sorted.slice(0, 8);
-    if (!forceAll && state.selectedSubGenres.size > 0) {
-      const visibleSet = new Set(visible);
-      sorted.forEach(sg => {
-        if (state.selectedSubGenres.has(sg) && !visibleSet.has(sg)) {
-          visible.push(sg);
-          visibleSet.add(sg);
-        }
-      });
-    }
+    const visible = sorted;
 
     const html = visible.length > 0
       ? visible.map(sg => {
@@ -1573,15 +1577,22 @@
 
     containers.forEach(c => { c.innerHTML = html; });
 
-    const showToggle = !q && sorted.length > 8;
-    document.querySelectorAll('[data-toggle-subgenres]').forEach(btn => {
-      btn.classList.toggle('hidden', !showToggle);
-      if (showToggle) {
-        btn.textContent = state.showAllSubGenres ? 'Thu gọn' : `Xem tất cả ${sorted.length} chủ đề`;
-      }
-    });
     document.querySelectorAll('[data-clear-subgenres]').forEach(btn => {
       btn.classList.toggle('hidden', state.selectedSubGenres.size === 0);
+    });
+  }
+
+  function setFilterDrawerTab(tabKey) {
+    const validTabs = ['genres', 'subgenres', 'format', 'channels'];
+    const target = validTabs.includes(tabKey) ? tabKey : 'genres';
+    state.activeFilterTab = target;
+    el.filterDrawerTabs?.querySelectorAll('[data-filter-tab]').forEach(btn => {
+      const act = btn.dataset.filterTab === target;
+      btn.classList.toggle('active', act);
+      btn.setAttribute('aria-selected', String(act));
+    });
+    el.mobileFilterBody?.querySelectorAll('[data-filter-panel]').forEach(panel => {
+      panel.hidden = panel.dataset.filterPanel !== target;
     });
   }
 
@@ -1615,13 +1626,7 @@
 
     renderSubGenreChips();
     renderChannelDrawerList();
-
-    // Mirror sidebar attribute groups inside Multi-Select Genre & Duration Drawer
-    const desktopSidebar = document.getElementById('appSidebar');
-    if (el.mobileFilterBody && desktopSidebar) {
-      el.mobileFilterBody.innerHTML = desktopSidebar.innerHTML;
-    }
-
+    setFilterDrawerTab(state.activeFilterTab);
     populateLeaderboardSelects();
     syncAllScopeControls();
   }
@@ -1744,6 +1749,15 @@
         </button>
       `);
     }
+    if (state.formatFilter !== 'all') {
+      const fmtLabel = state.formatFilter === 'multipart' ? 'Series nhiều phần' : 'Phim 1 tập Full';
+      pills.push(`
+        <button type="button" class="scope-active-chip" data-clear-scope="format" title="Bấm để bỏ lọc định dạng">
+          <span>Định dạng: ${fmtLabel}</span>
+          <span class="scope-clear-x" aria-hidden="true">×</span>
+        </button>
+      `);
+    }
     if (pills.length >= 2) {
       pills.push(`
         <button type="button" class="scope-clear-all-btn" data-clear-all-scopes="1">Xóa tất cả</button>
@@ -1798,12 +1812,14 @@
         continue;
       }
 
-      // 3b. Duration filter
+      // 3b. Duration & Format filters
       if (state.durationFilter !== 'all') {
         const hrs = (film.totalDurationSec || 0) / 3600;
         const bucket = hrs < 1.5 ? 'short' : (hrs < 3 ? 'medium' : (hrs < 6 ? 'long' : 'marathon'));
         if (bucket !== state.durationFilter) continue;
       }
+      if (state.formatFilter === 'multipart' && film.partsCount <= 1) continue;
+      if (state.formatFilter === 'single' && film.partsCount !== 1) continue;
 
       // 4. Time window filter & period views/likes calculation
       const pm = getFilmPeriodMetrics(film, activeTimeWindow);
@@ -1861,9 +1877,6 @@
         ? '0 BỘ PHIM'
         : `${totalCount.toLocaleString('en-US')} BỘ PHIM`;
     }
-    if (el.btnApplyChannels) {
-      el.btnApplyChannels.textContent = `Xem ${totalCount.toLocaleString('en-US')} kết quả`;
-    }
     if (el.btnApplyMobileFilter) {
       el.btnApplyMobileFilter.textContent = `Xem ${totalCount.toLocaleString('en-US')} kết quả`;
     }
@@ -1915,6 +1928,32 @@
     `;
   }
 
+  function resolveCardThumbFallback(imgEl) {
+    if (!imgEl || !imgEl.dataset) return;
+    const videoId = imgEl.dataset.videoId || '';
+    const step = Number(imgEl.dataset.fallbackStep || '0');
+    if (step === 0 && videoId) {
+      imgEl.dataset.fallbackStep = '1';
+      imgEl.src = `https://i.ytimg.com/vi/${videoId}/hqdefault.jpg`;
+      return;
+    }
+    if (step <= 1 && videoId) {
+      imgEl.dataset.fallbackStep = '2';
+      imgEl.src = `https://i.ytimg.com/vi/${videoId}/mqdefault.jpg`;
+      return;
+    }
+    imgEl.style.display = 'none';
+    const overlay = imgEl.parentElement?.querySelector('.card-thumb-fallback');
+    if (overlay) overlay.classList.add('is-visible');
+  }
+
+  window.__hmxgThumbError = resolveCardThumbFallback;
+  window.__hmxgThumbLoad = function (imgEl) {
+    if (imgEl && imgEl.naturalWidth > 0 && imgEl.naturalWidth <= 120) {
+      resolveCardThumbFallback(imgEl);
+    }
+  };
+
   function buildCardMarkup(entry, options = {}) {
     const { film, periodViews, periodLikes, rank } = entry;
     const { showRank = false, extraClass = '' } = options;
@@ -1924,29 +1963,35 @@
     const viewsVal = periodViews !== undefined ? periodViews : (film.totalViews || 0);
     const rankClass = rank === 1 ? 'rank-gold' : (rank === 2 ? 'rank-silver' : (rank === 3 ? 'rank-bronze' : ''));
     const coreTitle = cleanCoreTitleClient(film.title) || film.title;
+    const firstVideoId = (Array.isArray(film.parts) && film.parts[0]?.videoId) || '';
+    const dateLabel = film.recentUpdate?.timeAgo || formatRealTimeAgo(film.updatedAt || film.publishedAt) || '';
 
-    // Watch Progress indicator on card
     const progressEntry = state.progress[film.id];
-    let progressBarMarkup = '';
+    let progressSlimMarkup = '';
+    let progressNoteMarkup = '';
     let hasProgressClass = '';
     if (progressEntry) {
       hasProgressClass = 'has-progress';
       const currentPos = Number.isInteger(progressEntry.pos) ? progressEntry.pos : 0;
       const totalParts = progressEntry.total || film.partsCount || 1;
       const pct = Math.min(100, Math.max(10, Math.round(((currentPos + 1) / totalParts) * 100)));
-      const timeNote = progressEntry.timeSec > 60 ? ` • ${Math.floor(progressEntry.timeSec / 60)}p` : '';
-      progressBarMarkup = `
-        <div class="card-progress-bar-wrap" title="Đang xem ${escapeHtml(progressEntry.label || `Tập ${currentPos + 1}`)} / ${totalParts}">
-          <div class="card-progress-bar-track">
-            <div class="card-progress-bar-fill" style="width: ${pct}%;"></div>
-          </div>
-          <span class="card-progress-label">
-            <span>Đang xem ${escapeHtml(progressEntry.label || `Tập ${currentPos + 1}`)}${totalParts > 1 ? ` / ${totalParts}` : ''}</span>
-            <span>${pct}%${timeNote}</span>
-          </span>
+      const timeNote = progressEntry.timeSec > 60 ? ` · ${Math.floor(progressEntry.timeSec / 60)}p` : '';
+      const epLabel = progressEntry.label || `Tập ${currentPos + 1}`;
+      progressSlimMarkup = `
+        <div class="card-progress-slim" aria-hidden="true">
+          <div class="card-progress-slim-fill" style="width: ${pct}%;"></div>
         </div>
       `;
+      progressNoteMarkup = `
+        <div class="card-progress-note">Đang xem ${escapeHtml(epLabel)}${totalParts > 1 ? ` / ${totalParts}` : ''} · ${pct}%${timeNote}</div>
+      `;
     }
+
+    const leftMetaMarkup = showRank && rank
+      ? `<span class="card-rank-inline ${rankClass}" aria-label="Hạng ${rank}">#${rank}</span>${dateLabel ? `<span class="card-time-inline">· ${escapeHtml(dateLabel)}</span>` : ''}`
+      : hasRecentBadge
+        ? `<span class="card-fresh-inline"><span class="card-fresh-dot"></span>MỚI</span><span class="card-time-inline">· ${escapeHtml(film.recentUpdate.timeAgo)}</span>`
+        : `<span class="card-time-inline">${escapeHtml(dateLabel || 'Cập nhật')}</span>`;
 
     return `
       <article class="film-card ${extraClass} ${rankClass} ${hasProgressClass}" data-film-id="${film.id}" title="${escapeHtml(film.title)}">
@@ -1956,34 +2001,34 @@
             src="${escapeHtml(film.thumbnailUrl)}"
             alt="${escapeHtml(film.title)}"
             loading="lazy"
-            onerror="this.src='https://images.unsplash.com/photo-1534447677768-be436bb09401?w=600&auto=format&fit=crop&q=80'"
+            data-video-id="${escapeHtml(firstVideoId)}"
+            onload="window.__hmxgThumbLoad && window.__hmxgThumbLoad(this)"
+            onerror="window.__hmxgThumbError && window.__hmxgThumbError(this)"
           >
-          <div class="card-vignette"></div>
-
-          ${showRank && rank ? `
-            <div class="card-rank-badge ${rankClass}" aria-label="Hạng ${rank}">#${rank}</div>
-          ` : (hasRecentBadge ? `
-            <div class="card-update-pill" title="Cập nhật ${escapeHtml(film.recentUpdate.timeAgo)}">MỚI · ${escapeHtml(film.recentUpdate.timeAgo)}</div>
-          ` : '')}
-
-          ${film.totalDuration ? `
-            <div class="card-duration-badge">${escapeHtml(film.totalDuration)}</div>
-          ` : ''}
-
-          <button type="button" class="card-fav-btn ${isFav ? 'active' : ''}" data-fav-id="${film.id}" aria-label="Lưu phim" title="${isFav ? 'Đang theo dõi (Bấm để hủy)' : 'Lưu phim để nhận thông báo tập mới'}">
-            <svg class="icon icon-xs" viewBox="0 0 24 24" fill="${isFav ? 'currentColor' : 'none'}"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path></svg>
-          </button>
-
-          <div class="card-hover-actions">
-            <span class="hover-play-pill">${film.partsCount > 1 ? 'Xem Tập 1' : 'Xem Ngay'}</span>
-            <button type="button" class="card-info-btn" data-info-id="${film.id}" aria-label="Xem tóm tắt cốt truyện">Chi Tiết</button>
+          <div class="card-thumb-fallback" aria-hidden="true">
+            <svg class="icon icon-md" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="3" rx="2"></rect><polygon points="10 8 16 12 10 16 10 8" fill="currentColor"></polygon></svg>
           </div>
-
-          ${progressBarMarkup}
+          ${progressSlimMarkup}
         </div>
 
-        <h3 class="card-title">${escapeHtml(coreTitle)}</h3>
-        <div class="card-meta-row">${escapeHtml(film.channelName)} · ${formatCompactCountVi(viewsVal)} xem · ${partsLabel}</div>
+        <div class="card-body">
+          <div class="card-top-meta">
+            <div class="card-top-left">${leftMetaMarkup}</div>
+            <div class="card-top-right">
+              ${film.totalDuration ? `<span class="card-duration-inline">${escapeHtml(film.totalDuration)}</span>` : ''}
+              <button type="button" class="card-info-btn card-action-inline" data-info-id="${film.id}" aria-label="Xem tóm tắt cốt truyện" title="Xem tóm tắt nhanh">
+                <svg class="icon icon-xs" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="16" x2="12" y2="12"></line><line x1="12" y1="8" x2="12.01" y2="8"></line></svg>
+              </button>
+              <button type="button" class="card-fav-btn card-action-inline ${isFav ? 'active' : ''}" data-fav-id="${film.id}" aria-label="Lưu phim" title="${isFav ? 'Đang theo dõi (Bấm để hủy)' : 'Lưu phim để nhận thông báo tập mới'}">
+                <svg class="icon icon-xs" viewBox="0 0 24 24" fill="${isFav ? 'currentColor' : 'none'}"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path></svg>
+              </button>
+            </div>
+          </div>
+
+          <h3 class="card-title">${escapeHtml(coreTitle)}</h3>
+          ${progressNoteMarkup}
+          <div class="card-meta-row">${escapeHtml(film.channelName)} · ${formatCompactCountVi(viewsVal)} xem · ${partsLabel}</div>
+        </div>
       </article>
     `;
   }
@@ -2022,8 +2067,10 @@
       const { film, periodViews, periodLikes, rank } = entry;
       const isFav = state.favorites.has(film.id);
       const rankClass = rank === 1 ? 'rank-gold' : (rank === 2 ? 'rank-silver' : (rank === 3 ? 'rank-bronze' : ''));
-      const partsLabel = film.partsCount > 1 ? `${film.partsCount} Phần` : 'Full';
+      const partsLabel = film.partsCount > 1 ? `${film.partsCount} phần` : 'Full';
       const timeLabel = film.updatedAt ? formatRealTimeAgo(film.updatedAt) : '';
+      const firstVideoId = (Array.isArray(film.parts) && film.parts[0]?.videoId) || '';
+      const cleanTitle = cleanCoreTitleClient(film.title) || film.title;
 
       return `
         <article class="chart-row-card ${rankClass}" data-film-id="${film.id}">
@@ -2032,17 +2079,20 @@
           </div>
           <div class="chart-film-cell">
             <div class="chart-thumb-wrap">
-              <img class="chart-thumb" src="${escapeHtml(film.thumbnailUrl)}" alt="${escapeHtml(film.title)}" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1534447677768-be436bb09401?w=400&auto=format&fit=crop&q=80'">
-              <span class="chart-dur-chip">${escapeHtml(film.totalDuration || partsLabel)}</span>
+              <img class="chart-thumb" src="${escapeHtml(film.thumbnailUrl)}" alt="${escapeHtml(film.title)}" loading="lazy" data-video-id="${escapeHtml(firstVideoId)}" onload="window.__hmxgThumbLoad && window.__hmxgThumbLoad(this)" onerror="window.__hmxgThumbError && window.__hmxgThumbError(this)">
+              <div class="card-thumb-fallback" aria-hidden="true">
+                <svg class="icon icon-sm" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="3" rx="2"></rect><polygon points="10 8 16 12 10 16 10 8" fill="currentColor"></polygon></svg>
+              </div>
             </div>
             <div class="chart-meta-col">
-              <h3 class="chart-title">${escapeHtml(film.title)}</h3>
+              <h3 class="chart-title">${escapeHtml(cleanTitle)}</h3>
               <div class="chart-submeta">
+                ${film.totalDuration ? `<span>${escapeHtml(film.totalDuration)}</span><span>·</span>` : ''}
                 <span class="chart-channel">${escapeHtml(film.channelName)}</span>
-                <span>•</span>
+                <span>·</span>
                 <span>${escapeHtml(film.genre)}</span>
-                <span>•</span>
-                <span>${partsLabel}${timeLabel ? ` • ${escapeHtml(timeLabel)}` : ''}</span>
+                <span>·</span>
+                <span>${partsLabel}${timeLabel ? ` · ${escapeHtml(timeLabel)}` : ''}</span>
               </div>
             </div>
           </div>
@@ -2055,9 +2105,14 @@
               <span class="chart-m-val">${formatCompactCountVi(periodLikes)}</span>
               <span class="chart-m-lbl">${ICON_HEART_XS} thích</span>
             </div>
-            <button type="button" class="card-fav-btn chart-fav-btn ${isFav ? 'active' : ''}" data-fav-id="${film.id}" title="Lưu phim">
-              <svg class="icon icon-xs" viewBox="0 0 24 24" fill="${isFav ? 'currentColor' : 'none'}"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path></svg>
-            </button>
+            <div class="chart-actions-inline">
+              <button type="button" class="card-info-btn card-action-inline" data-info-id="${film.id}" aria-label="Xem tóm tắt cốt truyện" title="Xem tóm tắt nhanh">
+                <svg class="icon icon-xs" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="16" x2="12" y2="12"></line><line x1="12" y1="8" x2="12.01" y2="8"></line></svg>
+              </button>
+              <button type="button" class="card-fav-btn card-action-inline ${isFav ? 'active' : ''}" data-fav-id="${film.id}" aria-label="Lưu phim" title="${isFav ? 'Đang theo dõi (Bấm để hủy)' : 'Lưu phim để nhận thông báo tập mới'}">
+                <svg class="icon icon-xs" viewBox="0 0 24 24" fill="${isFav ? 'currentColor' : 'none'}"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path></svg>
+              </button>
+            </div>
           </div>
         </article>
       `;
@@ -2073,14 +2128,13 @@
     }
     if (items.length === 0) {
       el.cardsWidescreenGrid.innerHTML = `
-        <div style="grid-column: 1 / -1; text-align: center; padding: 4.5rem 1rem; color: var(--text-muted);">
-          <div style="display: inline-flex; align-items: center; justify-content: center; width: 52px; height: 52px; border-radius: 14px; background: var(--sky-50); color: var(--sky-500); margin-bottom: 0.75rem;">
+        <div class="empty-state-box">
+          <div class="empty-state-icon" aria-hidden="true">
             <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
           </div>
-          <p style="font-size: 1.0625rem; font-weight: 700; color: var(--text-primary); margin-bottom: 0.35rem;">
-            Không tìm thấy phim phù hợp với tiêu chí lọc
-          </p>
-          <p style="font-size: 0.875rem;">Hãy thử xóa từ khóa tìm kiếm, chọn khung thời gian rộng hơn hoặc bấm tab khác.</p>
+          <p class="empty-state-title">Không tìm thấy phim phù hợp với tiêu chí lọc</p>
+          <p class="empty-state-sub">Hãy thử xóa từ khóa tìm kiếm, chọn khung thời gian rộng hơn hoặc đặt lại bộ lọc.</p>
+          <button type="button" class="empty-state-reset-btn" data-clear-all-empty="1">Đặt lại bộ lọc</button>
         </div>
       `;
       return;
@@ -2162,18 +2216,45 @@
     state.currentPlayingPartIndex = resolvedPartNum;
 
     const videoId = currentPart.videoId || 'p7xLcOrLvbo';
+    const cleanTitle = cleanCoreTitleClient(film.title) || film.title;
 
     if (el.modalFilmTitle) {
       el.modalFilmTitle.textContent = film.partsCount > 1
-        ? `[${currentPart.label || `Tập ${resolvedPartNum}`}] ${film.title}`
-        : film.title;
+        ? `[${currentPart.label || `Tập ${resolvedPartNum}`}] ${cleanTitle}`
+        : cleanTitle;
     }
     if (el.modalChannelKicker) {
-      const viewsStr = film.totalViews > 0 ? ` • ${formatExactCountVi(film.totalViews)} lượt xem` : '';
-      const likesStr = film.totalLikes > 0 ? ` • ${formatExactCountVi(film.totalLikes)} lượt thích` : '';
-      el.modalChannelKicker.textContent = `${film.channelName} • ${film.genre}${viewsStr}${likesStr}`;
+      const partTxt = currentPart.label || `Tập ${resolvedPartNum}`;
+      el.modalChannelKicker.textContent = film.partsCount > 1
+        ? `ĐANG PHÁT · ${partTxt} / ${film.partsCount}`
+        : 'ĐANG PHÁT · BẢN FULL';
+    }
+    if (el.modalChannelChip) {
+      el.modalChannelChip.textContent = film.channelName || 'Studio 3D';
+      el.modalChannelChip.dataset.scopeChannel = film.channelId || '';
+    }
+    if (el.modalStatDuration) {
+      el.modalStatDuration.textContent = film.totalDuration || 'Đang cập nhật';
+    }
+    if (el.modalStatParts) {
+      el.modalStatParts.textContent = film.partsCount > 1 ? `${film.partsCount} phần` : 'Full';
+    }
+    if (el.modalStatViews) {
+      el.modalStatViews.textContent = formatCompactCountVi(film.totalViews || 0);
+    }
+    if (el.modalStatViewsWrap) {
+      el.modalStatViewsWrap.title = `${formatExactCountVi(film.totalViews || 0)} lượt xem`;
+    }
+    if (el.modalStatLikes) {
+      el.modalStatLikes.textContent = formatCompactCountVi(film.totalLikes || 0);
+    }
+    if (el.modalStatLikesWrap) {
+      el.modalStatLikesWrap.title = `${formatExactCountVi(film.totalLikes || 0)} lượt thích`;
     }
     if (el.modalEpCounter) el.modalEpCounter.textContent = `${film.partsCount} Tập`;
+    if (el.btnPrevEp) el.btnPrevEp.classList.toggle('hidden', film.partsCount <= 1);
+    if (el.btnNextEp) el.btnNextEp.classList.toggle('hidden', film.partsCount <= 1);
+    syncModalBookmarkBtn(film.id);
 
     // Check saved timestamp to resume where left off (> 15 seconds)
     let startParam = '';
@@ -2264,14 +2345,27 @@
       .sort((a, b) => b.p.ts - a.p.ts)
       .slice(0, 12);
     el.continueShelf.classList.toggle('hidden', items.length === 0);
-    el.continueRow.innerHTML = items.map(({ film, p }) => `
-      <button type="button" class="continue-card" data-continue-film="${escapeHtml(film.id)}" title="${escapeHtml(film.title)}">
-        <span class="continue-thumb"><img src="${escapeHtml(film.thumbnailUrl)}" alt="" loading="lazy"><span class="continue-badge">${escapeHtml(p.label)}${p.total > 1 ? ` / ${p.total}` : ''}</span></span>
-        <span class="continue-meta">
-          <span class="continue-film-title">${escapeHtml(film.title)}</span>
-          <span class="continue-sub">Xem tiếp • ${escapeHtml(formatRealTimeAgo(new Date(p.ts).toISOString()) || 'vừa xong')}</span>
-        </span>
-      </button>`).join('');
+    el.continueRow.innerHTML = items.map(({ film, p }) => {
+      const currentPos = Number.isInteger(p.pos) ? p.pos : 0;
+      const totalParts = p.total || film.partsCount || 1;
+      const pct = Math.min(100, Math.max(10, Math.round(((currentPos + 1) / totalParts) * 100)));
+      const firstVideoId = (Array.isArray(film.parts) && film.parts[0]?.videoId) || '';
+      const cleanTitle = cleanCoreTitleClient(film.title) || film.title;
+      return `
+        <button type="button" class="continue-card" data-continue-film="${escapeHtml(film.id)}" title="${escapeHtml(film.title)}">
+          <span class="continue-thumb">
+            <img src="${escapeHtml(film.thumbnailUrl)}" alt="" loading="lazy" data-video-id="${escapeHtml(firstVideoId)}" onload="window.__hmxgThumbLoad && window.__hmxgThumbLoad(this)" onerror="window.__hmxgThumbError && window.__hmxgThumbError(this)">
+            <div class="card-thumb-fallback" aria-hidden="true">
+              <svg class="icon icon-sm" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="3" rx="2"></rect><polygon points="10 8 16 12 10 16 10 8" fill="currentColor"></polygon></svg>
+            </div>
+            <span class="card-progress-slim" aria-hidden="true"><span class="card-progress-slim-fill" style="width: ${pct}%; display: block;"></span></span>
+          </span>
+          <span class="continue-meta">
+            <span class="continue-film-title">${escapeHtml(cleanTitle)}</span>
+            <span class="continue-sub continue-progress-sub">Đang xem ${escapeHtml(p.label)}${p.total > 1 ? ` / ${p.total}` : ''} · ${escapeHtml(formatRealTimeAgo(new Date(p.ts).toISOString()) || 'vừa xong')}</span>
+          </span>
+        </button>`;
+    }).join('');
   }
 
   // ---- Theater extras: tags, synopsis, prev/next, related films ----
@@ -2279,11 +2373,17 @@
     const genres = Array.isArray(film.genres) && film.genres.length ? film.genres : [film.genre];
     const subGenres = Array.isArray(film.subGenres) ? film.subGenres : [];
     if (el.modalTags) {
-      el.modalTags.innerHTML =
-        `<button type="button" class="random-tag-pill tag-channel" data-scope-channel="${escapeHtml(film.channelId)}">${escapeHtml(film.channelName)}</button>` +
-        genres.map(g => `<button type="button" class="random-tag-pill" data-scope-genre="${escapeHtml(g)}">${escapeHtml(g)}</button>`).join('') +
-        subGenres.map(sg => `<button type="button" class="random-tag-pill tag-subgenre" data-scope-subgenre="${escapeHtml(sg)}">${escapeHtml(sg)}</button>`).join('') +
-        `<span class="random-tag-pill tag-date">${escapeHtml(film.totalDuration || '')}</span>`;
+      const genreMarkup = genres
+        .filter(Boolean)
+        .map(g => `<button type="button" class="random-tag-pill is-clickable" data-scope-genre="${escapeHtml(g)}">${escapeHtml(g)}</button>`)
+        .join('');
+      const subMarkup = subGenres
+        .filter(Boolean)
+        .map(sg => `<button type="button" class="random-tag-pill tag-subgenre is-clickable" data-scope-subgenre="${escapeHtml(sg)}">${escapeHtml(sg)}</button>`)
+        .join('');
+      const tagsMarkup = `${genreMarkup}${subMarkup}`;
+      el.modalTags.innerHTML = tagsMarkup;
+      el.modalTags.classList.toggle('hidden', !tagsMarkup);
     }
     if (el.modalSynopsis) el.modalSynopsis.textContent = formatSpotlightEditorial(film).synopsis;
     if (el.btnPrevEp) el.btnPrevEp.disabled = pos <= 0;
@@ -2300,17 +2400,25 @@
       }
       if (el.relatedTitle) el.relatedTitle.textContent = `PHIM 3D CÙNG THỂ LOẠI: ${genres[0].toUpperCase()}`;
       el.relatedBlock.classList.toggle('hidden', related.length === 0);
-      el.relatedRow.innerHTML = related.map(f => `
+      el.relatedRow.innerHTML = related.map(f => {
+        const vid = (Array.isArray(f.parts) && f.parts[0]?.videoId) || '';
+        return `
         <button type="button" class="continue-card related-card" data-related-film="${escapeHtml(f.id)}" title="${escapeHtml(f.title)}">
-          <span class="continue-thumb"><img src="${escapeHtml(f.thumbnailUrl)}" alt="" loading="lazy"><span class="continue-badge">${escapeHtml(f.totalDuration || '')}</span></span>
-          <span class="continue-meta">
-            <span class="continue-film-title">${escapeHtml(f.title)}</span>
-            <span class="continue-sub">${escapeHtml(f.channelName)} • ${formatCompactCountVi(f.totalViews)} xem</span>
+          <span class="continue-thumb">
+            <img src="${escapeHtml(f.thumbnailUrl)}" alt="" loading="lazy" data-video-id="${escapeHtml(vid)}" onload="window.__hmxgThumbLoad && window.__hmxgThumbLoad(this)" onerror="window.__hmxgThumbError && window.__hmxgThumbError(this)">
+            <div class="card-thumb-fallback" aria-hidden="true">
+              <svg class="icon icon-sm" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="3" rx="2"></rect><polygon points="10 8 16 12 10 16 10 8" fill="currentColor"></polygon></svg>
+            </div>
           </span>
-        </button>`).join('');
+          <span class="continue-meta">
+            <span class="continue-film-title">${escapeHtml(cleanCoreTitleClient(f.title) || f.title)}</span>
+            <span class="continue-sub">${escapeHtml(f.totalDuration ? `${f.totalDuration} · ` : '')}${escapeHtml(f.channelName)} · ${formatCompactCountVi(f.totalViews)} xem</span>
+          </span>
+        </button>`;
+      }).join('');
     }
-    const dlg = el.theaterModal?.querySelector('.cinema-dialog-shell');
-    if (dlg) dlg.scrollTop = 0;
+    const dlgScroll = el.theaterModal?.querySelector('.cinema-dialog-scroll');
+    if (dlgScroll) dlgScroll.scrollTop = 0;
   }
 
   function stepEpisode(delta) {
@@ -2428,7 +2536,7 @@
     const targetUrl = `${origin}${window.location.pathname}?film=${encodeURIComponent(film.id)}&ep=${epNum}`;
 
     if (el.qrTargetTitle) {
-      el.qrTargetTitle.textContent = `[${epLabel}] ${film.title}`;
+      el.qrTargetTitle.textContent = `[${epLabel}] ${cleanCoreTitleClient(film.title) || film.title}`;
     }
     if (el.qrCodeFrame) {
       el.qrCodeFrame.innerHTML = generateQrSvg(targetUrl);
@@ -2439,11 +2547,17 @@
     if (el.btnCopyQrUrlText) {
       el.btnCopyQrUrlText.textContent = 'Sao Chép Đường Dẫn';
     }
+    if (el.youtubeIframe) {
+      el.youtubeIframe.style.visibility = 'hidden';
+    }
     el.qrModal?.classList.add('active');
   }
 
   function closeQrModal() {
     el.qrModal?.classList.remove('active');
+    if (el.youtubeIframe) {
+      el.youtubeIframe.style.visibility = '';
+    }
   }
 
   async function copyQrUrl() {
@@ -2504,6 +2618,7 @@
 
     raw = raw
       .replace(/^[📽🔥📌🚀👉❌\s•●\-–|】\]]*/u, '')
+      .replace(/^\(?\s*Cảnh\s*giới\s*:\s*(?:[^📌\n)]*(?:Phong\s*Vương|Chí\s*Tôn|Đế\s*Cảnh))?/iu, '')
       .replace(/^(?:Ủng\s*hộ\s*AD[^)\n]*?(?:dưới\s*cmt|Tpbank|momo|tại\s*:?)|Donate\s*ủng\s*hộ[^:]*:|Nhớ\s*tăng\s*tốc\s*video[^!.]*[!.]\s*)/iu, '')
       .replace(/Cảnh\s*giới\s*:[^📌\n]*(?:Phong\s*Vương|Chí\s*Tôn|Đế\s*Cảnh)/iu, '')
       .replace(/📽?\s*Phim\s*:\s*[^|\n]+\|\s*[A-Za-z0-9\s]+/iu, '')
@@ -2512,7 +2627,8 @@
       .replace(/^Mùa\s*\d+\s*\|\s*[^(\n]{4,60}/iu, '')
       .replace(/^\*[^*]{4,90}\*\s*/g, '')
       .replace(/(?:📌\s*)?(?:tóm\s*tắt(?:\s*phim)?|nội\s*dung)\s*[:：\-]?\s*/giu, '')
-      .replace(/^[\s•●\-–|:：!\]】]+/u, '')
+      .replace(/[🔥⚔️🎬⭐🔔💥👉👇📌✨💎👑⚡]+/gu, ' ')
+      .replace(/^[\s•●\-–|:：!\]】()]+/u, '')
       .replace(/\.\s*\(\s*(?:\d+\s*phần(?:\s*\/\s*\d+\s*video)?(?:\s*\([^)]*\))?|Đã hoàn[^)]*)\s*\)\s*\.?\s*$/i, '.')
       .replace(/\s+/g, ' ')
       .trim();
@@ -2865,6 +2981,8 @@
       genres: state.selectedGenres.size > 0 ? Array.from(state.selectedGenres).join(',') : null,
       subgenres: state.selectedSubGenres.size > 0 ? Array.from(state.selectedSubGenres).join(',') : null,
       gmode: (state.selectedGenres.size + state.selectedSubGenres.size) >= 2 && state.genreMatchMode === 'and' ? 'and' : null,
+      dur: state.durationFilter !== 'all' ? state.durationFilter : null,
+      format: state.formatFilter !== 'all' ? state.formatFilter : null,
       metric: state.activeTab === 'leaderboard' ? state.leaderboardMetric : null,
       range: state.activeTab === 'leaderboard' ? state.leaderboardTime : null
     });
@@ -2876,6 +2994,21 @@
     if (tab && document.querySelector(`.tab-pill[data-tab="${tab}"]`)) {
       state.activeTab = tab;
       el.categoryTabsGroup.querySelectorAll('.tab-pill').forEach(b => b.classList.toggle('active', b.dataset.tab === tab));
+    } else if (tab === 'hot') {
+      state.durationFilter = 'marathon';
+    } else if (tab === 'multipart') {
+      state.formatFilter = 'multipart';
+    } else if (tab === 'single') {
+      state.formatFilter = 'single';
+    }
+
+    const durParam = q.get('dur');
+    if (['short', 'medium', 'long', 'marathon'].includes(durParam)) {
+      state.durationFilter = durParam;
+    }
+    const formatParam = q.get('format');
+    if (['multipart', 'single'].includes(formatParam)) {
+      state.formatFilter = formatParam;
     }
 
     const validEntryIds = new Set(state.channelEntries.map(e => e.id));
@@ -2919,7 +3052,7 @@
     if (film) {
       const epPos = Math.max(0, (parseInt(q.get('ep'), 10) || 1) - 1);
       openPlayer(film, { partPos: Math.min(epPos, film.parts.length - 1) });
-    } else if (state.selectedChannels.size > 0 || state.selectedGenres.size > 0 || state.selectedSubGenres.size > 0 || state.activeTab !== 'all') {
+    } else if (state.selectedChannels.size > 0 || state.selectedGenres.size > 0 || state.selectedSubGenres.size > 0 || state.durationFilter !== 'all' || state.formatFilter !== 'all' || state.activeTab !== 'all') {
       scrollToCinemaZone('browse', { instant: true });
     }
   }
@@ -3000,6 +3133,20 @@
       applyFiltersAndRender(state.currentPage);
     }
     syncRandomBookmarkBtn();
+    if (state.currentPlayingFilm && state.currentPlayingFilm.id === filmId) {
+      syncModalBookmarkBtn(filmId);
+    }
+  }
+
+  function syncModalBookmarkBtn(filmId) {
+    if (!el.btnModalBookmark) return;
+    const targetId = filmId || state.currentPlayingFilm?.id;
+    const isFav = targetId ? state.favorites.has(targetId) : false;
+    el.btnModalBookmark.classList.toggle('active', isFav);
+    const labelEl = el.btnModalBookmark.querySelector('span');
+    if (labelEl) labelEl.textContent = isFav ? 'Đã lưu' : 'Lưu';
+    const svg = el.btnModalBookmark.querySelector('svg');
+    if (svg) svg.setAttribute('fill', isFav ? 'currentColor' : 'none');
   }
 
   function syncRandomBookmarkBtn() {
@@ -3017,6 +3164,7 @@
   // -------------------------------------------------------------------------
   function openRandomizer(forcedFilm) {
     const forced = forcedFilm && forcedFilm.parts ? forcedFilm : null;
+    const isDetailMode = Boolean(forced);
     // Respect current multi-select channel/genre filter if active, otherwise pull high-quality 3D films >= 2h
     let scoped = state.allFilms.filter(f =>
       filmMatchesSelectedChannels(f) &&
@@ -3033,60 +3181,86 @@
     if (!pick) return;
 
     state.randomCandidate = pick;
+    el.randomModal?.setAttribute('data-mode', isDetailMode ? 'detail' : 'random');
+
+    if (el.randomKickerText) {
+      el.randomKickerText.textContent = isDetailMode ? 'CHI TIẾT PHIM 3D' : 'ĐỀ CỬ NGẪU NHIÊN';
+    }
+    if (el.randomKickerIcon) {
+      el.randomKickerIcon.innerHTML = isDetailMode
+        ? '<svg class="icon icon-xs" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="16" x2="12" y2="12"></line><line x1="12" y1="8" x2="12.01" y2="8"></line></svg>'
+        : '<svg class="icon icon-xs" viewBox="0 0 24 24"><path d="M12 2.5C12.8 7.5 16.5 11.2 21.5 12C16.5 12.8 12.8 16.5 12 21.5C11.2 16.5 7.5 12.8 2.5 12C7.5 11.2 11.2 7.5 12 2.5Z" fill="currentColor" stroke="none"></path></svg>';
+    }
+    if (el.btnRandomRollAgain) {
+      el.btnRandomRollAgain.classList.toggle('hidden', isDetailMode);
+    }
 
     if (el.randomThumbImg) {
       const posters = getHiResPosterUrls(pick);
-      el.randomThumbImg.dataset.hqFallback = posters.hq;
+      el.randomThumbImg.style.display = '';
+      delete el.randomThumbImg.dataset.fallbackStep;
+      el.randomThumbFallback?.classList.remove('is-visible');
       el.randomThumbImg.onerror = function() {
-        if (this.src !== posters.hq) this.src = posters.hq;
+        if (this.dataset.fallbackStep !== '1' && posters.hq && this.src !== posters.hq) {
+          this.dataset.fallbackStep = '1';
+          this.src = posters.hq;
+          return;
+        }
+        this.style.display = 'none';
+        el.randomThumbFallback?.classList.add('is-visible');
       };
       el.randomThumbImg.onload = function() {
-        if (this.naturalWidth > 0 && this.naturalWidth <= 160 && this.src !== posters.hq) {
+        if (this.naturalWidth > 0 && this.naturalWidth <= 160 && posters.hq && this.src !== posters.hq) {
+          this.dataset.fallbackStep = '1';
           this.src = posters.hq;
         }
       };
       el.randomThumbImg.src = posters.maxres || posters.hq || '';
       el.randomThumbImg.alt = pick.title;
     }
-    if (el.randomPartsBadge) {
-      el.randomPartsBadge.textContent = pick.partsCount > 1 ? `${pick.partsCount} Phần` : 'Trọn bộ 1 tập';
-    }
-    if (el.randomDurationBadge) {
-      const span = el.randomDurationBadge.querySelector('span');
-      if (span) span.textContent = pick.totalDuration || 'Đang cập nhật';
-    }
-    if (el.randomTimeBadge) {
-      const relTime = pick.updatedAt ? formatRealTimeAgo(pick.updatedAt) : '';
-      el.randomTimeBadge.textContent = relTime;
-      el.randomTimeBadge.classList.toggle('hidden', !relTime);
-    }
-    if (el.randomFilmTitle) el.randomFilmTitle.textContent = pick.title;
 
-    if (el.randomTagsRow) {
-      const genrePills = (Array.isArray(pick.genres) && pick.genres.length > 0 ? pick.genres : [pick.genre])
-        .map(g => `<button type="button" class="random-tag-pill is-clickable" data-scope-genre="${escapeHtml(g)}">${escapeHtml(g)}</button>`)
-        .join('');
-      const subPills = (Array.isArray(pick.subGenres) ? pick.subGenres : [])
-        .map(sg => `<button type="button" class="random-tag-pill tag-subgenre is-clickable" data-scope-subgenre="${escapeHtml(sg)}">${escapeHtml(sg)}</button>`)
-        .join('');
-      const dateStr = pick.updatedAt ? formatRealTimeAgo(pick.updatedAt) : '';
-      el.randomTagsRow.innerHTML = `
-        <button type="button" class="random-tag-pill tag-channel is-clickable" data-scope-channel="${escapeHtml(pick.channelId)}">${escapeHtml(pick.channelName)}</button>
-        ${genrePills}
-        ${subPills}
-        ${dateStr ? `<span class="random-tag-pill tag-date">Cập nhật ${escapeHtml(dateStr)}</span>` : ''}
-      `;
+    if (el.randomMetaLeft) {
+      const hasRecent = pick.isRecent24h && pick.recentUpdate;
+      const relTime = pick.recentUpdate?.timeAgo || formatRealTimeAgo(pick.updatedAt || pick.publishedAt) || '';
+      el.randomMetaLeft.innerHTML = hasRecent
+        ? `<span class="card-fresh-inline"><span class="card-fresh-dot"></span>MỚI</span><span class="card-time-inline">· ${escapeHtml(pick.recentUpdate.timeAgo)}</span>`
+        : `<span class="card-time-inline">${escapeHtml(relTime || 'Cập nhật')}</span>`;
     }
 
     if (el.randomStatDuration) el.randomStatDuration.textContent = pick.totalDuration || 'Đang cập nhật';
-    if (el.randomStatParts) el.randomStatParts.textContent = pick.partsCount > 1 ? `${pick.partsCount} phần` : 'Bản Full';
+    if (el.randomStatParts) el.randomStatParts.textContent = pick.partsCount > 1 ? `${pick.partsCount} phần` : 'Full';
+    if (el.randomFilmTitle) el.randomFilmTitle.textContent = cleanCoreTitleClient(pick.title) || pick.title;
+
+    if (el.randomChannelChip) {
+      el.randomChannelChip.textContent = pick.channelName || 'Studio 3D';
+      el.randomChannelChip.dataset.scopeChannel = pick.channelId || '';
+    }
+
     if (el.randomStatViews) {
       el.randomStatViews.textContent = formatCompactCountVi(pick.totalViews || 0);
-      el.randomStatViews.title = `${formatExactCountVi(pick.totalViews || 0)} lượt xem`;
+    }
+    if (el.randomStatViewsWrap) {
+      el.randomStatViewsWrap.title = `${formatExactCountVi(pick.totalViews || 0)} lượt xem`;
     }
     if (el.randomStatLikes) {
       el.randomStatLikes.textContent = formatCompactCountVi(pick.totalLikes || 0);
-      el.randomStatLikes.title = `${formatExactCountVi(pick.totalLikes || 0)} lượt thích`;
+    }
+    if (el.randomStatLikesWrap) {
+      el.randomStatLikesWrap.title = `${formatExactCountVi(pick.totalLikes || 0)} lượt thích`;
+    }
+
+    if (el.randomTagsRow) {
+      const genrePills = (Array.isArray(pick.genres) && pick.genres.length > 0 ? pick.genres : [pick.genre])
+        .filter(Boolean)
+        .map(g => `<button type="button" class="random-tag-pill is-clickable" data-scope-genre="${escapeHtml(g)}">${escapeHtml(g)}</button>`)
+        .join('');
+      const subPills = (Array.isArray(pick.subGenres) ? pick.subGenres : [])
+        .filter(Boolean)
+        .map(sg => `<button type="button" class="random-tag-pill tag-subgenre is-clickable" data-scope-subgenre="${escapeHtml(sg)}">${escapeHtml(sg)}</button>`)
+        .join('');
+      const tagsMarkup = `${genrePills}${subPills}`;
+      el.randomTagsRow.innerHTML = tagsMarkup;
+      el.randomTagsRow.classList.toggle('hidden', !tagsMarkup);
     }
 
     if (el.randomFilmSynopsis) {
@@ -3095,7 +3269,14 @@
 
     if (el.btnRandomWatchNow) {
       const btnText = el.btnRandomWatchNow.querySelector('span');
-      if (btnText) btnText.textContent = pick.partsCount > 1 ? 'Xem Ngay Phần 1' : 'Xem Ngay Phim Này';
+      const prog = state.progress[pick.id];
+      if (btnText) {
+        if (prog && Number.isInteger(prog.pos) && pick.parts[prog.pos]) {
+          btnText.textContent = `Tiếp Tục ${prog.label || `Phần ${prog.pos + 1}`}`;
+        } else {
+          btnText.textContent = pick.partsCount > 1 ? 'Xem Ngay Phần 1' : 'Xem Ngay';
+        }
+      }
     }
 
     syncRandomBookmarkBtn();
@@ -3231,6 +3412,7 @@
         state.selectedSubGenres.clear();
         state.timeRange = 'all';
         state.durationFilter = 'all';
+        state.formatFilter = 'all';
         if (el.timeRangeSelect) el.timeRangeSelect.value = 'all';
         if (el.durationSelect) el.durationSelect.value = 'all';
         renderChannelDrawerList();
@@ -3248,6 +3430,9 @@
       if (scope === 'duration') {
         state.durationFilter = 'all';
         if (el.durationSelect) el.durationSelect.value = 'all';
+      }
+      if (scope === 'format') {
+        state.formatFilter = 'all';
       }
       syncAllScopeControls();
       applyFiltersAndRender(1);
@@ -3290,8 +3475,17 @@
       }
     });
 
-    // Genre multi-select mode toggle + Sub-genre clicks & search (Desktop Sidebar & Mobile Drawer)
+    // Drawer Tab Switcher + Context-Aware Popover Triggers + Genre/Sub-genre clicks
     document.addEventListener('click', e => {
+      const opener = e.target.closest('[data-open-filter-tab]');
+      if (opener) {
+        setFilterDrawerTab(opener.dataset.openFilterTab);
+      }
+      const tabSwitchBtn = e.target.closest('#filterDrawerTabs [data-filter-tab]');
+      if (tabSwitchBtn) {
+        setFilterDrawerTab(tabSwitchBtn.dataset.filterTab);
+        return;
+      }
       const modeBtn = e.target.closest('[data-genre-mode]');
       if (modeBtn) {
         state.genreMatchMode = modeBtn.dataset.genreMode === 'and' ? 'and' : 'or';
@@ -3304,11 +3498,6 @@
         toggleSelectedSubGenre(subBtn.dataset.subgenre);
         syncAllScopeControls();
         applyFiltersAndRender(1);
-        return;
-      }
-      if (e.target.closest('[data-toggle-subgenres]')) {
-        state.showAllSubGenres = !state.showAllSubGenres;
-        renderSubGenreChips();
         return;
       }
       if (e.target.closest('[data-clear-subgenres]')) {
@@ -3346,21 +3535,25 @@
       applyFiltersAndRender(1);
     });
 
-    // Clear all selected channels / genres inside Popover Drawers
-    el.btnClearChannels?.addEventListener('click', () => {
+    // Reset all filters inside Unified 4-Tab Popover Drawer
+    el.btnClearGenresDrawer?.addEventListener('click', () => {
+      state.selectedGenres.clear();
+      state.selectedSubGenres.clear();
       state.selectedChannels.clear();
+      state.durationFilter = 'all';
+      state.formatFilter = 'all';
+      state.timeRange = 'all';
+      state.subGenreQuery = '';
+      if (el.timeRangeSelect) el.timeRangeSelect.value = 'all';
+      if (el.durationSelect) el.durationSelect.value = 'all';
+      if (el.channelSearchInput) el.channelSearchInput.value = '';
+      document.querySelectorAll('[data-subgenre-search]').forEach(inp => { inp.value = ''; });
       renderChannelDrawerList();
       syncAllScopeControls();
       applyFiltersAndRender(1);
     });
-    el.btnClearGenresDrawer?.addEventListener('click', () => {
-      state.selectedGenres.clear();
-      state.selectedSubGenres.clear();
-      syncAllScopeControls();
-      applyFiltersAndRender(1);
-    });
 
-    // Studio Drawer search + multi-select toggle (stays open so user can pick multiple!)
+    // Studio Drawer search + multi-select toggle (stays open inside Tab 4)
     el.channelSearchInput?.addEventListener('input', renderChannelDrawerList);
 
     el.channelNavList?.addEventListener('click', e => {
@@ -3372,7 +3565,7 @@
       applyFiltersAndRender(1);
     });
 
-    // Sidebar Duration Chips click
+    // Tab 3 Chips: Duration, Format & Time Range
     el.sidebarDurationChips?.addEventListener('click', e => {
       const btn = e.target.closest('[data-duration]');
       if (!btn) return;
@@ -3381,21 +3574,21 @@
       applyFiltersAndRender(1);
     });
 
-    // Mobile/Leaderboard Filter Drawer delegated clicks (multi-select stays open!)
-    el.mobileFilterBody?.addEventListener('click', e => {
-      const gBtn = e.target.closest('[data-genre]');
-      if (gBtn) {
-        toggleSelectedGenre(gBtn.dataset.genre);
-        syncAllScopeControls();
-        applyFiltersAndRender(1);
-        return;
-      }
-      const dBtn = e.target.closest('[data-duration]');
-      if (dBtn) {
-        state.durationFilter = dBtn.dataset.duration || 'all';
-        syncAllScopeControls();
-        applyFiltersAndRender(1);
-      }
+    el.filterFormatChips?.addEventListener('click', e => {
+      const btn = e.target.closest('[data-format]');
+      if (!btn) return;
+      state.formatFilter = btn.dataset.format || 'all';
+      syncAllScopeControls();
+      applyFiltersAndRender(1);
+    });
+
+    el.filterTimeChips?.addEventListener('click', e => {
+      const btn = e.target.closest('[data-time-range]');
+      if (!btn) return;
+      state.timeRange = btn.dataset.timeRange || 'all';
+      if (el.timeRangeSelect) el.timeRangeSelect.value = state.timeRange;
+      syncAllScopeControls();
+      applyFiltersAndRender(1);
     });
 
     // Brand Home reset
@@ -3406,10 +3599,12 @@
       state.selectedSubGenres.clear();
       state.selectedChannels.clear();
       state.durationFilter = 'all';
+      state.formatFilter = 'all';
       state.timeRange = 'all';
       state.searchQuery = '';
       if (el.searchInput) el.searchInput.value = '';
       if (el.timeRangeSelect) el.timeRangeSelect.value = 'all';
+      if (el.durationSelect) el.durationSelect.value = 'all';
       el.categoryTabsGroup?.querySelectorAll('.tab-pill').forEach(b => b.classList.toggle('active', b.dataset.tab === 'all'));
       renderChannelDrawerList();
       syncAllScopeControls();
@@ -3425,6 +3620,29 @@
 
     // Film Card & Chart Row clicks
     el.cardsWidescreenGrid?.addEventListener('click', e => {
+      if (e.target.closest('[data-clear-all-empty]')) {
+        state.activeTab = 'all';
+        state.selectedGenres.clear();
+        state.selectedSubGenres.clear();
+        state.selectedChannels.clear();
+        state.durationFilter = 'all';
+        state.formatFilter = 'all';
+        state.timeRange = 'all';
+        state.searchQuery = '';
+        state.subGenreQuery = '';
+        if (el.searchInput) el.searchInput.value = '';
+        if (el.timeRangeSelect) el.timeRangeSelect.value = 'all';
+        if (el.durationSelect) el.durationSelect.value = 'all';
+        if (el.channelSearchInput) el.channelSearchInput.value = '';
+        document.querySelectorAll('[data-subgenre-search]').forEach(inp => { inp.value = ''; });
+        el.categoryTabsGroup?.querySelectorAll('.tab-pill').forEach(b => b.classList.toggle('active', b.dataset.tab === 'all'));
+        renderChannelDrawerList();
+        syncAllScopeControls();
+        syncMobileDockActive();
+        applyFiltersAndRender(1);
+        return;
+      }
+
       const favBtn = e.target.closest('.card-fav-btn');
       if (favBtn) {
         e.stopPropagation();
@@ -3471,6 +3689,16 @@
       const f = c && state.allFilms.find(x => x.id === c.dataset.relatedFilm);
       if (f) openPlayer(f, { partPos: 0 });
     });
+    el.modalChannelChip?.addEventListener('click', () => {
+      const chId = el.modalChannelChip?.dataset.scopeChannel;
+      if (!chId) return;
+      state.selectedChannels = new Set([resolveChannelSelectionId(chId)]);
+      closePlayer();
+      renderChannelDrawerList();
+      syncAllScopeControls();
+      applyFiltersAndRender(1);
+      scrollToCinemaZone('browse');
+    });
     el.modalTags?.addEventListener('click', e => {
       const chBtn = e.target.closest('[data-scope-channel]');
       const gBtn = e.target.closest('[data-scope-genre]');
@@ -3486,6 +3714,16 @@
         state.selectedSubGenres = new Set([sgBtn.dataset.scopeSubgenre]);
       }
       closePlayer();
+      renderChannelDrawerList();
+      syncAllScopeControls();
+      applyFiltersAndRender(1);
+      scrollToCinemaZone('browse');
+    });
+    el.randomChannelChip?.addEventListener('click', () => {
+      const chId = el.randomChannelChip?.dataset.scopeChannel;
+      if (!chId) return;
+      state.selectedChannels = new Set([resolveChannelSelectionId(chId)]);
+      closeRandomizer();
       renderChannelDrawerList();
       syncAllScopeControls();
       applyFiltersAndRender(1);
@@ -3692,15 +3930,17 @@
     // Random Modal actions
     el.randomBackdrop?.addEventListener('click', closeRandomizer);
     el.btnCloseRandom?.addEventListener('click', closeRandomizer);
-    el.btnRandomRollAgain?.addEventListener('click', openRandomizer);
+    el.btnRandomRollAgain?.addEventListener('click', () => openRandomizer());
     el.btnRandomBookmark?.addEventListener('click', () => {
       if (state.randomCandidate) toggleFavorite(state.randomCandidate.id);
     });
     el.btnRandomWatchNow?.addEventListener('click', () => {
       if (state.randomCandidate) {
         const pick = state.randomCandidate;
+        const prog = state.progress[pick.id];
+        const resumePos = prog && Number.isInteger(prog.pos) && pick.parts[prog.pos] ? prog.pos : 0;
         closeRandomizer();
-        openPlayer(pick, { partPos: 0, videoId: pick.parts[0]?.videoId });
+        openPlayer(pick, { partPos: resumePos, videoId: pick.parts[resumePos]?.videoId });
       }
     });
 
@@ -3784,7 +4024,14 @@
     document.querySelectorAll('[data-duration]').forEach(b => {
       b.classList.toggle('active', b.dataset.duration === state.durationFilter);
     });
+    document.querySelectorAll('[data-format]').forEach(b => {
+      b.classList.toggle('active', b.dataset.format === state.formatFilter);
+    });
+    document.querySelectorAll('[data-time-range]').forEach(b => {
+      b.classList.toggle('active', b.dataset.timeRange === state.timeRange);
+    });
     if (el.durationSelect) el.durationSelect.value = state.durationFilter;
+    if (el.timeRangeSelect) el.timeRangeSelect.value = state.timeRange;
 
     const chCompact = getChannelSummaryLabel('compact');
     const chFull = getChannelSummaryLabel('full');
@@ -3793,34 +4040,47 @@
     if (el.channelLabel) el.channelLabel.textContent = chCompact;
     const mobileDockLbl = document.getElementById('mobileDockChannelLabel');
     if (mobileDockLbl) mobileDockLbl.textContent = chCompact;
-    document.querySelectorAll('#sidebarStudioLabel').forEach(node => {
-      node.textContent = chFull;
-    });
     if (el.lbChannelBtnLabel) el.lbChannelBtnLabel.textContent = chFull;
     if (el.lbGenreBtnLabel) el.lbGenreBtnLabel.textContent = genFull;
     if (el.btnLbChannels) el.btnLbChannels.classList.toggle('is-filtered', state.selectedChannels.size > 0);
     if (el.btnLbGenres) el.btnLbGenres.classList.toggle('is-filtered', state.selectedGenres.size > 0 || state.selectedSubGenres.size > 0);
 
-    if (el.channelSelectionSummary) {
-      el.channelSelectionSummary.textContent = state.selectedChannels.size > 0
-        ? `Đang chọn ${state.selectedChannels.size} mục studio`
-        : 'Đang hiện: Tất cả kênh';
+    const tabCounts = {
+      genres: state.selectedGenres.size,
+      subgenres: state.selectedSubGenres.size,
+      format: (state.durationFilter !== 'all' ? 1 : 0) + (state.formatFilter !== 'all' ? 1 : 0) + (state.timeRange !== 'all' ? 1 : 0),
+      channels: state.selectedChannels.size
+    };
+    const totalAllFilters = tabCounts.genres + tabCounts.subgenres + tabCounts.format + tabCounts.channels;
+
+    Object.entries(tabCounts).forEach(([tabKey, cnt]) => {
+      const badge = document.querySelector(`[data-ftab-badge="${tabKey}"]`);
+      if (badge) {
+        badge.textContent = String(cnt);
+        badge.classList.toggle('hidden', cnt === 0);
+      }
+    });
+
+    if (el.filterActiveCount) {
+      el.filterActiveCount.textContent = String(totalAllFilters);
+      el.filterActiveCount.classList.toggle('hidden', totalAllFilters === 0);
     }
-    if (el.btnClearChannels) {
-      el.btnClearChannels.classList.toggle('hidden', state.selectedChannels.size === 0);
+    if (el.btnMobileFilterDrawer) {
+      el.btnMobileFilterDrawer.classList.toggle('is-filtered', totalAllFilters > 0);
     }
-    const totalGenreFilters = state.selectedGenres.size + state.selectedSubGenres.size;
+
     if (el.mobileFilterSummary) {
-      el.mobileFilterSummary.textContent = totalGenreFilters > 0
-        ? `Đang chọn ${totalGenreFilters} bộ lọc`
-        : 'Tích chọn nhiều thể loại cùng lúc';
+      el.mobileFilterSummary.textContent = totalAllFilters > 0
+        ? `Đang áp dụng ${totalAllFilters} điều kiện lọc`
+        : 'Chọn bộ lọc theo từng nhóm';
     }
     if (el.btnClearGenresDrawer) {
-      el.btnClearGenresDrawer.classList.toggle('hidden', totalGenreFilters === 0);
+      el.btnClearGenresDrawer.classList.toggle('hidden', totalAllFilters === 0);
     }
 
     renderSubGenreChips();
 
+    const totalGenreFilters = state.selectedGenres.size + state.selectedSubGenres.size;
     const showModeToggle = totalGenreFilters >= 2;
     document.querySelectorAll('.genre-mode-toggle').forEach(t => {
       t.classList.toggle('hidden', !showModeToggle);
