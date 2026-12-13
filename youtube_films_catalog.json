@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 9799,
+    "totalFilms": 9801,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-13T07:45:51.790010+00:00",
+    "lastUpdated": "2026-12-13T08:01:18.298142+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -32,7 +32,7 @@
       "id": "melacreview",
       "name": "Mễ Lạc Review",
       "url": "https://www.youtube.com/@M%E1%BB%85L%E1%BA%A1cReview",
-      "filmCount": 173
+      "filmCount": 174
     },
     {
       "id": "thienanhstudio9",
@@ -130,7 +130,7 @@
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 828
+      "filmCount": 829
     },
     {
       "id": "naophangtutien",
@@ -311,6 +311,87 @@
   ],
   "films": [
     {
+      "id": "film_10070",
+      "title": "11 GIỜ 39 THỎA MÃN | Thợ Rèn Xuyên Không Thành Phế Vật - Sở Hữu Thần Lô, Rèn Đúc Thần Binh",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 41986,
+      "totalDurationStr": "11 giờ 39 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "( Cảnh giới : 📌 Tóm Tắt Phim: Vũ Khí Đại Sư 🔥 Đường Hoan vốn là một thợ rèn binh khí tại Địa Cầu. Sau khi gặp biến cố, hắn bất ngờ xuyên không đến Đại Lục Vinh Diệu, trở thành đứa con riêng của gia chủ Đường gia, một thiếu niên bị xem là phế vật vì khổ luyện mười năm vẫn không thể đả thông linh mạch. 💎 Không ngờ lò đúc kiếm kiếp trước cũng theo hắn xuyên...",
+      "genres": [
+        "Cao võ / Dị năng",
+        "Xuyên không / Trọng sinh"
+      ],
+      "subGenres": [],
+      "thumbnail": "https://i3.ytimg.com/vi/jHt9laQIaO4/hqdefault.jpg",
+      "publishedAt": "2026-12-13T08:00:35+00:00",
+      "updatedAt": "2026-12-13T08:00:35+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "11 GIỜ 39 THỎA MÃN | Thợ Rèn Xuyên Không Thành Phế Vật - Sở Hữu Thần Lô, Rèn Đúc Thần Binh",
+          "url": "https://www.youtube.com/watch?v=jHt9laQIaO4",
+          "id": "jHt9laQIaO4",
+          "duration": 41986,
+          "durationStr": "11:39:46",
+          "publishedAt": "2026-12-13T08:00:35+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_10069",
+      "title": "Mùa 1 + Mùa 2 | Tân Tự Quỷ Vực (Kẻ Truy Sát Dị Năng Giả)",
+      "channelId": "melacreview",
+      "channelName": "Mễ Lạc Review",
+      "channelUrl": "https://www.youtube.com/@M%E1%BB%85L%E1%BA%A1cReview",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 15079,
+      "totalDurationStr": "4 giờ 11 phút",
+      "totalViews": 120,
+      "totalLikes": 9,
+      "review": "Mùa 1 + Mùa 2 | Tân Tự Quỷ Vực (Kẻ Truy Sát Dị Năng Giả) Trong một thế giới dị năng giả tưởng, những kẻ tiến hóa từng đứng lên chống lại hiểm họa từ ngoài giới hạn, bảo vệ nền văn minh nhân loại. Tuy nhiên, theo dòng thời gian, một bộ phận trong số họ dần lạm dụng sức mạnh, phá vỡ cuộc sống bình yên của người thường. Tô Hưu vốn chỉ muốn cùng em gái nương...",
+      "genres": [
+        "Cao võ / Dị năng",
+        "Ngự thú / Tiến hóa"
+      ],
+      "subGenres": [
+        "Tiến hóa quái thú / Ngự thú",
+        "Cơ giáp / Khoa huyễn / Tinh tế"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/P2vXmqVbmn0/hqdefault.jpg",
+      "publishedAt": "2026-12-13T07:50:14+00:00",
+      "updatedAt": "2026-12-13T07:50:14+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 1+2",
+          "title": "Mùa 1 + Mùa 2 | Tân Tự Quỷ Vực (Kẻ Truy Sát Dị Năng Giả)",
+          "url": "https://www.youtube.com/watch?v=P2vXmqVbmn0",
+          "id": "P2vXmqVbmn0",
+          "duration": 15079,
+          "durationStr": "4:11:19",
+          "publishedAt": "2026-12-13T07:50:14+00:00",
+          "views": 120,
+          "likes": 9,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
       "id": "film_10067",
       "title": "Full Phần 1 | Quỷ Dị Báo Thù",
       "channelId": "nhatanhstudio",
@@ -329,8 +410,8 @@
       ],
       "subGenres": [],
       "thumbnail": "https://i.ytimg.com/vi/hfRcIb-zcfI/hqdefault.jpg",
-      "publishedAt": "2026-12-13T07:38:25.414786+00:00",
-      "updatedAt": "2026-12-13T07:38:25.414786+00:00",
+      "publishedAt": "2026-12-13T07:37:34+00:00",
+      "updatedAt": "2026-12-13T07:37:34+00:00",
       "isRecent24h": true,
       "parts": [
         {
@@ -341,7 +422,7 @@
           "id": "hfRcIb-zcfI",
           "duration": 21366,
           "durationStr": "5:56:06",
-          "publishedAt": "2026-12-13T07:38:25.414786+00:00",
+          "publishedAt": "2026-12-13T07:37:34+00:00",
           "views": 2,
           "likes": 0,
           "isRedundant": false
@@ -367,8 +448,8 @@
       ],
       "subGenres": [],
       "thumbnail": "https://i.ytimg.com/vi/iMoI4knr6S0/hqdefault.jpg",
-      "publishedAt": "2026-12-13T07:37:25.598026+00:00",
-      "updatedAt": "2026-12-13T07:37:25.598026+00:00",
+      "publishedAt": "2026-12-13T07:37:11+00:00",
+      "updatedAt": "2026-12-13T07:37:11+00:00",
       "isRecent24h": true,
       "parts": [
         {
@@ -379,7 +460,7 @@
           "id": "iMoI4knr6S0",
           "duration": 10763,
           "durationStr": "2:59:23",
-          "publishedAt": "2026-12-13T07:37:25.598026+00:00",
+          "publishedAt": "2026-12-13T07:37:11+00:00",
           "views": 21,
           "likes": 0,
           "isRedundant": false
@@ -409,8 +490,8 @@
         "Kiếm tu / Tông môn / Cẩu đạo"
       ],
       "thumbnail": "https://i.ytimg.com/vi/8uY-zJ2DssQ/hqdefault.jpg",
-      "publishedAt": "2026-12-13T07:00:02.056700+00:00",
-      "updatedAt": "2026-12-13T07:00:02.056700+00:00",
+      "publishedAt": "2026-12-13T07:00:02+00:00",
+      "updatedAt": "2026-12-13T07:00:02+00:00",
       "isRecent24h": true,
       "parts": [
         {
@@ -421,7 +502,7 @@
           "id": "8uY-zJ2DssQ",
           "duration": 53217,
           "durationStr": "14:46:57",
-          "publishedAt": "2026-12-13T07:00:02.056700+00:00",
+          "publishedAt": "2026-12-13T07:00:02+00:00",
           "views": 232,
           "likes": 13,
           "isRedundant": false
@@ -3689,7 +3770,7 @@
       "thumbnail": "https://i1.ytimg.com/vi/87ZdpD1cIWc/hqdefault.jpg",
       "publishedAt": "2026-12-12T08:00:13+00:00",
       "updatedAt": "2026-12-12T08:00:13+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3731,7 +3812,7 @@
       "thumbnail": "https://i4.ytimg.com/vi/sABVYfE21Fs/hqdefault.jpg",
       "publishedAt": "2026-12-12T07:59:35+00:00",
       "updatedAt": "2026-12-12T07:59:35+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3769,7 +3850,7 @@
       "thumbnail": "https://i4.ytimg.com/vi/__i4ki-Pxow/hqdefault.jpg",
       "publishedAt": "2026-12-12T07:47:26+00:00",
       "updatedAt": "2026-12-12T07:47:26+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
