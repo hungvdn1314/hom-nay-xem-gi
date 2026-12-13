@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 9817,
+    "totalFilms": 9818,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-13T14:45:45.776570+00:00",
+    "lastUpdated": "2026-12-13T15:01:17.978467+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -230,7 +230,7 @@
       "id": "mycherrysub2",
       "name": "Bản Tin Cherry",
       "url": "https://www.youtube.com/@MyCherrySub2",
-      "filmCount": 198,
+      "filmCount": 199,
       "groupId": "group_mycherrysub",
       "groupName": "Hệ Thống MyCherrySub"
     },
@@ -310,6 +310,47 @@
     }
   ],
   "films": [
+    {
+      "id": "film_10087",
+      "title": "[Full 1] Xuyên Thành Ác Thiếu Bị Lộ Tiếng Lòng, Tôi Càng Bắt Nạt Nữ Chính Càng Mê! | MyCherrySub",
+      "channelId": "mycherrysub2",
+      "channelName": "Bản Tin Cherry",
+      "channelUrl": "https://www.youtube.com/@MyCherrySub2",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 8300,
+      "totalDurationStr": "2 giờ 18 phút",
+      "totalViews": 253,
+      "totalLikes": 40,
+      "review": "📽Phim: [Full 1] Xuyên Thành Ác Thiếu Bị Lộ Tiếng Lòng, Tôi Càng Bắt Nạt Nữ Chính Càng Mê! | MyCherrySub Tóm tắt: Xuyên vào cuốn tiểu thuyết đô thị để trở thành Lục Yến Từ – tên ác thiếu phản diện có kết cục bi thảm nhất truyện, anh bất ngờ kích hoạt Hệ thống Giả Chết Giữ Mạng. Chỉ cần duy trì hình tượng độc ác đi hết cốt truyện trong 3 năm rồi giả chết...",
+      "genres": [
+        "Đô thị / Ngôn tình",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "subGenres": [
+        "Phản diện / Đọc tâm / Hài hước"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/0f93nDniTYc/hqdefault.jpg",
+      "publishedAt": "2026-12-13T14:46:58+00:00",
+      "updatedAt": "2026-12-13T14:46:58+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "[Full 1] Xuyên Thành Ác Thiếu Bị Lộ Tiếng Lòng, Tôi Càng Bắt Nạt Nữ Chính Càng Mê! | MyCherrySub",
+          "url": "https://www.youtube.com/watch?v=0f93nDniTYc",
+          "id": "0f93nDniTYc",
+          "duration": 8300,
+          "durationStr": "2:18:20",
+          "publishedAt": "2026-12-13T14:46:58+00:00",
+          "views": 253,
+          "likes": 40,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_10086",
       "title": "9 GIỜ 25 | Xuyên Không Làm Cha Của 4 Cô Con Gái - Săn Bắn Làm Giàu, Đưa Vợ Con Thoát Nghèo",
@@ -3296,7 +3337,7 @@
       "thumbnail": "https://i2.ytimg.com/vi/iRkoUw1LFVs/hqdefault.jpg",
       "publishedAt": "2026-12-12T15:00:22+00:00",
       "updatedAt": "2026-12-12T15:00:22+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -153609,7 +153650,7 @@
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 7200,
       "totalDurationStr": "2 giờ 00 phút",
-      "totalViews": 5591,
+      "totalViews": 5588,
       "totalLikes": 82,
       "review": "Today, let's explore the episode | Transmigrating to the Beast Taming World, Possessing an SSSS-Level God-Level Evolution System",
       "genres": [
@@ -153633,7 +153674,7 @@
           "duration": 7200,
           "durationStr": "2:00:00",
           "publishedAt": "2026-11-02T00:00:00+00:00",
-          "views": 5591,
+          "views": 5588,
           "likes": 82,
           "isRedundant": false
         }
