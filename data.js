@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 9790,
+    "totalFilms": 9792,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-13T04:00:50.941668+00:00",
+    "lastUpdated": "2026-12-13T04:15:41.730445+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -130,7 +130,7 @@ window.FILMS_DATA = {
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 824
+      "filmCount": 825
     },
     {
       "id": "naophangtutien",
@@ -282,7 +282,7 @@ window.FILMS_DATA = {
       "id": "tieuhotutien",
       "name": "Tiểu Hồ Tu Tiên",
       "url": "https://www.youtube.com/@tieuhotutien",
-      "filmCount": 389
+      "filmCount": 390
     },
     {
       "id": "konreview",
@@ -310,6 +310,85 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_10061",
+      "title": "FULL 13H | MÙA 1- 6 | Tiệm Cầm Đồ Tà Vật, Ta Chỉ Thu Nhận Những Món Đồ Mang Lời Nguyền!",
+      "channelId": "tieuhotutien",
+      "channelName": "Tiểu Hồ Tu Tiên",
+      "channelUrl": "https://www.youtube.com/@tieuhotutien",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 49313,
+      "totalDurationStr": "13 giờ 41 phút",
+      "totalViews": 81,
+      "totalLikes": 11,
+      "review": "TIỆM CẦM ĐỒ TÀ VẬT – CHỈ THU NHẬN HUNG VẬT | FULL MÙA 1-6 Giữa chốn nhân gian tồn tại một tiệm cầm đồ vô cùng đặc biệt. Không nhận vàng bạc, không thu châu báu, nơi đây chỉ tiếp nhận những món đồ quỷ dị mang theo bí ẩn và lời nguyền. Mỗi món tà vật đều ẩn chứa một câu chuyện ly kỳ, những bí mật chưa được giải đáp và những hiện tượng khó lý giải. Hành...",
+      "genres": [
+        "Quỷ dị / Linh dị"
+      ],
+      "subGenres": [],
+      "thumbnail": "https://i3.ytimg.com/vi/RGGazU6ubl0/hqdefault.jpg",
+      "publishedAt": "2026-12-13T04:03:47+00:00",
+      "updatedAt": "2026-12-13T04:03:47+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 1-6",
+          "title": "FULL 13H | MÙA 1- 6 | Tiệm Cầm Đồ Tà Vật, Ta Chỉ Thu Nhận Những Món Đồ Mang Lời Nguyền!",
+          "url": "https://www.youtube.com/watch?v=RGGazU6ubl0",
+          "id": "RGGazU6ubl0",
+          "duration": 49313,
+          "durationStr": "13:41:53",
+          "publishedAt": "2026-12-13T04:03:47+00:00",
+          "views": 81,
+          "likes": 11,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_10060",
+      "title": "12 GIỜ 16 THỎA MÃN | Thiếu Gia Ăn Chơi Thức Tỉnh Hệ Thống - Thu Hồi Phế Phẩm, Nghịch Tập Tu Tiên",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 44168,
+      "totalDurationStr": "12 giờ 16 phút",
+      "totalViews": 377,
+      "totalLikes": 25,
+      "review": "( Cảnh giới : 📌 Tóm Tắt Phim: 🔥 Diệp Nham bất ngờ xuyên không thành một thiếu gia ăn chơi của Diệp gia. Vì những sai lầm của nguyên chủ khiến nhị thúc mất một cánh tay, hắn phải đối mặt với sự trừng phạt nghiêm khắc của gia tộc. 💎 Ngay lúc rơi vào đường cùng, Diệp Nham thức tỉnh Hệ Thống Thu Hồi Phế Phẩm Vạn Giới. Chỉ cần thu hồi đồ vật cũ hoặc hư hỏng,...",
+      "genres": [
+        "Đô thị / Ngôn tình",
+        "Tu tiên / Huyền huyễn"
+      ],
+      "subGenres": [
+        "Kiếm tu / Tông môn / Cẩu đạo"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/4zuLkxCfFxE/hqdefault.jpg",
+      "publishedAt": "2026-12-13T04:00:39+00:00",
+      "updatedAt": "2026-12-13T04:00:39+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "12 GIỜ 16 THỎA MÃN | Thiếu Gia Ăn Chơi Thức Tỉnh Hệ Thống - Thu Hồi Phế Phẩm, Nghịch Tập Tu Tiên",
+          "url": "https://www.youtube.com/watch?v=4zuLkxCfFxE",
+          "id": "4zuLkxCfFxE",
+          "duration": 44168,
+          "durationStr": "12:16:08",
+          "publishedAt": "2026-12-13T04:00:39+00:00",
+          "views": 377,
+          "likes": 25,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_10058",
       "title": "Full Phần 1 | Người Chơi Của Ta Tái Thiết Trật Tự Thế Giới",
@@ -4084,7 +4163,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i2.ytimg.com/vi/iXw0L7WFTik/hqdefault.jpg",
       "publishedAt": "2026-12-06T22:18:21+00:00",
       "updatedAt": "2026-12-12T04:11:04+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -152457,7 +152536,7 @@ window.FILMS_DATA = {
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 7200,
       "totalDurationStr": "2 giờ 00 phút",
-      "totalViews": 5562,
+      "totalViews": 5564,
       "totalLikes": 82,
       "review": "Today, let's explore the episode | Transmigrating to the Beast Taming World, Possessing an SSSS-Level God-Level Evolution System",
       "genres": [
@@ -152481,7 +152560,7 @@ window.FILMS_DATA = {
           "duration": 7200,
           "durationStr": "2:00:00",
           "publishedAt": "2026-11-02T00:00:00+00:00",
-          "views": 5562,
+          "views": 5564,
           "likes": 82,
           "isRedundant": false
         }
