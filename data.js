@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 9818,
+    "totalFilms": 9819,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-13T15:01:17.978467+00:00",
+    "lastUpdated": "2026-12-13T15:15:41.443310+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -130,7 +130,7 @@ window.FILMS_DATA = {
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 836
+      "filmCount": 837
     },
     {
       "id": "naophangtutien",
@@ -310,6 +310,48 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_10088",
+      "title": "8 GIỜ 05 | Công Chúa Phế Vật Sở Hữu Hai Linh Hồn - Tỷ Muội Cùng Nhau Nghịch Thiên Tu Tiên!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 29160,
+      "totalDurationStr": "8 giờ 06 phút",
+      "totalViews": 78,
+      "totalLikes": 1,
+      "review": "( Cảnh giới : 📌 Tóm Tắt Phim: Nhất Thể Song Hồn 🔥 Diệp An Ninh vốn là Tam công chúa bị phụ hoàng ghẻ lạnh, không thể tu luyện và thường xuyên bị các thành viên hoàng thất ức hiếp. 💎 Ngay khi gặp nguy hiểm, một linh hồn nữ nhân đến từ thế kỷ 22 bất ngờ xuất hiện trong cơ thể nàng. Nhờ tính cách quyết đoán và khả năng ứng biến, người đồng hành giúp An Ninh...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Võ hiệp / Cổ trang"
+      ],
+      "subGenres": [
+        "Kiếm tu / Tông môn / Cẩu đạo",
+        "Cung đấu / Triều đình / Cổ đại"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/z8ae3e9b_VQ/hqdefault.jpg",
+      "publishedAt": "2026-12-13T15:00:03+00:00",
+      "updatedAt": "2026-12-13T15:00:03+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "8 GIỜ 05 | Công Chúa Phế Vật Sở Hữu Hai Linh Hồn - Tỷ Muội Cùng Nhau Nghịch Thiên Tu Tiên!",
+          "url": "https://www.youtube.com/watch?v=z8ae3e9b_VQ",
+          "id": "z8ae3e9b_VQ",
+          "duration": 29160,
+          "durationStr": "8:06:00",
+          "publishedAt": "2026-12-13T15:00:03+00:00",
+          "views": 78,
+          "likes": 1,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_10087",
       "title": "[Full 1] Xuyên Thành Ác Thiếu Bị Lộ Tiếng Lòng, Tôi Càng Bắt Nạt Nữ Chính Càng Mê! | MyCherrySub",
@@ -3295,7 +3337,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i2.ytimg.com/vi/AeLslueL-yk/hqdefault.jpg",
       "publishedAt": "2026-12-12T15:01:30+00:00",
       "updatedAt": "2026-12-12T15:01:30+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -153650,7 +153692,7 @@ window.FILMS_DATA = {
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 7200,
       "totalDurationStr": "2 giờ 00 phút",
-      "totalViews": 5588,
+      "totalViews": 5584,
       "totalLikes": 82,
       "review": "Today, let's explore the episode | Transmigrating to the Beast Taming World, Possessing an SSSS-Level God-Level Evolution System",
       "genres": [
@@ -153674,7 +153716,7 @@ window.FILMS_DATA = {
           "duration": 7200,
           "durationStr": "2:00:00",
           "publishedAt": "2026-11-02T00:00:00+00:00",
-          "views": 5588,
+          "views": 5584,
           "likes": 82,
           "isRedundant": false
         }
