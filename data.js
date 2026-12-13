@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 9814,
+    "totalFilms": 9816,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-13T13:30:44.893638+00:00",
+    "lastUpdated": "2026-12-13T13:45:54.631479+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -130,7 +130,7 @@ window.FILMS_DATA = {
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 834
+      "filmCount": 835
     },
     {
       "id": "naophangtutien",
@@ -282,7 +282,7 @@ window.FILMS_DATA = {
       "id": "tieuhotutien",
       "name": "Tiểu Hồ Tu Tiên",
       "url": "https://www.youtube.com/@tieuhotutien",
-      "filmCount": 393
+      "filmCount": 394
     },
     {
       "id": "konreview",
@@ -310,6 +310,90 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_10084",
+      "title": "17 GIỜ 08 THỎA MÃN | Bốn Cô Gái Cùng Ký Túc Xá Xuyên Vào Trò Chơi Sinh Tồn Trên Liệt Xa Vô Hạn",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 61712,
+      "totalDurationStr": "17 giờ 08 phút",
+      "totalViews": 291,
+      "totalLikes": 27,
+      "review": "( Cảnh giới : 📌 Tóm Tắt Phim: Nữ Đoàn Sinh Tồn Liệt Xa Vô Hạn 🔥 Bốn cô gái đang sinh hoạt trong ký túc xá thì bất ngờ nhận được thông báo chạy trốn khỏi tận thế. Khi xác sống xuất hiện, cả nhóm nhanh chóng thu dọn vật tư và dịch chuyển đến một nhà ga thần bí. 🚆 Cùng bước lên đoàn tàu K0156, bốn người bắt đầu hành trình sinh tồn đầy thử thách. Mỗi chặng...",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Trò chơi / Phó bản"
+      ],
+      "subGenres": [
+        "Sinh tồn xa lộ / Xe cộ",
+        "Zombie / Tang thi"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/aKvUIWCbjK8/hqdefault.jpg",
+      "publishedAt": "2026-12-13T13:31:29+00:00",
+      "updatedAt": "2026-12-13T13:31:29+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "17 GIỜ 08 THỎA MÃN | Bốn Cô Gái Cùng Ký Túc Xá Xuyên Vào Trò Chơi Sinh Tồn Trên Liệt Xa Vô Hạn",
+          "url": "https://www.youtube.com/watch?v=aKvUIWCbjK8",
+          "id": "aKvUIWCbjK8",
+          "duration": 61712,
+          "durationStr": "17:08:32",
+          "publishedAt": "2026-12-13T13:31:29+00:00",
+          "views": 291,
+          "likes": 27,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_10085",
+      "title": "FULL 13H  | Một Người Một Chó, Khiến Chư Thiên Vạn Tông Phải Dè Chừng!",
+      "channelId": "tieuhotutien",
+      "channelName": "Tiểu Hồ Tu Tiên",
+      "channelUrl": "https://www.youtube.com/@tieuhotutien",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 49441,
+      "totalDurationStr": "13 giờ 44 phút",
+      "totalViews": 202,
+      "totalLikes": 13,
+      "review": "【TRỌN BỘ】Một Kiếm Một Chó, Chư Tông Mau Chạy! Xuyên không đến thế giới tu tiên, bị cướp mất linh căn, nhân vật chính bất ngờ kích hoạt hệ thống kinh ngạc. Cùng Tiểu Hắc tự xưng là Kỳ Lân, hắn lập nên bộ đôi lầy lội khiến các tông môn phải dè chừng! Kênh chuyên chia sẻ truyện giải trí được sáng tạo và xây dựng bằng công nghệ AI. 🚫 Đề nghị người xem không...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "subGenres": [
+        "Kiếm tu / Tông môn / Cẩu đạo",
+        "Đô thị âm nhạc / Showbiz"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/Y0_MAhFN-_s/hqdefault.jpg",
+      "publishedAt": "2026-12-13T13:30:12+00:00",
+      "updatedAt": "2026-12-13T13:30:12+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "FULL 13H  | Một Người Một Chó, Khiến Chư Thiên Vạn Tông Phải Dè Chừng!",
+          "url": "https://www.youtube.com/watch?v=Y0_MAhFN-_s",
+          "id": "Y0_MAhFN-_s",
+          "duration": 49441,
+          "durationStr": "13:44:01",
+          "publishedAt": "2026-12-13T13:30:12+00:00",
+          "views": 202,
+          "likes": 13,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_10083",
       "title": "Full Phần 1 |【Trọng Sinh Làm Lại Cuộc Đời: Tôi Thức Tỉnh Hệ Thống Điểm Danh Mỗi Ngày!】",
