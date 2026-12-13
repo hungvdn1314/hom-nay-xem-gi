@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 9787,
+    "totalFilms": 9788,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-13T03:01:51.587912+00:00",
+    "lastUpdated": "2026-12-13T03:15:40.768334+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -130,7 +130,7 @@
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 823
+      "filmCount": 824
     },
     {
       "id": "naophangtutien",
@@ -310,6 +310,47 @@
     }
   ],
   "films": [
+    {
+      "id": "film_10057",
+      "title": "14 GIỜ 56 THỎA MÃN | Xuyên Không Thành Vương Gia Si Tình - Từ Bỏ Mỹ Nữ, Nắm Trong Tay 8 Vạn Quân",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 53768,
+      "totalDurationStr": "14 giờ 56 phút",
+      "totalViews": 392,
+      "totalLikes": 31,
+      "review": "( Cảnh giới : 📌 Tóm Tắt Phim: 🔥 Tiêu Bắc Dã bất ngờ xuyên không vào thế giới tiểu thuyết, trở thành An Bắc Vương của Đại Càn, em ruột đương kim hoàng đế, nắm trong tay tám vạn biên quân. ⚔️ Nguyên chủ vốn si mê Chu Thanh Lam, thậm chí vì nàng mà chuẩn bị tạo phản. Biết được tình cảnh nguy hiểm của mình, Tiêu Bắc Dã lập tức thay đổi thái độ, chấp nhận...",
+      "genres": [
+        "Võ hiệp / Cổ trang",
+        "Xuyên không / Trọng sinh"
+      ],
+      "subGenres": [
+        "Cung đấu / Triều đình / Cổ đại"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/qylsLaOnxJc/hqdefault.jpg",
+      "publishedAt": "2026-12-13T03:00:01+00:00",
+      "updatedAt": "2026-12-13T03:00:01+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "14 GIỜ 56 THỎA MÃN | Xuyên Không Thành Vương Gia Si Tình - Từ Bỏ Mỹ Nữ, Nắm Trong Tay 8 Vạn Quân",
+          "url": "https://www.youtube.com/watch?v=qylsLaOnxJc",
+          "id": "qylsLaOnxJc",
+          "duration": 53768,
+          "durationStr": "14:56:08",
+          "publishedAt": "2026-12-13T03:00:01+00:00",
+          "views": 392,
+          "likes": 31,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7063",
       "title": "8 GIỜ | Xuyên Không Thiên Tai: Nữ Chính Chỉ Muốn Nằm Thẳng, Ai Ngờ Xây Cả Lãnh Địa Giàu Nhất!",
