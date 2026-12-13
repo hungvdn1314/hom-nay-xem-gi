@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 9784,
+    "totalFilms": 9785,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-13T00:45:34.159526+00:00",
+    "lastUpdated": "2026-12-13T01:00:56.145317+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -180,7 +180,7 @@ window.FILMS_DATA = {
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 217,
+      "filmCount": 218,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -310,6 +310,48 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_10054",
+      "title": "Xuyên Không Đến Tu Tiên Giới: Ta Chỉ Là Đầu Bếp Nấu Cỗ, Mỹ Thực Lại Khiến Các Tiên Môn Ùn Ùn Kéo Đến",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 9040,
+      "totalDurationStr": "2 giờ 30 phút",
+      "totalViews": 4,
+      "totalLikes": 0,
+      "review": "🎬 【Xuyên Không Đến Tu Tiên Giới: Ta Chỉ Là Đầu Bếp Nấu Cỗ, Nào Ngờ Mỹ Thực Lại Khiến Các Tiên Môn Ùn Ùn Kéo Đến!】 👨‍🍳🍜 Bất ngờ xuyên không đến thế giới tu tiên, nhân vật chính không lựa chọn con đường tranh đoạt cơ duyên hay khổ luyện thành tiên, mà chỉ muốn làm một đầu bếp chuyên nấu cỗ kiếm sống! Nào ngờ, những món ăn tưởng chừng bình dị do hắn chế...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Xuyên không / Trọng sinh"
+      ],
+      "subGenres": [
+        "Ẩm thực / Thần y / Nghề nghiệp",
+        "Kiếm tu / Tông môn / Cẩu đạo"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/W8IIL2rk-Jo/hqdefault.jpg",
+      "publishedAt": "2026-12-13T00:52:57+00:00",
+      "updatedAt": "2026-12-13T00:52:57+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Xuyên Không Đến Tu Tiên Giới: Ta Chỉ Là Đầu Bếp Nấu Cỗ, Mỹ Thực Lại Khiến Các Tiên Môn Ùn Ùn Kéo Đến",
+          "url": "https://www.youtube.com/watch?v=W8IIL2rk-Jo",
+          "id": "W8IIL2rk-Jo",
+          "duration": 9040,
+          "durationStr": "2:30:40",
+          "publishedAt": "2026-12-13T00:52:57+00:00",
+          "views": 4,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_10053",
       "title": "Xuyên Không Thành Hòa Thượng, Ta Chưa Bao Giờ Đánh Trận Không Nắm Chắc!",
@@ -3190,7 +3232,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i.ytimg.com/vi/eArrzXuKxz4/hqdefault.jpg",
       "publishedAt": "2026-10-29T00:00:00+00:00",
       "updatedAt": "2026-12-12T01:00:19+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
