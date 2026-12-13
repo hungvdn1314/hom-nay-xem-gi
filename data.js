@@ -6,7 +6,7 @@ window.FILMS_DATA = {
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-13T14:01:00.573640+00:00",
+    "lastUpdated": "2026-12-13T14:15:54.760155+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -310,6 +310,93 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_7163",
+      "title": "14 GIỜ THỎA MÃN | Sinh Tồn Cáp Treo: Mỗi Lần Lên Cấp Được Chọn 1 Trong 3 Thiên Phú!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 4,
+      "partsStr": "4 phần",
+      "totalDurationSec": 90154,
+      "totalDurationStr": "25 giờ 02 phút",
+      "totalViews": 72634,
+      "totalLikes": 1031,
+      "review": "Cảnh giới : 📌 Tóm Tắt Phim: ⚔️ **Tô Mộc** cùng 10 tỷ người trên toàn cầu bất ngờ bị dịch chuyển vào trò chơi sinh tồn cáp treo **Lãm Tinh**. Mỗi người chỉ có một chiếc cáp treo nhỏ bé, phải xuống mặt đất tìm vật tư, săn quái và nâng cấp phương tiện để sống sót. Đặc biệt, ban đêm quỷ vật xuất hiện khiến hành...",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Trò chơi / Phó bản"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/q-BDWimjGOc/hqdefault.jpg",
+      "publishedAt": "2026-12-04T09:00:23+00:00",
+      "updatedAt": "2026-12-13T14:00:32+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "14 GIỜ THỎA MÃN | Sinh Tồn Cáp Treo: Mỗi Lần Lên Cấp Được Chọn 1 Trong 3 Thiên Phú!",
+          "url": "https://www.youtube.com/watch?v=q-BDWimjGOc",
+          "id": "q-BDWimjGOc",
+          "duration": 51367,
+          "durationStr": "14:16:07",
+          "publishedAt": "2026-12-04T09:00:23+00:00",
+          "views": 72100,
+          "likes": 989,
+          "isRedundant": false
+        },
+        {
+          "index": 2,
+          "label": "Mùa 5",
+          "title": "SS5-SS6 | Sinh Tồn Cáp Treo: Mỗi Lần Lên Cấp Được Chọn 1 Trong 3 Thiên Phú!",
+          "url": "https://www.youtube.com/watch?v=-z4RWE9XMVo",
+          "id": "-z4RWE9XMVo",
+          "duration": 19005,
+          "durationStr": "5:16:45",
+          "publishedAt": "2026-12-09T03:00:25+00:00",
+          "views": 172,
+          "likes": 16,
+          "isRedundant": false,
+          "channelId": "2ksub",
+          "channelName": "2K Sub"
+        },
+        {
+          "index": 3,
+          "label": "Mùa 7",
+          "title": "SS7 | Sinh Tồn Cáp Treo: Mỗi Lần Lên Cấp Được Chọn 1 Trong 3 Thiên Phú!",
+          "url": "https://www.youtube.com/watch?v=t3B38Y1gkw4",
+          "id": "t3B38Y1gkw4",
+          "duration": 9034,
+          "durationStr": "2:30:34",
+          "publishedAt": "2026-12-12T12:00:25+00:00",
+          "views": 167,
+          "likes": 10,
+          "isRedundant": false,
+          "channelId": "2ksub",
+          "channelName": "2K Sub"
+        },
+        {
+          "index": 4,
+          "label": "Mùa 8",
+          "title": "SS8 | Sinh Tồn Cáp Treo: Mỗi Lần Lên Cấp Được Chọn 1 Trong 3 Thiên Phú!",
+          "url": "https://www.youtube.com/watch?v=qw-4C1gxL9k",
+          "id": "qw-4C1gxL9k",
+          "duration": 10748,
+          "durationStr": "2:59:08",
+          "publishedAt": "2026-12-13T14:00:32+00:00",
+          "views": 195,
+          "likes": 16,
+          "isRedundant": false,
+          "channelId": "2ksub",
+          "channelName": "2K Sub"
+        }
+      ],
+      "subGenres": [],
+      "channelIds": [
+        "2ksub"
+      ]
+    },
     {
       "id": "film_10084",
       "title": "17 GIỜ 08 THỎA MÃN | Bốn Cô Gái Cùng Ký Túc Xá Xuyên Vào Trò Chơi Sinh Tồn Trên Liệt Xa Vô Hạn",
@@ -3955,78 +4042,6 @@ window.FILMS_DATA = {
           "likes": 0,
           "isRedundant": false
         }
-      ]
-    },
-    {
-      "id": "film_7163",
-      "title": "14 GIỜ THỎA MÃN | Sinh Tồn Cáp Treo: Mỗi Lần Lên Cấp Được Chọn 1 Trong 3 Thiên Phú!",
-      "channelId": "2ksub",
-      "channelName": "2K Sub",
-      "channelUrl": "https://www.youtube.com/@2KSUB2000",
-      "playlistUrl": null,
-      "totalParts": 3,
-      "partsStr": "3 phần",
-      "totalDurationSec": 79406,
-      "totalDurationStr": "22 giờ 03 phút",
-      "totalViews": 72439,
-      "totalLikes": 1015,
-      "review": "Cảnh giới : 📌 Tóm Tắt Phim: ⚔️ **Tô Mộc** cùng 10 tỷ người trên toàn cầu bất ngờ bị dịch chuyển vào trò chơi sinh tồn cáp treo **Lãm Tinh**. Mỗi người chỉ có một chiếc cáp treo nhỏ bé, phải xuống mặt đất tìm vật tư, săn quái và nâng cấp phương tiện để sống sót. Đặc biệt, ban đêm quỷ vật xuất hiện khiến hành...",
-      "genres": [
-        "Sinh tồn / Mạt thế",
-        "Trò chơi / Phó bản"
-      ],
-      "thumbnail": "https://i2.ytimg.com/vi/q-BDWimjGOc/hqdefault.jpg",
-      "publishedAt": "2026-12-04T09:00:23+00:00",
-      "updatedAt": "2026-12-12T12:00:25+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 1",
-          "title": "14 GIỜ THỎA MÃN | Sinh Tồn Cáp Treo: Mỗi Lần Lên Cấp Được Chọn 1 Trong 3 Thiên Phú!",
-          "url": "https://www.youtube.com/watch?v=q-BDWimjGOc",
-          "id": "q-BDWimjGOc",
-          "duration": 51367,
-          "durationStr": "14:16:07",
-          "publishedAt": "2026-12-04T09:00:23+00:00",
-          "views": 72100,
-          "likes": 989,
-          "isRedundant": false
-        },
-        {
-          "index": 2,
-          "label": "Mùa 5",
-          "title": "SS5-SS6 | Sinh Tồn Cáp Treo: Mỗi Lần Lên Cấp Được Chọn 1 Trong 3 Thiên Phú!",
-          "url": "https://www.youtube.com/watch?v=-z4RWE9XMVo",
-          "id": "-z4RWE9XMVo",
-          "duration": 19005,
-          "durationStr": "5:16:45",
-          "publishedAt": "2026-12-09T03:00:25+00:00",
-          "views": 172,
-          "likes": 16,
-          "isRedundant": false,
-          "channelId": "2ksub",
-          "channelName": "2K Sub"
-        },
-        {
-          "index": 3,
-          "label": "Mùa 7",
-          "title": "SS7 | Sinh Tồn Cáp Treo: Mỗi Lần Lên Cấp Được Chọn 1 Trong 3 Thiên Phú!",
-          "url": "https://www.youtube.com/watch?v=t3B38Y1gkw4",
-          "id": "t3B38Y1gkw4",
-          "duration": 9034,
-          "durationStr": "2:30:34",
-          "publishedAt": "2026-12-12T12:00:25+00:00",
-          "views": 167,
-          "likes": 10,
-          "isRedundant": false,
-          "channelId": "2ksub",
-          "channelName": "2K Sub"
-        }
-      ],
-      "subGenres": [],
-      "channelIds": [
-        "2ksub"
       ]
     },
     {
@@ -153553,7 +153568,7 @@ window.FILMS_DATA = {
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 7200,
       "totalDurationStr": "2 giờ 00 phút",
-      "totalViews": 5584,
+      "totalViews": 5582,
       "totalLikes": 82,
       "review": "Today, let's explore the episode | Transmigrating to the Beast Taming World, Possessing an SSSS-Level God-Level Evolution System",
       "genres": [
@@ -153577,7 +153592,7 @@ window.FILMS_DATA = {
           "duration": 7200,
           "durationStr": "2:00:00",
           "publishedAt": "2026-11-02T00:00:00+00:00",
-          "views": 5584,
+          "views": 5582,
           "likes": 82,
           "isRedundant": false
         }
