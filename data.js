@@ -6,7 +6,7 @@ window.FILMS_DATA = {
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-13T08:01:18.298142+00:00",
+    "lastUpdated": "2026-12-13T08:15:34.771822+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -321,8 +321,8 @@ window.FILMS_DATA = {
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 41986,
       "totalDurationStr": "11 giờ 39 phút",
-      "totalViews": 0,
-      "totalLikes": 0,
+      "totalViews": 220,
+      "totalLikes": 9,
       "review": "( Cảnh giới : 📌 Tóm Tắt Phim: Vũ Khí Đại Sư 🔥 Đường Hoan vốn là một thợ rèn binh khí tại Địa Cầu. Sau khi gặp biến cố, hắn bất ngờ xuyên không đến Đại Lục Vinh Diệu, trở thành đứa con riêng của gia chủ Đường gia, một thiếu niên bị xem là phế vật vì khổ luyện mười năm vẫn không thể đả thông linh mạch. 💎 Không ngờ lò đúc kiếm kiếp trước cũng theo hắn xuyên...",
       "genres": [
         "Cao võ / Dị năng",
@@ -343,8 +343,8 @@ window.FILMS_DATA = {
           "duration": 41986,
           "durationStr": "11:39:46",
           "publishedAt": "2026-12-13T08:00:35+00:00",
-          "views": 0,
-          "likes": 0,
+          "views": 220,
+          "likes": 9,
           "isRedundant": false
         }
       ]
@@ -152896,7 +152896,7 @@ window.FILMS_DATA = {
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 7200,
       "totalDurationStr": "2 giờ 00 phút",
-      "totalViews": 5578,
+      "totalViews": 5571,
       "totalLikes": 82,
       "review": "Today, let's explore the episode | Transmigrating to the Beast Taming World, Possessing an SSSS-Level God-Level Evolution System",
       "genres": [
@@ -152920,7 +152920,7 @@ window.FILMS_DATA = {
           "duration": 7200,
           "durationStr": "2:00:00",
           "publishedAt": "2026-11-02T00:00:00+00:00",
-          "views": 5578,
+          "views": 5571,
           "likes": 82,
           "isRedundant": false
         }
