@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 9783,
+    "totalFilms": 9784,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-13T00:01:50.113054+00:00",
+    "lastUpdated": "2026-12-13T00:15:38.280985+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -282,7 +282,7 @@
       "id": "tieuhotutien",
       "name": "Tiểu Hồ Tu Tiên",
       "url": "https://www.youtube.com/@tieuhotutien",
-      "filmCount": 387
+      "filmCount": 388
     },
     {
       "id": "konreview",
@@ -310,6 +310,48 @@
     }
   ],
   "films": [
+    {
+      "id": "film_10053",
+      "title": "Xuyên Không Thành Hòa Thượng, Ta Chưa Bao Giờ Đánh Trận Không Nắm Chắc!",
+      "channelId": "tieuhotutien",
+      "channelName": "Tiểu Hồ Tu Tiên",
+      "channelUrl": "https://www.youtube.com/@tieuhotutien",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 19581,
+      "totalDurationStr": "5 giờ 26 phút",
+      "totalViews": 28,
+      "totalLikes": 4,
+      "review": "Lâm Viễn xuyên không đến thế giới cao võ đầy rẫy hiểm nguy, trở thành đệ tử chùa Chân Như. Không tranh danh đoạt lợi, không hành động liều lĩnh, hắn luôn tính toán kỹ càng trước mọi biến cố. Trong mắt đồng môn, hắn là một cao tăng điềm tĩnh, nhưng thực chất lại là bậc thầy sinh tồn với vô số phương án dự phòng. Kênh chuyên chia sẻ truyện giải trí được...",
+      "genres": [
+        "Xuyên không / Trọng sinh",
+        "Sinh tồn / Mạt thế"
+      ],
+      "subGenres": [
+        "Đô thị âm nhạc / Showbiz",
+        "Cơ giáp / Khoa huyễn / Tinh tế"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/zMHzsUZCupM/hqdefault.jpg",
+      "publishedAt": "2026-12-13T00:06:02+00:00",
+      "updatedAt": "2026-12-13T00:06:02+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Xuyên Không Thành Hòa Thượng, Ta Chưa Bao Giờ Đánh Trận Không Nắm Chắc!",
+          "url": "https://www.youtube.com/watch?v=zMHzsUZCupM",
+          "id": "zMHzsUZCupM",
+          "duration": 19581,
+          "durationStr": "5:26:21",
+          "publishedAt": "2026-12-13T00:06:02+00:00",
+          "views": 28,
+          "likes": 4,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_10052",
       "title": "FULL 9H | Vũ Khí Đại Sư: Từ Phế Vật Bị Khinh Thường Đến Bậc Thầy Luyện Khí!",
@@ -3292,7 +3334,7 @@
       "thumbnail": "https://i1.ytimg.com/vi/twmVorBZEHY/hqdefault.jpg",
       "publishedAt": "2026-12-12T00:09:48+00:00",
       "updatedAt": "2026-12-12T00:09:48+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
