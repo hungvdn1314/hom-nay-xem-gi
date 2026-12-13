@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 9808,
+    "totalFilms": 9809,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-13T12:01:14.789120+00:00",
+    "lastUpdated": "2026-12-13T12:15:38.345133+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -106,7 +106,7 @@ window.FILMS_DATA = {
       "id": "tieumuoingontinh",
       "name": "Tiểu Muội Ngôn Tình",
       "url": "https://www.youtube.com/@TieuMuoiNgonTinh",
-      "filmCount": 104
+      "filmCount": 105
     },
     {
       "id": "cibiisub",
@@ -310,6 +310,111 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_10078",
+      "title": "Full Tập 01~122 | Nhà Chồng Tưởng Cô Cặp Ông Già, Nào Ngờ Sau Lưng Là Thất Gia Hào Môn Đỉnh Cấp",
+      "channelId": "tieumuoingontinh",
+      "channelName": "Tiểu Muội Ngôn Tình",
+      "channelUrl": "https://www.youtube.com/@TieuMuoiNgonTinh",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 9170,
+      "totalDurationStr": "2 giờ 32 phút",
+      "totalViews": 4,
+      "totalLikes": 1,
+      "review": "Bị mẹ kế hạ bí dược khống chế ba năm, đại tiểu thư Trì Tinh Vi chịu nhục làm dâu nhà họ Tạ và mất trắng gia sản. Tỉnh táo trở lại, cô ép ly hôn đòi 500 triệu, bẫy ngược 1,5 tỷ, cùng Chiến Thất Gia đoạt lại Trì Thị, khiến kẻ thù phá sản. ❖ Thể loại: Phim Hoạt Hình 3D, Donghua Thuyết Minh, Tiên Tôn Trùng Sinh Đô Thị, Cơ Giáp Mạt Nhật, Phim Ngôn Tình Tổng...",
+      "genres": [
+        "Đô thị / Ngôn tình",
+        "Tu tiên / Huyền huyễn"
+      ],
+      "subGenres": [
+        "Tổng tài / Hào môn / Học đường",
+        "Thần hào / Vả mặt",
+        "Cơ giáp / Khoa huyễn / Tinh tế"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/lYJHINtNenk/hqdefault.jpg",
+      "publishedAt": "2026-12-13T12:13:30+00:00",
+      "updatedAt": "2026-12-13T12:13:30+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Tập 1",
+          "title": "Full Tập 01~122 | Nhà Chồng Tưởng Cô Cặp Ông Già, Nào Ngờ Sau Lưng Là Thất Gia Hào Môn Đỉnh Cấp",
+          "url": "https://www.youtube.com/watch?v=lYJHINtNenk",
+          "id": "lYJHINtNenk",
+          "duration": 9170,
+          "durationStr": "2:32:50",
+          "publishedAt": "2026-12-13T12:13:30+00:00",
+          "views": 4,
+          "likes": 1,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_518",
+      "title": "Trò Chơi Sinh Tồn Cao Tốc: Ta Mở Khóa Chuỗi Siêu Phàm, Săn Quái Nâng Cấp Phương Tiện",
+      "channelId": "thienphatreview",
+      "channelName": "Thiên Phạt Review",
+      "channelUrl": "https://www.youtube.com/@thienphatreview",
+      "playlistUrl": null,
+      "totalParts": 2,
+      "partsStr": "2 phần",
+      "totalDurationSec": 38222,
+      "totalDurationStr": "10 giờ 37 phút",
+      "totalViews": 3234,
+      "totalLikes": 48,
+      "review": "Trò Chơi Sinh Tồn Cao Tốc: Ta Mở Khóa Chuỗi Siêu Phàm, Săn Quái Nâng Cấp Phương Tiện Phân tích các nhân vật, tình tiết và những màn chiến đấu hấp dẫn. Cập nhật những bộ phim, hoạt hình và truyện mới nhất. Gợi ý những tác phẩm đáng xem dành cho người yêu thích thế giới tu tiên và huyền huyễn. Nếu bạn đam mê những câu chuyện về tu luyện nghịch thiên, xuyên...",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Tu tiên / Huyền huyễn"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/RIC-skyBTYY/hqdefault.jpg",
+      "publishedAt": "2026-11-15T13:00:18+00:00",
+      "updatedAt": "2026-12-13T12:00:25+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Trò Chơi Sinh Tồn Cao Tốc: Ta Mở Khóa Chuỗi Siêu Phàm, Săn Quái Nâng Cấp Phương Tiện",
+          "url": "https://www.youtube.com/watch?v=RIC-skyBTYY",
+          "id": "RIC-skyBTYY",
+          "duration": 14003,
+          "durationStr": "3:53:23",
+          "publishedAt": "2026-11-15T13:00:18+00:00",
+          "views": 3205,
+          "likes": 46,
+          "isRedundant": false,
+          "channelId": "thienphatreview",
+          "channelName": "Thiên Phạt Review"
+        },
+        {
+          "index": 2,
+          "label": "Phần 2",
+          "title": "Phần 2 | Trò Chơi Sinh Tồn Cao Tốc: Ta Mở Khóa Chuỗi Siêu Phàm, Săn Quái Nâng Cấp Phương Tiện",
+          "url": "https://www.youtube.com/watch?v=KxZ4kiS7EbI",
+          "id": "KxZ4kiS7EbI",
+          "duration": 24219,
+          "durationStr": "6:43:39",
+          "publishedAt": "2026-12-13T12:00:25+00:00",
+          "views": 29,
+          "likes": 2,
+          "isRedundant": false,
+          "channelId": "thienphatreview",
+          "channelName": "Thiên Phạt Review"
+        }
+      ],
+      "channelIds": [
+        "thienphatreview"
+      ],
+      "subGenres": [
+        "Sinh tồn xa lộ / Xe cộ",
+        "Kiếm tu / Tông môn / Cẩu đạo"
+      ]
+    },
     {
       "id": "film_10076",
       "title": "Mùa 1 + Mùa 2 | Làm BOSS Bắt Đầu Từ Con Số Không",
@@ -3355,7 +3460,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i4.ytimg.com/vi/OtgS5rtdaGQ/hqdefault.jpg",
       "publishedAt": "2026-11-23T02:32:33+00:00",
       "updatedAt": "2026-12-12T12:15:30+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -94603,53 +94708,6 @@ window.FILMS_DATA = {
       "subGenres": []
     },
     {
-      "id": "film_518",
-      "title": "Trò Chơi Sinh Tồn Cao Tốc: Ta Mở Khóa Chuỗi Siêu Phàm, Săn Quái Nâng Cấp Phương Tiện",
-      "channelId": "thienphatreview",
-      "channelName": "Thiên Phạt Review",
-      "channelUrl": "https://www.youtube.com/@thienphatreview",
-      "playlistUrl": null,
-      "totalParts": 1,
-      "partsStr": "1 phần (Phần 1)",
-      "totalDurationSec": 14003,
-      "totalDurationStr": "3 giờ 53 phút",
-      "totalViews": 3205,
-      "totalLikes": 46,
-      "review": "Trò Chơi Sinh Tồn Cao Tốc: Ta Mở Khóa Chuỗi Siêu Phàm, Săn Quái Nâng Cấp Phương Tiện Phân tích các nhân vật, tình tiết và những màn chiến đấu hấp dẫn. Cập nhật những bộ phim, hoạt hình và truyện mới nhất. Gợi ý những tác phẩm đáng xem dành cho người yêu thích thế giới tu tiên và huyền huyễn. Nếu bạn đam mê những câu chuyện về tu luyện nghịch thiên, xuyên...",
-      "genres": [
-        "Sinh tồn / Mạt thế",
-        "Tu tiên / Huyền huyễn"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/RIC-skyBTYY/hqdefault.jpg",
-      "publishedAt": "2026-11-15T13:00:18+00:00",
-      "updatedAt": "2026-11-15T13:00:18+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 1",
-          "title": "Trò Chơi Sinh Tồn Cao Tốc: Ta Mở Khóa Chuỗi Siêu Phàm, Săn Quái Nâng Cấp Phương Tiện",
-          "url": "https://www.youtube.com/watch?v=RIC-skyBTYY",
-          "id": "RIC-skyBTYY",
-          "duration": 14003,
-          "durationStr": "3:53:23",
-          "publishedAt": "2026-11-15T13:00:18+00:00",
-          "views": 3205,
-          "likes": 46,
-          "isRedundant": false,
-          "channelId": "thienphatreview",
-          "channelName": "Thiên Phạt Review"
-        }
-      ],
-      "channelIds": [
-        "thienphatreview"
-      ],
-      "subGenres": [
-        "Sinh tồn xa lộ / Xe cộ",
-        "Kiếm tu / Tông môn / Cẩu đạo"
-      ]
-    },
-    {
       "id": "film_536",
       "title": "Xuyên Không Quái Đàm, Ta Dung Hợp Với Chúng Trở Thành Quái Đàm Cấp Diệt Thế",
       "channelId": "kasvietsub",
@@ -153198,7 +153256,7 @@ window.FILMS_DATA = {
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 7200,
       "totalDurationStr": "2 giờ 00 phút",
-      "totalViews": 5582,
+      "totalViews": 5580,
       "totalLikes": 82,
       "review": "Today, let's explore the episode | Transmigrating to the Beast Taming World, Possessing an SSSS-Level God-Level Evolution System",
       "genres": [
@@ -153222,7 +153280,7 @@ window.FILMS_DATA = {
           "duration": 7200,
           "durationStr": "2:00:00",
           "publishedAt": "2026-11-02T00:00:00+00:00",
-          "views": 5582,
+          "views": 5580,
           "likes": 82,
           "isRedundant": false
         }
