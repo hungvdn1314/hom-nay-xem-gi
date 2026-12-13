@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 9786,
+    "totalFilms": 9787,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-13T01:46:42.905588+00:00",
+    "lastUpdated": "2026-12-13T02:01:05.236053+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -172,7 +172,7 @@
       "id": "nhatanhstudio",
       "name": "Nhật Ảnh Studio",
       "url": "https://www.youtube.com/@StudioCitraMentari",
-      "filmCount": 40,
+      "filmCount": 41,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -311,6 +311,108 @@
   ],
   "films": [
     {
+      "id": "film_7063",
+      "title": "8 GIỜ | Xuyên Không Thiên Tai: Nữ Chính Chỉ Muốn Nằm Thẳng, Ai Ngờ Xây Cả Lãnh Địa Giàu Nhất!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 2,
+      "partsStr": "2 phần",
+      "totalDurationSec": 36680,
+      "totalDurationStr": "10 giờ 11 phút",
+      "totalViews": 102410,
+      "totalLikes": 1872,
+      "review": "Cảnh giới : 📌 Tóm Tắt Phim: ⚔️ **Từ Ân** bất ngờ xuyên không đến thế giới đầy thiên tai và ma thú. Vốn chỉ muốn nằm thẳng mặc kệ cuộc đời, cô lại vô tình cứu một bộ lạc thú nhân, kích hoạt **Hệ Thống Cứu Rỗi** và nhận được lệnh bài lãnh chúa. 🔥 Từ một vùng đất hoang vu, Từ Ân thành lập **Hàm Ngư Thôn**, thu...",
+      "genres": [
+        "Đô thị / Ngôn tình",
+        "Trò chơi / Phó bản"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/sBh8yhGaeT8/hqdefault.jpg",
+      "publishedAt": "2026-12-01T14:00:37+00:00",
+      "updatedAt": "2026-12-13T02:00:01+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "8 GIỜ | Xuyên Không Thiên Tai: Nữ Chính Chỉ Muốn Nằm Thẳng, Ai Ngờ Xây Cả Lãnh Địa Giàu Nhất!",
+          "url": "https://www.youtube.com/watch?v=sBh8yhGaeT8",
+          "id": "sBh8yhGaeT8",
+          "duration": 28968,
+          "durationStr": "8:02:48",
+          "publishedAt": "2026-12-01T14:00:37+00:00",
+          "views": 102410,
+          "likes": 1872,
+          "isRedundant": false
+        },
+        {
+          "index": 2,
+          "label": "Mùa 4",
+          "title": "SS4 | Xuyên Không Thiên Tai: Nữ Chính Chỉ Muốn Nằm Thẳng, Ai Ngờ Xây Cả Lãnh Địa Giàu Nhất!",
+          "url": "https://www.youtube.com/watch?v=h7MpLqZhubg",
+          "id": "h7MpLqZhubg",
+          "duration": 7712,
+          "durationStr": "2:08:32",
+          "publishedAt": "2026-12-13T02:00:01+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "2ksub",
+          "channelName": "2K Sub"
+        }
+      ],
+      "subGenres": [
+        "Kỷ băng hà / Thiên tai",
+        "Toàn dân chuyển chức / Lãnh chúa"
+      ],
+      "channelIds": [
+        "2ksub"
+      ]
+    },
+    {
+      "id": "film_10056",
+      "title": "Xuyên Thành NPC Trong Game: Vừa Bắt Đầu Đã Bị Gia Tộc Lưu Đày, Ta Trở Tay Triệu Hồi Thiên Tai Thứ Tư",
+      "channelId": "nhatanhstudio",
+      "channelName": "Nhật Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@StudioCitraMentari",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 10600,
+      "totalDurationStr": "2 giờ 56 phút",
+      "totalViews": 3,
+      "totalLikes": 0,
+      "review": "🎬 【Xuyên Không Thành NPC Trong Game: Vừa Bắt Đầu Đã Bị Gia Tộc Lưu Đày, Ta Trở Tay Triệu Hồi Thiên Tai Thứ Tư!】 🎮⚔️ Bất ngờ xuyên không vào thế giới trò chơi và trở thành một NPC, nhân vật chính vừa bắt đầu đã bị gia tộc lưu đày, rơi vào hoàn cảnh vô cùng bất lợi! Không cam chịu số phận, hắn lập tức sử dụng con bài nghịch thiên của mình: triệu hồi Thiên...",
+      "genres": [
+        "Trò chơi / Phó bản",
+        "Sinh tồn / Mạt thế"
+      ],
+      "subGenres": [
+        "Kỷ băng hà / Thiên tai",
+        "Cung đấu / Triều đình / Cổ đại"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/j3vnHGSE39E/hqdefault.jpg",
+      "publishedAt": "2026-12-13T01:50:45+00:00",
+      "updatedAt": "2026-12-13T01:50:45+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Xuyên Thành NPC Trong Game: Vừa Bắt Đầu Đã Bị Gia Tộc Lưu Đày, Ta Trở Tay Triệu Hồi Thiên Tai Thứ Tư",
+          "url": "https://www.youtube.com/watch?v=j3vnHGSE39E",
+          "id": "j3vnHGSE39E",
+          "duration": 10600,
+          "durationStr": "2:56:40",
+          "publishedAt": "2026-12-13T01:50:45+00:00",
+          "views": 3,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
       "id": "film_10055",
       "title": "【Mùa 2】Thôn Phệ Vô Hạn: Bắt Đầu Từ Việc Biến Thành Một Chiếc Xe Điện Dùng Chung!",
       "channelId": "vananhstudio",
@@ -321,8 +423,8 @@
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 7664,
       "totalDurationStr": "2 giờ 07 phút",
-      "totalViews": 0,
-      "totalLikes": 0,
+      "totalViews": 36,
+      "totalLikes": 1,
       "review": "🎬 【Mùa 2】Thôn Phệ Vô Hạn: Bắt Đầu Từ Việc Biến Thành Một Chiếc Xe Điện Dùng Chung! 🛵⚡ Khởi đầu với thân phận khó tin khi biến thành một chiếc xe điện dùng chung, nhân vật chính tưởng chừng chỉ có thể chấp nhận số phận của một vật vô tri. Thế nhưng, nhờ sở hữu năng lực Thôn Phệ Vô Hạn, hắn có thể không ngừng hấp thụ, tiến hóa và nâng cao sức mạnh của bản...",
       "genres": [
         "Ngự thú / Tiến hóa",
@@ -345,8 +447,8 @@
           "duration": 7664,
           "durationStr": "2:07:44",
           "publishedAt": "2026-12-13T01:36:31+00:00",
-          "views": 0,
-          "likes": 0,
+          "views": 36,
+          "likes": 1,
           "isRedundant": false
         }
       ]
@@ -707,15 +809,15 @@
           "duration": 9852,
           "durationStr": "2:44:12",
           "publishedAt": "2026-12-13T01:34:07+00:00",
-          "views": 0,
-          "likes": 0,
+          "views": 208,
+          "likes": 22,
           "isRedundant": false,
           "channelId": "melacreview",
           "channelName": "Mễ Lạc Review"
         }
       ],
-      "totalViews": 502095,
-      "totalLikes": 4926,
+      "totalViews": 502303,
+      "totalLikes": 4948,
       "publishedAt": "2026-10-10T00:00:00+00:00",
       "updatedAt": "2026-12-13T01:34:07+00:00",
       "isRecent24h": true,
@@ -765,15 +867,15 @@
           "duration": 7845,
           "durationStr": "2:10:45",
           "publishedAt": "2026-12-13T01:34:04+00:00",
-          "views": 0,
-          "likes": 0,
+          "views": 100,
+          "likes": 10,
           "isRedundant": false,
           "channelId": "melacreview",
           "channelName": "Mễ Lạc Review"
         }
       ],
-      "totalViews": 8496,
-      "totalLikes": 132,
+      "totalViews": 8596,
+      "totalLikes": 142,
       "publishedAt": "2026-11-02T00:00:00+00:00",
       "updatedAt": "2026-12-13T01:34:04+00:00",
       "isRecent24h": true,
@@ -4062,7 +4164,7 @@
       "thumbnail": "https://i.ytimg.com/vi/0_TdGO5XlS4/hqdefault.jpg",
       "publishedAt": "2026-11-20T00:00:00+00:00",
       "updatedAt": "2026-12-12T02:00:27+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -35178,48 +35280,6 @@
         "hhanime"
       ],
       "subGenres": []
-    },
-    {
-      "id": "film_7063",
-      "title": "8 GIỜ | Xuyên Không Thiên Tai: Nữ Chính Chỉ Muốn Nằm Thẳng, Ai Ngờ Xây Cả Lãnh Địa Giàu Nhất!",
-      "channelId": "2ksub",
-      "channelName": "2K Sub",
-      "channelUrl": "https://www.youtube.com/@2KSUB2000",
-      "playlistUrl": null,
-      "totalParts": 1,
-      "partsStr": "1 phần (Phần 1)",
-      "totalDurationSec": 28968,
-      "totalDurationStr": "8 giờ 02 phút",
-      "totalViews": 102410,
-      "totalLikes": 1872,
-      "review": "Cảnh giới : 📌 Tóm Tắt Phim: ⚔️ **Từ Ân** bất ngờ xuyên không đến thế giới đầy thiên tai và ma thú. Vốn chỉ muốn nằm thẳng mặc kệ cuộc đời, cô lại vô tình cứu một bộ lạc thú nhân, kích hoạt **Hệ Thống Cứu Rỗi** và nhận được lệnh bài lãnh chúa. 🔥 Từ một vùng đất hoang vu, Từ Ân thành lập **Hàm Ngư Thôn**, thu...",
-      "genres": [
-        "Đô thị / Ngôn tình",
-        "Trò chơi / Phó bản"
-      ],
-      "thumbnail": "https://i4.ytimg.com/vi/sBh8yhGaeT8/hqdefault.jpg",
-      "publishedAt": "2026-12-01T14:00:37+00:00",
-      "updatedAt": "2026-12-01T14:00:37+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 1",
-          "title": "8 GIỜ | Xuyên Không Thiên Tai: Nữ Chính Chỉ Muốn Nằm Thẳng, Ai Ngờ Xây Cả Lãnh Địa Giàu Nhất!",
-          "url": "https://www.youtube.com/watch?v=sBh8yhGaeT8",
-          "id": "sBh8yhGaeT8",
-          "duration": 28968,
-          "durationStr": "8:02:48",
-          "publishedAt": "2026-12-01T14:00:37+00:00",
-          "views": 102410,
-          "likes": 1872,
-          "isRedundant": false
-        }
-      ],
-      "subGenres": [
-        "Kỷ băng hà / Thiên tai",
-        "Toàn dân chuyển chức / Lãnh chúa"
-      ]
     },
     {
       "id": "film_6796",
