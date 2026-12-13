@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 9796,
+    "totalFilms": 9797,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-13T06:46:31.206723+00:00",
+    "lastUpdated": "2026-12-13T07:00:55.766544+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -130,7 +130,7 @@
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 827
+      "filmCount": 828
     },
     {
       "id": "naophangtutien",
@@ -310,6 +310,48 @@
     }
   ],
   "films": [
+    {
+      "id": "film_10066",
+      "title": "14 GIỜ 46 THỎA MÃN | Thiên Tài Bị Phế Đan Điền - Thần Tháp Nhận Chủ, Thức Tỉnh Vạn Đạo Thần Thể",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 53217,
+      "totalDurationStr": "14 giờ 46 phút",
+      "totalViews": 0,
+      "totalLikes": 1,
+      "review": "( Cảnh giới : 📌 Tóm Tắt Phim: Táng Thiên Tháp 🔥 Tần Huyền vốn là thiếu chủ Thiên Tinh Môn, sở hữu thiên phú võ đạo xuất chúng. Không ngờ trong một lần thực hiện nhiệm vụ, hắn bị đồng môn ám toán, đánh nát đan điền và mất hết tu vi. ⚔️ Sau khi bị tông môn trục xuất, gia tộc ruồng bỏ và vị hôn thê từ hôn, Tần Huyền rơi vào đường cùng. Ngay cả việc cầu xin...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "subGenres": [
+        "Thần hào / Vả mặt",
+        "Kiếm tu / Tông môn / Cẩu đạo"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/8uY-zJ2DssQ/hqdefault.jpg",
+      "publishedAt": "2026-12-13T07:00:02.056700+00:00",
+      "updatedAt": "2026-12-13T07:00:02.056700+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "14 GIỜ 46 THỎA MÃN | Thiên Tài Bị Phế Đan Điền - Thần Tháp Nhận Chủ, Thức Tỉnh Vạn Đạo Thần Thể",
+          "url": "https://www.youtube.com/watch?v=8uY-zJ2DssQ",
+          "id": "8uY-zJ2DssQ",
+          "duration": 53217,
+          "durationStr": "14:46:57",
+          "publishedAt": "2026-12-13T07:00:02.056700+00:00",
+          "views": 0,
+          "likes": 1,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_10065",
       "title": "8 GIỜ 40 | Sau Khi Nuốt Chửng Thần Linh, Ta Lại Thức Tỉnh Dị Năng Bị Xem Là Phế Vật!",
@@ -3692,7 +3734,7 @@
       "thumbnail": "https://i.ytimg.com/vi/KXZ1ufkgiZA/hqdefault.jpg",
       "publishedAt": "2026-12-12T07:00:31+00:00",
       "updatedAt": "2026-12-12T07:00:31+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -152697,7 +152739,7 @@
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 7200,
       "totalDurationStr": "2 giờ 00 phút",
-      "totalViews": 5571,
+      "totalViews": 5575,
       "totalLikes": 82,
       "review": "Today, let's explore the episode | Transmigrating to the Beast Taming World, Possessing an SSSS-Level God-Level Evolution System",
       "genres": [
@@ -152721,7 +152763,7 @@
           "duration": 7200,
           "durationStr": "2:00:00",
           "publishedAt": "2026-11-02T00:00:00+00:00",
-          "views": 5571,
+          "views": 5575,
           "likes": 82,
           "isRedundant": false
         }
