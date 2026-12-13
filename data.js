@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 9816,
+    "totalFilms": 9817,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-13T14:30:45.277191+00:00",
+    "lastUpdated": "2026-12-13T14:45:45.776570+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -130,7 +130,7 @@ window.FILMS_DATA = {
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 835
+      "filmCount": 836
     },
     {
       "id": "naophangtutien",
@@ -310,6 +310,47 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_10086",
+      "title": "9 GIỜ 25 | Xuyên Không Làm Cha Của 4 Cô Con Gái - Săn Bắn Làm Giàu, Đưa Vợ Con Thoát Nghèo",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 33945,
+      "totalDurationStr": "9 giờ 25 phút",
+      "totalViews": 149,
+      "totalLikes": 7,
+      "review": "( Cảnh giới : 📌 Tóm Tắt Phim: Cực Phẩm Nãi Ba 🔥 Nam chính bất ngờ xuyên không về thời cổ đại, trở thành Mạnh Nhị Lang, một người cha có bốn cô con gái. Nguyên chủ vì ham mê cờ bạc mà đánh mất ruộng đất, khiến vợ con phải sống trong cảnh nghèo khổ. ⚔️ Ngay khi tỉnh lại, hắn phát hiện người nhà đang muốn bán con gái lớn để trả nợ. Không chấp nhận để vợ con...",
+      "genres": [
+        "Xuyên không / Trọng sinh",
+        "Đô thị / Ngôn tình"
+      ],
+      "subGenres": [
+        "Cung đấu / Triều đình / Cổ đại"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/7a8zB46dZV0/hqdefault.jpg",
+      "publishedAt": "2026-12-13T14:30:50+00:00",
+      "updatedAt": "2026-12-13T14:30:50+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "9 GIỜ 25 | Xuyên Không Làm Cha Của 4 Cô Con Gái - Săn Bắn Làm Giàu, Đưa Vợ Con Thoát Nghèo",
+          "url": "https://www.youtube.com/watch?v=7a8zB46dZV0",
+          "id": "7a8zB46dZV0",
+          "duration": 33945,
+          "durationStr": "9:25:45",
+          "publishedAt": "2026-12-13T14:30:50+00:00",
+          "views": 149,
+          "likes": 7,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7163",
       "title": "14 GIỜ THỎA MÃN | Sinh Tồn Cáp Treo: Mỗi Lần Lên Cấp Được Chọn 1 Trong 3 Thiên Phú!",
@@ -3414,7 +3455,7 @@ window.FILMS_DATA = {
       "totalLikes": 1136,
       "publishedAt": "2026-10-08T00:00:00+00:00",
       "updatedAt": "2026-12-12T14:31:24+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "channelIds": [
         "melacreview"
       ],
@@ -153568,7 +153609,7 @@ window.FILMS_DATA = {
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 7200,
       "totalDurationStr": "2 giờ 00 phút",
-      "totalViews": 5582,
+      "totalViews": 5591,
       "totalLikes": 82,
       "review": "Today, let's explore the episode | Transmigrating to the Beast Taming World, Possessing an SSSS-Level God-Level Evolution System",
       "genres": [
@@ -153592,7 +153633,7 @@ window.FILMS_DATA = {
           "duration": 7200,
           "durationStr": "2:00:00",
           "publishedAt": "2026-11-02T00:00:00+00:00",
-          "views": 5582,
+          "views": 5591,
           "likes": 82,
           "isRedundant": false
         }
