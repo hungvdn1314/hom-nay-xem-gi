@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 9812,
+    "totalFilms": 9814,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-13T13:00:58.704354+00:00",
+    "lastUpdated": "2026-12-13T13:15:45.701883+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -130,7 +130,7 @@
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 833
+      "filmCount": 834
     },
     {
       "id": "naophangtutien",
@@ -194,7 +194,7 @@
       "id": "mianhstudio",
       "name": "Mị Ảnh Studio",
       "url": "https://www.youtube.com/@M%E1%BB%8B%E1%BA%A2nhStudio",
-      "filmCount": 39,
+      "filmCount": 40,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -310,6 +310,86 @@
     }
   ],
   "films": [
+    {
+      "id": "film_10083",
+      "title": "Full Phần 1 |【Trọng Sinh Làm Lại Cuộc Đời: Tôi Thức Tỉnh Hệ Thống Điểm Danh Mỗi Ngày!】",
+      "channelId": "mianhstudio",
+      "channelName": "Mị Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@M%E1%BB%8B%E1%BA%A2nhStudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 13057,
+      "totalDurationStr": "3 giờ 37 phút",
+      "totalViews": 13,
+      "totalLikes": 1,
+      "review": "🎬 【Trọng Sinh Làm Lại Cuộc Đời: Tôi Thức Tỉnh Hệ Thống Điểm Danh Mỗi Ngày!】 ⏳💰 Bất ngờ trọng sinh và có cơ hội làm lại cuộc đời, nhân vật chính quyết tâm thay đổi vận mệnh, bù đắp những tiếc nuối trong quá khứ. Đặc biệt, anh còn thức tỉnh Hệ Thống Điểm Danh Mỗi Ngày, mở ra cơ hội nhận được những phần thưởng đầy bất ngờ! Nhờ lợi thế trọng sinh kết hợp với...",
+      "genres": [
+        "Hệ thống / Thức tỉnh",
+        "Xuyên không / Trọng sinh"
+      ],
+      "subGenres": [],
+      "thumbnail": "https://i3.ytimg.com/vi/fE3H9cYenOI/hqdefault.jpg",
+      "publishedAt": "2026-12-13T13:03:53+00:00",
+      "updatedAt": "2026-12-13T13:03:53+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full Phần 1 |【Trọng Sinh Làm Lại Cuộc Đời: Tôi Thức Tỉnh Hệ Thống Điểm Danh Mỗi Ngày!】",
+          "url": "https://www.youtube.com/watch?v=fE3H9cYenOI",
+          "id": "fE3H9cYenOI",
+          "duration": 13057,
+          "durationStr": "3:37:37",
+          "publishedAt": "2026-12-13T13:03:53+00:00",
+          "views": 13,
+          "likes": 1,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_10082",
+      "title": "13 GIỜ 14 THỎA MÃN | Tam Hoàng Tử Ngao Du 10 Năm Trở Về - Võ Đạo Vô Song, Khiến Bá Quan Khiếp Sợ",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 47684,
+      "totalDurationStr": "13 giờ 14 phút",
+      "totalViews": 378,
+      "totalLikes": 20,
+      "review": "( Cảnh giới : 📌 Tóm Tắt Phim: Đại Càn Nhàn Vương 🔥 Sau mười năm ngao du giang hồ, Tam hoàng tử Dạ Tiêu trở về Đường An Thành. Ngay khi đặt chân đến kinh đô, hắn đã trừng trị thế tử Tĩnh Vương vì ức hiếp bá tánh, khiến hoàng thân và bá quan chấn động. 👑 Mặc dù được phụ hoàng coi trọng, Dạ Tiêu lại không thích bị ràng buộc bởi quyền lực hoàng gia. Tuy...",
+      "genres": [
+        "Võ hiệp / Cổ trang",
+        "Cao võ / Dị năng"
+      ],
+      "subGenres": [
+        "Cung đấu / Triều đình / Cổ đại"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/7PucUX1lfaM/hqdefault.jpg",
+      "publishedAt": "2026-12-13T13:00:14+00:00",
+      "updatedAt": "2026-12-13T13:00:14+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "13 GIỜ 14 THỎA MÃN | Tam Hoàng Tử Ngao Du 10 Năm Trở Về - Võ Đạo Vô Song, Khiến Bá Quan Khiếp Sợ",
+          "url": "https://www.youtube.com/watch?v=7PucUX1lfaM",
+          "id": "7PucUX1lfaM",
+          "duration": 47684,
+          "durationStr": "13:14:44",
+          "publishedAt": "2026-12-13T13:00:14+00:00",
+          "views": 378,
+          "likes": 20,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_340",
       "title": "Hình Như Chẳng Thể Thoát Khỏi Anh",
@@ -3312,7 +3392,7 @@
       "thumbnail": "https://i.ytimg.com/vi/wICookN9uRQ/hqdefault.jpg",
       "publishedAt": "2026-11-14T00:00:00+00:00",
       "updatedAt": "2026-12-12T13:14:03+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
