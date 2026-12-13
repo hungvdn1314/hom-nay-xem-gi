@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 9802,
+    "totalFilms": 9803,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-13T09:01:06.187316+00:00",
+    "lastUpdated": "2026-12-13T09:15:40.893767+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -130,7 +130,7 @@ window.FILMS_DATA = {
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 829
+      "filmCount": 830
     },
     {
       "id": "naophangtutien",
@@ -310,6 +310,48 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_10072",
+      "title": "10 GIỜ 32 THỎA MÃN | Xuyên Không Sở Hữu Luyện Đan Thánh Thể - Kỹ Năng Viên Mãn Có Thể Tiến Hóa",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 37946,
+      "totalDurationStr": "10 giờ 32 phút",
+      "totalViews": 220,
+      "totalLikes": 3,
+      "review": "( Cảnh giới : 📌 Tóm Tắt Phim: Luyện Đan Thánh Thể 🔥 Sau khi xuyên không đến thế giới tu tiên, Hàn Dương được gia tộc che giấu thiên phú từ nhỏ. Trong lễ trắc linh của Bạch Vân Tông, hắn bộc lộ thượng phẩm Hỏa Mộc song linh căn, được đánh giá là Luyện Đan Thánh Thể trời sinh. 💎 Không chỉ sở hữu tư chất xuất chúng, hắn còn có bảng hệ thống giúp kỹ năng đã...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Ngự thú / Tiến hóa"
+      ],
+      "subGenres": [
+        "Kiếm tu / Tông môn / Cẩu đạo",
+        "Tiến hóa quái thú / Ngự thú"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/aRIMA_hzD1U/hqdefault.jpg",
+      "publishedAt": "2026-12-13T09:00:32+00:00",
+      "updatedAt": "2026-12-13T09:00:32+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "10 GIỜ 32 THỎA MÃN | Xuyên Không Sở Hữu Luyện Đan Thánh Thể - Kỹ Năng Viên Mãn Có Thể Tiến Hóa",
+          "url": "https://www.youtube.com/watch?v=aRIMA_hzD1U",
+          "id": "aRIMA_hzD1U",
+          "duration": 37946,
+          "durationStr": "10:32:26",
+          "publishedAt": "2026-12-13T09:00:32+00:00",
+          "views": 220,
+          "likes": 3,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_10071",
       "title": "FULL 8H | MÙA 1-3 | Xuyên Không Đạo Môn, Ta Dựa Vào Hệ Thống Khí Vận Tu Thành Thánh !",
