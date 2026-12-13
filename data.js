@@ -6,7 +6,7 @@ window.FILMS_DATA = {
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-13T12:30:46.472931+00:00",
+    "lastUpdated": "2026-12-13T12:45:38.951800+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -310,6 +310,64 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_340",
+      "title": "Hình Như Chẳng Thể Thoát Khỏi Anh",
+      "channelId": "akatsukireview",
+      "channelIds": [
+        "akatsukireview"
+      ],
+      "channelName": "Akatsuki Review",
+      "channelUrl": "https://www.youtube.com/@Akatsuki-KT",
+      "playlistUrl": null,
+      "totalParts": 2,
+      "partsStr": "2 phần",
+      "totalDurationSec": 18515,
+      "totalDurationStr": "5 giờ 08 phút",
+      "totalViews": 5003,
+      "totalLikes": 3,
+      "review": "Chúc mọi người có những phút giây xem phim vui vẻ, nhớ để lại bình luận và cho mình một like + subcribe nhé Mọi Người Ủng Hộ Mình 1 Ly Cafe☕ Để Mình Có Động Lực Làm Video Với Nha🥰🥰🥰 VCB:1026377599",
+      "genres": [
+        "Hoạt hình 3D Chọn Lọc"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/-39wmEZlU58/hqdefault.jpg",
+      "publishedAt": "2026-11-17T00:00:00+00:00",
+      "updatedAt": "2026-12-13T12:44:20+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 1",
+          "title": "Full SS1| Hình Như Chẳng Thể Thoát Khỏi Anh | Akatsuki Review",
+          "url": "https://www.youtube.com/watch?v=-39wmEZlU58",
+          "id": "-39wmEZlU58",
+          "duration": 8728,
+          "durationStr": "2:25:28",
+          "publishedAt": "2026-11-17T00:00:00+00:00",
+          "views": 5000,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "akatsukireview",
+          "channelName": "Akatsuki Review"
+        },
+        {
+          "index": 2,
+          "label": "Mùa 2",
+          "title": "Full SS2| Hình Như Chẳng Thể Thoát Khỏi Anh | Akatsuki Review",
+          "url": "https://www.youtube.com/watch?v=8n5_Ike1vMA",
+          "id": "8n5_Ike1vMA",
+          "duration": 9787,
+          "durationStr": "2:43:07",
+          "publishedAt": "2026-12-13T12:44:20+00:00",
+          "views": 3,
+          "likes": 3,
+          "isRedundant": false,
+          "channelId": "akatsukireview",
+          "channelName": "Akatsuki Review"
+        }
+      ],
+      "subGenres": []
+    },
     {
       "id": "film_10080",
       "title": "Full P1|【Vừa Sinh Ra Đã Sở Hữu Thuộc Tính Đặc Biệt: Không Có Sức Tấn Công, Nhưng Phòng Ngự Vô Địch!】",
@@ -3514,7 +3572,7 @@ window.FILMS_DATA = {
       "totalLikes": 371,
       "publishedAt": "2026-10-25T00:00:00+00:00",
       "updatedAt": "2026-12-12T12:44:39+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "channelIds": [
         "melacreview"
       ],
@@ -89939,49 +89997,6 @@ window.FILMS_DATA = {
         "Kiếm tu / Tông môn / Cẩu đạo",
         "Tổng tài / Hào môn / Học đường"
       ]
-    },
-    {
-      "id": "film_340",
-      "title": "Hình Như Chẳng Thể Thoát Khỏi Anh",
-      "channelId": "akatsukireview",
-      "channelIds": [
-        "akatsukireview"
-      ],
-      "channelName": "Akatsuki Review",
-      "channelUrl": "https://www.youtube.com/@Akatsuki-KT",
-      "playlistUrl": null,
-      "totalParts": 1,
-      "partsStr": "1 phần (Phần 1)",
-      "totalDurationSec": 8728,
-      "totalDurationStr": "2 giờ 25 phút",
-      "totalViews": 5000,
-      "totalLikes": 0,
-      "review": "Chúc mọi người có những phút giây xem phim vui vẻ, nhớ để lại bình luận và cho mình một like + subcribe nhé Mọi Người Ủng Hộ Mình 1 Ly Cafe☕ Để Mình Có Động Lực Làm Video Với Nha🥰🥰🥰 VCB:1026377599",
-      "genres": [
-        "Hoạt hình 3D Chọn Lọc"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/-39wmEZlU58/hqdefault.jpg",
-      "publishedAt": "2026-11-17T00:00:00+00:00",
-      "updatedAt": "2026-11-17T00:00:00+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Mùa 1",
-          "title": "Full SS1| Hình Như Chẳng Thể Thoát Khỏi Anh | Akatsuki Review",
-          "url": "https://www.youtube.com/watch?v=-39wmEZlU58",
-          "id": "-39wmEZlU58",
-          "duration": 8728,
-          "durationStr": "2:25:28",
-          "publishedAt": "2026-11-17T00:00:00+00:00",
-          "views": 5000,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "akatsukireview",
-          "channelName": "Akatsuki Review"
-        }
-      ],
-      "subGenres": []
     },
     {
       "id": "film_341",
