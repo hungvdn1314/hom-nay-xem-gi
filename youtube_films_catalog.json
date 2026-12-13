@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 9809,
+    "totalFilms": 9812,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-13T12:15:38.345133+00:00",
+    "lastUpdated": "2026-12-13T12:30:46.472931+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -130,7 +130,7 @@
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 832
+      "filmCount": 833
     },
     {
       "id": "naophangtutien",
@@ -172,7 +172,7 @@
       "id": "nhatanhstudio",
       "name": "Nhật Ảnh Studio",
       "url": "https://www.youtube.com/@StudioCitraMentari",
-      "filmCount": 43,
+      "filmCount": 44,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -180,7 +180,7 @@
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 221,
+      "filmCount": 222,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -311,6 +311,85 @@
   ],
   "films": [
     {
+      "id": "film_10080",
+      "title": "Full P1|【Vừa Sinh Ra Đã Sở Hữu Thuộc Tính Đặc Biệt: Không Có Sức Tấn Công, Nhưng Phòng Ngự Vô Địch!】",
+      "channelId": "nhatanhstudio",
+      "channelName": "Nhật Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@StudioCitraMentari",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 8636,
+      "totalDurationStr": "2 giờ 23 phút",
+      "totalViews": 7,
+      "totalLikes": 0,
+      "review": "🎬 【Vừa Sinh Ra Đã Sở Hữu Thuộc Tính Đặc Biệt: Không Có Sức Tấn Công, Nhưng Phòng Ngự Vô Địch!】 🛡️⚡ Ngay từ khi vừa sinh ra, nhân vật chính đã sở hữu thuộc tính vô cùng kỳ lạ: không có sức tấn công, nhưng khả năng phòng ngự lại đạt đến mức vô địch! Trong một thế giới lấy thực lực làm thước đo, thuộc tính tưởng chừng bất lợi ấy lại trở thành lợi thế nghịch...",
+      "genres": [
+        "Tu tiên / Huyền huyễn"
+      ],
+      "subGenres": [],
+      "thumbnail": "https://i2.ytimg.com/vi/aUFNcrZeCBU/hqdefault.jpg",
+      "publishedAt": "2026-12-13T12:16:29+00:00",
+      "updatedAt": "2026-12-13T12:16:29+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full P1|【Vừa Sinh Ra Đã Sở Hữu Thuộc Tính Đặc Biệt: Không Có Sức Tấn Công, Nhưng Phòng Ngự Vô Địch!】",
+          "url": "https://www.youtube.com/watch?v=aUFNcrZeCBU",
+          "id": "aUFNcrZeCBU",
+          "duration": 8636,
+          "durationStr": "2:23:56",
+          "publishedAt": "2026-12-13T12:16:29+00:00",
+          "views": 7,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_10081",
+      "title": "Full Phần 1 |Ta Nuôi Dưỡng Một Vị Tiên Tôn Trong Thế Giới Trò Chơi!",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 12537,
+      "totalDurationStr": "3 giờ 28 phút",
+      "totalViews": 42,
+      "totalLikes": 6,
+      "review": "🎬 【Ta Nuôi Dưỡng Một Vị Tiên Tôn Trong Thế Giới Trò Chơi!】 🎮🌸 Tưởng chừng chỉ là một trò chơi tu tiên bình thường, nào ngờ nhân vật chính lại bước vào hành trình nuôi dưỡng một vị Tiên Tôn đầy tiềm năng! Thông qua thế giới trò chơi, hắn từng bước hỗ trợ tu luyện, cung cấp tài nguyên và giúp vị Tiên Tôn tương lai vượt qua những thử thách trên con đường...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Trò chơi / Phó bản"
+      ],
+      "subGenres": [
+        "Kiếm tu / Tông môn / Cẩu đạo"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/B1GWtM31w0w/hqdefault.jpg",
+      "publishedAt": "2026-12-13T12:15:58+00:00",
+      "updatedAt": "2026-12-13T12:15:58+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full Phần 1 |Ta Nuôi Dưỡng Một Vị Tiên Tôn Trong Thế Giới Trò Chơi!",
+          "url": "https://www.youtube.com/watch?v=B1GWtM31w0w",
+          "id": "B1GWtM31w0w",
+          "duration": 12537,
+          "durationStr": "3:28:57",
+          "publishedAt": "2026-12-13T12:15:58+00:00",
+          "views": 42,
+          "likes": 6,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
       "id": "film_10078",
       "title": "Full Tập 01~122 | Nhà Chồng Tưởng Cô Cặp Ông Già, Nào Ngờ Sau Lưng Là Thất Gia Hào Môn Đỉnh Cấp",
       "channelId": "tieumuoingontinh",
@@ -413,6 +492,45 @@
       "subGenres": [
         "Sinh tồn xa lộ / Xe cộ",
         "Kiếm tu / Tông môn / Cẩu đạo"
+      ]
+    },
+    {
+      "id": "film_10079",
+      "title": "8 GIỜ 39 | Xuyên Không Đến Hồng Hoang - Ngủ Say Vô Số Năm, Tỉnh Dậy Có Hàng Triệu Đệ Tử",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 31189,
+      "totalDurationStr": "8 giờ 39 phút",
+      "totalViews": 917,
+      "totalLikes": 50,
+      "review": "( Cảnh giới : 📌 Tóm Tắt Phim: Hồng Hoang – Ngủ Say Vô Số Năm 🔥 Trần Huyền bất ngờ xuyên không đến thế giới Hồng Hoang. Trong khi Bàn Cổ khai thiên lập địa và các Ma Thần tranh đấu, hắn vẫn chìm trong giấc ngủ kéo dài vô số năm. 💎 Hệ Thống Điểm Danh Khi Ngủ âm thầm thức tỉnh, liên tục ban thưởng cảnh giới tu luyện cho Trần Huyền. Khi tỉnh lại, hắn đã đạt...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "subGenres": [],
+      "thumbnail": "https://i2.ytimg.com/vi/5CH_BR8Mnfk/hqdefault.jpg",
+      "publishedAt": "2026-12-13T12:00:16+00:00",
+      "updatedAt": "2026-12-13T12:00:16+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "8 GIỜ 39 | Xuyên Không Đến Hồng Hoang - Ngủ Say Vô Số Năm, Tỉnh Dậy Có Hàng Triệu Đệ Tử",
+          "url": "https://www.youtube.com/watch?v=5CH_BR8Mnfk",
+          "id": "5CH_BR8Mnfk",
+          "duration": 31189,
+          "durationStr": "8:39:49",
+          "publishedAt": "2026-12-13T12:00:16+00:00",
+          "views": 917,
+          "likes": 50,
+          "isRedundant": false
+        }
       ]
     },
     {
@@ -3423,7 +3541,7 @@
       "thumbnail": "https://i1.ytimg.com/vi/lMPlx8V6Cns/hqdefault.jpg",
       "publishedAt": "2026-12-12T12:30:04+00:00",
       "updatedAt": "2026-12-12T12:30:04+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -153256,7 +153374,7 @@
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 7200,
       "totalDurationStr": "2 giờ 00 phút",
-      "totalViews": 5580,
+      "totalViews": 5582,
       "totalLikes": 82,
       "review": "Today, let's explore the episode | Transmigrating to the Beast Taming World, Possessing an SSSS-Level God-Level Evolution System",
       "genres": [
@@ -153280,7 +153398,7 @@
           "duration": 7200,
           "durationStr": "2:00:00",
           "publishedAt": "2026-11-02T00:00:00+00:00",
-          "views": 5580,
+          "views": 5582,
           "likes": 82,
           "isRedundant": false
         }
