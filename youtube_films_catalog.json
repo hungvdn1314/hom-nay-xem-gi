@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 9856,
+    "totalFilms": 9857,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-14T22:45:49.196239+00:00",
+    "lastUpdated": "2026-12-14T23:00:50.497087+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -282,7 +282,7 @@
       "id": "tieuhotutien",
       "name": "Tiểu Hồ Tu Tiên",
       "url": "https://www.youtube.com/@tieuhotutien",
-      "filmCount": 405
+      "filmCount": 406
     },
     {
       "id": "konreview",
@@ -310,6 +310,47 @@
     }
   ],
   "films": [
+    {
+      "id": "film_10126",
+      "title": "Xuyên Không Tây Du: Đệ Tử Của Ta Toàn Là Ma Hoàn, Chung Tay Nghịch Chuyển Đại Kiếp Hồng Hoang!",
+      "channelId": "tieuhotutien",
+      "channelName": "Tiểu Hồ Tu Tiên",
+      "channelUrl": "https://www.youtube.com/@tieuhotutien",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 9002,
+      "totalDurationStr": "2 giờ 30 phút",
+      "totalViews": 16,
+      "totalLikes": 5,
+      "review": "Đại kiếp Hồng Hoang bất ngờ giáng xuống, thiên địa rơi vào biến động. Trước vô vàn thử thách, các đệ tử mang sức mạnh Ma Hoàn cùng nhau phá giải nghịch cảnh, bảo vệ chính nghĩa và viết nên truyền kỳ mới trong thế giới Tây Du. Kênh chuyên chia sẻ truyện giải trí được sáng tạo và xây dựng bằng công nghệ AI. 🚫 Đề nghị người xem không bắt chước, làm theo...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Xuyên không / Trọng sinh"
+      ],
+      "subGenres": [
+        "Đô thị âm nhạc / Showbiz"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/1h7C9MrrJiI/hqdefault.jpg",
+      "publishedAt": "2026-12-14T22:55:08+00:00",
+      "updatedAt": "2026-12-14T22:55:08+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Xuyên Không Tây Du: Đệ Tử Của Ta Toàn Là Ma Hoàn, Chung Tay Nghịch Chuyển Đại Kiếp Hồng Hoang!",
+          "url": "https://www.youtube.com/watch?v=1h7C9MrrJiI",
+          "id": "1h7C9MrrJiI",
+          "duration": 9002,
+          "durationStr": "2:30:02",
+          "publishedAt": "2026-12-14T22:55:08+00:00",
+          "views": 16,
+          "likes": 5,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_8777",
       "title": "PHẦN 6 | THỨC TỈNH NGỤY THẦN CẤP SSS: THẦN LINH BỎ RƠI TA, TA TỰ MÌNH THÀNH THẦN!",
