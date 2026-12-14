@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 9848,
+    "totalFilms": 9849,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-14T12:00:57.188858+00:00",
+    "lastUpdated": "2026-12-14T12:15:47.545686+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -106,7 +106,7 @@ window.FILMS_DATA = {
       "id": "tieumuoingontinh",
       "name": "Tiểu Muội Ngôn Tình",
       "url": "https://www.youtube.com/@TieuMuoiNgonTinh",
-      "filmCount": 105
+      "filmCount": 106
     },
     {
       "id": "cibiisub",
@@ -311,6 +311,123 @@ window.FILMS_DATA = {
   ],
   "films": [
     {
+      "id": "film_10118",
+      "title": "Full Tập 01~200 | Bị Thiếu Gia Chê Nhà Quê, Nữ Đạo Sĩ Bắt Mạch Ra Quỷ Thai Gả Cho Chú Út Tỷ Phú",
+      "channelId": "tieumuoingontinh",
+      "channelName": "Tiểu Muội Ngôn Tình",
+      "channelUrl": "https://www.youtube.com/@TieuMuoiNgonTinh",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 10893,
+      "totalDurationStr": "3 giờ 01 phút",
+      "totalViews": 24,
+      "totalLikes": 0,
+      "review": "Xuống núi giải tử kiếp, nữ đạo sĩ Lâm Tri Tri bị thiếu gia Phương Thần khinh miệt khi xem mắt. Cô vạch trần anh mang quỷ thai, liền gả cho chú út tàn tật Phương Nghiễn Hành. Bằng đạo pháp tối thượng, cô giúp tổng tài đứng dậy và triệt hạ tà tu. ❖ Thể loại: Phim Hoạt Hình 3D, Donghua Thuyết Minh, Tiên Tôn Trùng Sinh Đô Thị, Cơ Giáp Mạt Nhật, Phim Ngôn...",
+      "genres": [
+        "Đô thị / Ngôn tình",
+        "Tu tiên / Huyền huyễn"
+      ],
+      "subGenres": [
+        "Thần hào / Vả mặt",
+        "Đạo sĩ / Trừ tà / Đạo mộ",
+        "Tổng tài / Hào môn / Học đường"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/V4WG7bO2DuE/hqdefault.jpg",
+      "publishedAt": "2026-12-14T12:11:47+00:00",
+      "updatedAt": "2026-12-14T12:11:47+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Tập 1",
+          "title": "Full Tập 01~200 | Bị Thiếu Gia Chê Nhà Quê, Nữ Đạo Sĩ Bắt Mạch Ra Quỷ Thai Gả Cho Chú Út Tỷ Phú",
+          "url": "https://www.youtube.com/watch?v=V4WG7bO2DuE",
+          "id": "V4WG7bO2DuE",
+          "duration": 10893,
+          "durationStr": "3:01:33",
+          "publishedAt": "2026-12-14T12:11:47+00:00",
+          "views": 24,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_3136",
+      "title": "Mạt Thế Sinh Tồn: 10 Tỷ Người Bị Kéo Vào Trò Chơi Cáp Treo, Ta Thức Tỉnh Thiên Phú Độc Nhất",
+      "channelId": "thienphatreview",
+      "channelName": "Thiên Phạt Review",
+      "channelUrl": "https://www.youtube.com/@thienphatreview",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLQchUQ_Ogh7I",
+      "totalParts": 3,
+      "partsStr": "3 phần",
+      "totalDurationSec": 31294,
+      "totalDurationStr": "8 giờ 41 phút",
+      "review": "10 Tỷ Người Bị Kéo Vào Trò Chơi Cáp Treo, Ta Thức Tỉnh Thiên Phú Độc Nhất",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Trò chơi / Phó bản"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/4FB6BUWSUjc/hqdefault.jpg",
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Mạt Thế Sinh Tồn: 10 Tỷ Người Bị Kéo Vào Trò Chơi Cáp Treo, Ta Thức Tỉnh Thiên Phú Độc Nhất",
+          "url": "https://www.youtube.com/watch?v=4FB6BUWSUjc",
+          "id": "4FB6BUWSUjc",
+          "duration": 7086,
+          "durationStr": "1:58:06",
+          "isRedundant": false,
+          "views": 26301,
+          "likes": 216,
+          "publishedAt": "2026-08-27T00:00:00+00:00",
+          "channelId": "thienphatreview",
+          "channelName": "Thiên Phạt Review"
+        },
+        {
+          "index": 2,
+          "label": "Phần 2",
+          "title": "Phần 2 | Mạt Thế Sinh Tồn: 10 Tỷ Người Bị Kéo Vào Trò Chơi Cáp Treo, Ta Thức Tỉnh Thiên Phú Độc Nhất",
+          "url": "https://www.youtube.com/watch?v=scKm_lvOc8s",
+          "id": "scKm_lvOc8s",
+          "duration": 14927,
+          "durationStr": "4:08:47",
+          "isRedundant": false,
+          "views": 25234,
+          "likes": 170,
+          "publishedAt": "2026-09-18T00:00:00+00:00",
+          "channelId": "thienphatreview",
+          "channelName": "Thiên Phạt Review"
+        },
+        {
+          "index": 3,
+          "label": "Phần 5",
+          "title": "Phần 5 | Mạt Thế Sinh Tồn: 10 Tỷ Người Bị Kéo Vào Trò Chơi Cáp Treo, Ta Thức Tỉnh Thiên Phú Độc Nhất",
+          "url": "https://www.youtube.com/watch?v=dCKlJ_rcQOE",
+          "id": "dCKlJ_rcQOE",
+          "duration": 9281,
+          "durationStr": "2:34:41",
+          "publishedAt": "2026-12-14T12:00:34+00:00",
+          "views": 10,
+          "likes": 1,
+          "isRedundant": false,
+          "channelId": "thienphatreview",
+          "channelName": "Thiên Phạt Review"
+        }
+      ],
+      "totalViews": 51545,
+      "totalLikes": 387,
+      "publishedAt": "2026-08-27T00:00:00+00:00",
+      "updatedAt": "2026-12-14T12:00:34+00:00",
+      "isRecent24h": true,
+      "channelIds": [
+        "thienphatreview"
+      ],
+      "subGenres": []
+    },
+    {
       "id": "film_10117",
       "title": "8 GIỜ 08 | Xuyên Không Thành Hỏa Đầu Binh - Thức Tỉnh Hệ Thống Ẩm Thực, Một Bát Canh Dê Phong Tước!",
       "channelId": "2ksub",
@@ -321,8 +438,8 @@ window.FILMS_DATA = {
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 29326,
       "totalDurationStr": "8 giờ 08 phút",
-      "totalViews": 0,
-      "totalLikes": 1,
+      "totalViews": 230,
+      "totalLikes": 11,
       "review": "( Cảnh giới : 📌 Tóm Tắt Phim: 🔥 Lục Nguyên bất ngờ xuyên không về thời cổ đại, trở thành một hỏa đầu binh trong quân doanh. Khởi đầu đã phải đối mặt với nguy cơ chịu quân pháp vì làm hỏng lương thực của binh sĩ. 🍜 May mắn thức tỉnh Hệ Thống Ẩm Thực, hắn có thể thông qua việc nấu ăn, hoàn thành nhiệm vụ và truyền bá mỹ thực để tích lũy giá trị khói lửa,...",
       "genres": [
         "Hệ thống / Thức tỉnh",
@@ -346,8 +463,8 @@ window.FILMS_DATA = {
           "duration": 29326,
           "durationStr": "8:08:46",
           "publishedAt": "2026-12-14T12:00:00+00:00",
-          "views": 0,
-          "likes": 1,
+          "views": 230,
+          "likes": 11,
           "isRedundant": false
         }
       ]
@@ -3152,7 +3269,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i1.ytimg.com/vi/lYJHINtNenk/hqdefault.jpg",
       "publishedAt": "2026-12-13T12:13:30+00:00",
       "updatedAt": "2026-12-13T12:13:30+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -269114,65 +269231,6 @@ window.FILMS_DATA = {
         "Phản diện / Đọc tâm / Hài hước",
         "Cơ giáp / Khoa huyễn / Tinh tế"
       ]
-    },
-    {
-      "id": "film_3136",
-      "title": "Mạt Thế Sinh Tồn: 10 Tỷ Người Bị Kéo Vào Trò Chơi Cáp Treo, Ta Thức Tỉnh Thiên Phú Độc Nhất",
-      "channelId": "thienphatreview",
-      "channelName": "Thiên Phạt Review",
-      "channelUrl": "https://www.youtube.com/@thienphatreview",
-      "playlistUrl": "https://www.youtube.com/playlist?list=PLQchUQ_Ogh7I",
-      "totalParts": 2,
-      "partsStr": "2 phần",
-      "totalDurationSec": 22013,
-      "totalDurationStr": "6 giờ 06 phút",
-      "review": "10 Tỷ Người Bị Kéo Vào Trò Chơi Cáp Treo, Ta Thức Tỉnh Thiên Phú Độc Nhất",
-      "genres": [
-        "Sinh tồn / Mạt thế",
-        "Trò chơi / Phó bản"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/4FB6BUWSUjc/hqdefault.jpg",
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 1",
-          "title": "Mạt Thế Sinh Tồn: 10 Tỷ Người Bị Kéo Vào Trò Chơi Cáp Treo, Ta Thức Tỉnh Thiên Phú Độc Nhất",
-          "url": "https://www.youtube.com/watch?v=4FB6BUWSUjc",
-          "id": "4FB6BUWSUjc",
-          "duration": 7086,
-          "durationStr": "1:58:06",
-          "isRedundant": false,
-          "views": 26301,
-          "likes": 216,
-          "publishedAt": "2026-08-27T00:00:00+00:00",
-          "channelId": "thienphatreview",
-          "channelName": "Thiên Phạt Review"
-        },
-        {
-          "index": 2,
-          "label": "Phần 2",
-          "title": "Phần 2 | Mạt Thế Sinh Tồn: 10 Tỷ Người Bị Kéo Vào Trò Chơi Cáp Treo, Ta Thức Tỉnh Thiên Phú Độc Nhất",
-          "url": "https://www.youtube.com/watch?v=scKm_lvOc8s",
-          "id": "scKm_lvOc8s",
-          "duration": 14927,
-          "durationStr": "4:08:47",
-          "isRedundant": false,
-          "views": 25234,
-          "likes": 170,
-          "publishedAt": "2026-09-18T00:00:00+00:00",
-          "channelId": "thienphatreview",
-          "channelName": "Thiên Phạt Review"
-        }
-      ],
-      "totalViews": 51535,
-      "totalLikes": 386,
-      "publishedAt": "2026-08-27T00:00:00+00:00",
-      "updatedAt": "2026-09-18T00:00:00+00:00",
-      "isRecent24h": false,
-      "channelIds": [
-        "thienphatreview"
-      ],
-      "subGenres": []
     },
     {
       "id": "film_3137",
