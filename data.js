@@ -6,7 +6,7 @@ window.FILMS_DATA = {
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-14T06:36:40.500017+00:00",
+    "lastUpdated": "2026-12-14T06:46:43.402510+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -333,8 +333,8 @@ window.FILMS_DATA = {
         "Tiến hóa quái thú / Ngự thú"
       ],
       "thumbnail": "https://i.ytimg.com/vi/u6EzFMkpTTk/hqdefault.jpg",
-      "publishedAt": "2026-12-14T06:00:21.733751+00:00",
-      "updatedAt": "2026-12-14T06:00:21.733751+00:00",
+      "publishedAt": "2026-12-14T06:00:21+00:00",
+      "updatedAt": "2026-12-14T06:00:21+00:00",
       "isRecent24h": true,
       "parts": [
         {
@@ -345,7 +345,7 @@ window.FILMS_DATA = {
           "id": "u6EzFMkpTTk",
           "duration": 33069,
           "durationStr": "9:11:09",
-          "publishedAt": "2026-12-14T06:00:21.733751+00:00",
+          "publishedAt": "2026-12-14T06:00:21+00:00",
           "views": 362,
           "likes": 25,
           "isRedundant": false
