@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 9849,
+    "totalFilms": 9850,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-14T12:30:44.295442+00:00",
+    "lastUpdated": "2026-12-14T12:45:37.145241+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -172,7 +172,7 @@ window.FILMS_DATA = {
       "id": "nhatanhstudio",
       "name": "Nhật Ảnh Studio",
       "url": "https://www.youtube.com/@StudioCitraMentari",
-      "filmCount": 47,
+      "filmCount": 48,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -310,6 +310,46 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_10119",
+      "title": "Full Phần 1 |【Diễn Xuất Toàn Nhờ Cọ Ké: Từ Diễn Viên Quần Chúng Nghịch Tập Thành Ảnh Đế!】",
+      "channelId": "nhatanhstudio",
+      "channelName": "Nhật Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@StudioCitraMentari",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 8730,
+      "totalDurationStr": "2 giờ 25 phút",
+      "totalViews": 22,
+      "totalLikes": 2,
+      "review": "🎬 【Diễn Xuất Toàn Nhờ Cọ Ké: Từ Diễn Viên Quần Chúng Nghịch Tập Thành Ảnh Đế!】 🎬🌟 Vốn chỉ là một diễn viên quần chúng vô danh, nhân vật chính ngày ngày lăn lộn trên phim trường, chịu đủ vất vả chỉ để có cơ hội xuất hiện trước ống kính và nói một câu thoại. Nào ngờ, nhờ khả năng cọ ké kỹ năng diễn xuất của người khác, anh từng bước nâng cao tài năng, biến...",
+      "genres": [
+        "Đô thị / Ngôn tình"
+      ],
+      "subGenres": [
+        "Đô thị âm nhạc / Showbiz"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/CcRgL35q8fM/hqdefault.jpg",
+      "publishedAt": "2026-12-14T12:22:54+00:00",
+      "updatedAt": "2026-12-14T12:22:54+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full Phần 1 |【Diễn Xuất Toàn Nhờ Cọ Ké: Từ Diễn Viên Quần Chúng Nghịch Tập Thành Ảnh Đế!】",
+          "url": "https://www.youtube.com/watch?v=CcRgL35q8fM",
+          "id": "CcRgL35q8fM",
+          "duration": 8730,
+          "durationStr": "2:25:30",
+          "publishedAt": "2026-12-14T12:22:54+00:00",
+          "views": 22,
+          "likes": 2,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_10118",
       "title": "Full Tập 01~200 | Bị Thiếu Gia Chê Nhà Quê, Nữ Đạo Sĩ Bắt Mạch Ra Quỷ Thai Gả Cho Chú Út Tỷ Phú",
@@ -3129,7 +3169,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i.ytimg.com/vi/-39wmEZlU58/hqdefault.jpg",
       "publishedAt": "2026-11-17T00:00:00+00:00",
       "updatedAt": "2026-12-13T12:44:20+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
