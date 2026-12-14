@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 9832,
+    "totalFilms": 9833,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-14T04:15:38.526224+00:00",
+    "lastUpdated": "2026-12-14T04:30:46.079398+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -282,7 +282,7 @@ window.FILMS_DATA = {
       "id": "tieuhotutien",
       "name": "Tiểu Hồ Tu Tiên",
       "url": "https://www.youtube.com/@tieuhotutien",
-      "filmCount": 399
+      "filmCount": 400
     },
     {
       "id": "konreview",
@@ -310,6 +310,48 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_10102",
+      "title": "Trọng Sinh Thành Kiến Thợ, Ta Thức Tỉnh Hệ Thống Thống Lĩnh Trùng Tộc!",
+      "channelId": "tieuhotutien",
+      "channelName": "Tiểu Hồ Tu Tiên",
+      "channelUrl": "https://www.youtube.com/@tieuhotutien",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 18092,
+      "totalDurationStr": "5 giờ 01 phút",
+      "totalViews": 33,
+      "totalLikes": 2,
+      "review": "Kiến Cuồng: Từ Kiến Phế Vật Đến Vua Trùng Tộc! Từng là vua lính đặc chủng, Kỳ Qua bất ngờ hóa thân thành một con kiến thợ ở tầng lớp thấp nhất, đồng thời kích hoạt Hệ Thống Thống Soái Vi Mô, mở ra hành trình vươn lên thống lĩnh trùng tộc. Kênh chuyên chia sẻ truyện giải trí được sáng tạo và xây dựng bằng công nghệ AI. 🚫 Đề nghị người xem không bắt chước,...",
+      "genres": [
+        "Hệ thống / Thức tỉnh",
+        "Ngự thú / Tiến hóa"
+      ],
+      "subGenres": [
+        "Tiến hóa quái thú / Ngự thú",
+        "Đô thị âm nhạc / Showbiz"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/faaQ31X87xk/hqdefault.jpg",
+      "publishedAt": "2026-12-14T04:17:48+00:00",
+      "updatedAt": "2026-12-14T04:17:48+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Trọng Sinh Thành Kiến Thợ, Ta Thức Tỉnh Hệ Thống Thống Lĩnh Trùng Tộc!",
+          "url": "https://www.youtube.com/watch?v=faaQ31X87xk",
+          "id": "faaQ31X87xk",
+          "duration": 18092,
+          "durationStr": "5:01:32",
+          "publishedAt": "2026-12-14T04:17:48+00:00",
+          "views": 33,
+          "likes": 2,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_10101",
       "title": "6 GIỜ 44 | Mạt Thế Quỷ Dị Giáng Lâm - Thức Tỉnh Song Dị Năng, Sở Hữu Hệ Thống Cường Hóa!",
@@ -154277,7 +154319,7 @@ window.FILMS_DATA = {
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 7200,
       "totalDurationStr": "2 giờ 00 phút",
-      "totalViews": 5598,
+      "totalViews": 5599,
       "totalLikes": 82,
       "review": "Today, let's explore the episode | Transmigrating to the Beast Taming World, Possessing an SSSS-Level God-Level Evolution System",
       "genres": [
@@ -154301,7 +154343,7 @@ window.FILMS_DATA = {
           "duration": 7200,
           "durationStr": "2:00:00",
           "publishedAt": "2026-11-02T00:00:00+00:00",
-          "views": 5598,
+          "views": 5599,
           "likes": 82,
           "isRedundant": false
         }
