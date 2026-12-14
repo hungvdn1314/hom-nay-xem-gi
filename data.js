@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 9822,
+    "totalFilms": 9823,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-14T00:31:09.127816+00:00",
+    "lastUpdated": "2026-12-14T00:45:35.758238+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -282,7 +282,7 @@ window.FILMS_DATA = {
       "id": "tieuhotutien",
       "name": "Tiểu Hồ Tu Tiên",
       "url": "https://www.youtube.com/@tieuhotutien",
-      "filmCount": 396
+      "filmCount": 397
     },
     {
       "id": "konreview",
@@ -310,6 +310,46 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_10092",
+      "title": "Mùa 1–2 | Tiểu Tài Tinh Giáng Thế, Bé Con Mang Phúc Lộc Giúp Cả Gia Tộc Đổi Vận!",
+      "channelId": "tieuhotutien",
+      "channelName": "Tiểu Hồ Tu Tiên",
+      "channelUrl": "https://www.youtube.com/@tieuhotutien",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 14986,
+      "totalDurationStr": "4 giờ 09 phút",
+      "totalViews": 11,
+      "totalLikes": 2,
+      "review": "Một tiểu tài tinh đáng yêu bất ngờ xuất hiện trong phủ, mang theo may mắn và phúc lộc. Sự xuất hiện của bé mở ra những câu chuyện thú vị, hài hước và ấm áp về tình thân, tài lộc và hành trình đổi vận của cả gia đình. Cùng đón xem Phủ Nhà Có Tiểu Tài Tinh – FULL Mùa 1–2, thưởng thức những tình tiết hấp dẫn mang đậm màu sắc cổ trang và kỳ ảo. Kênh chuyên...",
+      "genres": [
+        "Võ hiệp / Cổ trang"
+      ],
+      "subGenres": [
+        "Phản diện / Đọc tâm / Hài hước"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/JW-PeS962oE/hqdefault.jpg",
+      "publishedAt": "2026-12-14T00:35:56+00:00",
+      "updatedAt": "2026-12-14T00:35:56+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 1-2",
+          "title": "Mùa 1–2 | Tiểu Tài Tinh Giáng Thế, Bé Con Mang Phúc Lộc Giúp Cả Gia Tộc Đổi Vận!",
+          "url": "https://www.youtube.com/watch?v=JW-PeS962oE",
+          "id": "JW-PeS962oE",
+          "duration": 14986,
+          "durationStr": "4:09:46",
+          "publishedAt": "2026-12-14T00:35:56+00:00",
+          "views": 11,
+          "likes": 2,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_10091",
       "title": "Xuyên Không Thành Thái Tử Thất Thế, Ta Từng Bước Xoay Chuyển Thiên Hạ!",
