@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 9846,
+    "totalFilms": 9847,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-14T11:16:09.017789+00:00",
+    "lastUpdated": "2026-12-14T11:30:54.645952+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -282,7 +282,7 @@
       "id": "tieuhotutien",
       "name": "Tiểu Hồ Tu Tiên",
       "url": "https://www.youtube.com/@tieuhotutien",
-      "filmCount": 402
+      "filmCount": 403
     },
     {
       "id": "konreview",
@@ -310,6 +310,48 @@
     }
   ],
   "films": [
+    {
+      "id": "film_10116",
+      "title": "Xuyên Không Thế Giới Quỷ Dị, Ta Khiến Mọi Phó Bản Sụp Đổ!",
+      "channelId": "tieuhotutien",
+      "channelName": "Tiểu Hồ Tu Tiên",
+      "channelUrl": "https://www.youtube.com/@tieuhotutien",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 10975,
+      "totalDurationStr": "3 giờ 02 phút",
+      "totalViews": 208,
+      "totalLikes": 22,
+      "review": "Quỷ Dị Xâm Lăng: Ta Tiêu Hao Thọ Mệnh Vô Hạn, Phá Đảo Mọi Phó Bản! Trong thế giới bị quỷ dị xâm lăng, tất cả những người đủ 18 tuổi đều bị cưỡng chế đưa vào phó bản sinh tồn. Nếu thất bại, họ sẽ trở thành con mồi của quỷ dị. Từ Lãng vô tình xuyên không đến thế giới này, vừa bắt đầu đã mất mạng ngay trong phó bản Kênh chuyên chia sẻ truyện giải trí được...",
+      "genres": [
+        "Quỷ dị / Linh dị",
+        "Trò chơi / Phó bản"
+      ],
+      "subGenres": [
+        "Toàn dân chuyển chức / Lãnh chúa",
+        "Đô thị âm nhạc / Showbiz"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/Dc0QQHvB5ew/hqdefault.jpg",
+      "publishedAt": "2026-12-14T11:00:33+00:00",
+      "updatedAt": "2026-12-14T11:00:33+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Xuyên Không Thế Giới Quỷ Dị, Ta Khiến Mọi Phó Bản Sụp Đổ!",
+          "url": "https://www.youtube.com/watch?v=Dc0QQHvB5ew",
+          "id": "Dc0QQHvB5ew",
+          "duration": 10975,
+          "durationStr": "3:02:55",
+          "publishedAt": "2026-12-14T11:00:33+00:00",
+          "views": 208,
+          "likes": 22,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_10115",
       "title": "14 GIỜ 25 THỎA MÃN | Người Khác Chật Vật Sinh Tồn, Ta Dùng Hệ Thống Thu Phục Lệ Quỷ Làm Đàn Em!",
