@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 9844,
+    "totalFilms": 9845,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-14T10:00:48.800795+00:00",
+    "lastUpdated": "2026-12-14T10:15:41.684294+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -282,7 +282,7 @@
       "id": "tieuhotutien",
       "name": "Tiểu Hồ Tu Tiên",
       "url": "https://www.youtube.com/@tieuhotutien",
-      "filmCount": 401
+      "filmCount": 402
     },
     {
       "id": "konreview",
@@ -311,6 +311,46 @@
   ],
   "films": [
     {
+      "id": "film_10114",
+      "title": "Từ Cậu Bé Ăn Xin Đến Thiên Tài Tu Tiên, Cơ Duyên Bắt Đầu Từ Mỹ Nhân Sư Phụ!",
+      "channelId": "tieuhotutien",
+      "channelName": "Tiểu Hồ Tu Tiên",
+      "channelUrl": "https://www.youtube.com/@tieuhotutien",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 24912,
+      "totalDurationStr": "6 giờ 55 phút",
+      "totalViews": 9,
+      "totalLikes": 2,
+      "review": "Từ một cậu bé ăn xin không nơi nương tựa, cơ duyên cứu được tiên tử trọng thương đã thay đổi hoàn toàn vận mệnh của cậu. Bái sư tu luyện, tinh thông luyện đan, hành y và rèn luyện thể phách, cậu từng bước vượt qua thử thách để vươn lên trên con đường tiên đạo. Liệu sau bảy năm xa cách, cuộc trùng phùng giữa hai thầy trò sẽ mở ra cơ duyên gì? Kênh chuyên...",
+      "genres": [
+        "Tu tiên / Huyền huyễn"
+      ],
+      "subGenres": [
+        "Kiếm tu / Tông môn / Cẩu đạo"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/haQoJCNovKE/hqdefault.jpg",
+      "publishedAt": "2026-12-14T10:12:40+00:00",
+      "updatedAt": "2026-12-14T10:12:40+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Từ Cậu Bé Ăn Xin Đến Thiên Tài Tu Tiên, Cơ Duyên Bắt Đầu Từ Mỹ Nhân Sư Phụ!",
+          "url": "https://www.youtube.com/watch?v=haQoJCNovKE",
+          "id": "haQoJCNovKE",
+          "duration": 24912,
+          "durationStr": "6:55:12",
+          "publishedAt": "2026-12-14T10:12:40+00:00",
+          "views": 9,
+          "likes": 2,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
       "id": "film_10113",
       "title": "8 GIỜ 07 | Trọng Sinh Về Mạt Thế, Thức Tỉnh Dãy Số Ẩn - Ăn Thần Minh Để Mạnh Lên!",
       "channelId": "2ksub",
@@ -321,8 +361,8 @@
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 29269,
       "totalDurationStr": "8 giờ 07 phút",
-      "totalViews": 0,
-      "totalLikes": 4,
+      "totalViews": 256,
+      "totalLikes": 21,
       "review": "( Cảnh giới : 📌 Tóm Tắt Phim: Mạt Nhật Dãy Số – Thực Thần Giả 🔥 Tần Tư Dương trọng sinh trở về thời đại Vĩnh Dạ Giáng Lâm, khi thần minh và quái vật hoành hành, nhân loại phải sinh tồn trong những khu vực an toàn. 💎 May mắn thức tỉnh dãy số ẩn Thực Thần Giả, hắn sở hữu năng lực vô cùng đặc biệt: chỉ cần ăn thần minh là có thể gia tăng sức mạnh. Để tránh...",
       "genres": [
         "Sinh tồn / Mạt thế",
@@ -343,8 +383,8 @@
           "duration": 29269,
           "durationStr": "8:07:49",
           "publishedAt": "2026-12-14T10:00:00+00:00",
-          "views": 0,
-          "likes": 4,
+          "views": 256,
+          "likes": 21,
           "isRedundant": false
         }
       ]
