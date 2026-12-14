@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 9853,
+    "totalFilms": 9855,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-14T13:45:42.740353+00:00",
+    "lastUpdated": "2026-12-14T14:00:49.716422+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -130,7 +130,7 @@ window.FILMS_DATA = {
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 849
+      "filmCount": 850
     },
     {
       "id": "naophangtutien",
@@ -282,7 +282,7 @@ window.FILMS_DATA = {
       "id": "tieuhotutien",
       "name": "Tiểu Hồ Tu Tiên",
       "url": "https://www.youtube.com/@tieuhotutien",
-      "filmCount": 404
+      "filmCount": 405
     },
     {
       "id": "konreview",
@@ -310,6 +310,90 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_10123",
+      "title": "30 GIỜ 23 THỎA MÃN | Ngư Phu Cứu Nữ Nhân Gặp Nạn, Không Ngờ Lại Là Nữ Đế Tây Tần",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 109393,
+      "totalDurationStr": "30 giờ 23 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "( Cảnh giới : 📌 Tóm Tắt Phim: 🎣 Giang Phàm vốn chỉ muốn sống một cuộc đời tiêu dao tự tại, lấy đất trời làm bạn, ngày ngày buông cần câu cá. Không ngờ một biến cố bất ngờ khiến hắn bị cuốn vào vòng xoáy tranh đấu của thiên hạ. 👑 Trong lúc Nữ Đế Tây Tần mất tích bí ẩn, triều đình rơi vào hỗn loạn, Giang Phàm tình cờ cứu được một nữ nhân gặp nạn. Từ đây,...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Võ hiệp / Cổ trang"
+      ],
+      "subGenres": [
+        "Kiếm tu / Tông môn / Cẩu đạo",
+        "Ẩm thực / Thần y / Nghề nghiệp",
+        "Cung đấu / Triều đình / Cổ đại"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/0PgIYhKMdTc/hqdefault.jpg",
+      "publishedAt": "2026-12-14T14:00:00+00:00",
+      "updatedAt": "2026-12-14T14:00:00+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "30 GIỜ 23 THỎA MÃN | Ngư Phu Cứu Nữ Nhân Gặp Nạn, Không Ngờ Lại Là Nữ Đế Tây Tần",
+          "url": "https://www.youtube.com/watch?v=0PgIYhKMdTc",
+          "id": "0PgIYhKMdTc",
+          "duration": 109393,
+          "durationStr": "30:23:13",
+          "publishedAt": "2026-12-14T14:00:00+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_10124",
+      "title": "Từ Phàm Nhân Bước Ra Tuyệt Cảnh, Thức Tỉnh 11 Đạo Linh Khế Nghịch Thiên!",
+      "channelId": "tieuhotutien",
+      "channelName": "Tiểu Hồ Tu Tiên",
+      "channelUrl": "https://www.youtube.com/@tieuhotutien",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 9313,
+      "totalDurationStr": "2 giờ 35 phút",
+      "totalViews": 86,
+      "totalLikes": 7,
+      "review": "Bọn họ cho rằng chỉ cần hy sinh một thiếu niên là có thể đổi lấy sự bình yên lâu dài. Thế nhưng, họ đã đánh giá quá thấp thiếu niên trở về từ tuyệt cảnh ấy. Mười một đạo linh khế thức tỉnh trong cơ thể hắn, mở ra hành trình truy tìm chân tướng và bảo hộ chúng sinh! Kênh chuyên chia sẻ truyện giải trí được sáng tạo và xây dựng bằng công nghệ AI. 🚫 Đề nghị...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "subGenres": [
+        "Đô thị âm nhạc / Showbiz"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/N3Dr0e8nU5k/hqdefault.jpg",
+      "publishedAt": "2026-12-14T13:48:24+00:00",
+      "updatedAt": "2026-12-14T13:48:24+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Từ Phàm Nhân Bước Ra Tuyệt Cảnh, Thức Tỉnh 11 Đạo Linh Khế Nghịch Thiên!",
+          "url": "https://www.youtube.com/watch?v=N3Dr0e8nU5k",
+          "id": "N3Dr0e8nU5k",
+          "duration": 9313,
+          "durationStr": "2:35:13",
+          "publishedAt": "2026-12-14T13:48:24+00:00",
+          "views": 86,
+          "likes": 7,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_822",
       "title": "Sau Lưng Có Cả Thiên Đình Chư Tiên, Mà Ngươi Lại Bảo Ta Sợ Quỷ Dị Phục Tô Sao?!",
@@ -3125,7 +3209,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i2.ytimg.com/vi/q-BDWimjGOc/hqdefault.jpg",
       "publishedAt": "2026-12-04T09:00:23+00:00",
       "updatedAt": "2026-12-13T14:00:32+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
