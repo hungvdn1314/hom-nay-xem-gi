@@ -6,7 +6,7 @@ window.FILMS_DATA = {
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-14T20:31:20.443640+00:00",
+    "lastUpdated": "2026-12-14T20:45:44.740379+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
