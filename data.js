@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 9821,
+    "totalFilms": 9822,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-13T23:45:41.296113+00:00",
+    "lastUpdated": "2026-12-14T00:01:09.393606+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -282,7 +282,7 @@ window.FILMS_DATA = {
       "id": "tieuhotutien",
       "name": "Tiểu Hồ Tu Tiên",
       "url": "https://www.youtube.com/@tieuhotutien",
-      "filmCount": 395
+      "filmCount": 396
     },
     {
       "id": "konreview",
@@ -310,6 +310,47 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_10091",
+      "title": "Xuyên Không Thành Thái Tử Thất Thế, Ta Từng Bước Xoay Chuyển Thiên Hạ!",
+      "channelId": "tieuhotutien",
+      "channelName": "Tiểu Hồ Tu Tiên",
+      "channelUrl": "https://www.youtube.com/@tieuhotutien",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 20006,
+      "totalDurationStr": "5 giờ 33 phút",
+      "totalViews": 55,
+      "totalLikes": 5,
+      "review": "Phong Khởi Yến Vân – Sơn Hà Nhập Cuộc! Bất ngờ xuyên không đến Ngọc Quốc, trở thành thái tử thất thế bị giam lỏng tại hoàng trang. Nhờ kiến thức và khả năng ứng biến, hắn từng bước tìm kiếm cơ hội xoay chuyển tình thế, khám phá tiên thiên chi khí. Trải qua sóng gió giang hồ, hắn phải đưa ra lựa chọn giữa tự do và an nguy của bản thân. Kênh chuyên chia sẻ...",
+      "genres": [
+        "Võ hiệp / Cổ trang",
+        "Xuyên không / Trọng sinh"
+      ],
+      "subGenres": [
+        "Cung đấu / Triều đình / Cổ đại"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/baN1iAl6GNY/hqdefault.jpg",
+      "publishedAt": "2026-12-13T23:40:28+00:00",
+      "updatedAt": "2026-12-13T23:40:28+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Xuyên Không Thành Thái Tử Thất Thế, Ta Từng Bước Xoay Chuyển Thiên Hạ!",
+          "url": "https://www.youtube.com/watch?v=baN1iAl6GNY",
+          "id": "baN1iAl6GNY",
+          "duration": 20006,
+          "durationStr": "5:33:26",
+          "publishedAt": "2026-12-13T23:40:28+00:00",
+          "views": 55,
+          "likes": 5,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_10090",
       "title": "MÙA 1-2 | Thất Hoàng Tử Giả Làm Phế Vật, Các Hoàng Huynh Tin Thật, Nào Ngờ Ta Mưu Đồ Thiên Hạ!",
