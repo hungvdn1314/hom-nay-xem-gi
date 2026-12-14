@@ -6,7 +6,7 @@ window.FILMS_DATA = {
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-14T18:01:12.307439+00:00",
+    "lastUpdated": "2026-12-14T18:15:39.192535+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -411,8 +411,8 @@ window.FILMS_DATA = {
           "duration": 8285,
           "durationStr": "2:18:05",
           "publishedAt": "2026-12-14T17:58:53+00:00",
-          "views": 0,
-          "likes": 0,
+          "views": 34,
+          "likes": 5,
           "isRedundant": false,
           "channelId": "melacreview",
           "channelName": "Mễ Lạc Review"
@@ -421,8 +421,8 @@ window.FILMS_DATA = {
       "updatedAt": "2026-12-14T17:58:53+00:00",
       "isRecent24h": true,
       "publishedAt": "2026-09-13T00:00:00+00:00",
-      "totalViews": 135133,
-      "totalLikes": 978,
+      "totalViews": 135167,
+      "totalLikes": 983,
       "channelIds": [
         "melacreview"
       ],
@@ -3561,7 +3561,7 @@ window.FILMS_DATA = {
       "totalLikes": 497,
       "publishedAt": "2026-10-26T00:00:00+00:00",
       "updatedAt": "2026-12-13T18:11:56+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "channelIds": [
         "melacreview"
       ],
