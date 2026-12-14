@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 9845,
+    "totalFilms": 9846,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-14T11:01:19.669410+00:00",
+    "lastUpdated": "2026-12-14T11:16:09.017789+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -130,7 +130,7 @@ window.FILMS_DATA = {
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 846
+      "filmCount": 847
     },
     {
       "id": "naophangtutien",
@@ -310,6 +310,48 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_10115",
+      "title": "14 GIỜ 25 THỎA MÃN | Người Khác Chật Vật Sinh Tồn, Ta Dùng Hệ Thống Thu Phục Lệ Quỷ Làm Đàn Em!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 51954,
+      "totalDurationStr": "14 giờ 25 phút",
+      "totalViews": 553,
+      "totalLikes": 41,
+      "review": "( Cảnh giới : 📌 Tóm Tắt Phim: Trò Chơi Kinh Dị – Ta Trở Thành Lão Đại Phó Bản 🔥 Nam chính bất ngờ bị kéo vào Trò Chơi Kinh Dị, trở thành học đồ tại một tiệm cầm đồ quỷ dị. Trong khi những người chơi khác hoảng loạn tìm cách sống sót, hắn may mắn thức tỉnh hệ thống quay thưởng thần bí. 💎 Ngay lần quay thưởng đầu tiên, hắn nhận được kỹ năng Phi Long Thám...",
+      "genres": [
+        "Quỷ dị / Linh dị",
+        "Sinh tồn / Mạt thế"
+      ],
+      "subGenres": [
+        "Quy tắc quái đàm / Kinh dị",
+        "Toàn dân chuyển chức / Lãnh chúa"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/2UO3MIuCVas/hqdefault.jpg",
+      "publishedAt": "2026-12-14T11:00:00+00:00",
+      "updatedAt": "2026-12-14T11:00:00+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "14 GIỜ 25 THỎA MÃN | Người Khác Chật Vật Sinh Tồn, Ta Dùng Hệ Thống Thu Phục Lệ Quỷ Làm Đàn Em!",
+          "url": "https://www.youtube.com/watch?v=2UO3MIuCVas",
+          "id": "2UO3MIuCVas",
+          "duration": 51954,
+          "durationStr": "14:25:54",
+          "publishedAt": "2026-12-14T11:00:00+00:00",
+          "views": 553,
+          "likes": 41,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_93",
       "title": "Thiên Đạo Dư Đồ: Phàm Nhân Vấn Đạo",
