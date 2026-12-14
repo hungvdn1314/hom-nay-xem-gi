@@ -6,7 +6,7 @@ window.FILMS_DATA = {
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-14T03:45:37.603963+00:00",
+    "lastUpdated": "2026-12-14T04:01:27.361516+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -321,8 +321,8 @@ window.FILMS_DATA = {
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 31453,
       "totalDurationStr": "8 giờ 44 phút",
-      "totalViews": 0,
-      "totalLikes": 1,
+      "totalViews": 77,
+      "totalLikes": 5,
       "review": "Mạt Thế Cực Hàn: Nhưng Ta Sở Hữu Không Gian Bốn Chiều! Sau khi bị phản bội, cô tỉnh lại và phát hiện mình đã trọng sinh về thời điểm trước khi thảm họa băng giá giáng xuống, đồng thời sở hữu năng lực trích xuất vô hạn. Cô bắt đầu tích trữ vật tư, xây dựng căn cứ trú ẩn an toàn, từng bước bù đắp những tiếc nuối của kiếp trước. Kênh chuyên chia sẻ truyện...",
       "genres": [
         "Sinh tồn / Mạt thế",
@@ -345,8 +345,8 @@ window.FILMS_DATA = {
           "duration": 31453,
           "durationStr": "8:44:13",
           "publishedAt": "2026-12-14T03:44:56+00:00",
-          "views": 0,
-          "likes": 1,
+          "views": 77,
+          "likes": 5,
           "isRedundant": false
         }
       ]
@@ -2742,7 +2742,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i1.ytimg.com/vi/4zuLkxCfFxE/hqdefault.jpg",
       "publishedAt": "2026-12-13T04:00:39+00:00",
       "updatedAt": "2026-12-13T04:00:39+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -2780,7 +2780,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i1.ytimg.com/vi/licdn_rRCRE/hqdefault.jpg",
       "publishedAt": "2026-12-13T03:53:03+00:00",
       "updatedAt": "2026-12-13T03:53:03+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -2894,7 +2894,7 @@ window.FILMS_DATA = {
       "totalLikes": 894,
       "publishedAt": "2026-07-30T00:00:00+00:00",
       "updatedAt": "2026-12-13T03:52:44+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "channelIds": [
         "hoathinhmonganh",
         "vananhstudio"
@@ -154236,7 +154236,7 @@ window.FILMS_DATA = {
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 7200,
       "totalDurationStr": "2 giờ 00 phút",
-      "totalViews": 5598,
+      "totalViews": 5599,
       "totalLikes": 82,
       "review": "Today, let's explore the episode | Transmigrating to the Beast Taming World, Possessing an SSSS-Level God-Level Evolution System",
       "genres": [
@@ -154260,7 +154260,7 @@ window.FILMS_DATA = {
           "duration": 7200,
           "durationStr": "2:00:00",
           "publishedAt": "2026-11-02T00:00:00+00:00",
-          "views": 5598,
+          "views": 5599,
           "likes": 82,
           "isRedundant": false
         }
