@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 9843,
+    "totalFilms": 9844,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-14T09:46:01.134641+00:00",
+    "lastUpdated": "2026-12-14T10:00:48.800795+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -130,7 +130,7 @@ window.FILMS_DATA = {
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 845
+      "filmCount": 846
     },
     {
       "id": "naophangtutien",
@@ -310,6 +310,45 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_10113",
+      "title": "8 GIỜ 07 | Trọng Sinh Về Mạt Thế, Thức Tỉnh Dãy Số Ẩn - Ăn Thần Minh Để Mạnh Lên!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 29269,
+      "totalDurationStr": "8 giờ 07 phút",
+      "totalViews": 0,
+      "totalLikes": 4,
+      "review": "( Cảnh giới : 📌 Tóm Tắt Phim: Mạt Nhật Dãy Số – Thực Thần Giả 🔥 Tần Tư Dương trọng sinh trở về thời đại Vĩnh Dạ Giáng Lâm, khi thần minh và quái vật hoành hành, nhân loại phải sinh tồn trong những khu vực an toàn. 💎 May mắn thức tỉnh dãy số ẩn Thực Thần Giả, hắn sở hữu năng lực vô cùng đặc biệt: chỉ cần ăn thần minh là có thể gia tăng sức mạnh. Để tránh...",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Xuyên không / Trọng sinh"
+      ],
+      "subGenres": [],
+      "thumbnail": "https://i2.ytimg.com/vi/QJc0RZDFVZE/hqdefault.jpg",
+      "publishedAt": "2026-12-14T10:00:00+00:00",
+      "updatedAt": "2026-12-14T10:00:00+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "8 GIỜ 07 | Trọng Sinh Về Mạt Thế, Thức Tỉnh Dãy Số Ẩn - Ăn Thần Minh Để Mạnh Lên!",
+          "url": "https://www.youtube.com/watch?v=QJc0RZDFVZE",
+          "id": "QJc0RZDFVZE",
+          "duration": 29269,
+          "durationStr": "8:07:49",
+          "publishedAt": "2026-12-14T10:00:00+00:00",
+          "views": 0,
+          "likes": 4,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_10112",
       "title": "【Sinh Tồn Trên Đoàn Tàu Vô Hạn: Ta Dựa Vào Khế Ước Để Cướp Đoạt Vô Hạn, Ta Chính Là Quân Vương!】",
@@ -2966,7 +3005,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i2.ytimg.com/vi/YbVsTlqdOA0/hqdefault.jpg",
       "publishedAt": "2026-12-13T10:00:10+00:00",
       "updatedAt": "2026-12-13T10:00:10+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
