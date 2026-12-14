@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 9834,
+    "totalFilms": 9835,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-14T05:45:39.654509+00:00",
+    "lastUpdated": "2026-12-14T06:00:42.164958+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -130,7 +130,7 @@ window.FILMS_DATA = {
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 841
+      "filmCount": 842
     },
     {
       "id": "naophangtutien",
@@ -310,6 +310,48 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_10104",
+      "title": "9 GIỜ 11 | Thời Đại Cao Võ Tinh Tế - Thiếu Niên Sở Hữu Bảng Độ Thuần Thục, Phá Vỡ Giới Hạn!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 33069,
+      "totalDurationStr": "9 giờ 11 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "( Cảnh giới : 📌 Tóm Tắt Phim: Võ Đạo Tinh Không Lộ 🔥 Lý Thanh Sơn sống trong thời đại tinh tế, nơi võ đạo, cơ giáp, chiến hạm ngân hà và dị thú cùng tồn tại. Xuất thân từ trung tâm cung dưỡng, hắn không có gia đình hậu thuẫn hay nguồn tài nguyên tu luyện dồi dào. 💎 May mắn sở hữu Không Gian Võ Đạo cùng bảng giao diện độ thuần thục, Lý Thanh Sơn có thể...",
+      "genres": [
+        "Cao võ / Dị năng",
+        "Tu tiên / Huyền huyễn"
+      ],
+      "subGenres": [
+        "Cơ giáp / Khoa huyễn / Tinh tế",
+        "Tiến hóa quái thú / Ngự thú"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/u6EzFMkpTTk/hqdefault.jpg",
+      "publishedAt": "2026-12-14T06:00:21.733751+00:00",
+      "updatedAt": "2026-12-14T06:00:21.733751+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "9 GIỜ 11 | Thời Đại Cao Võ Tinh Tế - Thiếu Niên Sở Hữu Bảng Độ Thuần Thục, Phá Vỡ Giới Hạn!",
+          "url": "https://www.youtube.com/watch?v=u6EzFMkpTTk",
+          "id": "u6EzFMkpTTk",
+          "duration": 33069,
+          "durationStr": "9:11:09",
+          "publishedAt": "2026-12-14T06:00:21.733751+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_83",
       "title": "Người Khác Ngự Thú, Tôi Ngự Thiên Sứ",
@@ -2788,7 +2830,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i3.ytimg.com/vi/FAqrCY20SHo/hqdefault.jpg",
       "publishedAt": "2026-12-13T06:00:34+00:00",
       "updatedAt": "2026-12-13T06:00:34+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
