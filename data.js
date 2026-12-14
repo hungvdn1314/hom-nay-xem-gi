@@ -6,7 +6,7 @@ window.FILMS_DATA = {
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-14T07:00:52.885339+00:00",
+    "lastUpdated": "2026-12-14T07:15:43.335828+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -180,7 +180,7 @@ window.FILMS_DATA = {
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 223,
+      "filmCount": 224,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -311,6 +311,141 @@ window.FILMS_DATA = {
   ],
   "films": [
     {
+      "id": "film_235",
+      "title": "Công Viên Giải Trí Phá Sản: Tôi Nhờ Vé Miễn Phí Mà Nổi Khắp Mạng",
+      "channelId": "thienanhstudio9",
+      "channelName": "Thiên Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@thienanhstudio9",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLWJ_4DwCBAoE",
+      "totalParts": 3,
+      "partsStr": "3 phần",
+      "totalDurationSec": 35422,
+      "totalDurationStr": "9 giờ 50 phút",
+      "review": "Tôi Nhờ Vé Miễn Phí Mà Nổi Khắp Mạng",
+      "genres": [
+        "Đô thị / Ngôn tình"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/rt4LHTJXZCw/hqdefault.jpg",
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 2",
+          "title": "Full Phần 2 | Công Viên Giải Trí Phá Sản: Tôi Nhờ Vé Miễn Phí Mà Nổi Khắp Mạng",
+          "url": "https://www.youtube.com/watch?v=eq2O-mm4F-s",
+          "id": "eq2O-mm4F-s",
+          "duration": 16597,
+          "durationStr": "4:36:37",
+          "isRedundant": false,
+          "views": 29246,
+          "likes": 643,
+          "publishedAt": "2026-11-01T00:00:00+00:00",
+          "channelId": "thienanhstudio9",
+          "channelName": "Thiên Ảnh Studio"
+        },
+        {
+          "index": 2,
+          "label": "Phần 3",
+          "title": "Full Phần 3 | Công Viên Giải Trí Phá Sản: Tôi Nhờ Vé Miễn Phí Mà Nổi Khắp Mạng",
+          "url": "https://www.youtube.com/watch?v=a52d6ZTi7jY",
+          "id": "a52d6ZTi7jY",
+          "duration": 10033,
+          "durationStr": "2:47:13",
+          "publishedAt": "2026-11-20T01:07:33+00:00",
+          "views": 19,
+          "likes": 4,
+          "isRedundant": false,
+          "channelId": "thienanhstudio9",
+          "channelName": "Thiên Ảnh Studio"
+        },
+        {
+          "index": 3,
+          "label": "Phần 4",
+          "title": "Full Phần 4 | Công Viên Giải Trí Phá Sản! Tôi Nhờ Vé Miễn Phí Mà Nổi Khắp Mạng",
+          "url": "https://www.youtube.com/watch?v=ax-XAlCag1A",
+          "id": "ax-XAlCag1A",
+          "duration": 8792,
+          "durationStr": "2:26:32",
+          "publishedAt": "2026-12-14T07:05:21.217708+00:00",
+          "views": 26,
+          "likes": 4,
+          "isRedundant": false,
+          "channelId": "vananhstudio",
+          "channelName": "Vạn Ảnh Studio"
+        }
+      ],
+      "totalViews": 29291,
+      "totalLikes": 651,
+      "publishedAt": "2026-11-01T00:00:00+00:00",
+      "updatedAt": "2026-12-14T07:05:21.217708+00:00",
+      "isRecent24h": true,
+      "channelIds": [
+        "thienanhstudio9",
+        "vananhstudio"
+      ],
+      "subGenres": [
+        "Đô thị âm nhạc / Showbiz",
+        "Thần hào / Vả mặt"
+      ]
+    },
+    {
+      "id": "film_1859",
+      "title": "Đồng Bộ Nhịp Tim",
+      "channelId": "akatsukireview",
+      "channelIds": [
+        "akatsukireview"
+      ],
+      "channelName": "Akatsuki Review",
+      "channelUrl": "https://www.youtube.com/@Akatsuki-KT",
+      "playlistUrl": null,
+      "totalParts": 2,
+      "partsStr": "2 phần",
+      "totalDurationSec": 31734,
+      "totalDurationStr": "8 giờ 48 phút",
+      "totalViews": 4343,
+      "totalLikes": 3,
+      "review": "Chúc mọi người có những phút giây xem phim vui vẻ, nhớ để lại bình luận và cho mình một like + subcribe nhé Mọi Người Ủng Hộ Mình 1 Ly Cafe☕ Để Mình Có Động Lực Làm Video Với Nha🥰🥰🥰 VCB:1026377599",
+      "genres": [
+        "Hoạt hình 3D Chọn Lọc"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/oXJqNS878uc/hqdefault.jpg",
+      "publishedAt": "2026-10-13T00:00:00+00:00",
+      "updatedAt": "2026-12-14T07:02:21.239304+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Tập 1-56",
+          "title": "Tập 1-56 | Đồng Bộ Nhịp Tim | Akatsuki Review",
+          "url": "https://www.youtube.com/watch?v=oXJqNS878uc",
+          "id": "oXJqNS878uc",
+          "duration": 13272,
+          "durationStr": "3:41:12",
+          "publishedAt": "2026-10-13T00:00:00+00:00",
+          "views": 4300,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "akatsukireview",
+          "channelName": "Akatsuki Review"
+        },
+        {
+          "index": 2,
+          "label": "Tập 1-87",
+          "title": "Tập 1-87 | Đồng Bộ Nhịp Tim | Akatsuki Review",
+          "url": "https://www.youtube.com/watch?v=OpB8zjLbLYU",
+          "id": "OpB8zjLbLYU",
+          "duration": 18462,
+          "durationStr": "5:07:42",
+          "publishedAt": "2026-12-14T07:02:21.239304+00:00",
+          "views": 43,
+          "likes": 3,
+          "isRedundant": false,
+          "channelId": "akatsukireview",
+          "channelName": "Akatsuki Review"
+        }
+      ],
+      "subGenres": []
+    },
+    {
       "id": "film_10105",
       "title": "13 GIỜ 38 THỎA MÃN | Thợ Cơ Khí Nhặt Được Công Nghệ Ngoài Hành Tinh, Xây Đế Quốc Công Nghiệp",
       "channelId": "2ksub",
@@ -321,8 +456,8 @@ window.FILMS_DATA = {
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 49135,
       "totalDurationStr": "13 giờ 38 phút",
-      "totalViews": 0,
-      "totalLikes": 0,
+      "totalViews": 370,
+      "totalLikes": 30,
       "review": "( Cảnh giới : 📌 Tóm Tắt Phim: Thời Đại Làm Lạnh 🔥 Chu Khai Phi vốn là một thợ cơ khí bình thường, ngày ngày sửa chữa máy móc và gia công kim loại tại cửa tiệm nhỏ do cha để lại. Cuộc sống không có gì nổi bật cho đến một lần đi câu cá định mệnh. 🧊 Hắn vô tình câu được một chiếc hộp đen thần bí đến từ nền văn minh ngoài hành tinh. Thiết bị có khả năng kết...",
       "genres": [
         "Trò chơi / Phó bản"
@@ -345,8 +480,8 @@ window.FILMS_DATA = {
           "duration": 49135,
           "durationStr": "13:38:55",
           "publishedAt": "2026-12-14T07:00:09.854663+00:00",
-          "views": 0,
-          "likes": 0,
+          "views": 370,
+          "likes": 30,
           "isRedundant": false
         }
       ]
@@ -75583,67 +75718,6 @@ window.FILMS_DATA = {
         "vanmonggiao"
       ],
       "subGenres": []
-    },
-    {
-      "id": "film_235",
-      "title": "Công Viên Giải Trí Phá Sản: Tôi Nhờ Vé Miễn Phí Mà Nổi Khắp Mạng",
-      "channelId": "thienanhstudio9",
-      "channelName": "Thiên Ảnh Studio",
-      "channelUrl": "https://www.youtube.com/@thienanhstudio9",
-      "playlistUrl": "https://www.youtube.com/playlist?list=PLWJ_4DwCBAoE",
-      "totalParts": 2,
-      "partsStr": "2 phần",
-      "totalDurationSec": 26630,
-      "totalDurationStr": "7 giờ 23 phút",
-      "review": "Tôi Nhờ Vé Miễn Phí Mà Nổi Khắp Mạng",
-      "genres": [
-        "Đô thị / Ngôn tình"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/rt4LHTJXZCw/hqdefault.jpg",
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 2",
-          "title": "Full Phần 2 | Công Viên Giải Trí Phá Sản: Tôi Nhờ Vé Miễn Phí Mà Nổi Khắp Mạng",
-          "url": "https://www.youtube.com/watch?v=eq2O-mm4F-s",
-          "id": "eq2O-mm4F-s",
-          "duration": 16597,
-          "durationStr": "4:36:37",
-          "isRedundant": false,
-          "views": 29246,
-          "likes": 643,
-          "publishedAt": "2026-11-01T00:00:00+00:00",
-          "channelId": "thienanhstudio9",
-          "channelName": "Thiên Ảnh Studio"
-        },
-        {
-          "index": 2,
-          "label": "Phần 3",
-          "title": "Full Phần 3 | Công Viên Giải Trí Phá Sản: Tôi Nhờ Vé Miễn Phí Mà Nổi Khắp Mạng",
-          "url": "https://www.youtube.com/watch?v=a52d6ZTi7jY",
-          "id": "a52d6ZTi7jY",
-          "duration": 10033,
-          "durationStr": "2:47:13",
-          "publishedAt": "2026-11-20T01:07:33+00:00",
-          "views": 19,
-          "likes": 4,
-          "isRedundant": false,
-          "channelId": "thienanhstudio9",
-          "channelName": "Thiên Ảnh Studio"
-        }
-      ],
-      "totalViews": 29265,
-      "totalLikes": 647,
-      "publishedAt": "2026-11-01T00:00:00+00:00",
-      "updatedAt": "2026-11-20T01:07:33+00:00",
-      "isRecent24h": false,
-      "channelIds": [
-        "thienanhstudio9"
-      ],
-      "subGenres": [
-        "Đô thị âm nhạc / Showbiz",
-        "Thần hào / Vả mặt"
-      ]
     },
     {
       "id": "film_8682",
@@ -154498,7 +154572,7 @@ window.FILMS_DATA = {
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 7200,
       "totalDurationStr": "2 giờ 00 phút",
-      "totalViews": 5600,
+      "totalViews": 5599,
       "totalLikes": 82,
       "review": "Today, let's explore the episode | Transmigrating to the Beast Taming World, Possessing an SSSS-Level God-Level Evolution System",
       "genres": [
@@ -154522,7 +154596,7 @@ window.FILMS_DATA = {
           "duration": 7200,
           "durationStr": "2:00:00",
           "publishedAt": "2026-11-02T00:00:00+00:00",
-          "views": 5600,
+          "views": 5599,
           "likes": 82,
           "isRedundant": false
         }
@@ -215121,49 +215195,6 @@ window.FILMS_DATA = {
       "subGenres": [
         "Cơ giáp / Khoa huyễn / Tinh tế"
       ]
-    },
-    {
-      "id": "film_1859",
-      "title": "Đồng Bộ Nhịp Tim",
-      "channelId": "akatsukireview",
-      "channelIds": [
-        "akatsukireview"
-      ],
-      "channelName": "Akatsuki Review",
-      "channelUrl": "https://www.youtube.com/@Akatsuki-KT",
-      "playlistUrl": null,
-      "totalParts": 1,
-      "partsStr": "1 phần (Phần 1)",
-      "totalDurationSec": 13272,
-      "totalDurationStr": "3 giờ 41 phút",
-      "totalViews": 4300,
-      "totalLikes": 0,
-      "review": "Chúc mọi người có những phút giây xem phim vui vẻ, nhớ để lại bình luận và cho mình một like + subcribe nhé Mọi Người Ủng Hộ Mình 1 Ly Cafe☕ Để Mình Có Động Lực Làm Video Với Nha🥰🥰🥰 VCB:1026377599",
-      "genres": [
-        "Hoạt hình 3D Chọn Lọc"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/oXJqNS878uc/hqdefault.jpg",
-      "publishedAt": "2026-10-13T00:00:00+00:00",
-      "updatedAt": "2026-10-13T00:00:00+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Tập 1-56",
-          "title": "Tập 1-56 | Đồng Bộ Nhịp Tim | Akatsuki Review",
-          "url": "https://www.youtube.com/watch?v=oXJqNS878uc",
-          "id": "oXJqNS878uc",
-          "duration": 13272,
-          "durationStr": "3:41:12",
-          "publishedAt": "2026-10-13T00:00:00+00:00",
-          "views": 4300,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "akatsukireview",
-          "channelName": "Akatsuki Review"
-        }
-      ],
-      "subGenres": []
     },
     {
       "id": "film_1860",
