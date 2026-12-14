@@ -6,7 +6,7 @@ window.FILMS_DATA = {
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-14T06:00:42.164958+00:00",
+    "lastUpdated": "2026-12-14T06:15:52.198011+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -321,8 +321,8 @@ window.FILMS_DATA = {
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 33069,
       "totalDurationStr": "9 giờ 11 phút",
-      "totalViews": 0,
-      "totalLikes": 0,
+      "totalViews": 362,
+      "totalLikes": 25,
       "review": "( Cảnh giới : 📌 Tóm Tắt Phim: Võ Đạo Tinh Không Lộ 🔥 Lý Thanh Sơn sống trong thời đại tinh tế, nơi võ đạo, cơ giáp, chiến hạm ngân hà và dị thú cùng tồn tại. Xuất thân từ trung tâm cung dưỡng, hắn không có gia đình hậu thuẫn hay nguồn tài nguyên tu luyện dồi dào. 💎 May mắn sở hữu Không Gian Võ Đạo cùng bảng giao diện độ thuần thục, Lý Thanh Sơn có thể...",
       "genres": [
         "Cao võ / Dị năng",
@@ -346,8 +346,8 @@ window.FILMS_DATA = {
           "duration": 33069,
           "durationStr": "9:11:09",
           "publishedAt": "2026-12-14T06:00:21.733751+00:00",
-          "views": 0,
-          "likes": 0,
+          "views": 362,
+          "likes": 25,
           "isRedundant": false
         }
       ]
