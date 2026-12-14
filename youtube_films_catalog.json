@@ -6,7 +6,7 @@
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-14T21:15:46.235805+00:00",
+    "lastUpdated": "2026-12-14T21:30:54.712616+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -310,6 +310,107 @@
     }
   ],
   "films": [
+    {
+      "id": "film_8777",
+      "title": "PHẦN 6 | THỨC TỈNH NGỤY THẦN CẤP SSS: THẦN LINH BỎ RƠI TA, TA TỰ MÌNH THÀNH THẦN!",
+      "channelId": "tieuhotutien",
+      "channelName": "Tiểu Hồ Tu Tiên",
+      "channelUrl": "https://www.youtube.com/@tieuhotutien",
+      "playlistUrl": null,
+      "totalParts": 5,
+      "partsStr": "5 phần",
+      "totalDurationSec": 50294,
+      "totalDurationStr": "13 giờ 58 phút",
+      "totalViews": 492301,
+      "totalLikes": 6279,
+      "review": "Thức tỉnh thiên phú Ngụy Thần cấp SSS, nhưng lại bị Thần Điện định là “Kẻ Bị Thần Vứt Bỏ”, chịu đủ sự khinh thường và chèn ép. All Music, Pictures, and Videos are owned by their respective owners.",
+      "genres": [
+        "Hệ thống / Thức tỉnh"
+      ],
+      "subGenres": [],
+      "thumbnail": "https://i.ytimg.com/vi/ifOXkgkJrL0/hqdefault.jpg",
+      "publishedAt": "2026-09-16T00:00:00+00:00",
+      "updatedAt": "2026-12-14T21:18:58+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 2",
+          "title": "PHẦN 2 ( Phiên Bản Nhí ) | THỨC TỈNH NGỤY THẦN CẤP SSS: THẦN LINH BỎ RƠI TA, TA TỰ MÌNH THÀNH THẦN!",
+          "url": "https://www.youtube.com/watch?v=518WoilCFkc",
+          "id": "518WoilCFkc",
+          "duration": 8166,
+          "durationStr": "2:16:06",
+          "publishedAt": "2026-11-19T00:00:00+00:00",
+          "views": 4459,
+          "likes": 15,
+          "isRedundant": false,
+          "channelId": "tieuhotutien",
+          "channelName": "Tiểu Hồ Tu Tiên"
+        },
+        {
+          "index": 2,
+          "label": "Phần 5",
+          "title": "PHẦN 5 | THỨC TỈNH NGỤY THẦN CẤP SSS: THẦN LINH BỎ RƠI TA, TA TỰ MÌNH THÀNH THẦN!",
+          "url": "https://www.youtube.com/watch?v=DSSZ16AJ5ek",
+          "id": "DSSZ16AJ5ek",
+          "duration": 10133,
+          "durationStr": "2:48:53",
+          "publishedAt": "2026-09-16T00:00:00+00:00",
+          "views": 182479,
+          "likes": 2176,
+          "isRedundant": false,
+          "channelId": "tieuhotutien",
+          "channelName": "Tiểu Hồ Tu Tiên"
+        },
+        {
+          "index": 3,
+          "label": "Phần 6",
+          "title": "PHẦN 6 | THỨC TỈNH NGỤY THẦN CẤP SSS: THẦN LINH BỎ RƠI TA, TA TỰ MÌNH THÀNH THẦN!",
+          "url": "https://www.youtube.com/watch?v=ifOXkgkJrL0",
+          "id": "ifOXkgkJrL0",
+          "duration": 9987,
+          "durationStr": "2:46:27",
+          "publishedAt": "2026-09-30T00:00:00+00:00",
+          "views": 167746,
+          "likes": 2804,
+          "isRedundant": false
+        },
+        {
+          "index": 4,
+          "label": "Phần 8",
+          "title": "PHẦN 8 | THỨC TỈNH NGỤY THẦN CẤP SSS: THẦN LINH BỎ RƠI TA, TA TỰ MÌNH THÀNH THẦN!",
+          "url": "https://www.youtube.com/watch?v=YzkWjdQPkTQ",
+          "id": "YzkWjdQPkTQ",
+          "duration": 10975,
+          "durationStr": "3:02:55",
+          "publishedAt": "2026-11-05T00:00:00+00:00",
+          "views": 137581,
+          "likes": 1275,
+          "isRedundant": false,
+          "channelId": "tieuhotutien",
+          "channelName": "Tiểu Hồ Tu Tiên"
+        },
+        {
+          "index": 5,
+          "label": "Phần 10",
+          "title": "PHẦN 10 | THỨC TỈNH NGỤY THẦN CẤP SSS: THẦN LINH BỎ RƠI TA, TA TỰ MÌNH THÀNH THẦN!",
+          "url": "https://www.youtube.com/watch?v=N5h2IkC8_fg",
+          "id": "N5h2IkC8_fg",
+          "duration": 11033,
+          "durationStr": "3:03:53",
+          "publishedAt": "2026-12-14T21:18:58+00:00",
+          "views": 36,
+          "likes": 9,
+          "isRedundant": false,
+          "channelId": "tieuhotutien",
+          "channelName": "Tiểu Hồ Tu Tiên"
+        }
+      ],
+      "channelIds": [
+        "tieuhotutien"
+      ]
+    },
     {
       "id": "film_30",
       "title": "Nghịch Giang Hồ: Lấy Chúng Sinh Làm Bàn Cờ",
@@ -81820,92 +81921,6 @@
           "likes": 1877,
           "isRedundant": false
         }
-      ]
-    },
-    {
-      "id": "film_8777",
-      "title": "PHẦN 6 | THỨC TỈNH NGỤY THẦN CẤP SSS: THẦN LINH BỎ RƠI TA, TA TỰ MÌNH THÀNH THẦN!",
-      "channelId": "tieuhotutien",
-      "channelName": "Tiểu Hồ Tu Tiên",
-      "channelUrl": "https://www.youtube.com/@tieuhotutien",
-      "playlistUrl": null,
-      "totalParts": 4,
-      "partsStr": "4 phần",
-      "totalDurationSec": 39261,
-      "totalDurationStr": "10 giờ 54 phút",
-      "totalViews": 492265,
-      "totalLikes": 6270,
-      "review": "Thức tỉnh thiên phú Ngụy Thần cấp SSS, nhưng lại bị Thần Điện định là “Kẻ Bị Thần Vứt Bỏ”, chịu đủ sự khinh thường và chèn ép. All Music, Pictures, and Videos are owned by their respective owners.",
-      "genres": [
-        "Hệ thống / Thức tỉnh"
-      ],
-      "subGenres": [],
-      "thumbnail": "https://i.ytimg.com/vi/ifOXkgkJrL0/hqdefault.jpg",
-      "publishedAt": "2026-09-16T00:00:00+00:00",
-      "updatedAt": "2026-11-19T00:00:00+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 2",
-          "title": "PHẦN 2 ( Phiên Bản Nhí ) | THỨC TỈNH NGỤY THẦN CẤP SSS: THẦN LINH BỎ RƠI TA, TA TỰ MÌNH THÀNH THẦN!",
-          "url": "https://www.youtube.com/watch?v=518WoilCFkc",
-          "id": "518WoilCFkc",
-          "duration": 8166,
-          "durationStr": "2:16:06",
-          "publishedAt": "2026-11-19T00:00:00+00:00",
-          "views": 4459,
-          "likes": 15,
-          "isRedundant": false,
-          "channelId": "tieuhotutien",
-          "channelName": "Tiểu Hồ Tu Tiên"
-        },
-        {
-          "index": 2,
-          "label": "Phần 5",
-          "title": "PHẦN 5 | THỨC TỈNH NGỤY THẦN CẤP SSS: THẦN LINH BỎ RƠI TA, TA TỰ MÌNH THÀNH THẦN!",
-          "url": "https://www.youtube.com/watch?v=DSSZ16AJ5ek",
-          "id": "DSSZ16AJ5ek",
-          "duration": 10133,
-          "durationStr": "2:48:53",
-          "publishedAt": "2026-09-16T00:00:00+00:00",
-          "views": 182479,
-          "likes": 2176,
-          "isRedundant": false,
-          "channelId": "tieuhotutien",
-          "channelName": "Tiểu Hồ Tu Tiên"
-        },
-        {
-          "index": 3,
-          "label": "Phần 6",
-          "title": "PHẦN 6 | THỨC TỈNH NGỤY THẦN CẤP SSS: THẦN LINH BỎ RƠI TA, TA TỰ MÌNH THÀNH THẦN!",
-          "url": "https://www.youtube.com/watch?v=ifOXkgkJrL0",
-          "id": "ifOXkgkJrL0",
-          "duration": 9987,
-          "durationStr": "2:46:27",
-          "publishedAt": "2026-09-30T00:00:00+00:00",
-          "views": 167746,
-          "likes": 2804,
-          "isRedundant": false
-        },
-        {
-          "index": 4,
-          "label": "Phần 8",
-          "title": "PHẦN 8 | THỨC TỈNH NGỤY THẦN CẤP SSS: THẦN LINH BỎ RƠI TA, TA TỰ MÌNH THÀNH THẦN!",
-          "url": "https://www.youtube.com/watch?v=YzkWjdQPkTQ",
-          "id": "YzkWjdQPkTQ",
-          "duration": 10975,
-          "durationStr": "3:02:55",
-          "publishedAt": "2026-11-05T00:00:00+00:00",
-          "views": 137581,
-          "likes": 1275,
-          "isRedundant": false,
-          "channelId": "tieuhotutien",
-          "channelName": "Tiểu Hồ Tu Tiên"
-        }
-      ],
-      "channelIds": [
-        "tieuhotutien"
       ]
     },
     {
