@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 9842,
+    "totalFilms": 9843,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-14T09:30:53.115000+00:00",
+    "lastUpdated": "2026-12-14T09:46:01.134641+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -194,7 +194,7 @@
       "id": "mianhstudio",
       "name": "Mị Ảnh Studio",
       "url": "https://www.youtube.com/@M%E1%BB%8B%E1%BA%A2nhStudio",
-      "filmCount": 41,
+      "filmCount": 42,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -310,6 +310,47 @@
     }
   ],
   "films": [
+    {
+      "id": "film_10112",
+      "title": "【Sinh Tồn Trên Đoàn Tàu Vô Hạn: Ta Dựa Vào Khế Ước Để Cướp Đoạt Vô Hạn, Ta Chính Là Quân Vương!】",
+      "channelId": "mianhstudio",
+      "channelName": "Mị Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@M%E1%BB%8B%E1%BA%A2nhStudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 9671,
+      "totalDurationStr": "2 giờ 41 phút",
+      "totalViews": 8,
+      "totalLikes": 0,
+      "review": "🎬 【Sinh Tồn Trên Đoàn Tàu Vô Hạn: Ta Dựa Vào Khế Ước Để Cướp Đoạt Vô Hạn, Ta Chính Là Quân Vương!】 🚂⚔️ Khi cuộc chiến sinh tồn trên đoàn tàu vô hạn bắt đầu, tất cả đều phải đối mặt với những thử thách khắc nghiệt, nguồn tài nguyên khan hiếm và hiểm nguy khó lường. Trong khi những người khác chật vật tìm cách sống sót, nhân vật chính lại sở hữu năng lực...",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Cao võ / Dị năng"
+      ],
+      "subGenres": [
+        "Sinh tồn xa lộ / Xe cộ"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/80HWlowbj-E/hqdefault.jpg",
+      "publishedAt": "2026-12-14T09:32:30+00:00",
+      "updatedAt": "2026-12-14T09:32:30+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "【Sinh Tồn Trên Đoàn Tàu Vô Hạn: Ta Dựa Vào Khế Ước Để Cướp Đoạt Vô Hạn, Ta Chính Là Quân Vương!】",
+          "url": "https://www.youtube.com/watch?v=80HWlowbj-E",
+          "id": "80HWlowbj-E",
+          "duration": 9671,
+          "durationStr": "2:41:11",
+          "publishedAt": "2026-12-14T09:32:30+00:00",
+          "views": 8,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_10111",
       "title": "23 GIỜ 27 THỎA MÃN | Trọng Sinh Trước Mạt Thế 15 Ngày, Nữ Chính Tích Trữ Vật Tư Sở Hữu Dị Năng",
