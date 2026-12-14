@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 9847,
+    "totalFilms": 9848,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-14T11:45:41.757224+00:00",
+    "lastUpdated": "2026-12-14T12:00:57.188858+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -130,7 +130,7 @@ window.FILMS_DATA = {
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 847
+      "filmCount": 848
     },
     {
       "id": "naophangtutien",
@@ -310,6 +310,48 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_10117",
+      "title": "8 GIỜ 08 | Xuyên Không Thành Hỏa Đầu Binh - Thức Tỉnh Hệ Thống Ẩm Thực, Một Bát Canh Dê Phong Tước!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 29326,
+      "totalDurationStr": "8 giờ 08 phút",
+      "totalViews": 0,
+      "totalLikes": 1,
+      "review": "( Cảnh giới : 📌 Tóm Tắt Phim: 🔥 Lục Nguyên bất ngờ xuyên không về thời cổ đại, trở thành một hỏa đầu binh trong quân doanh. Khởi đầu đã phải đối mặt với nguy cơ chịu quân pháp vì làm hỏng lương thực của binh sĩ. 🍜 May mắn thức tỉnh Hệ Thống Ẩm Thực, hắn có thể thông qua việc nấu ăn, hoàn thành nhiệm vụ và truyền bá mỹ thực để tích lũy giá trị khói lửa,...",
+      "genres": [
+        "Hệ thống / Thức tỉnh",
+        "Xuyên không / Trọng sinh"
+      ],
+      "subGenres": [
+        "Ẩm thực / Thần y / Nghề nghiệp",
+        "Cung đấu / Triều đình / Cổ đại"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/avopN5a2PFo/hqdefault.jpg",
+      "publishedAt": "2026-12-14T12:00:00+00:00",
+      "updatedAt": "2026-12-14T12:00:00+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "8 GIỜ 08 | Xuyên Không Thành Hỏa Đầu Binh - Thức Tỉnh Hệ Thống Ẩm Thực, Một Bát Canh Dê Phong Tước!",
+          "url": "https://www.youtube.com/watch?v=avopN5a2PFo",
+          "id": "avopN5a2PFo",
+          "duration": 29326,
+          "durationStr": "8:08:46",
+          "publishedAt": "2026-12-14T12:00:00+00:00",
+          "views": 0,
+          "likes": 1,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_448",
       "title": "Không Gian Tích Trữ: Tôi Có Tứ Hợp Viện Sinh Tồn Tận Thế!",
@@ -3148,7 +3190,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i.ytimg.com/vi/RIC-skyBTYY/hqdefault.jpg",
       "publishedAt": "2026-11-15T13:00:18+00:00",
       "updatedAt": "2026-12-13T12:00:25+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3211,7 +3253,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i2.ytimg.com/vi/5CH_BR8Mnfk/hqdefault.jpg",
       "publishedAt": "2026-12-13T12:00:16+00:00",
       "updatedAt": "2026-12-13T12:00:16+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
