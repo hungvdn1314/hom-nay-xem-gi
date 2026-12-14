@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 9827,
+    "totalFilms": 9828,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-14T02:45:35.847963+00:00",
+    "lastUpdated": "2026-12-14T03:00:46.245775+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -194,7 +194,7 @@
       "id": "mianhstudio",
       "name": "Mị Ảnh Studio",
       "url": "https://www.youtube.com/@M%E1%BB%8B%E1%BA%A2nhStudio",
-      "filmCount": 40,
+      "filmCount": 41,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -310,6 +310,44 @@
     }
   ],
   "films": [
+    {
+      "id": "film_10097",
+      "title": "【Đối Thủ Cướp Hết Streamer Của Tôi, Nào Ngờ Tôi Lại Kích Hoạt Hệ Thống Hợp Đồng Với Mỹ Nhân Lịch Sử】",
+      "channelId": "mianhstudio",
+      "channelName": "Mị Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@M%E1%BB%8B%E1%BA%A2nhStudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 8941,
+      "totalDurationStr": "2 giờ 29 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "🎬 【Đối Thủ Cướp Hết Streamer Của Tôi, Nào Ngờ Tôi Lại Kích Hoạt Hệ Thống Ký Hợp Đồng Với Mỹ Nhân Lịch Sử!】 📱🌸 Bị đối thủ cướp hết streamer, nhân vật chính tưởng chừng phải đối mặt với thất bại trong cuộc cạnh tranh khốc liệt của ngành livestream. Nào ngờ, đúng lúc rơi vào nghịch cảnh, anh lại kích hoạt Hệ Thống Ký Hợp Đồng Với Mỹ Nhân Lịch Sử! Những...",
+      "genres": [
+        "Hệ thống / Thức tỉnh"
+      ],
+      "subGenres": [],
+      "thumbnail": "https://i3.ytimg.com/vi/V-s0xVSJI88/hqdefault.jpg",
+      "publishedAt": "2026-12-14T02:58:13+00:00",
+      "updatedAt": "2026-12-14T02:58:13+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "【Đối Thủ Cướp Hết Streamer Của Tôi, Nào Ngờ Tôi Lại Kích Hoạt Hệ Thống Hợp Đồng Với Mỹ Nhân Lịch Sử】",
+          "url": "https://www.youtube.com/watch?v=V-s0xVSJI88",
+          "id": "V-s0xVSJI88",
+          "duration": 8941,
+          "durationStr": "2:29:01",
+          "publishedAt": "2026-12-14T02:58:13+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_10096",
       "title": "6 GIỜ 28 | Toàn Dân Rút Thẻ Dựa Vào Vận May, Riêng Ta Sở Hữu Hệ Thống Bảo Đảm Thẻ Hiếm!",
@@ -2506,7 +2544,7 @@
       "thumbnail": "https://i2.ytimg.com/vi/qylsLaOnxJc/hqdefault.jpg",
       "publishedAt": "2026-12-13T03:00:01+00:00",
       "updatedAt": "2026-12-13T03:00:01+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
