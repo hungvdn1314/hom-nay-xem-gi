@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 9823,
+    "totalFilms": 9825,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-14T00:45:35.758238+00:00",
+    "lastUpdated": "2026-12-14T01:00:53.590524+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -172,7 +172,7 @@
       "id": "nhatanhstudio",
       "name": "Nhật Ảnh Studio",
       "url": "https://www.youtube.com/@StudioCitraMentari",
-      "filmCount": 44,
+      "filmCount": 45,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -180,7 +180,7 @@
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 222,
+      "filmCount": 223,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -310,6 +310,83 @@
     }
   ],
   "films": [
+    {
+      "id": "film_10093",
+      "title": "Full Phần 1 |【Mô Phỏng Nhân Sinh: Luân Hồi Vạn Kiếp, Sống Trọn Kiếp Này!】",
+      "channelId": "nhatanhstudio",
+      "channelName": "Nhật Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@StudioCitraMentari",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 9710,
+      "totalDurationStr": "2 giờ 41 phút",
+      "totalViews": 2,
+      "totalLikes": 0,
+      "review": "🎬 【Mô Phỏng Nhân Sinh: Luân Hồi Vạn Kiếp, Sống Trọn Kiếp Này!】 ⏳🌌 Sở hữu khả năng mô phỏng nhân sinh, nhân vật chính có cơ hội trải nghiệm vô số cuộc đời, chứng kiến những thăng trầm của số phận và khám phá muôn vàn khả năng của tương lai. Mỗi lần mô phỏng là một kiếp nhân sinh, mỗi lần luân hồi lại mang đến những trải nghiệm, bài học và cơ duyên mới....",
+      "genres": [
+        "Hệ thống / Thức tỉnh",
+        "Xuyên không / Trọng sinh"
+      ],
+      "subGenres": [],
+      "thumbnail": "https://i1.ytimg.com/vi/XDTdDeKeKp8/hqdefault.jpg",
+      "publishedAt": "2026-12-14T00:51:07+00:00",
+      "updatedAt": "2026-12-14T00:51:07+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full Phần 1 |【Mô Phỏng Nhân Sinh: Luân Hồi Vạn Kiếp, Sống Trọn Kiếp Này!】",
+          "url": "https://www.youtube.com/watch?v=XDTdDeKeKp8",
+          "id": "XDTdDeKeKp8",
+          "duration": 9710,
+          "durationStr": "2:41:50",
+          "publishedAt": "2026-12-14T00:51:07+00:00",
+          "views": 2,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_10094",
+      "title": "【Mùa 1–2】Nhặt Được Mỹ Nam Xà Thú, Cùng Nhau Viết Nên Chuyện Tình Ngọt Ngào Chốn Thú Thế!",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 16218,
+      "totalDurationStr": "4 giờ 30 phút",
+      "totalViews": 9,
+      "totalLikes": 0,
+      "review": "🎬 【Mùa 1–2】Thú Phu Máu Lạnh Đẹp Như Tranh: Nhặt Được Mỹ Nam Xà Thú, Cùng Nhau Viết Nên Chuyện Tình Ngọt Ngào Chốn Thú Thế! 🐍🌸 Giữa thế giới thú nhân hoang dã đầy bí ẩn, nữ chính tình cờ gặp được một mỹ nam Xà Thú sở hữu dung mạo đẹp như tranh nhưng tính cách lạnh lùng, khó gần. Cuộc gặp gỡ bất ngờ ấy mở ra một mối duyên kỳ diệu, khiến hai trái tim dần...",
+      "genres": [
+        "Đô thị / Ngôn tình"
+      ],
+      "subGenres": [],
+      "thumbnail": "https://i2.ytimg.com/vi/aUPah39PjiM/hqdefault.jpg",
+      "publishedAt": "2026-12-14T00:50:08+00:00",
+      "updatedAt": "2026-12-14T00:50:08+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 1-2",
+          "title": "【Mùa 1–2】Nhặt Được Mỹ Nam Xà Thú, Cùng Nhau Viết Nên Chuyện Tình Ngọt Ngào Chốn Thú Thế!",
+          "url": "https://www.youtube.com/watch?v=aUPah39PjiM",
+          "id": "aUPah39PjiM",
+          "duration": 16218,
+          "durationStr": "4:30:18",
+          "publishedAt": "2026-12-14T00:50:08+00:00",
+          "views": 9,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_10092",
       "title": "Mùa 1–2 | Tiểu Tài Tinh Giáng Thế, Bé Con Mang Phúc Lộc Giúp Cả Gia Tộc Đổi Vận!",
@@ -2842,7 +2919,7 @@
       "thumbnail": "https://i.ytimg.com/vi/8P-VpGtBPXM/hqdefault.jpg",
       "publishedAt": "2026-10-29T00:00:00+00:00",
       "updatedAt": "2026-12-13T01:00:31+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3294,7 +3371,7 @@
       "thumbnail": "https://i4.ytimg.com/vi/W8IIL2rk-Jo/hqdefault.jpg",
       "publishedAt": "2026-12-13T00:52:57+00:00",
       "updatedAt": "2026-12-13T00:52:57+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -153870,7 +153947,7 @@
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 7200,
       "totalDurationStr": "2 giờ 00 phút",
-      "totalViews": 5597,
+      "totalViews": 5598,
       "totalLikes": 82,
       "review": "Today, let's explore the episode | Transmigrating to the Beast Taming World, Possessing an SSSS-Level God-Level Evolution System",
       "genres": [
@@ -153894,7 +153971,7 @@
           "duration": 7200,
           "durationStr": "2:00:00",
           "publishedAt": "2026-11-02T00:00:00+00:00",
-          "views": 5597,
+          "views": 5598,
           "likes": 82,
           "isRedundant": false
         }
