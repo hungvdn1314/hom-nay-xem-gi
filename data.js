@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 9825,
+    "totalFilms": 9826,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-14T01:30:48.431843+00:00",
+    "lastUpdated": "2026-12-14T01:45:48.213462+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -282,7 +282,7 @@ window.FILMS_DATA = {
       "id": "tieuhotutien",
       "name": "Tiểu Hồ Tu Tiên",
       "url": "https://www.youtube.com/@tieuhotutien",
-      "filmCount": 397
+      "filmCount": 398
     },
     {
       "id": "konreview",
@@ -310,6 +310,47 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_10095",
+      "title": "MÙA 1–2 | Đăng Nhập Game Sớm, Ta Nắm Giữ Tiên Cơ Thiên Hạ!",
+      "channelId": "tieuhotutien",
+      "channelName": "Tiểu Hồ Tu Tiên",
+      "channelUrl": "https://www.youtube.com/@tieuhotutien",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 22589,
+      "totalDurationStr": "6 giờ 16 phút",
+      "totalViews": 33,
+      "totalLikes": 5,
+      "review": "Sau khi trọng sinh, Tô Từ vốn định dựa vào ký ức kiếp trước để tránh xa các thần nữ, âm thầm tu luyện và phát triển thực lực. Nào ngờ, những nữ nhân từng được hắn phò tá và nhờ hắn mà chứng đạo lại lần lượt tìm đến. Ân oán tình duyên kiếp trước một lần nữa trỗi dậy. Kênh chuyên chia sẻ truyện giải trí được sáng tạo và xây dựng bằng công nghệ AI. 🚫 Đề...",
+      "genres": [
+        "Trò chơi / Phó bản",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "subGenres": [
+        "Đô thị âm nhạc / Showbiz"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/fnjNpB54pVw/hqdefault.jpg",
+      "publishedAt": "2026-12-14T01:37:51+00:00",
+      "updatedAt": "2026-12-14T01:37:51+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 1-2",
+          "title": "MÙA 1–2 | Đăng Nhập Game Sớm, Ta Nắm Giữ Tiên Cơ Thiên Hạ!",
+          "url": "https://www.youtube.com/watch?v=fnjNpB54pVw",
+          "id": "fnjNpB54pVw",
+          "duration": 22589,
+          "durationStr": "6:16:29",
+          "publishedAt": "2026-12-14T01:37:51+00:00",
+          "views": 33,
+          "likes": 5,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_7091",
       "title": "31 GIỜ 30 THỎA MÃN | Xuyên Không Thành Phản Diện, Ta Dùng Mưu Kế Khuấy Đảo Cả Tu Tiên Giới!",
@@ -2566,7 +2607,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i3.ytimg.com/vi/V1iyKXf2O-o/hqdefault.jpg",
       "publishedAt": "2026-12-13T01:36:31+00:00",
       "updatedAt": "2026-12-13T01:36:31+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -2950,7 +2991,7 @@ window.FILMS_DATA = {
       "totalLikes": 4948,
       "publishedAt": "2026-10-10T00:00:00+00:00",
       "updatedAt": "2026-12-13T01:34:07+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "channelIds": [
         "melacreview"
       ],
@@ -3008,7 +3049,7 @@ window.FILMS_DATA = {
       "totalLikes": 142,
       "publishedAt": "2026-11-02T00:00:00+00:00",
       "updatedAt": "2026-12-13T01:34:04+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "channelIds": [
         "melacreview"
       ],
@@ -153962,7 +154003,7 @@ window.FILMS_DATA = {
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 7200,
       "totalDurationStr": "2 giờ 00 phút",
-      "totalViews": 5598,
+      "totalViews": 5597,
       "totalLikes": 82,
       "review": "Today, let's explore the episode | Transmigrating to the Beast Taming World, Possessing an SSSS-Level God-Level Evolution System",
       "genres": [
@@ -153986,7 +154027,7 @@ window.FILMS_DATA = {
           "duration": 7200,
           "durationStr": "2:00:00",
           "publishedAt": "2026-11-02T00:00:00+00:00",
-          "views": 5598,
+          "views": 5597,
           "likes": 82,
           "isRedundant": false
         }
