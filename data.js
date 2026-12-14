@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 9837,
+    "totalFilms": 9839,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-14T07:45:33.661343+00:00",
+    "lastUpdated": "2026-12-14T08:01:12.832094+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -130,7 +130,7 @@ window.FILMS_DATA = {
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 843
+      "filmCount": 844
     },
     {
       "id": "naophangtutien",
@@ -264,7 +264,7 @@ window.FILMS_DATA = {
       "id": "bestsub",
       "name": "Best Sub",
       "url": "https://www.youtube.com/@BestSub1",
-      "filmCount": 153
+      "filmCount": 154
     },
     {
       "id": "coitv",
@@ -310,6 +310,89 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_10107",
+      "title": "9 GIỜ 17 | Xuyên Qua Hai Thế Giới - Một Bình Nước Đổi Cơ Giáp, Dùng Vật Tư Thu Phục Cường Giả!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 33456,
+      "totalDurationStr": "9 giờ 17 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "( Cảnh giới : 📌 Tóm Tắt Phim: 🔥 Trương Kiệt vốn chỉ định xuống lầu mua đồ, không ngờ bất ngờ thức tỉnh Hệ Thống Truyền Tống Vị Diện, đưa hắn đến Cấm Thư Tinh – một hành tinh phế thổ bị tàn phá sau hàng trăm năm chiến tranh với dị thú. 💎 Tại thế giới này, thực phẩm và nước uống không nhiễm phóng xạ quý giá hơn cả công nghệ cao cấp. Nhờ khả năng tự do...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Cao võ / Dị năng"
+      ],
+      "subGenres": [
+        "Cơ giáp / Khoa huyễn / Tinh tế",
+        "Tiến hóa quái thú / Ngự thú"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/nNTE-JI_vds/hqdefault.jpg",
+      "publishedAt": "2026-12-14T08:00:16+00:00",
+      "updatedAt": "2026-12-14T08:00:16+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "9 GIỜ 17 | Xuyên Qua Hai Thế Giới - Một Bình Nước Đổi Cơ Giáp, Dùng Vật Tư Thu Phục Cường Giả!",
+          "url": "https://www.youtube.com/watch?v=nNTE-JI_vds",
+          "id": "nNTE-JI_vds",
+          "duration": 33456,
+          "durationStr": "9:17:36",
+          "publishedAt": "2026-12-14T08:00:16+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_10108",
+      "title": "Full End : Biết Trước Đại Hồng Thủy, Tôi Tích Trữ Vật Tư Sinh Tồn Giữa Mạt Thế",
+      "channelId": "bestsub",
+      "channelName": "Best Sub",
+      "channelUrl": "https://www.youtube.com/@BestSub1",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 10673,
+      "totalDurationStr": "2 giờ 57 phút",
+      "totalViews": 15,
+      "totalLikes": 2,
+      "review": "👉 Thông tin phim: Mộc Nam dự đoán một trận đại hồng thủy cực đoan sắp ập đến. Cô vừa dốc sức tìm kiếm em gái ruột đã thất lạc nhiều năm, vừa tích trữ vật tư và xây dựng một trang viên kiên cố giữa lưng chừng núi. Khi thảm họa ập đến, cô cưu mang những người dân gặp nạn, bảo vệ người thân và bạn đồng hành, tổ chức mọi người rèn luyện kỹ năng tự vệ, trồng...",
+      "genres": [
+        "Sinh tồn / Mạt thế"
+      ],
+      "subGenres": [
+        "Kỷ băng hà / Thiên tai",
+        "Sinh tồn biển / Đảo hoang"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/QSoDB6X7mxk/hqdefault.jpg",
+      "publishedAt": "2026-12-14T07:45:55+00:00",
+      "updatedAt": "2026-12-14T07:45:55+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full End : Biết Trước Đại Hồng Thủy, Tôi Tích Trữ Vật Tư Sinh Tồn Giữa Mạt Thế",
+          "url": "https://www.youtube.com/watch?v=QSoDB6X7mxk",
+          "id": "QSoDB6X7mxk",
+          "duration": 10673,
+          "durationStr": "2:57:53",
+          "publishedAt": "2026-12-14T07:45:55+00:00",
+          "views": 15,
+          "likes": 2,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_235",
       "title": "Công Viên Giải Trí Phá Sản: Tôi Nhờ Vé Miễn Phí Mà Nổi Khắp Mạng",
@@ -365,7 +448,7 @@ window.FILMS_DATA = {
           "id": "ax-XAlCag1A",
           "duration": 8792,
           "durationStr": "2:26:32",
-          "publishedAt": "2026-12-14T07:05:21.217708+00:00",
+          "publishedAt": "2026-12-14T07:04:37+00:00",
           "views": 26,
           "likes": 4,
           "isRedundant": false,
@@ -376,7 +459,7 @@ window.FILMS_DATA = {
       "totalViews": 29291,
       "totalLikes": 651,
       "publishedAt": "2026-11-01T00:00:00+00:00",
-      "updatedAt": "2026-12-14T07:05:21.217708+00:00",
+      "updatedAt": "2026-12-14T07:04:37+00:00",
       "isRecent24h": true,
       "channelIds": [
         "thienanhstudio9",
@@ -467,8 +550,8 @@ window.FILMS_DATA = {
         "Ẩm thực / Thần y / Nghề nghiệp"
       ],
       "thumbnail": "https://i.ytimg.com/vi/SYZgOlMaR-M/hqdefault.jpg",
-      "publishedAt": "2026-12-14T07:00:09.854663+00:00",
-      "updatedAt": "2026-12-14T07:00:09.854663+00:00",
+      "publishedAt": "2026-12-14T07:00:10+00:00",
+      "updatedAt": "2026-12-14T07:00:10+00:00",
       "isRecent24h": true,
       "parts": [
         {
@@ -479,7 +562,7 @@ window.FILMS_DATA = {
           "id": "SYZgOlMaR-M",
           "duration": 49135,
           "durationStr": "13:38:55",
-          "publishedAt": "2026-12-14T07:00:09.854663+00:00",
+          "publishedAt": "2026-12-14T07:00:10+00:00",
           "views": 370,
           "likes": 30,
           "isRedundant": false
@@ -507,8 +590,8 @@ window.FILMS_DATA = {
         "Đô thị âm nhạc / Showbiz"
       ],
       "thumbnail": "https://i.ytimg.com/vi/iW6c-ULyRwE/hqdefault.jpg",
-      "publishedAt": "2026-12-14T06:46:31.694263+00:00",
-      "updatedAt": "2026-12-14T06:46:31.694263+00:00",
+      "publishedAt": "2026-12-14T06:46:29+00:00",
+      "updatedAt": "2026-12-14T06:46:29+00:00",
       "isRecent24h": true,
       "parts": [
         {
@@ -519,7 +602,7 @@ window.FILMS_DATA = {
           "id": "iW6c-ULyRwE",
           "duration": 29444,
           "durationStr": "8:10:44",
-          "publishedAt": "2026-12-14T06:46:31.694263+00:00",
+          "publishedAt": "2026-12-14T06:46:29+00:00",
           "views": 61,
           "likes": 3,
           "isRedundant": false
@@ -2845,7 +2928,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i3.ytimg.com/vi/jHt9laQIaO4/hqdefault.jpg",
       "publishedAt": "2026-12-13T08:00:35+00:00",
       "updatedAt": "2026-12-13T08:00:35+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -2887,7 +2970,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i1.ytimg.com/vi/P2vXmqVbmn0/hqdefault.jpg",
       "publishedAt": "2026-12-13T07:50:14+00:00",
       "updatedAt": "2026-12-13T07:50:14+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
