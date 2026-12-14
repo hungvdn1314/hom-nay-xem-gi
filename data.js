@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 9841,
+    "totalFilms": 9842,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-14T09:01:14.222638+00:00",
+    "lastUpdated": "2026-12-14T09:15:42.475115+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -130,7 +130,7 @@ window.FILMS_DATA = {
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 844
+      "filmCount": 845
     },
     {
       "id": "naophangtutien",
@@ -310,6 +310,47 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_10111",
+      "title": "23 GIỜ 27 THỎA MÃN | Trọng Sinh Trước Mạt Thế 15 Ngày, Nữ Chính Tích Trữ Vật Tư Sở Hữu Dị Năng",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 84441,
+      "totalDurationStr": "23 giờ 27 phút",
+      "totalViews": 314,
+      "totalLikes": 35,
+      "review": "( 🔥 Kiếp trước, Giang Du sở hữu năng lực tự lành siêu cấp nhưng lại bị bắt làm vật thí nghiệm. Sau khi trải qua những tháng ngày tuyệt vọng, nàng bất ngờ trọng sinh về thời điểm 15 ngày trước khi mạt thế giáng lâm. 💎 Biết trước những biến cố sắp xảy ra, nàng lập tức lấy lại vòng ngọc gia truyền, mở khóa không gian thần bí có khả năng trồng trọt, tích trữ...",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Cao võ / Dị năng"
+      ],
+      "subGenres": [
+        "Kỷ băng hà / Thiên tai"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/nckQkn7gS-Q/hqdefault.jpg",
+      "publishedAt": "2026-12-14T09:00:27+00:00",
+      "updatedAt": "2026-12-14T09:00:27+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "23 GIỜ 27 THỎA MÃN | Trọng Sinh Trước Mạt Thế 15 Ngày, Nữ Chính Tích Trữ Vật Tư Sở Hữu Dị Năng",
+          "url": "https://www.youtube.com/watch?v=nckQkn7gS-Q",
+          "id": "nckQkn7gS-Q",
+          "duration": 84441,
+          "durationStr": "23:27:21",
+          "publishedAt": "2026-12-14T09:00:27+00:00",
+          "views": 314,
+          "likes": 35,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_10110",
       "title": "Full Phần 1 |【Toàn Dân Chuyển Chức: Vong Linh Thần Quân!】",
