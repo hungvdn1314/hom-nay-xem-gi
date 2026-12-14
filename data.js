@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 9831,
+    "totalFilms": 9832,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-14T04:01:27.361516+00:00",
+    "lastUpdated": "2026-12-14T04:15:38.526224+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -130,7 +130,7 @@ window.FILMS_DATA = {
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 839
+      "filmCount": 840
     },
     {
       "id": "naophangtutien",
@@ -310,6 +310,47 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_10101",
+      "title": "6 GIỜ 44 | Mạt Thế Quỷ Dị Giáng Lâm - Thức Tỉnh Song Dị Năng, Sở Hữu Hệ Thống Cường Hóa!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 24255,
+      "totalDurationStr": "6 giờ 44 phút",
+      "totalViews": 363,
+      "totalLikes": 24,
+      "review": "( Cảnh giới : 📌 Tóm Tắt Phim: 🔥 Nam chính bất ngờ xuyên không đến thế giới mạt thế, nơi những sinh vật quỷ dị xuất hiện khiến nền văn minh nhân loại sụp đổ. Sau một tuần chạy trốn, hắn đứng trước nguy cơ mất mạng. 💎 Ngay lúc tuyệt vọng, hắn đồng thời thức tỉnh hai Dãy Số Niệm Lực và Không Gian, kích hoạt hệ thống thần bí. Nhờ khả năng dịch chuyển tức...",
+      "genres": [
+        "Hệ thống / Thức tỉnh",
+        "Quỷ dị / Linh dị"
+      ],
+      "subGenres": [
+        "Cơ giáp / Khoa huyễn / Tinh tế"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/eEOD1vmLF4E/hqdefault.jpg",
+      "publishedAt": "2026-12-14T04:00:35+00:00",
+      "updatedAt": "2026-12-14T04:00:35+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "6 GIỜ 44 | Mạt Thế Quỷ Dị Giáng Lâm - Thức Tỉnh Song Dị Năng, Sở Hữu Hệ Thống Cường Hóa!",
+          "url": "https://www.youtube.com/watch?v=eEOD1vmLF4E",
+          "id": "eEOD1vmLF4E",
+          "duration": 24255,
+          "durationStr": "6:44:15",
+          "publishedAt": "2026-12-14T04:00:35+00:00",
+          "views": 363,
+          "likes": 24,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_10100",
       "title": "FULL 8H | Trọng Sinh Trước Mạt Thế Cực Hàn, Ta Sở Hữu Không Gian Bốn Chiều!",
@@ -2701,7 +2742,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i3.ytimg.com/vi/RGGazU6ubl0/hqdefault.jpg",
       "publishedAt": "2026-12-13T04:03:47+00:00",
       "updatedAt": "2026-12-13T04:03:47+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -154236,7 +154277,7 @@ window.FILMS_DATA = {
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 7200,
       "totalDurationStr": "2 giờ 00 phút",
-      "totalViews": 5599,
+      "totalViews": 5598,
       "totalLikes": 82,
       "review": "Today, let's explore the episode | Transmigrating to the Beast Taming World, Possessing an SSSS-Level God-Level Evolution System",
       "genres": [
@@ -154260,7 +154301,7 @@ window.FILMS_DATA = {
           "duration": 7200,
           "durationStr": "2:00:00",
           "publishedAt": "2026-11-02T00:00:00+00:00",
-          "views": 5599,
+          "views": 5598,
           "likes": 82,
           "isRedundant": false
         }
