@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 9835,
+    "totalFilms": 9837,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-14T06:46:43.402510+00:00",
+    "lastUpdated": "2026-12-14T07:00:52.885339+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -130,7 +130,7 @@
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 842
+      "filmCount": 843
     },
     {
       "id": "naophangtutien",
@@ -282,7 +282,7 @@
       "id": "tieuhotutien",
       "name": "Tiểu Hồ Tu Tiên",
       "url": "https://www.youtube.com/@tieuhotutien",
-      "filmCount": 400
+      "filmCount": 401
     },
     {
       "id": "konreview",
@@ -310,6 +310,87 @@
     }
   ],
   "films": [
+    {
+      "id": "film_10105",
+      "title": "13 GIỜ 38 THỎA MÃN | Thợ Cơ Khí Nhặt Được Công Nghệ Ngoài Hành Tinh, Xây Đế Quốc Công Nghiệp",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 49135,
+      "totalDurationStr": "13 giờ 38 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "( Cảnh giới : 📌 Tóm Tắt Phim: Thời Đại Làm Lạnh 🔥 Chu Khai Phi vốn là một thợ cơ khí bình thường, ngày ngày sửa chữa máy móc và gia công kim loại tại cửa tiệm nhỏ do cha để lại. Cuộc sống không có gì nổi bật cho đến một lần đi câu cá định mệnh. 🧊 Hắn vô tình câu được một chiếc hộp đen thần bí đến từ nền văn minh ngoài hành tinh. Thiết bị có khả năng kết...",
+      "genres": [
+        "Trò chơi / Phó bản"
+      ],
+      "subGenres": [
+        "Cơ giáp / Khoa huyễn / Tinh tế",
+        "Ẩm thực / Thần y / Nghề nghiệp"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/SYZgOlMaR-M/hqdefault.jpg",
+      "publishedAt": "2026-12-14T07:00:09.854663+00:00",
+      "updatedAt": "2026-12-14T07:00:09.854663+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "13 GIỜ 38 THỎA MÃN | Thợ Cơ Khí Nhặt Được Công Nghệ Ngoài Hành Tinh, Xây Đế Quốc Công Nghiệp",
+          "url": "https://www.youtube.com/watch?v=SYZgOlMaR-M",
+          "id": "SYZgOlMaR-M",
+          "duration": 49135,
+          "durationStr": "13:38:55",
+          "publishedAt": "2026-12-14T07:00:09.854663+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_10106",
+      "title": "Xuyên Không Về Đại Minh, Ta Dùng Kỹ Thuật Hình Sự Hiện Đại Phá Giải Kỳ Án!",
+      "channelId": "tieuhotutien",
+      "channelName": "Tiểu Hồ Tu Tiên",
+      "channelUrl": "https://www.youtube.com/@tieuhotutien",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 29444,
+      "totalDurationStr": "8 giờ 10 phút",
+      "totalViews": 61,
+      "totalLikes": 3,
+      "review": "Diệp Long, học viên đứng đầu trường cảnh sát, bất ngờ gặp tai nạn giao thông và xuyên không về năm Hồng Vũ thứ 11. Vừa tỉnh lại, hắn đã đứng giữa công đường huyện Đông Sơn, trước mặt là hai cha con đang quỳ gối vì bị vu oan trộm bạc. Kênh chuyên chia sẻ truyện giải trí được sáng tạo và xây dựng bằng công nghệ AI. 🚫 Đề nghị người xem không bắt chước, làm...",
+      "genres": [
+        "Xuyên không / Trọng sinh"
+      ],
+      "subGenres": [
+        "Đô thị âm nhạc / Showbiz"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/iW6c-ULyRwE/hqdefault.jpg",
+      "publishedAt": "2026-12-14T06:46:31.694263+00:00",
+      "updatedAt": "2026-12-14T06:46:31.694263+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Xuyên Không Về Đại Minh, Ta Dùng Kỹ Thuật Hình Sự Hiện Đại Phá Giải Kỳ Án!",
+          "url": "https://www.youtube.com/watch?v=iW6c-ULyRwE",
+          "id": "iW6c-ULyRwE",
+          "duration": 29444,
+          "durationStr": "8:10:44",
+          "publishedAt": "2026-12-14T06:46:31.694263+00:00",
+          "views": 61,
+          "likes": 3,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_10104",
       "title": "9 GIỜ 11 | Thời Đại Cao Võ Tinh Tế - Thiếu Niên Sở Hữu Bảng Độ Thuần Thục, Phá Vỡ Giới Hạn!",
@@ -2789,7 +2870,7 @@
       "thumbnail": "https://i.ytimg.com/vi/8uY-zJ2DssQ/hqdefault.jpg",
       "publishedAt": "2026-12-13T07:00:02+00:00",
       "updatedAt": "2026-12-13T07:00:02+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
