@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 9855,
+    "totalFilms": 9856,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-14T17:15:58.113696+00:00",
+    "lastUpdated": "2026-12-14T17:30:46.209298+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -230,7 +230,7 @@ window.FILMS_DATA = {
       "id": "mycherrysub2",
       "name": "Bản Tin Cherry",
       "url": "https://www.youtube.com/@MyCherrySub2",
-      "filmCount": 199,
+      "filmCount": 200,
       "groupId": "group_mycherrysub",
       "groupName": "Hệ Thống MyCherrySub"
     },
@@ -310,6 +310,44 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_10125",
+      "title": "[Full] Nuôi 37 Con Mèo Chưa Đủ Tôi Lại Nhặt Được Thêm Về Một Cô Em Gái Ngốc! | MyCherrySub",
+      "channelId": "mycherrysub2",
+      "channelName": "Bản Tin Cherry",
+      "channelUrl": "https://www.youtube.com/@MyCherrySub2",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 9506,
+      "totalDurationStr": "2 giờ 38 phút",
+      "totalViews": 74,
+      "totalLikes": 11,
+      "review": "📽Phim: [Full] Nuôi 37 Con Mèo Chưa Đủ Tôi Lại Nhặt Được Thêm Về Một Cô Em Gái Ngốc! | MyCherrySub Tóm tắt: Trong một đêm đông lạnh âm mười mấy độ, Mạc Thần — một chàng trai \"nghiện\" cứu hộ động vật đang nuôi tới 37 con mèo — tình cờ phát hiện một cô gái trẻ sốt cao, hôn mê sâu trong thùng rác. Anh vội đưa cô vào bệnh viện cấp cứu. Khi tỉnh lại, cô gái...",
+      "genres": [
+        "Hoạt hình 3D Chọn Lọc"
+      ],
+      "subGenres": [],
+      "thumbnail": "https://i1.ytimg.com/vi/Lfacf4TI2i0/hqdefault.jpg",
+      "publishedAt": "2026-12-14T17:15:50+00:00",
+      "updatedAt": "2026-12-14T17:15:50+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "[Full] Nuôi 37 Con Mèo Chưa Đủ Tôi Lại Nhặt Được Thêm Về Một Cô Em Gái Ngốc! | MyCherrySub",
+          "url": "https://www.youtube.com/watch?v=Lfacf4TI2i0",
+          "id": "Lfacf4TI2i0",
+          "duration": 9506,
+          "durationStr": "2:38:26",
+          "publishedAt": "2026-12-14T17:15:50+00:00",
+          "views": 74,
+          "likes": 11,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_10123",
       "title": "30 GIỜ 23 THỎA MÃN | Ngư Phu Cứu Nữ Nhân Gặp Nạn, Không Ngờ Lại Là Nữ Đế Tây Tần",
@@ -155427,7 +155465,7 @@ window.FILMS_DATA = {
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 7200,
       "totalDurationStr": "2 giờ 00 phút",
-      "totalViews": 5603,
+      "totalViews": 5602,
       "totalLikes": 82,
       "review": "Today, let's explore the episode | Transmigrating to the Beast Taming World, Possessing an SSSS-Level God-Level Evolution System",
       "genres": [
@@ -155451,7 +155489,7 @@ window.FILMS_DATA = {
           "duration": 7200,
           "durationStr": "2:00:00",
           "publishedAt": "2026-11-02T00:00:00+00:00",
-          "views": 5603,
+          "views": 5602,
           "likes": 82,
           "isRedundant": false
         }
