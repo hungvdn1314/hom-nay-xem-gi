@@ -6,7 +6,7 @@
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-14T13:30:52.554880+00:00",
+    "lastUpdated": "2026-12-14T13:45:42.740353+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -310,6 +310,95 @@
     }
   ],
   "films": [
+    {
+      "id": "film_822",
+      "title": "Sau Lưng Có Cả Thiên Đình Chư Tiên, Mà Ngươi Lại Bảo Ta Sợ Quỷ Dị Phục Tô Sao?!",
+      "channelId": "hoathinhmonganh",
+      "channelName": "Mộng Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@HoatHinhMongAnh",
+      "playlistUrl": null,
+      "totalParts": 4,
+      "partsStr": "4 phần",
+      "totalDurationSec": 40689,
+      "totalDurationStr": "11 giờ 18 phút",
+      "review": "Sau Lưng Có Cả Thiên Đình Chư Tiên, Mà Ngươi Lại Bảo Ta Sợ Quỷ Dị Phục Tô Sao?!",
+      "genres": [
+        "Quỷ dị / Linh dị"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/WECeF5RzZT4/hqdefault.jpg",
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full Phần 1 |【Sau Lưng Có Cả Thiên Đình Chư Tiên, Mà Ngươi Lại Bảo Ta Sợ Quỷ Dị Phục Tô Sao?!】",
+          "url": "https://www.youtube.com/watch?v=WECeF5RzZT4",
+          "id": "WECeF5RzZT4",
+          "duration": 11867,
+          "durationStr": "3:17:47",
+          "isRedundant": false,
+          "views": 13871,
+          "likes": 463,
+          "publishedAt": "2026-10-26T00:00:00+00:00",
+          "channelId": "hoathinhmonganh",
+          "channelName": "Mộng Ảnh Studio"
+        },
+        {
+          "index": 2,
+          "label": "Phần 2",
+          "title": "Full Phần 2 |【Sau Lưng Có Cả Thiên Đình Chư Tiên, Mà Ngươi Lại Bảo Ta Sợ Quỷ Dị Phục Tô Sao?!】",
+          "url": "https://www.youtube.com/watch?v=cNDp0Q-vhqI",
+          "id": "cNDp0Q-vhqI",
+          "duration": 9727,
+          "durationStr": "2:42:07",
+          "isRedundant": false,
+          "publishedAt": "2026-11-11T12:24:15+00:00",
+          "views": 4861,
+          "likes": 154,
+          "channelId": "hoathinhmonganh",
+          "channelName": "Mộng Ảnh Studio"
+        },
+        {
+          "index": 3,
+          "label": "Phần 3",
+          "title": "Full Phần 3 |【Sau Lưng Có Cả Thiên Đình Chư Tiên, Mà Ngươi Lại Bảo Ta Sợ Quỷ Dị Phục Tô Sao?!】",
+          "url": "https://www.youtube.com/watch?v=6K9XQbtMUYs",
+          "id": "6K9XQbtMUYs",
+          "duration": 9929,
+          "durationStr": "2:45:29",
+          "publishedAt": "2026-11-28T06:52:40+00:00",
+          "views": 4,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "vananhstudio",
+          "channelName": "Vạn Ảnh Studio"
+        },
+        {
+          "index": 4,
+          "label": "Phần 4",
+          "title": "Full Phần 4 |【Sau Lưng Có Cả Thiên Đình Chư Tiên, Mà Ngươi Lại Bảo Ta Sợ Quỷ Dị Phục Tô Sao?!】",
+          "url": "https://www.youtube.com/watch?v=35Ev2ezrHBI",
+          "id": "35Ev2ezrHBI",
+          "duration": 9166,
+          "durationStr": "2:32:46",
+          "publishedAt": "2026-12-14T13:21:10+00:00",
+          "views": 20,
+          "likes": 1,
+          "isRedundant": false,
+          "channelId": "vananhstudio",
+          "channelName": "Vạn Ảnh Studio"
+        }
+      ],
+      "updatedAt": "2026-12-14T13:21:10+00:00",
+      "isRecent24h": true,
+      "publishedAt": "2026-10-26T00:00:00+00:00",
+      "totalViews": 18756,
+      "totalLikes": 618,
+      "channelIds": [
+        "hoathinhmonganh",
+        "vananhstudio"
+      ],
+      "subGenres": []
+    },
     {
       "id": "film_10122",
       "title": "MÙA 1–3 | Ta Vừa Cất Lời, Dị Khách Tứ Phương Kéo Đến Bảo Hộ Gia Tộc!",
@@ -3127,7 +3216,7 @@
       "thumbnail": "https://i2.ytimg.com/vi/aKvUIWCbjK8/hqdefault.jpg",
       "publishedAt": "2026-12-13T13:31:29+00:00",
       "updatedAt": "2026-12-13T13:31:29+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -50621,80 +50710,6 @@
       "subGenres": [
         "Tiến hóa quái thú / Ngự thú"
       ]
-    },
-    {
-      "id": "film_822",
-      "title": "Sau Lưng Có Cả Thiên Đình Chư Tiên, Mà Ngươi Lại Bảo Ta Sợ Quỷ Dị Phục Tô Sao?!",
-      "channelId": "hoathinhmonganh",
-      "channelName": "Mộng Ảnh Studio",
-      "channelUrl": "https://www.youtube.com/@HoatHinhMongAnh",
-      "playlistUrl": null,
-      "totalParts": 3,
-      "partsStr": "3 phần",
-      "totalDurationSec": 31523,
-      "totalDurationStr": "8 giờ 45 phút",
-      "review": "Sau Lưng Có Cả Thiên Đình Chư Tiên, Mà Ngươi Lại Bảo Ta Sợ Quỷ Dị Phục Tô Sao?!",
-      "genres": [
-        "Quỷ dị / Linh dị"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/WECeF5RzZT4/hqdefault.jpg",
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 1",
-          "title": "Full Phần 1 |【Sau Lưng Có Cả Thiên Đình Chư Tiên, Mà Ngươi Lại Bảo Ta Sợ Quỷ Dị Phục Tô Sao?!】",
-          "url": "https://www.youtube.com/watch?v=WECeF5RzZT4",
-          "id": "WECeF5RzZT4",
-          "duration": 11867,
-          "durationStr": "3:17:47",
-          "isRedundant": false,
-          "views": 13871,
-          "likes": 463,
-          "publishedAt": "2026-10-26T00:00:00+00:00",
-          "channelId": "hoathinhmonganh",
-          "channelName": "Mộng Ảnh Studio"
-        },
-        {
-          "index": 2,
-          "label": "Phần 2",
-          "title": "Full Phần 2 |【Sau Lưng Có Cả Thiên Đình Chư Tiên, Mà Ngươi Lại Bảo Ta Sợ Quỷ Dị Phục Tô Sao?!】",
-          "url": "https://www.youtube.com/watch?v=cNDp0Q-vhqI",
-          "id": "cNDp0Q-vhqI",
-          "duration": 9727,
-          "durationStr": "2:42:07",
-          "isRedundant": false,
-          "publishedAt": "2026-11-11T12:24:15+00:00",
-          "views": 4861,
-          "likes": 154,
-          "channelId": "hoathinhmonganh",
-          "channelName": "Mộng Ảnh Studio"
-        },
-        {
-          "index": 3,
-          "label": "Phần 3",
-          "title": "Full Phần 3 |【Sau Lưng Có Cả Thiên Đình Chư Tiên, Mà Ngươi Lại Bảo Ta Sợ Quỷ Dị Phục Tô Sao?!】",
-          "url": "https://www.youtube.com/watch?v=6K9XQbtMUYs",
-          "id": "6K9XQbtMUYs",
-          "duration": 9929,
-          "durationStr": "2:45:29",
-          "publishedAt": "2026-11-28T06:52:40+00:00",
-          "views": 4,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "vananhstudio",
-          "channelName": "Vạn Ảnh Studio"
-        }
-      ],
-      "updatedAt": "2026-11-28T06:52:40+00:00",
-      "isRecent24h": false,
-      "publishedAt": "2026-10-26T00:00:00+00:00",
-      "totalViews": 18736,
-      "totalLikes": 617,
-      "channelIds": [
-        "hoathinhmonganh",
-        "vananhstudio"
-      ],
-      "subGenres": []
     },
     {
       "id": "film_3505",
