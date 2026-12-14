@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 9850,
+    "totalFilms": 9851,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-14T12:45:37.145241+00:00",
+    "lastUpdated": "2026-12-14T13:01:04.726883+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -194,7 +194,7 @@
       "id": "mianhstudio",
       "name": "Mị Ảnh Studio",
       "url": "https://www.youtube.com/@M%E1%BB%8B%E1%BA%A2nhStudio",
-      "filmCount": 42,
+      "filmCount": 43,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -310,6 +310,47 @@
     }
   ],
   "films": [
+    {
+      "id": "film_10120",
+      "title": "【Mùa 1–3】Quỷ Xá 2: Vĩnh Dạ Giáng Lâm!",
+      "channelId": "mianhstudio",
+      "channelName": "Mị Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@M%E1%BB%8B%E1%BA%A2nhStudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 18434,
+      "totalDurationStr": "5 giờ 07 phút",
+      "totalViews": 16,
+      "totalLikes": 1,
+      "review": "🎬 【Mùa 1–3】Quỷ Xá 2: Vĩnh Dạ Giáng Lâm! 👻🌑 Khi màn đêm vĩnh hằng giáng xuống, thế giới dần chìm vào bóng tối, những hiện tượng quỷ dị và bí ẩn kinh hoàng không ngừng xuất hiện. Quỷ Xá một lần nữa mở ra hành trình sinh tồn đầy ám ảnh, nơi mỗi lựa chọn đều có thể quyết định sự sống và cái chết. Đối mặt với những quy tắc kỳ quái cùng các tồn tại siêu nhiên...",
+      "genres": [
+        "Quỷ dị / Linh dị",
+        "Sinh tồn / Mạt thế"
+      ],
+      "subGenres": [
+        "Quy tắc quái đàm / Kinh dị"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/XqTTRgUSw6Q/hqdefault.jpg",
+      "publishedAt": "2026-12-14T12:34:52+00:00",
+      "updatedAt": "2026-12-14T12:34:52+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 1-3",
+          "title": "【Mùa 1–3】Quỷ Xá 2: Vĩnh Dạ Giáng Lâm!",
+          "url": "https://www.youtube.com/watch?v=XqTTRgUSw6Q",
+          "id": "XqTTRgUSw6Q",
+          "duration": 18434,
+          "durationStr": "5:07:14",
+          "publishedAt": "2026-12-14T12:34:52+00:00",
+          "views": 16,
+          "likes": 1,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_10119",
       "title": "Full Phần 1 |【Diễn Xuất Toàn Nhờ Cọ Ké: Từ Diễn Viên Quần Chúng Nghịch Tập Thành Ảnh Đế!】",
@@ -3129,7 +3170,7 @@
       "thumbnail": "https://i4.ytimg.com/vi/7PucUX1lfaM/hqdefault.jpg",
       "publishedAt": "2026-12-13T13:00:14+00:00",
       "updatedAt": "2026-12-13T13:00:14+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
