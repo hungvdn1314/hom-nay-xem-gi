@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 9839,
+    "totalFilms": 9840,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-14T08:15:52.360544+00:00",
+    "lastUpdated": "2026-12-14T08:31:18.828318+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -172,7 +172,7 @@ window.FILMS_DATA = {
       "id": "nhatanhstudio",
       "name": "Nhật Ảnh Studio",
       "url": "https://www.youtube.com/@StudioCitraMentari",
-      "filmCount": 46,
+      "filmCount": 47,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -310,6 +310,44 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_10109",
+      "title": "Full Phần 1 |【Ma Lâm Tây Huyễn: Trang Trại Nuôi Goblin Của Ta!】",
+      "channelId": "nhatanhstudio",
+      "channelName": "Nhật Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@StudioCitraMentari",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 8299,
+      "totalDurationStr": "2 giờ 18 phút",
+      "totalViews": 1,
+      "totalLikes": 1,
+      "review": "🎬 【Ma Lâm Tây Huyễn: Trang Trại Nuôi Goblin Của Ta!】 🌲👹 Giữa thế giới Tây Huyễn đầy rẫy ma thú, phép thuật và những chủng tộc kỳ bí, nhân vật chính lại lựa chọn một con đường phát triển vô cùng khác biệt: xây dựng trang trại nuôi Goblin! Thay vì xem Goblin là những sinh vật yếu đuối và đáng sợ, hắn tận dụng tiềm năng của chúng để phát triển sản xuất,...",
+      "genres": [
+        "Hoạt hình 3D Chọn Lọc"
+      ],
+      "subGenres": [],
+      "thumbnail": "https://i2.ytimg.com/vi/IN8FYKwY6wM/hqdefault.jpg",
+      "publishedAt": "2026-12-14T08:27:47+00:00",
+      "updatedAt": "2026-12-14T08:27:47+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full Phần 1 |【Ma Lâm Tây Huyễn: Trang Trại Nuôi Goblin Của Ta!】",
+          "url": "https://www.youtube.com/watch?v=IN8FYKwY6wM",
+          "id": "IN8FYKwY6wM",
+          "duration": 8299,
+          "durationStr": "2:18:19",
+          "publishedAt": "2026-12-14T08:27:47+00:00",
+          "views": 1,
+          "likes": 1,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_10107",
       "title": "9 GIỜ 17 | Xuyên Qua Hai Thế Giới - Một Bình Nước Đổi Cơ Giáp, Dùng Vật Tư Thu Phục Cường Giả!",
