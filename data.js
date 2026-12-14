@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 9826,
+    "totalFilms": 9827,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-14T01:45:48.213462+00:00",
+    "lastUpdated": "2026-12-14T02:00:46.907070+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -130,7 +130,7 @@ window.FILMS_DATA = {
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 837
+      "filmCount": 838
     },
     {
       "id": "naophangtutien",
@@ -310,6 +310,48 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_10096",
+      "title": "6 GIỜ 28 | Toàn Dân Rút Thẻ Dựa Vào Vận May, Riêng Ta Sở Hữu Hệ Thống Bảo Đảm Thẻ Hiếm!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 23293,
+      "totalDurationStr": "6 giờ 28 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "( Cảnh giới : 📌 Tóm Tắt Phim: Toàn Dân Rút Thẻ 🔥 Một trăm năm trước, ma thú xuất hiện khiến nền văn minh nhân loại sụp đổ. Những người sở hữu năng lực sử dụng thẻ ma pháp trở thành Ma Tạp Sư, mở ra một thời đại hoàn toàn mới. 💎 Sau khi trải qua biến cố tình cảm, Lục Kiệt bất ngờ thức tỉnh Hệ Thống Bảo Hiểm Rút Thẻ. Cứ 10 lần rút sẽ bảo đảm nhận thẻ hiếm,...",
+      "genres": [
+        "Trò chơi / Phó bản",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "subGenres": [
+        "Toàn dân chuyển chức / Lãnh chúa",
+        "Cơ giáp / Khoa huyễn / Tinh tế"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/7ecELoahFHM/hqdefault.jpg",
+      "publishedAt": "2026-12-14T02:00:03+00:00",
+      "updatedAt": "2026-12-14T02:00:03+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "6 GIỜ 28 | Toàn Dân Rút Thẻ Dựa Vào Vận May, Riêng Ta Sở Hữu Hệ Thống Bảo Đảm Thẻ Hiếm!",
+          "url": "https://www.youtube.com/watch?v=7ecELoahFHM",
+          "id": "7ecELoahFHM",
+          "duration": 23293,
+          "durationStr": "6:28:13",
+          "publishedAt": "2026-12-14T02:00:03+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_10095",
       "title": "MÙA 1–2 | Đăng Nhập Game Sớm, Ta Nắm Giữ Tiên Cơ Thiên Hạ!",
@@ -2502,7 +2544,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i4.ytimg.com/vi/sBh8yhGaeT8/hqdefault.jpg",
       "publishedAt": "2026-12-01T14:00:37+00:00",
       "updatedAt": "2026-12-13T02:00:01+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -2566,7 +2608,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i3.ytimg.com/vi/j3vnHGSE39E/hqdefault.jpg",
       "publishedAt": "2026-12-13T01:50:45+00:00",
       "updatedAt": "2026-12-13T01:50:45+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -154003,7 +154045,7 @@ window.FILMS_DATA = {
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 7200,
       "totalDurationStr": "2 giờ 00 phút",
-      "totalViews": 5597,
+      "totalViews": 5598,
       "totalLikes": 82,
       "review": "Today, let's explore the episode | Transmigrating to the Beast Taming World, Possessing an SSSS-Level God-Level Evolution System",
       "genres": [
@@ -154027,7 +154069,7 @@ window.FILMS_DATA = {
           "duration": 7200,
           "durationStr": "2:00:00",
           "publishedAt": "2026-11-02T00:00:00+00:00",
-          "views": 5597,
+          "views": 5598,
           "likes": 82,
           "isRedundant": false
         }
