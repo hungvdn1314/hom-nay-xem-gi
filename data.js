@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 9828,
+    "totalFilms": 9829,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-14T03:00:46.245775+00:00",
+    "lastUpdated": "2026-12-14T03:15:36.557408+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -130,7 +130,7 @@ window.FILMS_DATA = {
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 838
+      "filmCount": 839
     },
     {
       "id": "naophangtutien",
@@ -311,6 +311,47 @@ window.FILMS_DATA = {
   ],
   "films": [
     {
+      "id": "film_10098",
+      "title": "17 GIỜ 06 THỎA MÃN | Xuyên Không Tu Tiên - Chỉ Cần Khiến Người Khác Chấn Động Là Có Thể Mạnh Lên",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 61608,
+      "totalDurationStr": "17 giờ 06 phút",
+      "totalViews": 275,
+      "totalLikes": 16,
+      "review": "( Cảnh giới : 📌 Tóm Tắt Phim: Một Kiếm Một Chó – Chư Tông Mau Chạy 🔥 Sau một vụ tai nạn, Trần Kiến bất ngờ xuyên không đến thế giới tu tiên, đồng thời thức tỉnh hệ thống cho phép tích lũy điểm chấn động để đổi lấy bảo vật và tu vi. 💎 Nhờ phần thưởng tân thủ, linh căn của hắn được sửa chữa, tu vi trực tiếp đạt Luyện Khí tầng chín. Từ đó, hắn bắt đầu hành...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Xuyên không / Trọng sinh"
+      ],
+      "subGenres": [
+        "Kiếm tu / Tông môn / Cẩu đạo"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/V1zobphA2kk/hqdefault.jpg",
+      "publishedAt": "2026-12-14T03:00:17+00:00",
+      "updatedAt": "2026-12-14T03:00:17+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "17 GIỜ 06 THỎA MÃN | Xuyên Không Tu Tiên - Chỉ Cần Khiến Người Khác Chấn Động Là Có Thể Mạnh Lên",
+          "url": "https://www.youtube.com/watch?v=V1zobphA2kk",
+          "id": "V1zobphA2kk",
+          "duration": 61608,
+          "durationStr": "17:06:48",
+          "publishedAt": "2026-12-14T03:00:17+00:00",
+          "views": 275,
+          "likes": 16,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
       "id": "film_10097",
       "title": "【Đối Thủ Cướp Hết Streamer Của Tôi, Nào Ngờ Tôi Lại Kích Hoạt Hệ Thống Hợp Đồng Với Mỹ Nhân Lịch Sử】",
       "channelId": "mianhstudio",
@@ -321,7 +362,7 @@ window.FILMS_DATA = {
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 8941,
       "totalDurationStr": "2 giờ 29 phút",
-      "totalViews": 0,
+      "totalViews": 8,
       "totalLikes": 0,
       "review": "🎬 【Đối Thủ Cướp Hết Streamer Của Tôi, Nào Ngờ Tôi Lại Kích Hoạt Hệ Thống Ký Hợp Đồng Với Mỹ Nhân Lịch Sử!】 📱🌸 Bị đối thủ cướp hết streamer, nhân vật chính tưởng chừng phải đối mặt với thất bại trong cuộc cạnh tranh khốc liệt của ngành livestream. Nào ngờ, đúng lúc rơi vào nghịch cảnh, anh lại kích hoạt Hệ Thống Ký Hợp Đồng Với Mỹ Nhân Lịch Sử! Những...",
       "genres": [
@@ -342,7 +383,7 @@ window.FILMS_DATA = {
           "duration": 8941,
           "durationStr": "2:29:01",
           "publishedAt": "2026-12-14T02:58:13+00:00",
-          "views": 0,
+          "views": 8,
           "likes": 0,
           "isRedundant": false
         }
@@ -154083,7 +154124,7 @@ window.FILMS_DATA = {
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 7200,
       "totalDurationStr": "2 giờ 00 phút",
-      "totalViews": 5598,
+      "totalViews": 5597,
       "totalLikes": 82,
       "review": "Today, let's explore the episode | Transmigrating to the Beast Taming World, Possessing an SSSS-Level God-Level Evolution System",
       "genres": [
@@ -154107,7 +154148,7 @@ window.FILMS_DATA = {
           "duration": 7200,
           "durationStr": "2:00:00",
           "publishedAt": "2026-11-02T00:00:00+00:00",
-          "views": 5598,
+          "views": 5597,
           "likes": 82,
           "isRedundant": false
         }
