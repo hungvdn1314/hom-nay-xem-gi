@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 9840,
+    "totalFilms": 9841,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-14T08:45:42.328184+00:00",
+    "lastUpdated": "2026-12-14T09:01:14.222638+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -180,7 +180,7 @@
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 224,
+      "filmCount": 225,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -310,6 +310,47 @@
     }
   ],
   "films": [
+    {
+      "id": "film_10110",
+      "title": "Full Phần 1 |【Toàn Dân Chuyển Chức: Vong Linh Thần Quân!】",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 7721,
+      "totalDurationStr": "2 giờ 08 phút",
+      "totalViews": 21,
+      "totalLikes": 1,
+      "review": "🎬 【Toàn Dân Chuyển Chức: Vong Linh Thần Quân!】 💀⚔️ Trong thời đại toàn dân chuyển chức, nghề nghiệp thức tỉnh quyết định sức mạnh và vận mệnh của mỗi người. Giữa vô số nghề nghiệp chiến đấu, nhân vật chính bước lên con đường trở thành Vong Linh Thần Quân, nắm giữ quyền năng triệu hồi và thống lĩnh quân đoàn vong linh! Thay vì đơn độc chiến đấu, hắn dựa...",
+      "genres": [
+        "Trò chơi / Phó bản",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "subGenres": [
+        "Toàn dân chuyển chức / Lãnh chúa"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/i92irIF-JCw/hqdefault.jpg",
+      "publishedAt": "2026-12-14T08:49:26+00:00",
+      "updatedAt": "2026-12-14T08:49:26+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full Phần 1 |【Toàn Dân Chuyển Chức: Vong Linh Thần Quân!】",
+          "url": "https://www.youtube.com/watch?v=i92irIF-JCw",
+          "id": "i92irIF-JCw",
+          "duration": 7721,
+          "durationStr": "2:08:41",
+          "publishedAt": "2026-12-14T08:49:26+00:00",
+          "views": 21,
+          "likes": 1,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_10109",
       "title": "Full Phần 1 |【Ma Lâm Tây Huyễn: Trang Trại Nuôi Goblin Của Ta!】",
@@ -2885,7 +2926,7 @@
       "thumbnail": "https://i2.ytimg.com/vi/aRIMA_hzD1U/hqdefault.jpg",
       "publishedAt": "2026-12-13T09:00:32+00:00",
       "updatedAt": "2026-12-13T09:00:32+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -2927,7 +2968,7 @@
       "thumbnail": "https://i1.ytimg.com/vi/XxDKq_LJ9Bw/hqdefault.jpg",
       "publishedAt": "2026-12-13T08:53:52+00:00",
       "updatedAt": "2026-12-13T08:53:52+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
