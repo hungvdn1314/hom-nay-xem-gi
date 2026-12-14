@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 9851,
+    "totalFilms": 9853,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-14T13:01:04.726883+00:00",
+    "lastUpdated": "2026-12-14T13:15:55.334270+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -130,7 +130,7 @@ window.FILMS_DATA = {
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 848
+      "filmCount": 849
     },
     {
       "id": "naophangtutien",
@@ -282,7 +282,7 @@ window.FILMS_DATA = {
       "id": "tieuhotutien",
       "name": "Tiểu Hồ Tu Tiên",
       "url": "https://www.youtube.com/@tieuhotutien",
-      "filmCount": 403
+      "filmCount": 404
     },
     {
       "id": "konreview",
@@ -310,6 +310,85 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_10122",
+      "title": "MÙA 1–3 | Ta Vừa Cất Lời, Dị Khách Tứ Phương Kéo Đến Bảo Hộ Gia Tộc!",
+      "channelId": "tieuhotutien",
+      "channelName": "Tiểu Hồ Tu Tiên",
+      "channelUrl": "https://www.youtube.com/@tieuhotutien",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 29512,
+      "totalDurationStr": "8 giờ 11 phút",
+      "totalViews": 35,
+      "totalLikes": 4,
+      "review": "Chỉ một lời vừa thốt ra, những vị khách thần bí lần lượt xuất hiện trước cửa, mang theo những bí ẩn khó lường. Sự xuất hiện của họ mở ra một hành trình kỳ lạ, gắn liền với vận mệnh và sự bình an của cả gia tộc. Những dị khách này thực sự là ai? Vì sao họ lại tìm đến bảo hộ gia môn? Đằng sau những cuộc gặp gỡ kỳ bí ấy còn ẩn giấu bí mật gì? Kênh chuyên...",
+      "genres": [
+        "Hoạt hình 3D Chọn Lọc"
+      ],
+      "subGenres": [],
+      "thumbnail": "https://i1.ytimg.com/vi/X3uietfZV4o/hqdefault.jpg",
+      "publishedAt": "2026-12-14T13:12:41+00:00",
+      "updatedAt": "2026-12-14T13:12:41+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 1-3",
+          "title": "MÙA 1–3 | Ta Vừa Cất Lời, Dị Khách Tứ Phương Kéo Đến Bảo Hộ Gia Tộc!",
+          "url": "https://www.youtube.com/watch?v=X3uietfZV4o",
+          "id": "X3uietfZV4o",
+          "duration": 29512,
+          "durationStr": "8:11:52",
+          "publishedAt": "2026-12-14T13:12:41+00:00",
+          "views": 35,
+          "likes": 4,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_10121",
+      "title": "16 GIỜ 13 THỎA MÃN | Xuyên Không Thành Tà Tu, Thức Tỉnh Hệ Thống Trở Thành Đại Sư Huynh Chính Đạo!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 58383,
+      "totalDurationStr": "16 giờ 13 phút",
+      "totalViews": 476,
+      "totalLikes": 31,
+      "review": "( Cảnh giới : 📌 Tóm Tắt Phim: 🔥 Thẩm Bạch xuyên không đến thế giới tu tiên hơn mười năm, trải qua vô số lần sinh tử và trở thành một tà tu sở hữu những công pháp thần bí. 💎 Trong một lần gặp chưởng môn Thái Huyền Tiên Tông, hắn bất ngờ được trao cơ hội trở thành đại đệ tử chính đạo. Cũng vào thời điểm này, Hệ Thống Thủ Đồ Chưởng Môn Vô Địch Tà Tu chính...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "subGenres": [
+        "Kiếm tu / Tông môn / Cẩu đạo"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/kNPGvNj5Dyc/hqdefault.jpg",
+      "publishedAt": "2026-12-14T13:00:38+00:00",
+      "updatedAt": "2026-12-14T13:00:38+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "16 GIỜ 13 THỎA MÃN | Xuyên Không Thành Tà Tu, Thức Tỉnh Hệ Thống Trở Thành Đại Sư Huynh Chính Đạo!",
+          "url": "https://www.youtube.com/watch?v=kNPGvNj5Dyc",
+          "id": "kNPGvNj5Dyc",
+          "duration": 58383,
+          "durationStr": "16:13:03",
+          "publishedAt": "2026-12-14T13:00:38+00:00",
+          "views": 476,
+          "likes": 31,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_10120",
       "title": "【Mùa 1–3】Quỷ Xá 2: Vĩnh Dạ Giáng Lâm!",
@@ -3129,7 +3208,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i3.ytimg.com/vi/fE3H9cYenOI/hqdefault.jpg",
       "publishedAt": "2026-12-13T13:03:53+00:00",
       "updatedAt": "2026-12-13T13:03:53+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
