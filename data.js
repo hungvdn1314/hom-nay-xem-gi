@@ -6,7 +6,7 @@ window.FILMS_DATA = {
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-14T14:00:49.716422+00:00",
+    "lastUpdated": "2026-12-14T14:15:34.974651+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -321,8 +321,8 @@ window.FILMS_DATA = {
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 109393,
       "totalDurationStr": "30 giờ 23 phút",
-      "totalViews": 0,
-      "totalLikes": 0,
+      "totalViews": 566,
+      "totalLikes": 34,
       "review": "( Cảnh giới : 📌 Tóm Tắt Phim: 🎣 Giang Phàm vốn chỉ muốn sống một cuộc đời tiêu dao tự tại, lấy đất trời làm bạn, ngày ngày buông cần câu cá. Không ngờ một biến cố bất ngờ khiến hắn bị cuốn vào vòng xoáy tranh đấu của thiên hạ. 👑 Trong lúc Nữ Đế Tây Tần mất tích bí ẩn, triều đình rơi vào hỗn loạn, Giang Phàm tình cờ cứu được một nữ nhân gặp nạn. Từ đây,...",
       "genres": [
         "Tu tiên / Huyền huyễn",
@@ -347,8 +347,8 @@ window.FILMS_DATA = {
           "duration": 109393,
           "durationStr": "30:23:13",
           "publishedAt": "2026-12-14T14:00:00+00:00",
-          "views": 0,
-          "likes": 0,
+          "views": 566,
+          "likes": 34,
           "isRedundant": false
         }
       ]
