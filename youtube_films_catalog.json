@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 9857,
+    "totalFilms": 9858,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-14T23:15:50.185947+00:00",
+    "lastUpdated": "2026-12-14T23:31:01.731639+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -282,7 +282,7 @@
       "id": "tieuhotutien",
       "name": "Tiểu Hồ Tu Tiên",
       "url": "https://www.youtube.com/@tieuhotutien",
-      "filmCount": 406
+      "filmCount": 407
     },
     {
       "id": "konreview",
@@ -310,6 +310,48 @@
     }
   ],
   "films": [
+    {
+      "id": "film_10127",
+      "title": "Tu Tiên Vạn Năm Đã Vô Địch, Ta Lại Gặp Bảy Kẻ Có Thể Hủy Diệt Thế Giới!",
+      "channelId": "tieuhotutien",
+      "channelName": "Tiểu Hồ Tu Tiên",
+      "channelUrl": "https://www.youtube.com/@tieuhotutien",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 8734,
+      "totalDurationStr": "2 giờ 25 phút",
+      "totalViews": 3,
+      "totalLikes": 2,
+      "review": "Ta đã sống một vạn năm trong giới tu tiên, từ lâu chẳng còn ai là đối thủ. Ta chỉ muốn tìm một tiểu tông môn để trồng rau, câu cá, sống cuộc đời an nhàn. Cho đến khi một cuốn sách ghi lại tên của bảy người xuất hiện — tất cả bọn họ trong tương lai đều sẽ hủy diệt thế giới! Kênh chuyên chia sẻ truyện giải trí được sáng tạo và xây dựng bằng công nghệ AI. 🚫...",
+      "genres": [
+        "Tu tiên / Huyền huyễn"
+      ],
+      "subGenres": [
+        "Kiếm tu / Tông môn / Cẩu đạo",
+        "Ẩm thực / Thần y / Nghề nghiệp",
+        "Đô thị âm nhạc / Showbiz"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/xx4C2fBhq8w/hqdefault.jpg",
+      "publishedAt": "2026-12-14T23:28:16+00:00",
+      "updatedAt": "2026-12-14T23:28:16+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Tu Tiên Vạn Năm Đã Vô Địch, Ta Lại Gặp Bảy Kẻ Có Thể Hủy Diệt Thế Giới!",
+          "url": "https://www.youtube.com/watch?v=xx4C2fBhq8w",
+          "id": "xx4C2fBhq8w",
+          "duration": 8734,
+          "durationStr": "2:25:34",
+          "publishedAt": "2026-12-14T23:28:16+00:00",
+          "views": 3,
+          "likes": 2,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_10126",
       "title": "Xuyên Không Tây Du: Đệ Tử Của Ta Toàn Là Ma Hoàn, Chung Tay Nghịch Chuyển Đại Kiếp Hồng Hoang!",
