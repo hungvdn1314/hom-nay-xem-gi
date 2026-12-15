@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 9867,
+    "totalFilms": 9868,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-15T06:45:38.336225+00:00",
+    "lastUpdated": "2026-12-15T07:01:28.789098+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -130,7 +130,7 @@
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 855
+      "filmCount": 856
     },
     {
       "id": "naophangtutien",
@@ -311,6 +311,45 @@
   ],
   "films": [
     {
+      "id": "film_10137",
+      "title": "6 GIỜ 02 | Tân Binh Rank Vàng Thức Tỉnh Thiên Nhãn, Nhìn Thấu Bài Đối Thủ Khi Chơi Ma Sói!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 21774,
+      "totalDurationStr": "6 giờ 02 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "( Cảnh giới : 📌 Tóm Tắt Phim: Ma Sói – Thần Nhãn Liệp Cục 🔥 Tô Mặc vốn chỉ là một người chơi Ma Sói Online rank Vàng III. Trong lúc thức đêm sửa luận văn, hắn bất ngờ xuyên không đến vòng chung kết giải đấu Ma Sói đỉnh cao toàn cầu. 👁️ Đứng trước những tuyển thủ chuyên nghiệp hàng đầu thế giới, Tô Mặc tưởng chừng sẽ trở thành trò cười. Không ngờ hắn lại...",
+      "genres": [
+        "Hệ thống / Thức tỉnh",
+        "Trò chơi / Phó bản"
+      ],
+      "subGenres": [],
+      "thumbnail": "https://i.ytimg.com/vi/4RSajyxbfCA/hqdefault.jpg",
+      "publishedAt": "2026-12-15T07:00:22.930248+00:00",
+      "updatedAt": "2026-12-15T07:00:22.930248+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "6 GIỜ 02 | Tân Binh Rank Vàng Thức Tỉnh Thiên Nhãn, Nhìn Thấu Bài Đối Thủ Khi Chơi Ma Sói!",
+          "url": "https://www.youtube.com/watch?v=4RSajyxbfCA",
+          "id": "4RSajyxbfCA",
+          "duration": 21774,
+          "durationStr": "6:02:54",
+          "publishedAt": "2026-12-15T07:00:22.930248+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
       "id": "film_10136",
       "title": "11 GIỜ 39 THỎA MÃN | Bị Ép Khế Ước Cóc Ghẻ, Thức Tỉnh Hệ Thống Thôn Phệ Tiến Hóa!",
       "channelId": "2ksub",
@@ -370,7 +409,7 @@
       ],
       "thumbnail": "https://i.ytimg.com/vi/RkTk78mMaJo/hqdefault.jpg",
       "publishedAt": "2026-11-06T12:13:08.816345+00:00",
-      "updatedAt": "2026-12-15T05:49:28.243333+00:00",
+      "updatedAt": "2026-12-15T05:48:41+00:00",
       "isRecent24h": true,
       "parts": [
         {
@@ -426,7 +465,7 @@
           "id": "3Fk9usvrA_Q",
           "duration": 11286,
           "durationStr": "3:08:06",
-          "publishedAt": "2026-12-15T05:49:28.243333+00:00",
+          "publishedAt": "2026-12-15T05:48:41+00:00",
           "views": 144,
           "likes": 26,
           "isRedundant": false,
@@ -3194,7 +3233,7 @@
       "thumbnail": "https://i.ytimg.com/vi/SYZgOlMaR-M/hqdefault.jpg",
       "publishedAt": "2026-12-14T07:00:10+00:00",
       "updatedAt": "2026-12-14T07:00:10+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3234,7 +3273,7 @@
       "thumbnail": "https://i.ytimg.com/vi/iW6c-ULyRwE/hqdefault.jpg",
       "publishedAt": "2026-12-14T06:46:29+00:00",
       "updatedAt": "2026-12-14T06:46:29+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
