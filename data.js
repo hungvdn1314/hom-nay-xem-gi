@@ -6,7 +6,7 @@ window.FILMS_DATA = {
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-15T07:30:45.406247+00:00",
+    "lastUpdated": "2026-12-15T07:45:34.618188+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -310,6 +310,67 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_12",
+      "title": "Xuyên Thành Kẽ Phản Diện Tóc Váng, Hoa Khôi Băng Sơn Bám Lấy Tôi",
+      "channelId": "akatsukireview",
+      "channelIds": [
+        "akatsukireview"
+      ],
+      "channelName": "Akatsuki Review",
+      "channelUrl": "https://www.youtube.com/@Akatsuki-KT",
+      "playlistUrl": null,
+      "totalParts": 2,
+      "partsStr": "2 phần",
+      "totalDurationSec": 23632,
+      "totalDurationStr": "6 giờ 33 phút",
+      "totalViews": 1230,
+      "totalLikes": 2,
+      "review": "Chúc mọi người có những phút giây xem phim vui vẻ, nhớ để lại bình luận và cho mình một like + subcribe nhé Mọi Người Ủng Hộ Mình 1 Ly Cafe☕ Để Mình Có Động Lực Làm Video Với Nha🥰🥰🥰 VCB:1026377599",
+      "genres": [
+        "Đô thị / Ngôn tình"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/1fMvXtBmCpI/hqdefault.jpg",
+      "publishedAt": "2026-11-24T05:06:45+00:00",
+      "updatedAt": "2026-12-15T07:40:20.469554+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 3",
+          "title": "Full SS3 | Xuyên Thành Kẽ Phản Diện Tóc Váng, Hoa Khôi Băng Sơn Bám Lấy Tôi | Akatsuki Review",
+          "url": "https://www.youtube.com/watch?v=1fMvXtBmCpI",
+          "id": "1fMvXtBmCpI",
+          "duration": 12187,
+          "durationStr": "3:23:07",
+          "publishedAt": "2026-11-24T05:06:45+00:00",
+          "views": 1200,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "akatsukireview",
+          "channelName": "Akatsuki Review"
+        },
+        {
+          "index": 2,
+          "label": "Mùa 4",
+          "title": "Full SS4 | Xuyên Thành Kẽ Phản Diện Tóc Váng, Hoa Khôi Băng Sơn Bám Lấy Tôi | Akatsuki Review",
+          "url": "https://www.youtube.com/watch?v=J1WFvSIt1Lc",
+          "id": "J1WFvSIt1Lc",
+          "duration": 11445,
+          "durationStr": "3:10:45",
+          "publishedAt": "2026-12-15T07:40:20.469554+00:00",
+          "views": 30,
+          "likes": 2,
+          "isRedundant": false,
+          "channelId": "akatsukireview",
+          "channelName": "Akatsuki Review"
+        }
+      ],
+      "subGenres": [
+        "Tổng tài / Hào môn / Học đường",
+        "Phản diện / Đọc tâm / Hài hước"
+      ]
+    },
     {
       "id": "film_10138",
       "title": "FULL 10H | Tưởng Vợ Mình Yếu Đuối, Nào Ngờ Lại Là Nữ Đế Chí Tôn!",
@@ -65561,52 +65622,6 @@ window.FILMS_DATA = {
       ],
       "subGenres": [
         "Tổng tài / Hào môn / Học đường"
-      ]
-    },
-    {
-      "id": "film_12",
-      "title": "Xuyên Thành Kẽ Phản Diện Tóc Váng, Hoa Khôi Băng Sơn Bám Lấy Tôi",
-      "channelId": "akatsukireview",
-      "channelIds": [
-        "akatsukireview"
-      ],
-      "channelName": "Akatsuki Review",
-      "channelUrl": "https://www.youtube.com/@Akatsuki-KT",
-      "playlistUrl": null,
-      "totalParts": 1,
-      "partsStr": "1 phần (Phần 1)",
-      "totalDurationSec": 12187,
-      "totalDurationStr": "3 giờ 23 phút",
-      "totalViews": 1200,
-      "totalLikes": 0,
-      "review": "Chúc mọi người có những phút giây xem phim vui vẻ, nhớ để lại bình luận và cho mình một like + subcribe nhé Mọi Người Ủng Hộ Mình 1 Ly Cafe☕ Để Mình Có Động Lực Làm Video Với Nha🥰🥰🥰 VCB:1026377599",
-      "genres": [
-        "Đô thị / Ngôn tình"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/1fMvXtBmCpI/hqdefault.jpg",
-      "publishedAt": "2026-11-24T05:06:45+00:00",
-      "updatedAt": "2026-11-24T05:06:45+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Mùa 3",
-          "title": "Full SS3 | Xuyên Thành Kẽ Phản Diện Tóc Váng, Hoa Khôi Băng Sơn Bám Lấy Tôi | Akatsuki Review",
-          "url": "https://www.youtube.com/watch?v=1fMvXtBmCpI",
-          "id": "1fMvXtBmCpI",
-          "duration": 12187,
-          "durationStr": "3:23:07",
-          "publishedAt": "2026-11-24T05:06:45+00:00",
-          "views": 1200,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "akatsukireview",
-          "channelName": "Akatsuki Review"
-        }
-      ],
-      "subGenres": [
-        "Tổng tài / Hào môn / Học đường",
-        "Phản diện / Đọc tâm / Hài hước"
       ]
     },
     {
