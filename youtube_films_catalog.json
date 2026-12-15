@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 9860,
+    "totalFilms": 9861,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-15T02:46:00.522926+00:00",
+    "lastUpdated": "2026-12-15T03:00:50.670853+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -130,7 +130,7 @@
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 851
+      "filmCount": 852
     },
     {
       "id": "naophangtutien",
@@ -310,6 +310,48 @@
     }
   ],
   "films": [
+    {
+      "id": "film_10130",
+      "title": "11 GIỜ 05 THỎA MÃN | Toàn Dân Xuyên Không Vào Thế Giới Sương Mù - Ta Dẫn Dắt Nhân Tộc Quật Khởi!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 39948,
+      "totalDurationStr": "11 giờ 05 phút",
+      "totalViews": 0,
+      "totalLikes": 0,
+      "review": "( Cảnh giới : 📌 Tóm Tắt Phim: Hôi Vụ – Dư Hỏa Trùng Nhiên 🔥 Lâm Thiện vốn là một sinh viên y khoa bình thường, bất ngờ cùng một nhóm người xuyên không đến thế giới xa lạ, nơi sương mù bao phủ và những sinh vật quỷ dị xuất hiện khắp nơi. 📜 Trong quá trình tìm cách sinh tồn, Lâm Thiện tiếp xúc với cuộn giấy da dê thần bí có khả năng dự đoán và cung cấp...",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Trò chơi / Phó bản"
+      ],
+      "subGenres": [
+        "Kỷ băng hà / Thiên tai",
+        "Toàn dân chuyển chức / Lãnh chúa"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/8ZTxCYLqwMs/hqdefault.jpg",
+      "publishedAt": "2026-12-15T03:00:08+00:00",
+      "updatedAt": "2026-12-15T03:00:08+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "11 GIỜ 05 THỎA MÃN | Toàn Dân Xuyên Không Vào Thế Giới Sương Mù - Ta Dẫn Dắt Nhân Tộc Quật Khởi!",
+          "url": "https://www.youtube.com/watch?v=8ZTxCYLqwMs",
+          "id": "8ZTxCYLqwMs",
+          "duration": 39948,
+          "durationStr": "11:05:48",
+          "publishedAt": "2026-12-15T03:00:08+00:00",
+          "views": 0,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_292",
       "title": "Quái Vật Do Chính Tôi Sáng Tạo!",
@@ -3491,7 +3533,7 @@
       "thumbnail": "https://i3.ytimg.com/vi/V1zobphA2kk/hqdefault.jpg",
       "publishedAt": "2026-12-14T03:00:17+00:00",
       "updatedAt": "2026-12-14T03:00:17+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3529,7 +3571,7 @@
       "thumbnail": "https://i3.ytimg.com/vi/V-s0xVSJI88/hqdefault.jpg",
       "publishedAt": "2026-12-14T02:58:13+00:00",
       "updatedAt": "2026-12-14T02:58:13+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
