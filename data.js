@@ -6,7 +6,7 @@ window.FILMS_DATA = {
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-15T06:15:34.114443+00:00",
+    "lastUpdated": "2026-12-15T06:30:59.913979+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -332,8 +332,8 @@ window.FILMS_DATA = {
         "Tiến hóa quái thú / Ngự thú"
       ],
       "thumbnail": "https://i.ytimg.com/vi/wUHtCf98SnY/hqdefault.jpg",
-      "publishedAt": "2026-12-15T06:01:19.561837+00:00",
-      "updatedAt": "2026-12-15T06:01:19.561837+00:00",
+      "publishedAt": "2026-12-15T06:00:29+00:00",
+      "updatedAt": "2026-12-15T06:00:29+00:00",
       "isRecent24h": true,
       "parts": [
         {
@@ -344,7 +344,7 @@ window.FILMS_DATA = {
           "id": "wUHtCf98SnY",
           "duration": 41997,
           "durationStr": "11:39:57",
-          "publishedAt": "2026-12-15T06:01:19.561837+00:00",
+          "publishedAt": "2026-12-15T06:00:29+00:00",
           "views": 212,
           "likes": 13,
           "isRedundant": false
@@ -464,8 +464,8 @@ window.FILMS_DATA = {
         "Cung đấu / Triều đình / Cổ đại"
       ],
       "thumbnail": "https://i.ytimg.com/vi/VvotnWEv_wE/hqdefault.jpg",
-      "publishedAt": "2026-12-15T05:26:29.893610+00:00",
-      "updatedAt": "2026-12-15T05:26:29.893610+00:00",
+      "publishedAt": "2026-12-15T05:25:36+00:00",
+      "updatedAt": "2026-12-15T05:25:36+00:00",
       "isRecent24h": true,
       "parts": [
         {
@@ -476,7 +476,7 @@ window.FILMS_DATA = {
           "id": "VvotnWEv_wE",
           "duration": 19710,
           "durationStr": "5:28:30",
-          "publishedAt": "2026-12-15T05:26:29.893610+00:00",
+          "publishedAt": "2026-12-15T05:25:36+00:00",
           "views": 16,
           "likes": 1,
           "isRedundant": false
