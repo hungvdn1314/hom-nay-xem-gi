@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 9862,
+    "totalFilms": 9864,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-15T04:00:46.594280+00:00",
+    "lastUpdated": "2026-12-15T04:15:44.805632+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -130,7 +130,7 @@ window.FILMS_DATA = {
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 852
+      "filmCount": 853
     },
     {
       "id": "naophangtutien",
@@ -282,7 +282,7 @@ window.FILMS_DATA = {
       "id": "tieuhotutien",
       "name": "Tiểu Hồ Tu Tiên",
       "url": "https://www.youtube.com/@tieuhotutien",
-      "filmCount": 407
+      "filmCount": 408
     },
     {
       "id": "konreview",
@@ -310,6 +310,87 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_10133",
+      "title": "FULL 9H | Người Khác Tranh Đoạt Cơ Duyên, Ta Nhặt Phế Phẩm Để Tu Tiên!",
+      "channelId": "tieuhotutien",
+      "channelName": "Tiểu Hồ Tu Tiên",
+      "channelUrl": "https://www.youtube.com/@tieuhotutien",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 35605,
+      "totalDurationStr": "9 giờ 53 phút",
+      "totalViews": 36,
+      "totalLikes": 1,
+      "review": "Thức tỉnh Hệ Thống Thu Hồi Phế Phẩm Vạn Giới, hắn sở hữu năng lực biến những món đồ tưởng chừng vô dụng thành tài nguyên tu luyện quý giá. Vì lời hứa cứu chữa nhị thúc, hắn không ngừng tu luyện, tìm kiếm cơ duyên và từng bước thay đổi vận mệnh của mình. Kênh chuyên chia sẻ truyện giải trí được sáng tạo và xây dựng bằng công nghệ AI. 🚫 Đề nghị người xem...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Cao võ / Dị năng"
+      ],
+      "subGenres": [
+        "Kiếm tu / Tông môn / Cẩu đạo",
+        "Đô thị âm nhạc / Showbiz"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/c930PanpaP4/hqdefault.jpg",
+      "publishedAt": "2026-12-15T04:10:17+00:00",
+      "updatedAt": "2026-12-15T04:10:17+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "FULL 9H | Người Khác Tranh Đoạt Cơ Duyên, Ta Nhặt Phế Phẩm Để Tu Tiên!",
+          "url": "https://www.youtube.com/watch?v=c930PanpaP4",
+          "id": "c930PanpaP4",
+          "duration": 35605,
+          "durationStr": "9:53:25",
+          "publishedAt": "2026-12-15T04:10:17+00:00",
+          "views": 36,
+          "likes": 1,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_10132",
+      "title": "8 GIỜ 35 | Thế Giới Không Có Siêu Phàm, Ta Tự Tạo Ra Quái Vật Và Mở Ra Kỷ Nguyên Mới!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 30945,
+      "totalDurationStr": "8 giờ 35 phút",
+      "totalViews": 442,
+      "totalLikes": 31,
+      "review": "( Cảnh giới : 📌 Tóm Tắt Phim: Ta Sáng Tạo Ra Quái Vật 🔥 Nam chính tình cờ phát hiện một chất lỏng thần bí bên trong chiếc bình cổ. Thứ vật chất kỳ lạ này sở hữu khả năng biến đổi sinh vật, ban cho chúng những đặc tính vượt xa quy luật tự nhiên. 🧬 Thông qua các cuộc thí nghiệm, hắn lần lượt sáng tạo ra Kẻ Bắt Chước, Ngư Nhân và những sinh mệnh sở hữu năng...",
+      "genres": [
+        "Cao võ / Dị năng",
+        "Đô thị / Ngôn tình"
+      ],
+      "subGenres": [],
+      "thumbnail": "https://i1.ytimg.com/vi/LFWYWEfwnek/hqdefault.jpg",
+      "publishedAt": "2026-12-15T04:00:26+00:00",
+      "updatedAt": "2026-12-15T04:00:26+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "8 GIỜ 35 | Thế Giới Không Có Siêu Phàm, Ta Tự Tạo Ra Quái Vật Và Mở Ra Kỷ Nguyên Mới!",
+          "url": "https://www.youtube.com/watch?v=LFWYWEfwnek",
+          "id": "LFWYWEfwnek",
+          "duration": 30945,
+          "durationStr": "8:35:45",
+          "publishedAt": "2026-12-15T04:00:26+00:00",
+          "views": 442,
+          "likes": 31,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_10131",
       "title": "【Quỷ Dị Phục Tô: Ta Ngủ Say Nhiều Năm Trong Bí Cảnh, Bất Ngờ Được Cháu Gái Đánh Thức!】",
