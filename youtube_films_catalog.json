@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 9874,
+    "totalFilms": 9875,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-15T10:15:45.896880+00:00",
+    "lastUpdated": "2026-12-15T10:30:40.984334+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -282,7 +282,7 @@
       "id": "tieuhotutien",
       "name": "Tiểu Hồ Tu Tiên",
       "url": "https://www.youtube.com/@tieuhotutien",
-      "filmCount": 410
+      "filmCount": 411
     },
     {
       "id": "konreview",
@@ -310,6 +310,103 @@
     }
   ],
   "films": [
+    {
+      "id": "film_10141",
+      "title": "Full Phần 1 | Biệt Đội Nữ Thần Tập Hợp: Hành Trình Sinh Tồn Trên Đoàn Tàu Vô Hạn!",
+      "channelId": "nhatanhstudio",
+      "channelName": "Nhật Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@StudioCitraMentari",
+      "playlistUrl": null,
+      "totalParts": 2,
+      "partsStr": "2 phần",
+      "totalDurationSec": 39532,
+      "totalDurationStr": "10 giờ 58 phút",
+      "totalViews": 11,
+      "totalLikes": 1,
+      "review": "🎬 【Biệt Đội Nữ Thần Tập Hợp: Hành Trình Sinh Tồn Trên Đoàn Tàu Vô Hạn!】 🚂🌸 Bước vào hành trình sinh tồn trên đoàn tàu vô hạn, nhân vật chính phải đối mặt với vô số hiểm nguy, nguồn vật tư khan hiếm và những thử thách khó lường. Giữa thế giới đầy hỗn loạn ấy, một biệt đội nữ thần với những năng lực và cá tính riêng dần được tập hợp. Cùng nhau thu thập tài...",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Cao võ / Dị năng"
+      ],
+      "subGenres": [
+        "Sinh tồn xa lộ / Xe cộ"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/J-O_GKTPWSU/hqdefault.jpg",
+      "publishedAt": "2026-12-15T08:16:16+00:00",
+      "updatedAt": "2026-12-15T10:21:55+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full Phần 1 | Biệt Đội Nữ Thần Tập Hợp: Hành Trình Sinh Tồn Trên Đoàn Tàu Vô Hạn!",
+          "url": "https://www.youtube.com/watch?v=J-O_GKTPWSU",
+          "id": "J-O_GKTPWSU",
+          "duration": 19768,
+          "durationStr": "5:29:28",
+          "publishedAt": "2026-12-15T08:16:16+00:00",
+          "views": 8,
+          "likes": 0,
+          "isRedundant": false
+        },
+        {
+          "index": 2,
+          "label": "Phần 2",
+          "title": "Full Phần 2 | Biệt Đội Nữ Thần Tập Hợp: Hành Trình Sinh Tồn Trên Đoàn Tàu Vô Hạn!",
+          "url": "https://www.youtube.com/watch?v=Bm3CTCEHN7c",
+          "id": "Bm3CTCEHN7c",
+          "duration": 19764,
+          "durationStr": "5:29:24",
+          "publishedAt": "2026-12-15T10:21:55+00:00",
+          "views": 3,
+          "likes": 1,
+          "isRedundant": false,
+          "channelId": "nhatanhstudio",
+          "channelName": "Nhật Ảnh Studio"
+        }
+      ],
+      "channelIds": [
+        "nhatanhstudio"
+      ]
+    },
+    {
+      "id": "film_10144",
+      "title": "FULL 7H | Mùa 1-4 |  Trở Thành Đường Tăng Dự Bị, Ta Tự Mở Đường Thỉnh Kinh!",
+      "channelId": "tieuhotutien",
+      "channelName": "Tiểu Hồ Tu Tiên",
+      "channelUrl": "https://www.youtube.com/@tieuhotutien",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 27029,
+      "totalDurationStr": "7 giờ 30 phút",
+      "totalViews": 70,
+      "totalLikes": 9,
+      "review": "【Mùa 1–4】Thiền Tâm Độ Yêu: Bần Tăng Lấy Đức Phục Chúng! Đường Kiến Quốc, một nhân viên làm công ăn lương, bất ngờ xuyên không vào thế giới Tây Du Ký, trở thành người thỉnh kinh dự bị mang số hiệu 66. Lúc này, đã có không ít người xuyên không đi trước bước lên hành trình Tây Thiên. Những cơ duyên liên quan đến Ngộ Không, Bát Giới đều đã bị người khác...",
+      "genres": [
+        "Xuyên không / Trọng sinh"
+      ],
+      "subGenres": [],
+      "thumbnail": "https://i2.ytimg.com/vi/y41NQVbqeLM/hqdefault.jpg",
+      "publishedAt": "2026-12-15T10:19:54+00:00",
+      "updatedAt": "2026-12-15T10:19:54+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 1-4",
+          "title": "FULL 7H | Mùa 1-4 |  Trở Thành Đường Tăng Dự Bị, Ta Tự Mở Đường Thỉnh Kinh!",
+          "url": "https://www.youtube.com/watch?v=y41NQVbqeLM",
+          "id": "y41NQVbqeLM",
+          "duration": 27029,
+          "durationStr": "7:30:29",
+          "publishedAt": "2026-12-15T10:19:54+00:00",
+          "views": 70,
+          "likes": 9,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_10143",
       "title": "18 GIỜ 03 THỎA MÃN | Bị Kéo Vào Trò Chơi Kinh Dị - Dùng Trí Tuệ Phá Giải Vòng Lặp Tử Vong!",
@@ -617,47 +714,6 @@
       ],
       "subGenres": [
         "Toàn dân chuyển chức / Lãnh chúa"
-      ]
-    },
-    {
-      "id": "film_10141",
-      "title": "Full Phần 1 | Biệt Đội Nữ Thần Tập Hợp: Hành Trình Sinh Tồn Trên Đoàn Tàu Vô Hạn!",
-      "channelId": "nhatanhstudio",
-      "channelName": "Nhật Ảnh Studio",
-      "channelUrl": "https://www.youtube.com/@StudioCitraMentari",
-      "playlistUrl": null,
-      "totalParts": 1,
-      "partsStr": "1 phần (Phần 1)",
-      "totalDurationSec": 19768,
-      "totalDurationStr": "5 giờ 29 phút",
-      "totalViews": 8,
-      "totalLikes": 0,
-      "review": "🎬 【Biệt Đội Nữ Thần Tập Hợp: Hành Trình Sinh Tồn Trên Đoàn Tàu Vô Hạn!】 🚂🌸 Bước vào hành trình sinh tồn trên đoàn tàu vô hạn, nhân vật chính phải đối mặt với vô số hiểm nguy, nguồn vật tư khan hiếm và những thử thách khó lường. Giữa thế giới đầy hỗn loạn ấy, một biệt đội nữ thần với những năng lực và cá tính riêng dần được tập hợp. Cùng nhau thu thập tài...",
-      "genres": [
-        "Sinh tồn / Mạt thế",
-        "Cao võ / Dị năng"
-      ],
-      "subGenres": [
-        "Sinh tồn xa lộ / Xe cộ"
-      ],
-      "thumbnail": "https://i3.ytimg.com/vi/J-O_GKTPWSU/hqdefault.jpg",
-      "publishedAt": "2026-12-15T08:16:16+00:00",
-      "updatedAt": "2026-12-15T08:16:16+00:00",
-      "isRecent24h": true,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 1",
-          "title": "Full Phần 1 | Biệt Đội Nữ Thần Tập Hợp: Hành Trình Sinh Tồn Trên Đoàn Tàu Vô Hạn!",
-          "url": "https://www.youtube.com/watch?v=J-O_GKTPWSU",
-          "id": "J-O_GKTPWSU",
-          "duration": 19768,
-          "durationStr": "5:29:28",
-          "publishedAt": "2026-12-15T08:16:16+00:00",
-          "views": 8,
-          "likes": 0,
-          "isRedundant": false
-        }
       ]
     },
     {
