@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 9868,
+    "totalFilms": 9869,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-15T07:15:33.964823+00:00",
+    "lastUpdated": "2026-12-15T07:30:45.406247+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -282,7 +282,7 @@ window.FILMS_DATA = {
       "id": "tieuhotutien",
       "name": "Tiểu Hồ Tu Tiên",
       "url": "https://www.youtube.com/@tieuhotutien",
-      "filmCount": 409
+      "filmCount": 410
     },
     {
       "id": "konreview",
@@ -310,6 +310,47 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_10138",
+      "title": "FULL 10H | Tưởng Vợ Mình Yếu Đuối, Nào Ngờ Lại Là Nữ Đế Chí Tôn!",
+      "channelId": "tieuhotutien",
+      "channelName": "Tiểu Hồ Tu Tiên",
+      "channelUrl": "https://www.youtube.com/@tieuhotutien",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 36300,
+      "totalDurationStr": "10 giờ 05 phút",
+      "totalViews": 23,
+      "totalLikes": 6,
+      "review": "Diệp Trần vốn chỉ là một thiếu niên sơn thôn bình thường. Sau khi cứu được một nữ tử bị thương, hắn đưa nàng về chăm sóc rồi kết duyên phu thê. Chỉ mong cùng vợ làm ruộng, xây dựng cuộc sống điền viên hạnh phúc, hắn đâu ngờ nàng lại mang thân phận Nữ Đế đầy bí ẩn. Liệu cuộc sống bình dị của hai người sẽ thay đổi ra sao khi thân phận thật sự của nàng được...",
+      "genres": [
+        "Tu tiên / Huyền huyễn"
+      ],
+      "subGenres": [
+        "Kiếm tu / Tông môn / Cẩu đạo",
+        "Ẩm thực / Thần y / Nghề nghiệp"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/grhLvhbvqf4/hqdefault.jpg",
+      "publishedAt": "2026-12-15T07:26:29.708345+00:00",
+      "updatedAt": "2026-12-15T07:26:29.708345+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "FULL 10H | Tưởng Vợ Mình Yếu Đuối, Nào Ngờ Lại Là Nữ Đế Chí Tôn!",
+          "url": "https://www.youtube.com/watch?v=grhLvhbvqf4",
+          "id": "grhLvhbvqf4",
+          "duration": 36300,
+          "durationStr": "10:05:00",
+          "publishedAt": "2026-12-15T07:26:29.708345+00:00",
+          "views": 23,
+          "likes": 6,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_10137",
       "title": "6 GIỜ 02 | Tân Binh Rank Vàng Thức Tỉnh Thiên Nhãn, Nhìn Thấu Bài Đối Thủ Khi Chơi Ma Sói!",
