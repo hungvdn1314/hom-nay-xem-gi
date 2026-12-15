@@ -6,7 +6,7 @@
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-14T23:45:36.728567+00:00",
+    "lastUpdated": "2026-12-15T00:01:19.476957+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -310,6 +310,63 @@
     }
   ],
   "films": [
+    {
+      "id": "film_6804",
+      "title": "【Mùa 1–2】Trò Chơi Nhà Tù: Cuộc Chiến Sinh Tồn Trong Ngục Tối!",
+      "channelId": "vananhstudio",
+      "channelName": "Vạn Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
+      "playlistUrl": null,
+      "totalParts": 2,
+      "partsStr": "2 phần",
+      "totalDurationSec": 30497,
+      "totalDurationStr": "8 giờ 28 phút",
+      "totalViews": 9,
+      "totalLikes": 0,
+      "review": "🎬 【Mùa 1–2】Trò Chơi Nhà Tù: Cuộc Chiến Sinh Tồn Trong Ngục Tối! ⛓️💀 Bị cuốn vào một trò chơi nhà tù đầy bí ẩn, nhân vật chính phải đối mặt với cuộc chiến sinh tồn khắc nghiệt giữa chốn ngục tối đáng sợ! Nơi đây không chỉ giam cầm thể xác mà còn thử thách trí tuệ, lòng dũng cảm và khả năng phán đoán của mỗi người. Giữa những âm mưu, cạm bẫy và hiểm nguy...",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Trò chơi / Phó bản"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/GqZzfXaI_o4/hqdefault.jpg",
+      "publishedAt": "2026-11-27T03:35:52+00:00",
+      "updatedAt": "2026-12-14T23:48:33+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 1-2",
+          "title": "【Mùa 1–2】Trò Chơi Nhà Tù: Cuộc Chiến Sinh Tồn Trong Ngục Tối!",
+          "url": "https://www.youtube.com/watch?v=GqZzfXaI_o4",
+          "id": "GqZzfXaI_o4",
+          "duration": 17685,
+          "durationStr": "4:54:45",
+          "publishedAt": "2026-11-27T03:35:52+00:00",
+          "views": 5,
+          "likes": 0,
+          "isRedundant": false
+        },
+        {
+          "index": 2,
+          "label": "Mùa 3",
+          "title": "【Mùa 3】Trò Chơi Nhà Tù: Cuộc Chiến Sinh Tồn Trong Ngục Tối!",
+          "url": "https://www.youtube.com/watch?v=uFAZecwjUUI",
+          "id": "uFAZecwjUUI",
+          "duration": 12812,
+          "durationStr": "3:33:32",
+          "publishedAt": "2026-12-14T23:48:33+00:00",
+          "views": 4,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "vananhstudio",
+          "channelName": "Vạn Ảnh Studio"
+        }
+      ],
+      "subGenres": [],
+      "channelIds": [
+        "vananhstudio"
+      ]
+    },
     {
       "id": "film_10127",
       "title": "Tu Tiên Vạn Năm Đã Vô Địch, Ta Lại Gặp Bảy Kẻ Có Thể Hủy Diệt Thế Giới!",
@@ -55462,45 +55519,6 @@
           "publishedAt": "2026-11-27T03:39:26+00:00",
           "views": 13,
           "likes": 1,
-          "isRedundant": false
-        }
-      ],
-      "subGenres": []
-    },
-    {
-      "id": "film_6804",
-      "title": "【Mùa 1–2】Trò Chơi Nhà Tù: Cuộc Chiến Sinh Tồn Trong Ngục Tối!",
-      "channelId": "vananhstudio",
-      "channelName": "Vạn Ảnh Studio",
-      "channelUrl": "https://www.youtube.com/@vananhanhstudio",
-      "playlistUrl": null,
-      "totalParts": 1,
-      "partsStr": "1 phần (Phần 1)",
-      "totalDurationSec": 17685,
-      "totalDurationStr": "4 giờ 54 phút",
-      "totalViews": 5,
-      "totalLikes": 0,
-      "review": "🎬 【Mùa 1–2】Trò Chơi Nhà Tù: Cuộc Chiến Sinh Tồn Trong Ngục Tối! ⛓️💀 Bị cuốn vào một trò chơi nhà tù đầy bí ẩn, nhân vật chính phải đối mặt với cuộc chiến sinh tồn khắc nghiệt giữa chốn ngục tối đáng sợ! Nơi đây không chỉ giam cầm thể xác mà còn thử thách trí tuệ, lòng dũng cảm và khả năng phán đoán của mỗi người. Giữa những âm mưu, cạm bẫy và hiểm nguy...",
-      "genres": [
-        "Sinh tồn / Mạt thế",
-        "Trò chơi / Phó bản"
-      ],
-      "thumbnail": "https://i4.ytimg.com/vi/GqZzfXaI_o4/hqdefault.jpg",
-      "publishedAt": "2026-11-27T03:35:52+00:00",
-      "updatedAt": "2026-11-27T03:35:52+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Mùa 1-2",
-          "title": "【Mùa 1–2】Trò Chơi Nhà Tù: Cuộc Chiến Sinh Tồn Trong Ngục Tối!",
-          "url": "https://www.youtube.com/watch?v=GqZzfXaI_o4",
-          "id": "GqZzfXaI_o4",
-          "duration": 17685,
-          "durationStr": "4:54:45",
-          "publishedAt": "2026-11-27T03:35:52+00:00",
-          "views": 5,
-          "likes": 0,
           "isRedundant": false
         }
       ],
