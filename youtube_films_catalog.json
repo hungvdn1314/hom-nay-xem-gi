@@ -6,7 +6,7 @@
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-15T02:40:27.226597+00:00",
+    "lastUpdated": "2026-12-15T02:46:00.522926+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -180,7 +180,7 @@
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 225,
+      "filmCount": 226,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -310,6 +310,65 @@
     }
   ],
   "films": [
+    {
+      "id": "film_292",
+      "title": "Quái Vật Do Chính Tôi Sáng Tạo!",
+      "channelId": "vanmonggiao",
+      "channelName": "Vân Mộng Studio",
+      "channelUrl": "https://www.youtube.com/@vanmonggiao",
+      "playlistUrl": null,
+      "totalParts": 2,
+      "partsStr": "2 phần",
+      "totalDurationSec": 26000,
+      "totalDurationStr": "7 giờ 13 phút",
+      "totalViews": 46,
+      "totalLikes": 4,
+      "review": "🎬 【Quái Vật Do Chính Tôi Sáng Tạo!】 🫙 Mọi chuyện bắt đầu khi con vẹt nuôi trong nhà rơi vào chiếc bình mua ở sạp ven đường rồi biến mất. Chiếc bình khơi mào một loạt thí nghiệm kỳ dị. Một đêm, anh bắt gặp con vịt mình nuôi suốt ba năm đang ngồi chơi game trước máy tính, mang gương mặt giống hệt anh. Anh gọi nó là Kẻ Bắt Chước, mã số 001. 🌑 Sinh vật tiếp.",
+      "genres": [
+        "Trò chơi / Phó bản"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/auDAOpvBZEI/hqdefault.jpg",
+      "publishedAt": "2026-11-19T02:49:55+00:00",
+      "updatedAt": "2026-12-15T02:41:01+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "Full Phần 1 | 【Quái Vật Do Chính Tôi Sáng Tạo!】",
+          "url": "https://www.youtube.com/watch?v=auDAOpvBZEI",
+          "id": "auDAOpvBZEI",
+          "duration": 12482,
+          "durationStr": "3:28:02",
+          "publishedAt": "2026-11-19T02:49:55+00:00",
+          "views": 39,
+          "likes": 2,
+          "isRedundant": false,
+          "channelId": "vanmonggiao",
+          "channelName": "Vân Mộng Studio"
+        },
+        {
+          "index": 2,
+          "label": "Phần 2",
+          "title": "Full Phần 2 | 【Quái Vật Do Chính Tôi Sáng Tạo!】",
+          "url": "https://www.youtube.com/watch?v=N3vMbIcLWTQ",
+          "id": "N3vMbIcLWTQ",
+          "duration": 13518,
+          "durationStr": "3:45:18",
+          "publishedAt": "2026-12-15T02:41:01+00:00",
+          "views": 7,
+          "likes": 2,
+          "isRedundant": false,
+          "channelId": "vananhstudio",
+          "channelName": "Vạn Ảnh Studio"
+        }
+      ],
+      "channelIds": [
+        "vanmonggiao",
+        "vananhstudio"
+      ],
+      "subGenres": []
+    },
     {
       "id": "film_10129",
       "title": "10 GIỜ | Xuyên Không Thức Tỉnh Song Thiên Phú Nghịch Thiên, Không Ngờ Đệ Đệ Là Tiên Đế Chuyển Thế!",
@@ -81405,49 +81464,6 @@
       "subGenres": [
         "Ẩm thực / Thần y / Nghề nghiệp"
       ]
-    },
-    {
-      "id": "film_292",
-      "title": "Quái Vật Do Chính Tôi Sáng Tạo!",
-      "channelId": "vanmonggiao",
-      "channelName": "Vân Mộng Studio",
-      "channelUrl": "https://www.youtube.com/@vanmonggiao",
-      "playlistUrl": null,
-      "totalParts": 1,
-      "partsStr": "1 phần (Phần 1)",
-      "totalDurationSec": 12482,
-      "totalDurationStr": "3 giờ 28 phút",
-      "totalViews": 39,
-      "totalLikes": 2,
-      "review": "🎬 【Quái Vật Do Chính Tôi Sáng Tạo!】 🫙 Mọi chuyện bắt đầu khi con vẹt nuôi trong nhà rơi vào chiếc bình mua ở sạp ven đường rồi biến mất. Chiếc bình khơi mào một loạt thí nghiệm kỳ dị. Một đêm, anh bắt gặp con vịt mình nuôi suốt ba năm đang ngồi chơi game trước máy tính, mang gương mặt giống hệt anh. Anh gọi nó là Kẻ Bắt Chước, mã số 001. 🌑 Sinh vật tiếp.",
-      "genres": [
-        "Trò chơi / Phó bản"
-      ],
-      "thumbnail": "https://i2.ytimg.com/vi/auDAOpvBZEI/hqdefault.jpg",
-      "publishedAt": "2026-11-19T02:49:55+00:00",
-      "updatedAt": "2026-11-19T02:49:55+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 1",
-          "title": "Full Phần 1 | 【Quái Vật Do Chính Tôi Sáng Tạo!】",
-          "url": "https://www.youtube.com/watch?v=auDAOpvBZEI",
-          "id": "auDAOpvBZEI",
-          "duration": 12482,
-          "durationStr": "3:28:02",
-          "publishedAt": "2026-11-19T02:49:55+00:00",
-          "views": 39,
-          "likes": 2,
-          "isRedundant": false,
-          "channelId": "vanmonggiao",
-          "channelName": "Vân Mộng Studio"
-        }
-      ],
-      "channelIds": [
-        "vanmonggiao"
-      ],
-      "subGenres": []
     },
     {
       "id": "film_293",
