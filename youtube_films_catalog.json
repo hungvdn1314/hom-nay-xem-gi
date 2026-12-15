@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 9865,
+    "totalFilms": 9866,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-15T05:15:57.066922+00:00",
+    "lastUpdated": "2026-12-15T05:31:05.871699+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -282,7 +282,7 @@
       "id": "tieuhotutien",
       "name": "Tiểu Hồ Tu Tiên",
       "url": "https://www.youtube.com/@tieuhotutien",
-      "filmCount": 408
+      "filmCount": 409
     },
     {
       "id": "konreview",
@@ -310,6 +310,47 @@
     }
   ],
   "films": [
+    {
+      "id": "film_10135",
+      "title": "FULL 5H | Tu Vi Bị Phế, Ta Sở Hữu Thiên Địa Tạo Hóa Đỉnh!",
+      "channelId": "tieuhotutien",
+      "channelName": "Tiểu Hồ Tu Tiên",
+      "channelUrl": "https://www.youtube.com/@tieuhotutien",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 19710,
+      "totalDurationStr": "5 giờ 28 phút",
+      "totalViews": 16,
+      "totalLikes": 1,
+      "review": "Thiên tài Diệp Trần sở hữu huyết mạch Giao Long, nhưng lại bị công chúa Khánh Quốc Tô Ngạo Tuyết âm mưu hãm hại, khiến huyết mạch bị tước đoạt, tu vi tiêu tan. Diệp gia đứng trước nguy cơ sụp đổ. Vào thời khắc nguy cấp, Diệp Trần bất ngờ thức tỉnh Thiên Địa Tạo Hóa Đỉnh, một chí bảo có khả năng nâng cấp vạn vật. Từ đây, hắn bắt đầu hành trình nghịch...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Võ hiệp / Cổ trang"
+      ],
+      "subGenres": [
+        "Cung đấu / Triều đình / Cổ đại"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/VvotnWEv_wE/hqdefault.jpg",
+      "publishedAt": "2026-12-15T05:26:29.893610+00:00",
+      "updatedAt": "2026-12-15T05:26:29.893610+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "FULL 5H | Tu Vi Bị Phế, Ta Sở Hữu Thiên Địa Tạo Hóa Đỉnh!",
+          "url": "https://www.youtube.com/watch?v=VvotnWEv_wE",
+          "id": "VvotnWEv_wE",
+          "duration": 19710,
+          "durationStr": "5:28:30",
+          "publishedAt": "2026-12-15T05:26:29.893610+00:00",
+          "views": 16,
+          "likes": 1,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_519",
       "title": "Dẫn Theo Các Nhân Viên Quân Nhân Xông Vào Thế Giới Chó Mèo, Nơi Con Người Lại Bị Coi Là Thú Cưng",
