@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 9859,
+    "totalFilms": 9860,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-15T02:01:14.036036+00:00",
+    "lastUpdated": "2026-12-15T02:15:46.523243+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -130,7 +130,7 @@ window.FILMS_DATA = {
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 850
+      "filmCount": 851
     },
     {
       "id": "naophangtutien",
@@ -310,6 +310,47 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_10129",
+      "title": "10 GIỜ | Xuyên Không Thức Tỉnh Song Thiên Phú Nghịch Thiên, Không Ngờ Đệ Đệ Là Tiên Đế Chuyển Thế!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 35935,
+      "totalDurationStr": "9 giờ 58 phút",
+      "totalViews": 227,
+      "totalLikes": 14,
+      "review": "( Cảnh giới : 📌 Tóm Tắt Phim: 🔥 Vân Tình từ Địa Cầu xuyên không đến thế giới tu tiên, trải qua 19 năm tu luyện trong hang cổ, sở hữu Trọng Đồng thượng cổ và Hỗn Độn Đạo Thai với thiên phú vô cùng mạnh mẽ. 💎 Vốn tưởng sau khi xuất quan có thể trở thành đại ca bảo vệ các đệ đệ, hắn bất ngờ phát hiện một người đệ đệ của mình chính là Tiên Đế chuyển thế. Từ...",
+      "genres": [
+        "Tu tiên / Huyền huyễn",
+        "Xuyên không / Trọng sinh"
+      ],
+      "subGenres": [
+        "Kiếm tu / Tông môn / Cẩu đạo"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/wRp6QV_ZQwY/hqdefault.jpg",
+      "publishedAt": "2026-12-15T02:00:19+00:00",
+      "updatedAt": "2026-12-15T02:00:19+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "10 GIỜ | Xuyên Không Thức Tỉnh Song Thiên Phú Nghịch Thiên, Không Ngờ Đệ Đệ Là Tiên Đế Chuyển Thế!",
+          "url": "https://www.youtube.com/watch?v=wRp6QV_ZQwY",
+          "id": "wRp6QV_ZQwY",
+          "duration": 35935,
+          "durationStr": "9:58:55",
+          "publishedAt": "2026-12-15T02:00:19+00:00",
+          "views": 227,
+          "likes": 14,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_10128",
       "title": "P1-2 |【Kỳ Ngộ Của Tiểu Xà Tại Tần Lĩnh: Trọng Sinh Thành Rắn Nước, Khởi Đầu Với Chiến Lực Chỉ 0,5!】",
