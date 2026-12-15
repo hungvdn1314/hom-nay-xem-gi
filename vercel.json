@@ -1,6 +1,11 @@
 {
   "version": 2,
   "cleanUrls": true,
+  "git": {
+    "deploymentEnabled": {
+      "data": false
+    }
+  },
   "crons": [
     {
       "path": "/api/cron-update",
@@ -8,15 +13,6 @@
     }
   ],
   "headers": [
-    {
-      "source": "/(data\\.js|youtube_films_catalog\\.json)",
-      "headers": [
-        {
-          "key": "Cache-Control",
-          "value": "no-cache, no-store, must-revalidate"
-        }
-      ]
-    },
     {
       "source": "/(.*)",
       "headers": [

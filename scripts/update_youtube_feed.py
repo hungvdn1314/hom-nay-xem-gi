@@ -2107,27 +2107,42 @@ def main():
     do_repair_dates = "--repair-dates" in sys.argv
     do_fast = "--fast" in sys.argv
     do_full_scan = "--full-scan" in sys.argv
+    do_catalog_only = "--catalog-only" in sys.argv
+    catalog_arg_path = None
+    for idx, arg in enumerate(sys.argv[1:], start=1):
+        if arg == "--catalog-json" and idx + 1 < len(sys.argv):
+            catalog_arg_path = sys.argv[idx + 1]
+        elif arg.startswith("--catalog-json="):
+            catalog_arg_path = arg.split("=", 1)[1]
     do_repair_parts = "--repair-parts" in sys.argv or do_backfill or do_backfill_stats or do_clean_3d
     base_dir = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
     data_js_path = os.path.join(base_dir, "data.js")
     catalog_json_path = os.path.join(base_dir, "youtube_films_catalog.json")
+    minified_catalog_path = os.path.abspath(catalog_arg_path) if catalog_arg_path else os.path.join(base_dir, "catalog.json")
 
-    print(f"[{datetime.now().strftime('%Y-%m-%d %H:%M:%S')}] Starting YouTube Auto-Update (backfill={do_backfill}, backfill_stats={do_backfill_stats}, clean_3d={do_clean_3d}, prune_dead={do_prune_dead}, sync_groups={do_sync_groups}, repair_dates={do_repair_dates}, repair_parts={do_repair_parts})...")
+    print(f"[{datetime.now().strftime('%Y-%m-%d %H:%M:%S')}] Starting YouTube Auto-Update (backfill={do_backfill}, backfill_stats={do_backfill_stats}, clean_3d={do_clean_3d}, prune_dead={do_prune_dead}, sync_groups={do_sync_groups}, repair_dates={do_repair_dates}, repair_parts={do_repair_parts}, catalog_only={do_catalog_only})...")
 
-    if not os.path.exists(data_js_path):
-        print(f"[Error] data.js not found at {data_js_path}")
-        return
+    use_json_input = bool(catalog_arg_path and os.path.exists(minified_catalog_path)) or (
+        not os.path.exists(data_js_path) and os.path.exists(minified_catalog_path)
+    )
+    if use_json_input:
+        with open(minified_catalog_path, "r", encoding="utf-8") as f:
+            data = json.load(f)
+    else:
+        if not os.path.exists(data_js_path):
+            print(f"[Error] Neither catalog.json ({minified_catalog_path}) nor data.js ({data_js_path}) found")
+            return
 
-    with open(data_js_path, "r", encoding="utf-8") as f:
-        js_text = f.read()
+        with open(data_js_path, "r", encoding="utf-8") as f:
+            js_text = f.read()
 
-    start_idx = js_text.find("{")
-    end_idx = js_text.rfind("}")
-    if start_idx == -1 or end_idx == -1:
-        print("[Error] Could not parse window.FILMS_DATA from data.js")
-        return
+        start_idx = js_text.find("{")
+        end_idx = js_text.rfind("}")
+        if start_idx == -1 or end_idx == -1:
+            print("[Error] Could not parse window.FILMS_DATA from data.js")
+            return
 
-    data = json.loads(js_text[start_idx:end_idx + 1])
+        data = json.loads(js_text[start_idx:end_idx + 1])
     films = data.get("films", [])
     stats = data.get("stats", {})
 
@@ -2432,16 +2447,21 @@ def main():
     stats["lastUpdated"] = datetime.now(timezone.utc).isoformat()
     data["stats"] = stats
 
-    with open(data_js_path, "w", encoding="utf-8") as f:
-        f.write(f"window.FILMS_DATA = {json.dumps(data, ensure_ascii=False, indent=2)};\n")
-    print(f"[Auto-Update] Saved '{data_js_path}'.")
+    with open(minified_catalog_path, "w", encoding="utf-8") as f:
+        json.dump(data, f, ensure_ascii=False, separators=(",", ":"))
+    print(f"[Auto-Update] Saved minified '{minified_catalog_path}'.")
 
-    if os.path.exists(catalog_json_path):
-        with open(catalog_json_path, "w", encoding="utf-8") as f:
-            json.dump(data, f, ensure_ascii=False, indent=2)
-        print(f"[Auto-Update] Saved '{catalog_json_path}'.")
+    if not do_catalog_only:
+        with open(data_js_path, "w", encoding="utf-8") as f:
+            f.write(f"window.FILMS_DATA = {json.dumps(data, ensure_ascii=False, indent=2)};\n")
+        print(f"[Auto-Update] Saved '{data_js_path}'.")
 
-    bump_html_cache_version(base_dir)
+        if os.path.exists(catalog_json_path):
+            with open(catalog_json_path, "w", encoding="utf-8") as f:
+                json.dump(data, f, ensure_ascii=False, indent=2)
+            print(f"[Auto-Update] Saved '{catalog_json_path}'.")
+
+        bump_html_cache_version(base_dir)
     print(f"\n[Summary] Added {new_films_count} films, {new_parts_count} parts, repaired {repaired_count} films ({date_repaired_count} dates, pruned {pruned_count}), merged {merged_group_films} cross-group films, groups={len(channel_groups)}.")
 
 

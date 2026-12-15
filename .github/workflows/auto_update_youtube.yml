@@ -15,26 +15,49 @@ jobs:
     timeout-minutes: 10
 
     steps:
-      - name: Checkout repository
+      - name: Checkout main repository
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
 
       - name: Set up Python 3.11
         uses: actions/setup-python@v5
         with:
           python-version: '3.11'
 
-      - name: Run YouTube Auto-Update Engine
-        run: python scripts/update_youtube_feed.py
-
-      - name: Commit and push changes if catalog updated
+      - name: Fetch existing catalog from data branch
         run: |
-          git config --local user.email "github-actions[bot]@users.noreply.github.com"
-          git config --local user.name "github-actions[bot]"
-          if [ -n "$(git status --porcelain data.js)" ]; then
-            echo "New YouTube videos discovered! Committing changes..."
-            git add data.js youtube_films_catalog.json
-            git commit -m "chore(auto-update): sync latest YouTube episodes from 8 channels"
-            git push origin main
-          else
-            echo "No new YouTube videos found. Repository is already up to date."
+          if git fetch origin data --depth=1; then
+            git show origin/data:catalog.json > catalog.json
+          elif [ -f youtube_films_catalog.json ]; then
+            cp youtube_films_catalog.json catalog.json
           fi
+          BEFORE_SHA=$(sha256sum catalog.json | awk '{print $1}')
+          echo "BEFORE_SHA=$BEFORE_SHA" >> "$GITHUB_ENV"
+
+      - name: Run YouTube Auto-Update Engine (catalog-only)
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        run: python scripts/update_youtube_feed.py --catalog-json catalog.json --catalog-only
+
+      - name: Publish updated catalog to orphan data branch (Zero Vercel Deploy)
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          AFTER_SHA=$(sha256sum catalog.json | awk '{print $1}')
+          if [ "$AFTER_SHA" = "$BEFORE_SHA" ]; then
+            echo "No new YouTube videos found. Skipping data branch push."
+            exit 0
+          fi
+
+          echo "New YouTube videos discovered! Publishing minified catalog to branch 'data'..."
+          mkdir -p /tmp/data-publish
+          cp catalog.json /tmp/data-publish/catalog.json
+          cd /tmp/data-publish
+          git init -b data
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git config user.name "github-actions[bot]"
+          git add catalog.json
+          git commit -m "chore(data): sync latest YouTube 3D catalog"
+          git remote add origin "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          git push --force origin data:data

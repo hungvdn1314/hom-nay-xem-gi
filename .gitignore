@@ -23,3 +23,8 @@ __pycache__/
 
 # Logs
 *.log
+
+# Generated catalog data (stored on 'data' branch)
+catalog.json
+data.js
+youtube_films_catalog.json

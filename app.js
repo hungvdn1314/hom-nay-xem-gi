@@ -70,19 +70,77 @@
   // -------------------------------------------------------------------------
   // INITIALIZATION
   // -------------------------------------------------------------------------
-  document.addEventListener('DOMContentLoaded', () => {
-    cacheDomElements();
-    loadStoredData();
+  const CATALOG_REMOTE_URLS = [
+    'https://raw.githubusercontent.com/hungvdn1314/hom-nay-xem-gi/data/catalog.json',
+    'https://cdn.jsdelivr.net/gh/hungvdn1314/hom-nay-xem-gi@data/catalog.json'
+  ];
+
+  async function loadCatalogData() {
+    if (window.FILMS_DATA && Array.isArray(window.FILMS_DATA.films)) {
+      return window.FILMS_DATA;
+    }
+
+    const host = window.location.hostname || '';
+    const isLocal = host === 'localhost' || host === '127.0.0.1';
+    const sources = isLocal
+      ? ['./catalog.json', './youtube_films_catalog.json', ...CATALOG_REMOTE_URLS]
+      : [...CATALOG_REMOTE_URLS, './catalog.json'];
+
+    for (const url of sources) {
+      try {
+        const resp = await fetch(url, { cache: 'default' });
+        if (!resp.ok) continue;
+        const data = await resp.json();
+        if (data && Array.isArray(data.films)) {
+          window.FILMS_DATA = data;
+          return data;
+        }
+      } catch (err) {}
+    }
+
+    if (el.feedCountSummary) {
+      el.feedCountSummary.textContent = 'Lỗi tải dữ liệu';
+    }
+    if (el.cardsWidescreenGrid) {
+      el.cardsWidescreenGrid.innerHTML = `
+        <div class="empty-state-box">
+          <div class="empty-state-icon" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+          </div>
+          <p class="empty-state-title">Không thể tải kho phim</p>
+          <p class="empty-state-sub">Kết nối tới kho dữ liệu tạm thời gián đoạn. Vui lòng thử tải lại.</p>
+          <button type="button" class="empty-state-reset-btn" id="btnRetryCatalog">Thử tải lại</button>
+        </div>
+      `;
+      document.getElementById('btnRetryCatalog')?.addEventListener('click', () => {
+        bootCatalogFlow();
+      });
+    }
+    return null;
+  }
+
+  async function bootCatalogFlow() {
+    if (el.feedCountSummary) {
+      el.feedCountSummary.textContent = 'Đang tải kho phim...';
+    }
+    const loaded = await loadCatalogData();
+    if (!loaded) return;
     normalizeAndIngestData();
-    setupProgressiveEnhancements();
     setupNotificationsEngine();
-    setupEventListeners();
     renderSidebar();
     renderMobileChips();
     applyFiltersAndRender(1);
     renderContinueShelf();
     applyDeepLinkFromUrl();
     syncLiveYouTubeFeed();
+  }
+
+  document.addEventListener('DOMContentLoaded', async () => {
+    cacheDomElements();
+    loadStoredData();
+    setupProgressiveEnhancements();
+    setupEventListeners();
+    await bootCatalogFlow();
   });
 
   function isOverlayOpen() {
