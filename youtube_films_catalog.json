@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 9873,
+    "totalFilms": 9874,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-15T10:00:45.132236+00:00",
+    "lastUpdated": "2026-12-15T10:15:45.896880+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -130,7 +130,7 @@
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 858
+      "filmCount": 859
     },
     {
       "id": "naophangtutien",
@@ -310,6 +310,47 @@
     }
   ],
   "films": [
+    {
+      "id": "film_10143",
+      "title": "18 GIỜ 03 THỎA MÃN | Bị Kéo Vào Trò Chơi Kinh Dị - Dùng Trí Tuệ Phá Giải Vòng Lặp Tử Vong!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 65017,
+      "totalDurationStr": "18 giờ 03 phút",
+      "totalViews": 268,
+      "totalLikes": 29,
+      "review": "( Cảnh giới : 📌 Tóm Tắt Phim: Mê Lâu 🔥 Nam chính vốn là một nhân viên nhà tang lễ bình thường. Sau khi tỉnh dậy trong một căn nhà xa lạ, hắn phát hiện mình đã bị kéo vào trò chơi kinh dị với những quy tắc sinh tử nghiêm ngặt. ⏳ Mắc kẹt trong vòng lặp tử vong, mỗi lần thất bại đều khiến số cơ hội sống sót giảm đi. Hắn buộc phải quan sát từng chi tiết, thu...",
+      "genres": [
+        "Quỷ dị / Linh dị",
+        "Trò chơi / Phó bản"
+      ],
+      "subGenres": [
+        "Quy tắc quái đàm / Kinh dị"
+      ],
+      "thumbnail": "https://i4.ytimg.com/vi/SIR5LdCZqzk/hqdefault.jpg",
+      "publishedAt": "2026-12-15T10:00:23+00:00",
+      "updatedAt": "2026-12-15T10:00:23+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "18 GIỜ 03 THỎA MÃN | Bị Kéo Vào Trò Chơi Kinh Dị - Dùng Trí Tuệ Phá Giải Vòng Lặp Tử Vong!",
+          "url": "https://www.youtube.com/watch?v=SIR5LdCZqzk",
+          "id": "SIR5LdCZqzk",
+          "duration": 65017,
+          "durationStr": "18:03:37",
+          "publishedAt": "2026-12-15T10:00:23+00:00",
+          "views": 268,
+          "likes": 29,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_10142",
       "title": "7 GIỜ 30 | Biết Trước 10 Ngày Sẽ Xuyên Không, Ta Mang Cả Kho Quân Hỏa Về Cổ Đại Lập Vương Triều!",
@@ -3305,7 +3346,7 @@
       "thumbnail": "https://i1.ytimg.com/vi/haQoJCNovKE/hqdefault.jpg",
       "publishedAt": "2026-12-14T10:12:40+00:00",
       "updatedAt": "2026-12-14T10:12:40+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
