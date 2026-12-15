@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 9864,
+    "totalFilms": 9865,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-15T05:01:12.687459+00:00",
+    "lastUpdated": "2026-12-15T05:15:57.066922+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -130,7 +130,7 @@ window.FILMS_DATA = {
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 853
+      "filmCount": 854
     },
     {
       "id": "naophangtutien",
@@ -180,7 +180,7 @@ window.FILMS_DATA = {
       "id": "vananhstudio",
       "name": "Vạn Ảnh Studio",
       "url": "https://www.youtube.com/@vananhanhstudio",
-      "filmCount": 226,
+      "filmCount": 227,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -310,6 +310,106 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_519",
+      "title": "Dẫn Theo Các Nhân Viên Quân Nhân Xông Vào Thế Giới Chó Mèo, Nơi Con Người Lại Bị Coi Là Thú Cưng",
+      "channelId": "vanmonggiao",
+      "channelName": "Vân Mộng Studio",
+      "channelUrl": "https://www.youtube.com/@vanmonggiao",
+      "playlistUrl": null,
+      "totalParts": 2,
+      "partsStr": "2 phần",
+      "totalDurationSec": 20229,
+      "totalDurationStr": "5 giờ 37 phút",
+      "totalViews": 802,
+      "totalLikes": 23,
+      "review": "🎬 【Dẫn Theo Các Nhân Viên Quân Nhân Xông Vào Thế Giới Chó Mèo, Nơi Con Người Lại Bị Coi Là Thú Cưng!】 🐾 Lý Tiêu Nhĩ dẫn theo nhóm nhân viên là quân nhân trở lại dị giới. Ở đây, chó mèo mới là chủ, còn con người lại bị xem là thú cưng! Giữa tình cảnh trớ trêu đó, cô nhìn ra cơ hội làm ăn từ chính những thứ cư dân nơi đây chê là đồ bỏ đi. 💰 Ban đầu, Tiêu.",
+      "genres": [
+        "Ngự thú / Tiến hóa",
+        "Xuyên không / Trọng sinh"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/9qrMrm3EUgE/hqdefault.jpg",
+      "publishedAt": "2026-11-15T00:00:00+00:00",
+      "updatedAt": "2026-12-15T05:13:01+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "P1 |Dẫn Theo Các Nhân Viên Quân Nhân Xông Vào Thế Giới Chó Mèo, Nơi Con Người Lại Bị Coi Là Thú Cưng",
+          "url": "https://www.youtube.com/watch?v=9qrMrm3EUgE",
+          "id": "9qrMrm3EUgE",
+          "duration": 8119,
+          "durationStr": "2:15:19",
+          "publishedAt": "2026-11-15T00:00:00+00:00",
+          "views": 797,
+          "likes": 22,
+          "isRedundant": false,
+          "channelId": "vanmonggiao",
+          "channelName": "Vân Mộng Studio"
+        },
+        {
+          "index": 2,
+          "label": "Phần 3",
+          "title": "P3 |Dẫn Theo Các Nhân Viên Quân Nhân Xông Vào Thế Giới Chó Mèo, Nơi Con Người Lại Bị Coi Là Thú Cưng",
+          "url": "https://www.youtube.com/watch?v=g0of-eJeoDM",
+          "id": "g0of-eJeoDM",
+          "duration": 12110,
+          "durationStr": "3:21:50",
+          "publishedAt": "2026-12-15T05:13:01+00:00",
+          "views": 5,
+          "likes": 1,
+          "isRedundant": false,
+          "channelId": "vananhstudio",
+          "channelName": "Vạn Ảnh Studio"
+        }
+      ],
+      "channelIds": [
+        "vanmonggiao",
+        "vananhstudio"
+      ],
+      "subGenres": []
+    },
+    {
+      "id": "film_10134",
+      "title": "11 GIỜ 29 THỎA MÃN | Lau Tượng Thần, Được Hắc Bạch Vô Thường Thu Nhận Làm Người Đi Âm!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 41381,
+      "totalDurationStr": "11 giờ 29 phút",
+      "totalViews": 386,
+      "totalLikes": 39,
+      "review": "( Cảnh giới : 📌 Tóm Tắt Phim: 🔥 Lâm Triệt vốn là một thanh niên thất nghiệp, vô tình đi ngang qua ngôi miếu đổ nát và giúp lau chùi tượng thần. Không ngờ hành động tốt bụng này lại giúp hắn kết duyên với Hắc Bạch Vô Thường. 👻 Được hai vị âm thần thu nhận, Lâm Triệt trở thành người đi âm, sở hữu khả năng xuất hồn xuống địa phủ và thiên nhãn nhìn thấu công...",
+      "genres": [
+        "Hoạt hình 3D Chọn Lọc"
+      ],
+      "subGenres": [
+        "Đạo sĩ / Trừ tà / Đạo mộ"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/4rh_JOfrpCs/hqdefault.jpg",
+      "publishedAt": "2026-12-15T05:00:26+00:00",
+      "updatedAt": "2026-12-15T05:00:26+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "11 GIỜ 29 THỎA MÃN | Lau Tượng Thần, Được Hắc Bạch Vô Thường Thu Nhận Làm Người Đi Âm!",
+          "url": "https://www.youtube.com/watch?v=4rh_JOfrpCs",
+          "id": "4rh_JOfrpCs",
+          "duration": 41381,
+          "durationStr": "11:29:41",
+          "publishedAt": "2026-12-15T05:00:26+00:00",
+          "views": 386,
+          "likes": 39,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_10133",
       "title": "FULL 9H | Người Khác Tranh Đoạt Cơ Duyên, Ta Nhặt Phế Phẩm Để Tu Tiên!",
@@ -3129,7 +3229,7 @@ window.FILMS_DATA = {
         }
       ],
       "updatedAt": "2026-12-14T05:05:41+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "publishedAt": "2026-10-28T00:00:00+00:00",
       "totalViews": 6749,
       "totalLikes": 148,
@@ -100609,50 +100709,6 @@ window.FILMS_DATA = {
         "Đô thị âm nhạc / Showbiz",
         "Phản diện / Đọc tâm / Hài hước"
       ]
-    },
-    {
-      "id": "film_519",
-      "title": "Dẫn Theo Các Nhân Viên Quân Nhân Xông Vào Thế Giới Chó Mèo, Nơi Con Người Lại Bị Coi Là Thú Cưng",
-      "channelId": "vanmonggiao",
-      "channelName": "Vân Mộng Studio",
-      "channelUrl": "https://www.youtube.com/@vanmonggiao",
-      "playlistUrl": null,
-      "totalParts": 1,
-      "partsStr": "1 phần (Phần 1)",
-      "totalDurationSec": 8119,
-      "totalDurationStr": "2 giờ 15 phút",
-      "totalViews": 797,
-      "totalLikes": 22,
-      "review": "🎬 【Dẫn Theo Các Nhân Viên Quân Nhân Xông Vào Thế Giới Chó Mèo, Nơi Con Người Lại Bị Coi Là Thú Cưng!】 🐾 Lý Tiêu Nhĩ dẫn theo nhóm nhân viên là quân nhân trở lại dị giới. Ở đây, chó mèo mới là chủ, còn con người lại bị xem là thú cưng! Giữa tình cảnh trớ trêu đó, cô nhìn ra cơ hội làm ăn từ chính những thứ cư dân nơi đây chê là đồ bỏ đi. 💰 Ban đầu, Tiêu.",
-      "genres": [
-        "Ngự thú / Tiến hóa",
-        "Xuyên không / Trọng sinh"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/9qrMrm3EUgE/hqdefault.jpg",
-      "publishedAt": "2026-11-15T00:00:00+00:00",
-      "updatedAt": "2026-11-15T00:00:00+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 1",
-          "title": "P1 |Dẫn Theo Các Nhân Viên Quân Nhân Xông Vào Thế Giới Chó Mèo, Nơi Con Người Lại Bị Coi Là Thú Cưng",
-          "url": "https://www.youtube.com/watch?v=9qrMrm3EUgE",
-          "id": "9qrMrm3EUgE",
-          "duration": 8119,
-          "durationStr": "2:15:19",
-          "publishedAt": "2026-11-15T00:00:00+00:00",
-          "views": 797,
-          "likes": 22,
-          "isRedundant": false,
-          "channelId": "vanmonggiao",
-          "channelName": "Vân Mộng Studio"
-        }
-      ],
-      "channelIds": [
-        "vanmonggiao"
-      ],
-      "subGenres": []
     },
     {
       "id": "film_521",
