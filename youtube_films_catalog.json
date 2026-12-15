@@ -6,7 +6,7 @@
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-15T05:45:36.756859+00:00",
+    "lastUpdated": "2026-12-15T06:00:48.903468+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -310,6 +310,97 @@
     }
   ],
   "films": [
+    {
+      "id": "film_452",
+      "title": "Xuyên Thành Thiếu Gia Phản Diện Tóc Vàng Tôi Cố Gắng Tẩy Trắng Chỉ Để Sống Sót",
+      "channelId": "mycherrysub",
+      "channelName": "MyCherrySub",
+      "channelUrl": "https://www.youtube.com/@MyCherrySub",
+      "playlistUrl": null,
+      "totalParts": 4,
+      "partsStr": "4 phần",
+      "totalDurationSec": 54998,
+      "totalDurationStr": "15 giờ 16 phút",
+      "totalViews": 361936,
+      "totalLikes": 408,
+      "review": "Xuyên Thành Thiếu Gia Phản Diện Tóc Vàng Tôi Cố Gắng Tẩy Trắng Chỉ Để Sống Sót — Tuyển tập hoạt hình 3D đặc sắc từ kênh MyCherrySub.",
+      "genres": [
+        "Đô thị / Ngôn tình"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/RkTk78mMaJo/hqdefault.jpg",
+      "publishedAt": "2026-11-06T12:13:08.816345+00:00",
+      "updatedAt": "2026-12-15T05:49:28.243333+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "[Full 1] Xuyên Thành Thiếu Gia Phản Diện Tóc Vàng Tôi Cố Gắng Tẩy Trắng Chỉ Để Sống Sót| MyCherrySub",
+          "url": "https://www.youtube.com/watch?v=RkTk78mMaJo",
+          "id": "RkTk78mMaJo",
+          "duration": 15333,
+          "durationStr": "4:15:33",
+          "publishedAt": "2026-11-06T12:13:08.816345+00:00",
+          "views": 280000,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "mycherrysub",
+          "channelName": "MyCherrySub"
+        },
+        {
+          "index": 2,
+          "label": "Phần 2",
+          "title": "[Full 2] Xuyên Thành Thiếu Gia Phản Diện Tóc Vàng Tôi Cố Gắng Tẩy Trắng Chỉ Để Sống Sót| MyCherrySub",
+          "url": "https://www.youtube.com/watch?v=yqhvztTO2PI",
+          "id": "yqhvztTO2PI",
+          "duration": 14221,
+          "durationStr": "3:57:01",
+          "publishedAt": "2026-11-16T03:02:07+00:00",
+          "views": 69000,
+          "likes": 0,
+          "isRedundant": false,
+          "channelId": "mycherrysub",
+          "channelName": "MyCherrySub"
+        },
+        {
+          "index": 3,
+          "label": "Phần 3",
+          "title": "[Full 3] Xuyên Thành Thiếu Gia Phản Diện Tóc Vàng Tôi Cố Gắng Tẩy Trắng Chỉ Để Sống Sót| MyCherrySub",
+          "url": "https://www.youtube.com/watch?v=6G6zICmTBI0",
+          "id": "6G6zICmTBI0",
+          "duration": 14158,
+          "durationStr": "3:55:58",
+          "publishedAt": "2026-11-23T12:50:18+00:00",
+          "views": 12792,
+          "likes": 382,
+          "isRedundant": false,
+          "channelId": "mycherrysub2",
+          "channelName": "Bản Tin Cherry"
+        },
+        {
+          "index": 4,
+          "label": "Phần 4",
+          "title": "[Full 4] Xuyên Thành Thiếu Gia Phản Diện Tóc Vàng Tôi Cố Gắng Tẩy Trắng Chỉ Để Sống Sót| MyCherrySub",
+          "url": "https://www.youtube.com/watch?v=3Fk9usvrA_Q",
+          "id": "3Fk9usvrA_Q",
+          "duration": 11286,
+          "durationStr": "3:08:06",
+          "publishedAt": "2026-12-15T05:49:28.243333+00:00",
+          "views": 144,
+          "likes": 26,
+          "isRedundant": false,
+          "channelId": "mycherrysub",
+          "channelName": "MyCherrySub"
+        }
+      ],
+      "channelIds": [
+        "mycherrysub",
+        "mycherrysub2"
+      ],
+      "subGenres": [
+        "Phản diện / Đọc tâm / Hài hước"
+      ]
+    },
     {
       "id": "film_10135",
       "title": "FULL 5H | Tu Vi Bị Phế, Ta Sở Hữu Thiên Địa Tạo Hóa Đỉnh!",
@@ -3144,7 +3235,7 @@
       "thumbnail": "https://i.ytimg.com/vi/u6EzFMkpTTk/hqdefault.jpg",
       "publishedAt": "2026-12-14T06:00:21+00:00",
       "updatedAt": "2026-12-14T06:00:21+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -67291,82 +67382,6 @@
       ],
       "subGenres": [
         "Toàn dân chuyển chức / Lãnh chúa"
-      ]
-    },
-    {
-      "id": "film_452",
-      "title": "Xuyên Thành Thiếu Gia Phản Diện Tóc Vàng Tôi Cố Gắng Tẩy Trắng Chỉ Để Sống Sót",
-      "channelId": "mycherrysub",
-      "channelName": "MyCherrySub",
-      "channelUrl": "https://www.youtube.com/@MyCherrySub",
-      "playlistUrl": null,
-      "totalParts": 3,
-      "partsStr": "3 phần",
-      "totalDurationSec": 43712,
-      "totalDurationStr": "12 giờ 08 phút",
-      "totalViews": 361792,
-      "totalLikes": 382,
-      "review": "Xuyên Thành Thiếu Gia Phản Diện Tóc Vàng Tôi Cố Gắng Tẩy Trắng Chỉ Để Sống Sót — Tuyển tập hoạt hình 3D đặc sắc từ kênh MyCherrySub.",
-      "genres": [
-        "Đô thị / Ngôn tình"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/RkTk78mMaJo/hqdefault.jpg",
-      "publishedAt": "2026-11-06T12:13:08.816345+00:00",
-      "updatedAt": "2026-11-23T12:50:18+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 1",
-          "title": "[Full 1] Xuyên Thành Thiếu Gia Phản Diện Tóc Vàng Tôi Cố Gắng Tẩy Trắng Chỉ Để Sống Sót| MyCherrySub",
-          "url": "https://www.youtube.com/watch?v=RkTk78mMaJo",
-          "id": "RkTk78mMaJo",
-          "duration": 15333,
-          "durationStr": "4:15:33",
-          "publishedAt": "2026-11-06T12:13:08.816345+00:00",
-          "views": 280000,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "mycherrysub",
-          "channelName": "MyCherrySub"
-        },
-        {
-          "index": 2,
-          "label": "Phần 2",
-          "title": "[Full 2] Xuyên Thành Thiếu Gia Phản Diện Tóc Vàng Tôi Cố Gắng Tẩy Trắng Chỉ Để Sống Sót| MyCherrySub",
-          "url": "https://www.youtube.com/watch?v=yqhvztTO2PI",
-          "id": "yqhvztTO2PI",
-          "duration": 14221,
-          "durationStr": "3:57:01",
-          "publishedAt": "2026-11-16T03:02:07+00:00",
-          "views": 69000,
-          "likes": 0,
-          "isRedundant": false,
-          "channelId": "mycherrysub",
-          "channelName": "MyCherrySub"
-        },
-        {
-          "index": 3,
-          "label": "Phần 3",
-          "title": "[Full 3] Xuyên Thành Thiếu Gia Phản Diện Tóc Vàng Tôi Cố Gắng Tẩy Trắng Chỉ Để Sống Sót| MyCherrySub",
-          "url": "https://www.youtube.com/watch?v=6G6zICmTBI0",
-          "id": "6G6zICmTBI0",
-          "duration": 14158,
-          "durationStr": "3:55:58",
-          "publishedAt": "2026-11-23T12:50:18+00:00",
-          "views": 12792,
-          "likes": 382,
-          "isRedundant": false,
-          "channelId": "mycherrysub2",
-          "channelName": "Bản Tin Cherry"
-        }
-      ],
-      "channelIds": [
-        "mycherrysub",
-        "mycherrysub2"
-      ],
-      "subGenres": [
-        "Phản diện / Đọc tâm / Hài hước"
       ]
     },
     {
