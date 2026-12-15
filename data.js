@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 9872,
+    "totalFilms": 9873,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-15T09:00:42.337667+00:00",
+    "lastUpdated": "2026-12-15T09:15:54.118016+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -130,7 +130,7 @@ window.FILMS_DATA = {
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 857
+      "filmCount": 858
     },
     {
       "id": "naophangtutien",
@@ -310,6 +310,49 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_10142",
+      "title": "7 GIỜ 30 | Biết Trước 10 Ngày Sẽ Xuyên Không, Ta Mang Cả Kho Quân Hỏa Về Cổ Đại Lập Vương Triều!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 27011,
+      "totalDurationStr": "7 giờ 30 phút",
+      "totalViews": 160,
+      "totalLikes": 11,
+      "review": "( Cảnh giới : 📌 Tóm Tắt Phim: 🔥 Trần Nam vốn là một nhân viên công ty thường xuyên bị cấp trên chèn ép. Không ngờ một ngày nọ, lão tổ tông bất ngờ báo mộng, giao cho hắn nhiệm vụ khôi phục vương triều tại một thế giới cổ đại. 💎 Được ban tặng không gian trữ vật khổng lồ cùng 10 ngày chuẩn bị, Trần Nam quyết định tích trữ vật tư, trang bị và công nghệ hiện...",
+      "genres": [
+        "Võ hiệp / Cổ trang",
+        "Xuyên không / Trọng sinh"
+      ],
+      "subGenres": [
+        "Cung đấu / Triều đình / Cổ đại",
+        "Kỷ băng hà / Thiên tai",
+        "Kiếm tu / Tông môn / Cẩu đạo"
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/5F-2AADSHns/hqdefault.jpg",
+      "publishedAt": "2026-12-15T09:00:38+00:00",
+      "updatedAt": "2026-12-15T09:00:38+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "7 GIỜ 30 | Biết Trước 10 Ngày Sẽ Xuyên Không, Ta Mang Cả Kho Quân Hỏa Về Cổ Đại Lập Vương Triều!",
+          "url": "https://www.youtube.com/watch?v=5F-2AADSHns",
+          "id": "5F-2AADSHns",
+          "duration": 27011,
+          "durationStr": "7:30:11",
+          "publishedAt": "2026-12-15T09:00:38+00:00",
+          "views": 160,
+          "likes": 11,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_9878",
       "title": "PHẦN 3 | THIÊN MẠC LIVESTREAM: CỔ NHÂN XUYÊN KHÔNG ĐẾN NHÀ TA – CẢ ĐẠI MINH CÙNG XEM LẠI LỊCH SỬ!",
