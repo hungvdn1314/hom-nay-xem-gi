@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 9866,
+    "totalFilms": 9867,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-15T06:00:48.903468+00:00",
+    "lastUpdated": "2026-12-15T06:15:34.114443+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -130,7 +130,7 @@
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 854
+      "filmCount": 855
     },
     {
       "id": "naophangtutien",
@@ -310,6 +310,47 @@
     }
   ],
   "films": [
+    {
+      "id": "film_10136",
+      "title": "11 GIỜ 39 THỎA MÃN | Bị Ép Khế Ước Cóc Ghẻ, Thức Tỉnh Hệ Thống Thôn Phệ Tiến Hóa!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 41997,
+      "totalDurationStr": "11 giờ 39 phút",
+      "totalViews": 212,
+      "totalLikes": 13,
+      "review": "( Cảnh giới : 📌 Tóm Tắt Phim: Từ Cóc Phế Vật Bắt Đầu Thành Thần 🔥 Lý Mạt vốn là thiên tài ngự thú sở hữu chỉ số linh lực 99,99. Không ngờ vì bị kẻ khác hãm hại, hắn buộc phải khế ước với một con cóc phẩm chất phế thiết, khiến tiền đồ tưởng chừng bị hủy hoại hoàn toàn. 💔 Bạn gái chia tay, bạn thân phản bội, nhà trường tước đoạt tài nguyên, ngay cả cha...",
+      "genres": [
+        "Ngự thú / Tiến hóa",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "subGenres": [
+        "Tiến hóa quái thú / Ngự thú"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/wUHtCf98SnY/hqdefault.jpg",
+      "publishedAt": "2026-12-15T06:01:19.561837+00:00",
+      "updatedAt": "2026-12-15T06:01:19.561837+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "11 GIỜ 39 THỎA MÃN | Bị Ép Khế Ước Cóc Ghẻ, Thức Tỉnh Hệ Thống Thôn Phệ Tiến Hóa!",
+          "url": "https://www.youtube.com/watch?v=wUHtCf98SnY",
+          "id": "wUHtCf98SnY",
+          "duration": 41997,
+          "durationStr": "11:39:57",
+          "publishedAt": "2026-12-15T06:01:19.561837+00:00",
+          "views": 212,
+          "likes": 13,
+          "isRedundant": false
+        }
+      ]
+    },
     {
       "id": "film_452",
       "title": "Xuyên Thành Thiếu Gia Phản Diện Tóc Vàng Tôi Cố Gắng Tẩy Trắng Chỉ Để Sống Sót",
