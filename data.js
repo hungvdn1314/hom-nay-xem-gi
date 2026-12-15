@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 9870,
+    "totalFilms": 9871,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-15T08:01:19.501669+00:00",
+    "lastUpdated": "2026-12-15T08:16:03.910689+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -194,7 +194,7 @@ window.FILMS_DATA = {
       "id": "mianhstudio",
       "name": "Mị Ảnh Studio",
       "url": "https://www.youtube.com/@M%E1%BB%8B%E1%BA%A2nhStudio",
-      "filmCount": 44,
+      "filmCount": 45,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -311,6 +311,44 @@ window.FILMS_DATA = {
   ],
   "films": [
     {
+      "id": "film_10140",
+      "title": "【Gặp Gỡ Định Mệnh Nơi Đảo Ngọt Ngào: Cô Gái Ấm Áp Chữa Lành Trái Tim Thiếu Gia Lạnh Lùng!】",
+      "channelId": "mianhstudio",
+      "channelName": "Mị Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@M%E1%BB%8B%E1%BA%A2nhStudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 8301,
+      "totalDurationStr": "2 giờ 18 phút",
+      "totalViews": 1,
+      "totalLikes": 0,
+      "review": "🎬 【Gặp Gỡ Định Mệnh Nơi Đảo Ngọt Ngào: Cô Gái Ấm Áp Chữa Lành Trái Tim Thiếu Gia Lạnh Lùng!】 🌸🏝️ Trên hòn đảo xinh đẹp và bình yên, một cuộc gặp gỡ tình cờ đã kết nối hai con người có tính cách hoàn toàn trái ngược. Nàng là cô gái ấm áp, dịu dàng và tràn đầy sức sống, còn chàng là vị thiếu gia lạnh lùng luôn khép kín trái tim mình. Sự chân thành cùng...",
+      "genres": [
+        "Đô thị / Ngôn tình"
+      ],
+      "subGenres": [],
+      "thumbnail": "https://i2.ytimg.com/vi/9oHCAZgWkIo/hqdefault.jpg",
+      "publishedAt": "2026-12-15T08:05:50+00:00",
+      "updatedAt": "2026-12-15T08:05:50+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "【Gặp Gỡ Định Mệnh Nơi Đảo Ngọt Ngào: Cô Gái Ấm Áp Chữa Lành Trái Tim Thiếu Gia Lạnh Lùng!】",
+          "url": "https://www.youtube.com/watch?v=9oHCAZgWkIo",
+          "id": "9oHCAZgWkIo",
+          "duration": 8301,
+          "durationStr": "2:18:21",
+          "publishedAt": "2026-12-15T08:05:50+00:00",
+          "views": 1,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
       "id": "film_10139",
       "title": "17 GIỜ 53 THỎA MÃN | Xuyên Không Thành Hoàng Tử Ăn Chơi, Đến Biên Quan Xây Dựng Thế Lực Riêng!",
       "channelId": "2ksub",
@@ -321,8 +359,8 @@ window.FILMS_DATA = {
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 64419,
       "totalDurationStr": "17 giờ 53 phút",
-      "totalViews": 0,
-      "totalLikes": 1,
+      "totalViews": 302,
+      "totalLikes": 21,
       "review": "( Cảnh giới : 📌 Tóm Tắt Phim: Đại Hạ Lục Hoàng Tử 🔥 Cao Bình bất ngờ xuyên không thành Lục hoàng tử Đại Hạ, một hoàng tử nổi tiếng ngang ngược. Trong khi các hoàng huynh e ngại chiến sự biên cương, hắn lại chủ động xin đến Trấn Bắc Thành nhậm chức. 👑 Được phụ hoàng phong Quận vương, ban phong địa, bạc trắng và thân vệ, Cao Bình quyết tâm xây dựng cơ...",
       "genres": [
         "Võ hiệp / Cổ trang",
@@ -345,8 +383,8 @@ window.FILMS_DATA = {
           "duration": 64419,
           "durationStr": "17:53:39",
           "publishedAt": "2026-12-15T08:00:01+00:00",
-          "views": 0,
-          "likes": 1,
+          "views": 302,
+          "likes": 21,
           "isRedundant": false
         }
       ]
