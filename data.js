@@ -1,12 +1,12 @@
 window.FILMS_DATA = {
   "stats": {
-    "totalFilms": 9861,
+    "totalFilms": 9862,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-15T03:45:40.743402+00:00",
+    "lastUpdated": "2026-12-15T04:00:46.594280+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -172,7 +172,7 @@ window.FILMS_DATA = {
       "id": "nhatanhstudio",
       "name": "Nhật Ảnh Studio",
       "url": "https://www.youtube.com/@StudioCitraMentari",
-      "filmCount": 49,
+      "filmCount": 50,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -194,7 +194,7 @@ window.FILMS_DATA = {
       "id": "mianhstudio",
       "name": "Mị Ảnh Studio",
       "url": "https://www.youtube.com/@M%E1%BB%8B%E1%BA%A2nhStudio",
-      "filmCount": 43,
+      "filmCount": 44,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -310,6 +310,105 @@ window.FILMS_DATA = {
     }
   ],
   "films": [
+    {
+      "id": "film_10131",
+      "title": "【Quỷ Dị Phục Tô: Ta Ngủ Say Nhiều Năm Trong Bí Cảnh, Bất Ngờ Được Cháu Gái Đánh Thức!】",
+      "channelId": "mianhstudio",
+      "channelName": "Mị Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@M%E1%BB%8B%E1%BA%A2nhStudio",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 9677,
+      "totalDurationStr": "2 giờ 41 phút",
+      "totalViews": 7,
+      "totalLikes": 1,
+      "review": "🎬 【Quỷ Dị Phục Tô: Ta Ngủ Say Nhiều Năm Trong Bí Cảnh, Bất Ngờ Được Cháu Gái Đánh Thức!】 👻⚡ Sau nhiều năm ngủ say trong bí cảnh, nhân vật chính bất ngờ được cháu gái đánh thức đúng vào thời đại quỷ dị phục tô! Thế giới bên ngoài đã thay đổi, những tồn tại siêu nhiên đáng sợ lần lượt xuất hiện, khiến nhân gian đối mặt với vô số hiểm nguy. Sự thức tỉnh của...",
+      "genres": [
+        "Quỷ dị / Linh dị",
+        "Hệ thống / Thức tỉnh"
+      ],
+      "subGenres": [],
+      "thumbnail": "https://i1.ytimg.com/vi/h6fk7d-0Vys/hqdefault.jpg",
+      "publishedAt": "2026-12-15T03:51:00+00:00",
+      "updatedAt": "2026-12-15T03:51:00+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "【Quỷ Dị Phục Tô: Ta Ngủ Say Nhiều Năm Trong Bí Cảnh, Bất Ngờ Được Cháu Gái Đánh Thức!】",
+          "url": "https://www.youtube.com/watch?v=h6fk7d-0Vys",
+          "id": "h6fk7d-0Vys",
+          "duration": 9677,
+          "durationStr": "2:41:17",
+          "publishedAt": "2026-12-15T03:51:00+00:00",
+          "views": 7,
+          "likes": 1,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_10112",
+      "title": "【Sinh Tồn Trên Đoàn Tàu Vô Hạn: Ta Dựa Vào Khế Ước Để Cướp Đoạt Vô Hạn, Ta Chính Là Quân Vương!】",
+      "channelId": "mianhstudio",
+      "channelName": "Mị Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@M%E1%BB%8B%E1%BA%A2nhStudio",
+      "playlistUrl": null,
+      "totalParts": 2,
+      "partsStr": "2 phần",
+      "totalDurationSec": 18661,
+      "totalDurationStr": "5 giờ 11 phút",
+      "totalViews": 21,
+      "totalLikes": 1,
+      "review": "🎬 【Sinh Tồn Trên Đoàn Tàu Vô Hạn: Ta Dựa Vào Khế Ước Để Cướp Đoạt Vô Hạn, Ta Chính Là Quân Vương!】 🚂⚔️ Khi cuộc chiến sinh tồn trên đoàn tàu vô hạn bắt đầu, tất cả đều phải đối mặt với những thử thách khắc nghiệt, nguồn tài nguyên khan hiếm và hiểm nguy khó lường. Trong khi những người khác chật vật tìm cách sống sót, nhân vật chính lại sở hữu năng lực...",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Cao võ / Dị năng"
+      ],
+      "subGenres": [
+        "Sinh tồn xa lộ / Xe cộ"
+      ],
+      "thumbnail": "https://i1.ytimg.com/vi/80HWlowbj-E/hqdefault.jpg",
+      "publishedAt": "2026-12-14T09:32:30+00:00",
+      "updatedAt": "2026-12-15T03:36:07+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "【Sinh Tồn Trên Đoàn Tàu Vô Hạn: Ta Dựa Vào Khế Ước Để Cướp Đoạt Vô Hạn, Ta Chính Là Quân Vương!】",
+          "url": "https://www.youtube.com/watch?v=80HWlowbj-E",
+          "id": "80HWlowbj-E",
+          "duration": 9671,
+          "durationStr": "2:41:11",
+          "publishedAt": "2026-12-14T09:32:30+00:00",
+          "views": 8,
+          "likes": 0,
+          "isRedundant": false
+        },
+        {
+          "index": 2,
+          "label": "Phần 1",
+          "title": "P1 |【Sinh Tồn Trên Đoàn Tàu Vô Hạn: Ta Dựa Vào Khế Ước Để Cướp Đoạt Vô Hạn, Ta Chính Là Quân Vương!】",
+          "url": "https://www.youtube.com/watch?v=THKrqM-1QDQ",
+          "id": "THKrqM-1QDQ",
+          "duration": 8990,
+          "durationStr": "2:29:50",
+          "publishedAt": "2026-12-15T03:36:07+00:00",
+          "views": 13,
+          "likes": 1,
+          "isRedundant": false,
+          "channelId": "nhatanhstudio",
+          "channelName": "Nhật Ảnh Studio"
+        }
+      ],
+      "channelIds": [
+        "mianhstudio",
+        "nhatanhstudio"
+      ]
+    },
     {
       "id": "film_10130",
       "title": "11 GIỜ 05 THỎA MÃN | Toàn Dân Xuyên Không Vào Thế Giới Sương Mù - Ta Dẫn Dắt Nhân Tộc Quật Khởi!",
@@ -2380,47 +2479,6 @@ window.FILMS_DATA = {
       ]
     },
     {
-      "id": "film_10112",
-      "title": "【Sinh Tồn Trên Đoàn Tàu Vô Hạn: Ta Dựa Vào Khế Ước Để Cướp Đoạt Vô Hạn, Ta Chính Là Quân Vương!】",
-      "channelId": "mianhstudio",
-      "channelName": "Mị Ảnh Studio",
-      "channelUrl": "https://www.youtube.com/@M%E1%BB%8B%E1%BA%A2nhStudio",
-      "playlistUrl": null,
-      "totalParts": 1,
-      "partsStr": "1 phần (Phần 1)",
-      "totalDurationSec": 9671,
-      "totalDurationStr": "2 giờ 41 phút",
-      "totalViews": 8,
-      "totalLikes": 0,
-      "review": "🎬 【Sinh Tồn Trên Đoàn Tàu Vô Hạn: Ta Dựa Vào Khế Ước Để Cướp Đoạt Vô Hạn, Ta Chính Là Quân Vương!】 🚂⚔️ Khi cuộc chiến sinh tồn trên đoàn tàu vô hạn bắt đầu, tất cả đều phải đối mặt với những thử thách khắc nghiệt, nguồn tài nguyên khan hiếm và hiểm nguy khó lường. Trong khi những người khác chật vật tìm cách sống sót, nhân vật chính lại sở hữu năng lực...",
-      "genres": [
-        "Sinh tồn / Mạt thế",
-        "Cao võ / Dị năng"
-      ],
-      "subGenres": [
-        "Sinh tồn xa lộ / Xe cộ"
-      ],
-      "thumbnail": "https://i1.ytimg.com/vi/80HWlowbj-E/hqdefault.jpg",
-      "publishedAt": "2026-12-14T09:32:30+00:00",
-      "updatedAt": "2026-12-14T09:32:30+00:00",
-      "isRecent24h": true,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Phần 1",
-          "title": "【Sinh Tồn Trên Đoàn Tàu Vô Hạn: Ta Dựa Vào Khế Ước Để Cướp Đoạt Vô Hạn, Ta Chính Là Quân Vương!】",
-          "url": "https://www.youtube.com/watch?v=80HWlowbj-E",
-          "id": "80HWlowbj-E",
-          "duration": 9671,
-          "durationStr": "2:41:11",
-          "publishedAt": "2026-12-14T09:32:30+00:00",
-          "views": 8,
-          "likes": 0,
-          "isRedundant": false
-        }
-      ]
-    },
-    {
       "id": "film_10111",
       "title": "23 GIỜ 27 THỎA MÃN | Trọng Sinh Trước Mạt Thế 15 Ngày, Nữ Chính Tích Trữ Vật Tư Sở Hữu Dị Năng",
       "channelId": "2ksub",
@@ -3109,7 +3167,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i2.ytimg.com/vi/eEOD1vmLF4E/hqdefault.jpg",
       "publishedAt": "2026-12-14T04:00:35+00:00",
       "updatedAt": "2026-12-14T04:00:35+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
