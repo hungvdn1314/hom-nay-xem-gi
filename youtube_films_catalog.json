@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 9858,
+    "totalFilms": 9859,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-15T01:01:01.327300+00:00",
+    "lastUpdated": "2026-12-15T01:15:55.786846+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -172,7 +172,7 @@
       "id": "nhatanhstudio",
       "name": "Nhật Ảnh Studio",
       "url": "https://www.youtube.com/@StudioCitraMentari",
-      "filmCount": 48,
+      "filmCount": 49,
       "groupId": "group_hoathinhmonganh",
       "groupName": "Hệ Thống Mộng Ảnh Studio"
     },
@@ -310,6 +310,119 @@
     }
   ],
   "films": [
+    {
+      "id": "film_10128",
+      "title": "P1-2 |【Kỳ Ngộ Của Tiểu Xà Tại Tần Lĩnh: Trọng Sinh Thành Rắn Nước, Khởi Đầu Với Chiến Lực Chỉ 0,5!】",
+      "channelId": "nhatanhstudio",
+      "channelName": "Nhật Ảnh Studio",
+      "channelUrl": "https://www.youtube.com/@StudioCitraMentari",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 15332,
+      "totalDurationStr": "4 giờ 15 phút",
+      "totalViews": 4,
+      "totalLikes": 0,
+      "review": "🎬 【Kỳ Ngộ Của Tiểu Xà Tại Tần Lĩnh: Trọng Sinh Thành Rắn Nước, Khởi Đầu Với Chiến Lực Chỉ 0,5!】 🐍🌿 Bất ngờ trọng sinh thành một con rắn nước nhỏ bé giữa vùng núi Tần Lĩnh rộng lớn, nhân vật chính phải đối mặt với thế giới hoang dã đầy rẫy hiểm nguy. Với chiến lực ban đầu chỉ vỏn vẹn 0,5, ngay cả việc sinh tồn cũng trở thành thử thách vô cùng khó khăn!...",
+      "genres": [
+        "Xuyên không / Trọng sinh",
+        "Sinh tồn / Mạt thế"
+      ],
+      "subGenres": [],
+      "thumbnail": "https://i1.ytimg.com/vi/PlVA3pthyak/hqdefault.jpg",
+      "publishedAt": "2026-12-15T01:07:43+00:00",
+      "updatedAt": "2026-12-15T01:07:43+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1-2",
+          "title": "P1-2 |【Kỳ Ngộ Của Tiểu Xà Tại Tần Lĩnh: Trọng Sinh Thành Rắn Nước, Khởi Đầu Với Chiến Lực Chỉ 0,5!】",
+          "url": "https://www.youtube.com/watch?v=PlVA3pthyak",
+          "id": "PlVA3pthyak",
+          "duration": 15332,
+          "durationStr": "4:15:32",
+          "publishedAt": "2026-12-15T01:07:43+00:00",
+          "views": 4,
+          "likes": 0,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
+      "id": "film_9002",
+      "title": "FULL MÙA 1–4 | Toàn Dân Sinh Tồn Trên Cáp Treo, Mỗi Lần Thăng Cấp Ta Chọn 1 Trong 3 Thiên Phú!",
+      "channelId": "tieuhotutien",
+      "channelName": "Tiểu Hồ Tu Tiên",
+      "channelUrl": "https://www.youtube.com/@tieuhotutien",
+      "playlistUrl": null,
+      "totalParts": 3,
+      "partsStr": "3 phần",
+      "totalDurationSec": 68207,
+      "totalDurationStr": "18 giờ 56 phút",
+      "totalViews": 19961,
+      "totalLikes": 318,
+      "review": "Toàn dân bước vào thế giới sinh tồn trên cáp treo đầy nguy hiểm. Giữa vô vàn thử thách, nam chính sở hữu năng lực đặc biệt: mỗi lần thăng cấp đều được lựa chọn một trong ba thiên phú! Liên tục nâng cao thực lực, lựa chọn thiên phú và vượt qua những thử thách sinh tồn khắc nghiệt. Liệu hắn có thể trở thành người mạnh nhất trong thế giới cáp treo? Trọn bộ...",
+      "genres": [
+        "Sinh tồn / Mạt thế",
+        "Trò chơi / Phó bản"
+      ],
+      "subGenres": [
+        "Toàn dân chuyển chức / Lãnh chúa"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/E9Z6k1jsxT8/hqdefault.jpg",
+      "publishedAt": "2026-12-03T00:00:00+00:00",
+      "updatedAt": "2026-12-15T01:03:32+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Mùa 1-4",
+          "title": "FULL MÙA 1–4 | Toàn Dân Sinh Tồn Trên Cáp Treo, Mỗi Lần Thăng Cấp Ta Chọn 1 Trong 3 Thiên Phú!",
+          "url": "https://www.youtube.com/watch?v=E9Z6k1jsxT8",
+          "id": "E9Z6k1jsxT8",
+          "duration": 35723,
+          "durationStr": "9:55:23",
+          "publishedAt": "2026-12-03T00:00:00+00:00",
+          "views": 19926,
+          "likes": 312,
+          "isRedundant": false
+        },
+        {
+          "index": 2,
+          "label": "Mùa 5-6",
+          "title": "MÙA 5–6 | Toàn Dân Sinh Tồn Trên Cáp Treo, Mỗi Lần Thăng Cấp Ta Chọn 1 Trong 3 Thiên Phú!",
+          "url": "https://www.youtube.com/watch?v=vAq2tQ0eMu8",
+          "id": "vAq2tQ0eMu8",
+          "duration": 15863,
+          "durationStr": "4:24:23",
+          "publishedAt": "2026-12-08T23:59:24+00:00",
+          "views": 3,
+          "likes": 1,
+          "isRedundant": false,
+          "channelId": "tieuhotutien",
+          "channelName": "Tiểu Hồ Tu Tiên"
+        },
+        {
+          "index": 3,
+          "label": "Mùa 7-8",
+          "title": "MÙA 7-8 | Toàn Dân Sinh Tồn Trên Cáp Treo, Mỗi Lần Thăng Cấp Ta Chọn 1 Trong 3 Thiên Phú!",
+          "url": "https://www.youtube.com/watch?v=PBI1H_AzAvA",
+          "id": "PBI1H_AzAvA",
+          "duration": 16621,
+          "durationStr": "4:37:01",
+          "publishedAt": "2026-12-15T01:03:32+00:00",
+          "views": 32,
+          "likes": 5,
+          "isRedundant": false,
+          "channelId": "tieuhotutien",
+          "channelName": "Tiểu Hồ Tu Tiên"
+        }
+      ],
+      "channelIds": [
+        "tieuhotutien"
+      ]
+    },
     {
       "id": "film_6804",
       "title": "【Mùa 1–2】Trò Chơi Nhà Tù: Cuộc Chiến Sinh Tồn Trong Ngục Tối!",
@@ -17630,65 +17743,6 @@
           "likes": 1,
           "isRedundant": false
         }
-      ]
-    },
-    {
-      "id": "film_9002",
-      "title": "FULL MÙA 1–4 | Toàn Dân Sinh Tồn Trên Cáp Treo, Mỗi Lần Thăng Cấp Ta Chọn 1 Trong 3 Thiên Phú!",
-      "channelId": "tieuhotutien",
-      "channelName": "Tiểu Hồ Tu Tiên",
-      "channelUrl": "https://www.youtube.com/@tieuhotutien",
-      "playlistUrl": null,
-      "totalParts": 2,
-      "partsStr": "2 phần",
-      "totalDurationSec": 51586,
-      "totalDurationStr": "14 giờ 19 phút",
-      "totalViews": 19929,
-      "totalLikes": 313,
-      "review": "Toàn dân bước vào thế giới sinh tồn trên cáp treo đầy nguy hiểm. Giữa vô vàn thử thách, nam chính sở hữu năng lực đặc biệt: mỗi lần thăng cấp đều được lựa chọn một trong ba thiên phú! Liên tục nâng cao thực lực, lựa chọn thiên phú và vượt qua những thử thách sinh tồn khắc nghiệt. Liệu hắn có thể trở thành người mạnh nhất trong thế giới cáp treo? Trọn bộ...",
-      "genres": [
-        "Sinh tồn / Mạt thế",
-        "Trò chơi / Phó bản"
-      ],
-      "subGenres": [
-        "Toàn dân chuyển chức / Lãnh chúa"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/E9Z6k1jsxT8/hqdefault.jpg",
-      "publishedAt": "2026-12-03T00:00:00+00:00",
-      "updatedAt": "2026-12-08T23:59:24+00:00",
-      "isRecent24h": false,
-      "parts": [
-        {
-          "index": 1,
-          "label": "Mùa 1-4",
-          "title": "FULL MÙA 1–4 | Toàn Dân Sinh Tồn Trên Cáp Treo, Mỗi Lần Thăng Cấp Ta Chọn 1 Trong 3 Thiên Phú!",
-          "url": "https://www.youtube.com/watch?v=E9Z6k1jsxT8",
-          "id": "E9Z6k1jsxT8",
-          "duration": 35723,
-          "durationStr": "9:55:23",
-          "publishedAt": "2026-12-03T00:00:00+00:00",
-          "views": 19926,
-          "likes": 312,
-          "isRedundant": false
-        },
-        {
-          "index": 2,
-          "label": "Mùa 5-6",
-          "title": "MÙA 5–6 | Toàn Dân Sinh Tồn Trên Cáp Treo, Mỗi Lần Thăng Cấp Ta Chọn 1 Trong 3 Thiên Phú!",
-          "url": "https://www.youtube.com/watch?v=vAq2tQ0eMu8",
-          "id": "vAq2tQ0eMu8",
-          "duration": 15863,
-          "durationStr": "4:24:23",
-          "publishedAt": "2026-12-08T23:59:24+00:00",
-          "views": 3,
-          "likes": 1,
-          "isRedundant": false,
-          "channelId": "tieuhotutien",
-          "channelName": "Tiểu Hồ Tu Tiên"
-        }
-      ],
-      "channelIds": [
-        "tieuhotutien"
       ]
     },
     {
