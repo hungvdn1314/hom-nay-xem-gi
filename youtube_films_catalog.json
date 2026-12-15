@@ -6,7 +6,7 @@
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-15T00:45:54.070231+00:00",
+    "lastUpdated": "2026-12-15T01:01:01.327300+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -3437,7 +3437,7 @@
       "thumbnail": "https://i1.ytimg.com/vi/P0qxU_usYjQ/hqdefault.jpg",
       "publishedAt": "2026-12-02T11:00:29+00:00",
       "updatedAt": "2026-12-14T01:00:30+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3558,7 +3558,7 @@
       "thumbnail": "https://i1.ytimg.com/vi/XDTdDeKeKp8/hqdefault.jpg",
       "publishedAt": "2026-12-14T00:51:07+00:00",
       "updatedAt": "2026-12-14T00:51:07+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3596,7 +3596,7 @@
       "thumbnail": "https://i2.ytimg.com/vi/aUPah39PjiM/hqdefault.jpg",
       "publishedAt": "2026-12-14T00:50:08+00:00",
       "updatedAt": "2026-12-14T00:50:08+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
