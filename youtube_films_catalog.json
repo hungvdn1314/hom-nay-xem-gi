@@ -1,12 +1,12 @@
 {
   "stats": {
-    "totalFilms": 9869,
+    "totalFilms": 9870,
     "totalDurationSec": 90217099,
     "totalDurationFormatted": "25060 giờ 18 phút",
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-15T07:45:34.618188+00:00",
+    "lastUpdated": "2026-12-15T08:01:19.501669+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -130,7 +130,7 @@
       "id": "2ksub",
       "name": "2K Sub",
       "url": "https://www.youtube.com/@2KSUB2000",
-      "filmCount": 856
+      "filmCount": 857
     },
     {
       "id": "naophangtutien",
@@ -311,6 +311,47 @@
   ],
   "films": [
     {
+      "id": "film_10139",
+      "title": "17 GIỜ 53 THỎA MÃN | Xuyên Không Thành Hoàng Tử Ăn Chơi, Đến Biên Quan Xây Dựng Thế Lực Riêng!",
+      "channelId": "2ksub",
+      "channelName": "2K Sub",
+      "channelUrl": "https://www.youtube.com/@2KSUB2000",
+      "playlistUrl": null,
+      "totalParts": 1,
+      "partsStr": "1 phần (Phần 1)",
+      "totalDurationSec": 64419,
+      "totalDurationStr": "17 giờ 53 phút",
+      "totalViews": 0,
+      "totalLikes": 1,
+      "review": "( Cảnh giới : 📌 Tóm Tắt Phim: Đại Hạ Lục Hoàng Tử 🔥 Cao Bình bất ngờ xuyên không thành Lục hoàng tử Đại Hạ, một hoàng tử nổi tiếng ngang ngược. Trong khi các hoàng huynh e ngại chiến sự biên cương, hắn lại chủ động xin đến Trấn Bắc Thành nhậm chức. 👑 Được phụ hoàng phong Quận vương, ban phong địa, bạc trắng và thân vệ, Cao Bình quyết tâm xây dựng cơ...",
+      "genres": [
+        "Võ hiệp / Cổ trang",
+        "Xuyên không / Trọng sinh"
+      ],
+      "subGenres": [
+        "Cung đấu / Triều đình / Cổ đại"
+      ],
+      "thumbnail": "https://i3.ytimg.com/vi/ZjAcus5kX8s/hqdefault.jpg",
+      "publishedAt": "2026-12-15T08:00:01+00:00",
+      "updatedAt": "2026-12-15T08:00:01+00:00",
+      "isRecent24h": true,
+      "parts": [
+        {
+          "index": 1,
+          "label": "Phần 1",
+          "title": "17 GIỜ 53 THỎA MÃN | Xuyên Không Thành Hoàng Tử Ăn Chơi, Đến Biên Quan Xây Dựng Thế Lực Riêng!",
+          "url": "https://www.youtube.com/watch?v=ZjAcus5kX8s",
+          "id": "ZjAcus5kX8s",
+          "duration": 64419,
+          "durationStr": "17:53:39",
+          "publishedAt": "2026-12-15T08:00:01+00:00",
+          "views": 0,
+          "likes": 1,
+          "isRedundant": false
+        }
+      ]
+    },
+    {
       "id": "film_12",
       "title": "Xuyên Thành Kẽ Phản Diện Tóc Váng, Hoa Khôi Băng Sơn Bám Lấy Tôi",
       "channelId": "akatsukireview",
@@ -332,7 +373,7 @@
       ],
       "thumbnail": "https://i.ytimg.com/vi/1fMvXtBmCpI/hqdefault.jpg",
       "publishedAt": "2026-11-24T05:06:45+00:00",
-      "updatedAt": "2026-12-15T07:40:20.469554+00:00",
+      "updatedAt": "2026-12-15T07:39:26+00:00",
       "isRecent24h": true,
       "parts": [
         {
@@ -358,7 +399,7 @@
           "id": "J1WFvSIt1Lc",
           "duration": 11445,
           "durationStr": "3:10:45",
-          "publishedAt": "2026-12-15T07:40:20.469554+00:00",
+          "publishedAt": "2026-12-15T07:39:26+00:00",
           "views": 30,
           "likes": 2,
           "isRedundant": false,
@@ -393,8 +434,8 @@
         "Ẩm thực / Thần y / Nghề nghiệp"
       ],
       "thumbnail": "https://i.ytimg.com/vi/grhLvhbvqf4/hqdefault.jpg",
-      "publishedAt": "2026-12-15T07:26:29.708345+00:00",
-      "updatedAt": "2026-12-15T07:26:29.708345+00:00",
+      "publishedAt": "2026-12-15T07:26:06+00:00",
+      "updatedAt": "2026-12-15T07:26:06+00:00",
       "isRecent24h": true,
       "parts": [
         {
@@ -405,7 +446,7 @@
           "id": "grhLvhbvqf4",
           "duration": 36300,
           "durationStr": "10:05:00",
-          "publishedAt": "2026-12-15T07:26:29.708345+00:00",
+          "publishedAt": "2026-12-15T07:26:06+00:00",
           "views": 23,
           "likes": 6,
           "isRedundant": false
@@ -432,8 +473,8 @@
       ],
       "subGenres": [],
       "thumbnail": "https://i.ytimg.com/vi/4RSajyxbfCA/hqdefault.jpg",
-      "publishedAt": "2026-12-15T07:00:22.930248+00:00",
-      "updatedAt": "2026-12-15T07:00:22.930248+00:00",
+      "publishedAt": "2026-12-15T07:00:23+00:00",
+      "updatedAt": "2026-12-15T07:00:23+00:00",
       "isRecent24h": true,
       "parts": [
         {
@@ -444,7 +485,7 @@
           "id": "4RSajyxbfCA",
           "duration": 21774,
           "durationStr": "6:02:54",
-          "publishedAt": "2026-12-15T07:00:22.930248+00:00",
+          "publishedAt": "2026-12-15T07:00:23+00:00",
           "views": 146,
           "likes": 9,
           "isRedundant": false
@@ -3118,7 +3159,7 @@
       "thumbnail": "https://i3.ytimg.com/vi/nNTE-JI_vds/hqdefault.jpg",
       "publishedAt": "2026-12-14T08:00:16+00:00",
       "updatedAt": "2026-12-14T08:00:16+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3159,7 +3200,7 @@
       "thumbnail": "https://i2.ytimg.com/vi/QSoDB6X7mxk/hqdefault.jpg",
       "publishedAt": "2026-12-14T07:45:55+00:00",
       "updatedAt": "2026-12-14T07:45:55+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
