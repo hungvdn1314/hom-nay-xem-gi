@@ -6,7 +6,7 @@ window.FILMS_DATA = {
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-15T03:00:50.670853+00:00",
+    "lastUpdated": "2026-12-15T03:02:27.603304+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -321,8 +321,8 @@ window.FILMS_DATA = {
       "partsStr": "1 phần (Phần 1)",
       "totalDurationSec": 39948,
       "totalDurationStr": "11 giờ 05 phút",
-      "totalViews": 0,
-      "totalLikes": 0,
+      "totalViews": 4,
+      "totalLikes": 1,
       "review": "( Cảnh giới : 📌 Tóm Tắt Phim: Hôi Vụ – Dư Hỏa Trùng Nhiên 🔥 Lâm Thiện vốn là một sinh viên y khoa bình thường, bất ngờ cùng một nhóm người xuyên không đến thế giới xa lạ, nơi sương mù bao phủ và những sinh vật quỷ dị xuất hiện khắp nơi. 📜 Trong quá trình tìm cách sinh tồn, Lâm Thiện tiếp xúc với cuộn giấy da dê thần bí có khả năng dự đoán và cung cấp...",
       "genres": [
         "Sinh tồn / Mạt thế",
@@ -346,8 +346,8 @@ window.FILMS_DATA = {
           "duration": 39948,
           "durationStr": "11:05:48",
           "publishedAt": "2026-12-15T03:00:08+00:00",
-          "views": 0,
-          "likes": 0,
+          "views": 4,
+          "likes": 1,
           "isRedundant": false
         }
       ]
