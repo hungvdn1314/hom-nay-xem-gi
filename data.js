@@ -6,7 +6,7 @@ window.FILMS_DATA = {
     "totalViews": 346486975,
     "totalLikes": 1226002,
     "totalChannels": 46,
-    "lastUpdated": "2026-12-15T03:31:10.489772+00:00",
+    "lastUpdated": "2026-12-15T03:45:40.743402+00:00",
     "totalChannelGroups": 38
   },
   "channels": [
@@ -3150,7 +3150,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i4.ytimg.com/vi/O239OQBUpKM/hqdefault.jpg",
       "publishedAt": "2026-12-14T03:44:56+00:00",
       "updatedAt": "2026-12-14T03:44:56+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3191,7 +3191,7 @@ window.FILMS_DATA = {
       "thumbnail": "https://i1.ytimg.com/vi/x2i-xlJT0qs/hqdefault.jpg",
       "publishedAt": "2026-12-14T03:39:04+00:00",
       "updatedAt": "2026-12-14T03:39:04+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "parts": [
         {
           "index": 1,
@@ -3306,7 +3306,7 @@ window.FILMS_DATA = {
       "totalLikes": 1076,
       "publishedAt": "2026-09-30T00:00:00+00:00",
       "updatedAt": "2026-12-14T03:38:38+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "channelIds": [
         "thienanhstudio9",
         "vananhstudio"
@@ -3503,7 +3503,7 @@ window.FILMS_DATA = {
       "totalLikes": 2058,
       "publishedAt": "2026-05-22T00:00:00+00:00",
       "updatedAt": "2026-12-14T03:32:04+00:00",
-      "isRecent24h": true,
+      "isRecent24h": false,
       "channelIds": [
         "melacreview"
       ],
