@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="style.css?v=20261213_184500">
+  <link rel="stylesheet" href="style.css?v=20261219_140000">
   <link rel="icon" type="image/svg+xml" href="icons/favicon.svg">
   <link rel="icon" href="icons/favicon.ico" sizes="48x48">
   <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
@@ -45,14 +45,17 @@
             type="search"
             id="searchInput"
             class="search-text-input"
-            placeholder="Tìm phim, studio..."
+            placeholder="Tìm tên phim, cốt truyện, studio..."
             autocomplete="off"
             aria-label="Tìm kiếm phim"
+            aria-expanded="false"
+            aria-controls="searchSuggestPanel"
           >
           <button type="button" id="searchClearBtn" class="search-clear-icon" aria-label="Xóa tìm kiếm">
             <svg class="icon icon-xs" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
           </button>
           <kbd class="key-hint" title="Bấm phím '/' để tìm nhanh">/</kbd>
+          <div class="search-suggest-panel hidden" id="searchSuggestPanel" role="region" aria-label="Gợi ý tìm kiếm"></div>
         </div>
 
         <button type="button" class="hdr-act-btn" id="btnChannelsDrawer" popovertarget="mobileFilterDrawer" aria-controls="mobileFilterDrawer" data-open-filter-tab="channels">
@@ -193,6 +196,23 @@
         </section>
 
         <section class="side-group">
+          <h3 class="side-kicker">TRẠNG THÁI &amp; GU PHIM</h3>
+          <div class="filter-chip-grid" id="filterStatusChips">
+            <button type="button" class="side-dur-chip active" data-status="all">Tất cả</button>
+            <button type="button" class="side-dur-chip" data-status="completed">Đã hoàn thành (Full END)</button>
+            <button type="button" class="side-dur-chip" data-status="ongoing">Đang cập nhật</button>
+          </div>
+          <div class="filter-chip-grid" id="filterAudienceChips" style="margin-top: 0.45rem;">
+            <button type="button" class="side-dur-chip active" data-audience="all">Mọi gu</button>
+            <button type="button" class="side-dur-chip" data-audience="male">Nam tần</button>
+            <button type="button" class="side-dur-chip" data-audience="female">Nữ tần</button>
+          </div>
+          <div class="filter-chip-grid" style="margin-top: 0.45rem;">
+            <button type="button" class="side-dur-chip" id="btnHideCompletedToggle" data-hide-watched="1" aria-pressed="false">Ẩn phim đã xem xong</button>
+          </div>
+        </section>
+
+        <section class="side-group">
           <h3 class="side-kicker">THỜI GIAN ĐĂNG</h3>
           <div class="filter-chip-grid" id="filterTimeChips">
             <button type="button" class="side-dur-chip active" data-time-range="all">Mọi lúc</button>
@@ -316,10 +336,50 @@
         </div>
       </div>
 
+      <!-- MOBILE 1-TAP QUICK FILTER STRIP (<= 768px only) -->
+      <div class="mobile-quick-chips" id="mobileQuickChips" aria-label="Lọc nhanh trên di động">
+        <button type="button" class="mq-chip" data-quick-status="completed">Hoàn thành</button>
+        <button type="button" class="mq-chip" data-quick-genre="Tu tiên / Huyền huyễn">Tu tiên</button>
+        <button type="button" class="mq-chip" data-quick-genre="Đô thị / Ngôn tình">Đô thị</button>
+        <button type="button" class="mq-chip" data-quick-genre="Sinh tồn / Mạt thế">Mạt thế</button>
+        <button type="button" class="mq-chip" data-quick-subgenre="Sinh tồn xa lộ / Xe cộ">Sinh tồn</button>
+        <button type="button" class="mq-chip" data-quick-audience="female">Nữ tần</button>
+        <button type="button" class="mq-chip" data-quick-genre="Hệ thống / Thức tỉnh">Hệ thống</button>
+      </div>
+
       <!-- PA 1: FULL-WIDTH 3-COLUMN CATALOG WORKSPACE -->
       <div class="app-layout">
         <section class="app-feed" id="appFeed">
           <div class="active-scope-badges hidden" id="activeScopeBadges"></div>
+
+          <!-- Tủ Phim Sub-Toolbar (Visible only when activeTab === 'favorites') -->
+          <section class="library-sub-bar hidden" id="librarySubBar" aria-label="Quản lý Tủ Phim">
+            <div class="lib-tabs-group" id="libraryTabsGroup" role="tablist" aria-label="Trạng thái phim trong tủ">
+              <button type="button" class="lib-tab-pill active" data-lib-tab="saved" role="tab" aria-selected="true">
+                <span>Đã lưu</span>
+                <span class="lib-tab-count" id="libCountSaved">0</span>
+              </button>
+              <button type="button" class="lib-tab-pill" data-lib-tab="watching" role="tab" aria-selected="false">
+                <span>Đang xem</span>
+                <span class="lib-tab-count" id="libCountWatching">0</span>
+              </button>
+              <button type="button" class="lib-tab-pill" data-lib-tab="completed" role="tab" aria-selected="false">
+                <span>Đã xem xong</span>
+                <span class="lib-tab-count" id="libCountCompleted">0</span>
+              </button>
+            </div>
+
+            <div class="lib-util-actions">
+              <button type="button" class="lib-util-btn" id="btnOpenCollageModal">
+                <svg class="icon icon-xs" viewBox="0 0 24 24"><rect x="3" y="3" width="5" height="5" rx="1"></rect><rect x="9.5" y="3" width="5" height="5" rx="1"></rect><rect x="16" y="3" width="5" height="5" rx="1"></rect><rect x="3" y="9.5" width="5" height="5" rx="1"></rect><rect x="9.5" y="9.5" width="5" height="5" rx="1"></rect><rect x="16" y="9.5" width="5" height="5" rx="1"></rect><rect x="3" y="16" width="5" height="5" rx="1"></rect><rect x="9.5" y="16" width="5" height="5" rx="1"></rect><rect x="16" y="16" width="5" height="5" rx="1"></rect></svg>
+                <span>Tạo ảnh 3×3</span>
+              </button>
+              <button type="button" class="lib-util-btn" id="btnOpenBackupModal">
+                <svg class="icon icon-xs" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+                <span>Sao lưu</span>
+              </button>
+            </div>
+          </section>
 
           <!-- Dedicated Leaderboard Panel (Visible when activeTab === 'leaderboard') -->
           <section class="leaderboard-panel hidden" id="leaderboardPanel" aria-label="Bảng xếp hạng phim hot">
@@ -443,14 +503,26 @@
                 <svg class="icon icon-xs" viewBox="0 0 24 24"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path></svg>
                 <span>Lưu</span>
               </button>
+              <button type="button" class="player-nav-btn is-toggle" id="btnModalCompleted" title="Đánh dấu đã xem xong toàn bộ phim này">
+                <svg class="icon icon-xs" viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+                <span>Đã xem xong</span>
+              </button>
+              <button type="button" class="player-nav-btn" id="btnModalCopyTitle" title="Sao chép nhanh tên phim gốc">
+                <svg class="icon icon-xs" viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+                <span>Copy tên</span>
+              </button>
             </div>
             <div class="player-util-group">
+              <button type="button" class="player-nav-btn" id="btnSeekBack10" title="Tua lùi 10 giây (Phím mũi tên trái)"><span>-10s</span></button>
+              <button type="button" class="player-nav-btn" id="btnSeekFwd10" title="Tua tới 10 giây (Phím mũi tên phải)"><span>+10s</span></button>
+              <button type="button" class="player-nav-btn" id="btnPlaybackRate" title="Đổi tốc độ phát YouTube"><span>1×</span></button>
               <button type="button" class="player-nav-btn is-toggle active" id="btnToggleAutoNext"><svg class="icon icon-xs" viewBox="0 0 24 24"><polygon points="5 4 15 12 5 20 5 4"></polygon><line x1="19" y1="5" x2="19" y2="19"></line></svg><span>Tự chuyển</span></button>
               <button type="button" class="player-nav-btn is-toggle hide-mobile" id="btnTheaterWide"><svg class="icon icon-xs" viewBox="0 0 24 24"><polyline points="15 3 21 3 21 9"></polyline><polyline points="9 21 3 21 3 15"></polyline><line x1="21" y1="3" x2="14" y2="10"></line><line x1="3" y1="21" x2="10" y2="14"></line></svg><span>Rạp rộng</span></button>
               <button type="button" class="player-nav-btn is-toggle" id="btnAmbientDim"><svg class="icon icon-xs" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg><span>Tắt đèn</span></button>
               <button type="button" class="player-nav-btn" id="btnQrCode"><svg class="icon icon-xs" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect></svg><span>QR</span></button>
               <button type="button" class="player-nav-btn" id="btnShareFilm"><svg class="icon icon-xs" viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line></svg><span>Chia sẻ</span></button>
               <a class="player-nav-btn" id="btnOpenYoutube" href="#" target="_blank" rel="noopener noreferrer"><svg class="icon icon-xs" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg><span>YouTube</span></a>
+              <a class="player-nav-btn" id="btnReportFilm" href="#" target="_blank" rel="noopener noreferrer" title="Báo video lỗi, mất tập hoặc ẩn trên YouTube"><svg class="icon icon-xs" viewBox="0 0 24 24"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg><span>Báo lỗi</span></a>
             </div>
           </div>
 
@@ -490,7 +562,17 @@
                 <span>DANH SÁCH TẬP PHIM</span>
                 <span class="episodes-badge-count" id="modalEpCounter">1 Tập</span>
               </div>
+
+              <div class="episodes-controls">
+                <input type="search" class="ep-search-input hidden" id="epSearchInput" placeholder="Tìm nhanh tập..." aria-label="Tìm nhanh tập phim" autocomplete="off">
+                <button type="button" class="ep-order-btn hidden" id="btnToggleEpOrder" title="Đảo thứ tự danh sách tập">
+                  <svg class="icon icon-xs" viewBox="0 0 24 24"><polyline points="7 15 12 20 17 15"></polyline><polyline points="7 9 12 4 17 9"></polyline></svg>
+                  <span id="epOrderLabel">Từ Phần 1</span>
+                </button>
+              </div>
             </div>
+
+            <div class="episodes-gap-notice hidden" id="epGapNotice" role="status"></div>
 
             <div class="episode-capsules-grid" id="modalEpMatrix"></div>
           </section>
@@ -571,6 +653,10 @@
               <svg class="icon icon-xs" viewBox="0 0 24 24"><polyline points="23 4 23 10 17 10"></polyline><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"></path></svg>
               <span>Đổi Phim Khác</span>
             </button>
+            <button type="button" class="btn-random-bookmark" id="btnRandomCopyTitle" title="Sao chép tên phim">
+              <svg class="icon icon-xs" viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+              <span>Copy tên</span>
+            </button>
             <button type="button" class="btn-random-bookmark" id="btnRandomBookmark" title="Lưu theo dõi phim">
               <svg class="icon icon-sm" viewBox="0 0 24 24"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path></svg>
               <span>Lưu</span>
@@ -608,6 +694,99 @@
     </div>
   </div>
 
+  <!-- BACKUP & RESTORE NATIVE DIALOG -->
+  <dialog class="obs-dialog backup-dialog" id="backupModal" closedby="any" aria-labelledby="backupDialogTitle">
+    <div class="obs-dialog-head">
+      <div class="obs-dialog-title-wrap">
+        <svg class="icon icon-sm" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+        <h2 class="obs-dialog-title" id="backupDialogTitle">Sao Lưu &amp; Khôi Phục Tủ Phim</h2>
+      </div>
+      <button type="button" class="cinema-close-circle" id="btnCloseBackupModal" aria-label="Đóng hộp thoại sao lưu">
+        <svg class="icon icon-sm" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+      </button>
+    </div>
+
+    <div class="obs-dialog-body">
+      <p class="obs-dialog-desc">Chuyển nhanh toàn bộ phim đã lưu, tiến độ đang xem dở và các tập đã xem giữa máy tính và điện thoại mà không cần tài khoản.</p>
+      <div class="backup-stats-line" id="backupStatsLine"></div>
+
+      <div class="backup-section">
+        <h3 class="obs-section-kicker">XUẤT DỮ LIỆU HIỆN TẠI</h3>
+        <div class="backup-btn-row">
+          <button type="button" class="lib-util-btn is-primary" id="btnCopyBackupCode">
+            <svg class="icon icon-xs" viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+            <span>Sao chép mã đồng bộ</span>
+          </button>
+          <button type="button" class="lib-util-btn" id="btnDownloadBackupJson">
+            <svg class="icon icon-xs" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+            <span>Tải file JSON</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="backup-section">
+        <h3 class="obs-section-kicker">KHÔI PHỤC TỪ MÃ HOẶC FILE</h3>
+        <textarea class="backup-textarea" id="backupImportInput" rows="3" placeholder="Dán mã đồng bộ hoặc nội dung JSON vào đây..."></textarea>
+        <div class="backup-btn-row">
+          <label class="lib-util-btn" for="backupFileInput">
+            <svg class="icon icon-xs" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="17 8 12 3 7 8"></polyline><line x1="12" y1="3" x2="12" y2="15"></line></svg>
+            <span>Chọn file JSON</span>
+            <input type="file" id="backupFileInput" accept=".json,application/json" class="sr-only">
+          </label>
+          <button type="button" class="lib-util-btn is-accent" id="btnApplyBackupImport">Khôi phục dữ liệu</button>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- 3x3 COLLAGE BUILDER NATIVE DIALOG -->
+  <dialog class="obs-dialog collage-dialog" id="collageModal" closedby="any" aria-labelledby="collageDialogTitle">
+    <div class="obs-dialog-head">
+      <div class="obs-dialog-title-wrap">
+        <svg class="icon icon-sm" viewBox="0 0 24 24"><rect x="3" y="3" width="5" height="5" rx="1"></rect><rect x="9.5" y="3" width="5" height="5" rx="1"></rect><rect x="16" y="3" width="5" height="5" rx="1"></rect><rect x="3" y="9.5" width="5" height="5" rx="1"></rect><rect x="9.5" y="9.5" width="5" height="5" rx="1"></rect><rect x="16" y="9.5" width="5" height="5" rx="1"></rect><rect x="3" y="16" width="5" height="5" rx="1"></rect><rect x="9.5" y="16" width="5" height="5" rx="1"></rect><rect x="16" y="16" width="5" height="5" rx="1"></rect></svg>
+        <h2 class="obs-dialog-title" id="collageDialogTitle">Tạo Ảnh 3×3 Gu Phim 3D</h2>
+      </div>
+      <button type="button" class="cinema-close-circle" id="btnCloseCollageModal" aria-label="Đóng trình tạo ảnh 3×3">
+        <svg class="icon icon-sm" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+      </button>
+    </div>
+
+    <div class="obs-dialog-body collage-dialog-scroll">
+      <div class="collage-controls-row">
+        <input type="text" class="collage-title-input" id="collageTitleInput" value="Top 9 Phim 3D Tâm Đắc" maxlength="48" aria-label="Tiêu đề ảnh 3×3">
+        <label class="collage-check-label">
+          <input type="checkbox" id="collageShowTitles" checked>
+          <span>Hiện tên phim</span>
+        </label>
+      </div>
+
+      <div class="collage-preset-row">
+        <button type="button" class="lib-util-btn" id="btnCollageFillFavs">Từ Tủ Phim / Đang xem</button>
+        <button type="button" class="lib-util-btn" id="btnCollageFillTop">Top 9 Thịnh Hành</button>
+        <button type="button" class="lib-util-btn" id="btnCollageClear">Xóa chọn</button>
+      </div>
+
+      <div class="collage-slots-grid" id="collageGridSlots" aria-label="Lưới 9 ô phim 3×3"></div>
+
+      <div class="collage-picker-box hidden" id="collagePickerBox">
+        <div class="collage-picker-head">
+          <span class="obs-section-kicker" id="collagePickerLabel">CHỌN PHIM CHO Ô #1</span>
+          <button type="button" class="v3-clear-link" id="btnCloseCollagePicker">Đóng</button>
+        </div>
+        <input type="search" class="collage-slot-search" id="collageSlotSearch" placeholder="Gõ tên phim để chọn vào ô này..." autocomplete="off">
+        <div class="collage-slot-results" id="collageSlotResults"></div>
+      </div>
+    </div>
+
+    <div class="obs-dialog-foot">
+      <span class="collage-counter" id="collageSlotCounter">Đã chọn 0/9 phim</span>
+      <button type="button" class="lib-util-btn is-primary" id="btnExportCollagePng">
+        <svg class="icon icon-xs" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+        <span>Tải Ảnh 3×3 (PNG)</span>
+      </button>
+    </div>
+  </dialog>
+
   <!-- TOAST -->
   <div class="toast-pill" id="toastPill" role="status" aria-live="polite"></div>
 
@@ -631,6 +810,6 @@
     </button>
   </nav>
 
-  <script src="app.js?v=20261215_170000"></script>
+  <script src="app.js?v=20261219_140000"></script>
 </body>
 </html>

@@ -1,6 +1,6 @@
 # Brand & Design System: Hôm Nay Xem Gì (Ambient Cinema · PA 1 Clean Gallery)
 
-> Version: 5.3.0 (Official Production Release)  
+> Version: 5.4.0 (Competitor-Benchmarked UX Release)  
 > Aesthetic Persona: Ambient Cinema (Editorial Dark Obsidian + Calm Command Dock + 4-Tab Popover Filter Drawer + Full-Width 3-Column Gallery)  
 > Brand Mark: Custom Clapperboard 3D · Play-AI Emblem (`logo.svg` + `icons/`)
 

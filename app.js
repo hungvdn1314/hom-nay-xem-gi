@@ -40,6 +40,19 @@
     progress: {},
     durationFilter: 'all',
     formatFilter: 'all',
+    statusFilter: 'all',
+    audienceFilter: 'all',
+    hideCompleted: false,
+    libraryTab: 'saved',
+    completedFilms: new Set(),
+    watchedParts: {},
+    recentSearches: [],
+    epSortDesc: (function() { try { return localStorage.getItem('homnayxemgi_ep_desc') === '1'; } catch (e) { return false; } })(),
+    epFilterQuery: '',
+    playbackRate: 1,
+    currentVideoTimeSec: 0,
+    collageSlots: Array(9).fill(null),
+    activeCollageSlot: null,
     activeFilterTab: 'genres',
     currentPlayingFilm: null,
     currentPlayingPartIndex: 1,
@@ -147,6 +160,7 @@
     if (el.theaterModal?.classList.contains('active')) return true;
     if (el.randomModal?.classList.contains('active')) return true;
     if (el.qrModal?.classList.contains('active')) return true;
+    if (el.backupModal?.open || el.collageModal?.open) return true;
     try {
       if (el.mobileFilterDrawer?.matches(':popover-open')) return true;
     } catch (e) {}
@@ -376,7 +390,18 @@
     el.channelLabel = document.getElementById('channelLabel');
     el.sidebarDurationChips = document.getElementById('sidebarDurationChips');
     el.filterFormatChips = document.getElementById('filterFormatChips');
+    el.filterStatusChips = document.getElementById('filterStatusChips');
+    el.filterAudienceChips = document.getElementById('filterAudienceChips');
+    el.btnHideCompletedToggle = document.getElementById('btnHideCompletedToggle');
     el.filterTimeChips = document.getElementById('filterTimeChips');
+    el.mobileQuickChips = document.getElementById('mobileQuickChips');
+    el.librarySubBar = document.getElementById('librarySubBar');
+    el.libraryTabsGroup = document.getElementById('libraryTabsGroup');
+    el.libCountSaved = document.getElementById('libCountSaved');
+    el.libCountWatching = document.getElementById('libCountWatching');
+    el.libCountCompleted = document.getElementById('libCountCompleted');
+    el.btnOpenCollageModal = document.getElementById('btnOpenCollageModal');
+    el.btnOpenBackupModal = document.getElementById('btnOpenBackupModal');
     el.mobileFilterDrawer = document.getElementById('mobileFilterDrawer');
     el.filterDrawerTabs = document.getElementById('filterDrawerTabs');
     el.btnMobileFilterDrawer = document.getElementById('btnMobileFilterDrawer');
@@ -393,6 +418,16 @@
     el.btnNextEp = document.getElementById('btnNextEp');
     el.btnShareFilm = document.getElementById('btnShareFilm');
     el.btnOpenYoutube = document.getElementById('btnOpenYoutube');
+    el.btnReportFilm = document.getElementById('btnReportFilm');
+    el.btnModalCompleted = document.getElementById('btnModalCompleted');
+    el.btnModalCopyTitle = document.getElementById('btnModalCopyTitle');
+    el.btnSeekBack10 = document.getElementById('btnSeekBack10');
+    el.btnSeekFwd10 = document.getElementById('btnSeekFwd10');
+    el.btnPlaybackRate = document.getElementById('btnPlaybackRate');
+    el.epSearchInput = document.getElementById('epSearchInput');
+    el.btnToggleEpOrder = document.getElementById('btnToggleEpOrder');
+    el.epOrderLabel = document.getElementById('epOrderLabel');
+    el.epGapNotice = document.getElementById('epGapNotice');
     el.modalTags = document.getElementById('modalTags');
     el.modalSynopsis = document.getElementById('modalSynopsis');
     el.relatedBlock = document.getElementById('relatedBlock');
@@ -419,6 +454,7 @@
 
     el.searchInput = document.getElementById('searchInput');
     el.searchClearBtn = document.getElementById('searchClearBtn');
+    el.searchSuggestPanel = document.getElementById('searchSuggestPanel');
     el.categoryTabsGroup = document.getElementById('categoryTabsGroup');
     el.tabRecentBadge = document.getElementById('tabRecentBadge');
     el.feedCountSummary = document.getElementById('feedCountSummary');
@@ -507,7 +543,34 @@
     el.randomFilmSynopsis = document.getElementById('randomFilmSynopsis');
     el.btnRandomWatchNow = document.getElementById('btnRandomWatchNow');
     el.btnRandomRollAgain = document.getElementById('btnRandomRollAgain');
+    el.btnRandomCopyTitle = document.getElementById('btnRandomCopyTitle');
     el.btnRandomBookmark = document.getElementById('btnRandomBookmark');
+
+    // Backup & Collage Native Dialogs
+    el.backupModal = document.getElementById('backupModal');
+    el.btnCloseBackupModal = document.getElementById('btnCloseBackupModal');
+    el.backupStatsLine = document.getElementById('backupStatsLine');
+    el.btnCopyBackupCode = document.getElementById('btnCopyBackupCode');
+    el.btnDownloadBackupJson = document.getElementById('btnDownloadBackupJson');
+    el.backupImportInput = document.getElementById('backupImportInput');
+    el.backupFileInput = document.getElementById('backupFileInput');
+    el.btnApplyBackupImport = document.getElementById('btnApplyBackupImport');
+
+    el.collageModal = document.getElementById('collageModal');
+    el.btnCloseCollageModal = document.getElementById('btnCloseCollageModal');
+    el.collageTitleInput = document.getElementById('collageTitleInput');
+    el.collageShowTitles = document.getElementById('collageShowTitles');
+    el.btnCollageFillFavs = document.getElementById('btnCollageFillFavs');
+    el.btnCollageFillTop = document.getElementById('btnCollageFillTop');
+    el.btnCollageClear = document.getElementById('btnCollageClear');
+    el.collageGridSlots = document.getElementById('collageGridSlots');
+    el.collagePickerBox = document.getElementById('collagePickerBox');
+    el.collagePickerLabel = document.getElementById('collagePickerLabel');
+    el.btnCloseCollagePicker = document.getElementById('btnCloseCollagePicker');
+    el.collageSlotSearch = document.getElementById('collageSlotSearch');
+    el.collageSlotResults = document.getElementById('collageSlotResults');
+    el.collageSlotCounter = document.getElementById('collageSlotCounter');
+    el.btnExportCollagePng = document.getElementById('btnExportCollagePng');
 
     // Toast & Mobile Dock
     el.toastPill = document.getElementById('toastPill');
@@ -735,6 +798,19 @@
       }
       if (notifs) {
         state.notifications = JSON.parse(notifs);
+      }
+      const comp = localStorage.getItem('homnayxemgi_completed');
+      if (comp) {
+        state.completedFilms = new Set(JSON.parse(comp));
+      }
+      const wp = localStorage.getItem('homnayxemgi_watched_parts');
+      if (wp) {
+        state.watchedParts = JSON.parse(wp) || {};
+      }
+      const rs = localStorage.getItem('homnayxemgi_recent_searches');
+      if (rs) {
+        const arr = JSON.parse(rs);
+        state.recentSearches = Array.isArray(arr) ? arr.slice(0, 6) : [];
       }
     } catch (e) {
       console.warn('Storage load failed', e);
@@ -1008,6 +1084,32 @@
     return { matches: false, views: 0, likes: 0 };
   }
 
+  const COMPLETED_FILM_CLIENT_RE = /\b(?:end|hoàn\s*thành|kết\s*thúc|full\s*bộ|trọn\s*bộ|đại\s*kết\s*cục)\b|\(\s*end\s*\)/i;
+  const FEMALE_AUDIENCE_CLIENT_RE = /ngôn\s*tình|cung\s*đấu|tổng\s*tài|hào\s*môn|nữ\s*chính|nữ\s*cường|thú\s*thế|đoàn\s*sủng|xuyên\s*thành.*(?:nữ|phi|hậu|tiểu\s*thư|mẹ\s*kế|vợ)/i;
+  const MALE_AUDIENCE_CLIENT_RE = /tu\s*tiên|hệ\s*thống|mạt\s*thế|huyền\s*huyễn|cao\s*võ|võ\s*hiệp|sinh\s*tồn|quỷ\s*dị|trò\s*chơi|ngự\s*thú|thần\s*hào|kiếm\s*tu|tông\s*môn|cơ\s*giáp/i;
+
+  function inferFilmMetaClient(film, parts, coreTitle, genres, subGenres, synopsis) {
+    const titleStr = film.title || '';
+    const partText = (parts || []).map(p => `${p.label || ''} ${p.title || ''}`).join(' ');
+    const isCompleted = typeof film.isCompleted === 'boolean'
+      ? film.isCompleted
+      : (COMPLETED_FILM_CLIENT_RE.test(`${titleStr} ${partText}`) || ((parts || []).length === 1 && /\bfull\b/i.test(titleStr)));
+
+    const audText = `${(genres || []).join(' ')} ${(subGenres || []).join(' ')} ${titleStr}`.toLowerCase();
+    let audience = film.audience || 'all';
+    if (!film.audience) {
+      if (FEMALE_AUDIENCE_CLIENT_RE.test(audText)) audience = 'female';
+      else if (MALE_AUDIENCE_CLIENT_RE.test(audText)) audience = 'male';
+    }
+
+    const searchTitle = removeVietnameseTones(`${coreTitle || ''} ${titleStr}`.toLowerCase());
+    const searchGenres = removeVietnameseTones(`${(genres || []).join(' ')} ${(subGenres || []).join(' ')}`.toLowerCase());
+    const searchChannel = removeVietnameseTones(`${film.channelName || ''}`.toLowerCase());
+    const searchSynopsis = removeVietnameseTones(`${synopsis || ''}`.toLowerCase());
+
+    return { isCompleted, audience, searchTitle, searchGenres, searchChannel, searchSynopsis };
+  }
+
   function normalizeAndIngestData() {
     const rootData = window.FILMS_DATA || {};
     const rawFilms = Array.isArray(rootData) ? rootData : (rootData.films || []);
@@ -1063,6 +1165,12 @@
         const computedViews = statsPool.reduce((acc, p) => acc + (p.views || 0), 0);
         const computedLikes = statsPool.reduce((acc, p) => acc + (p.likes || 0), 0);
 
+        const subGenres = Array.isArray(film.subGenres) ? film.subGenres : inferSubGenresClient(film.title, film.review || film.synopsis || '');
+        const genresList = film.genres || [genreName];
+        const synopsisText = film.review || film.synopsis || 'Một bộ phim hoạt hình đặc sắc tuyển chọn.';
+        const cleanTitleStr = cleanCoreTitleClient(film.title || 'Phim hoạt hình 3D') || film.title || 'Phim hoạt hình 3D';
+        const meta = inferFilmMetaClient(film, normalizedParts, cleanTitleStr, genresList, subGenres, synopsisText);
+
         return {
           id: uniqueId,
           title: film.title || 'Phim hoạt hình 3D',
@@ -1070,8 +1178,14 @@
           channelIds: Array.isArray(film.channelIds) && film.channelIds.length > 0 ? film.channelIds : [film.channelId || 'channel_1'],
           channelName: film.channelName || 'Review Phim',
           genre: genreName,
-          genres: film.genres || [genreName],
-          subGenres: Array.isArray(film.subGenres) ? film.subGenres : inferSubGenresClient(film.title, film.review || film.synopsis || ''),
+          genres: genresList,
+          subGenres,
+          isCompleted: meta.isCompleted,
+          audience: meta.audience,
+          _searchTitle: meta.searchTitle,
+          _searchGenres: meta.searchGenres,
+          _searchChannel: meta.searchChannel,
+          _searchSynopsis: meta.searchSynopsis,
           partsCount: film.totalParts || normalizedParts.length,
           parts: normalizedParts,
           totalDuration: cleanDuration,
@@ -1079,7 +1193,7 @@
           totalViews: Number(film.totalViews) || computedViews,
           totalLikes: Number(film.totalLikes) || computedLikes,
           thumbnailUrl: thumb,
-          synopsis: film.review || film.synopsis || 'Một bộ phim hoạt hình đặc sắc tuyển chọn.',
+          synopsis: synopsisText,
           publishedAt: film.publishedAt || null,
           updatedAt: film.updatedAt || null,
           isRecent24h: false,
@@ -1271,6 +1385,8 @@
             matchedFilm.totalDuration = formatTotalDurationViClient(sumSec);
           }
           recomputeFilmEngagementTotals(matchedFilm);
+          const refreshedMeta = inferFilmMetaClient(matchedFilm, matchedFilm.parts, cleanCoreTitleClient(matchedFilm.title), matchedFilm.genres, matchedFilm.subGenres, matchedFilm.synopsis);
+          matchedFilm.isCompleted = refreshedMeta.isCompleted;
           knownVideoMap.set(v.videoId, { film: matchedFilm, part: sortedPart });
 
           // Notify immediately if user follows this series
@@ -1295,33 +1411,44 @@
           }
           changed = true;
         } else {
+          const liveGenres = v.genres || ['Hoạt hình 2D/3D'];
+          const liveSubs = Array.isArray(v.subGenres) ? v.subGenres : inferSubGenresClient(v.title, v.review || '');
+          const liveSyn = v.review || `Phim hoạt hình mới tuyển chọn từ kênh ${v.channelName}.`;
+          const liveParts = [{
+            partNumber: 1,
+            label: partLabel || 'Phần 1',
+            title: v.title,
+            videoId: v.videoId,
+            duration: v.durationStr || formatPartDurationHmsClient(v.durationSec),
+            durationSec: v.durationSec || 0,
+            views: Number(v.views) || 0,
+            likes: Number(v.likes) || 0,
+            publishedAt: v.publishedAt,
+            isRedundant: false
+          }];
+          const liveMeta = inferFilmMetaClient({ title: v.title }, liveParts, cleanCoreTitleClient(v.title), liveGenres, liveSubs, liveSyn);
           const newFilm = {
             id: `live_${v.videoId}`,
             title: v.title,
             channelId: v.channelId,
             channelName: v.channelName,
             genre: (v.genres && v.genres[0]) || 'Hoạt hình 2D/3D',
-            genres: v.genres || ['Hoạt hình 2D/3D'],
-            subGenres: Array.isArray(v.subGenres) ? v.subGenres : inferSubGenresClient(v.title, v.review || ''),
+            genres: liveGenres,
+            subGenres: liveSubs,
+            isCompleted: liveMeta.isCompleted,
+            audience: liveMeta.audience,
+            _searchTitle: liveMeta.searchTitle,
+            _searchGenres: liveMeta.searchGenres,
+            _searchChannel: liveMeta.searchChannel,
+            _searchSynopsis: liveMeta.searchSynopsis,
             partsCount: 1,
-            parts: [{
-              partNumber: 1,
-              label: partLabel || 'Phần 1',
-              title: v.title,
-              videoId: v.videoId,
-              duration: v.durationStr || formatPartDurationHmsClient(v.durationSec),
-              durationSec: v.durationSec || 0,
-              views: Number(v.views) || 0,
-              likes: Number(v.likes) || 0,
-              publishedAt: v.publishedAt,
-              isRedundant: false
-            }],
+            parts: liveParts,
             totalDuration: v.totalDurationStr || formatTotalDurationViClient(v.durationSec),
             totalDurationSec: v.durationSec || 0,
             totalViews: Number(v.views) || 0,
             totalLikes: Number(v.likes) || 0,
             thumbnailUrl: v.thumbnail,
-            synopsis: v.review || `Phim hoạt hình mới tuyển chọn từ kênh ${v.channelName}.`,
+            synopsis: liveSyn,
             publishedAt: v.publishedAt,
             updatedAt: v.publishedAt,
             isRecent24h: false,
@@ -1816,6 +1943,32 @@
         </button>
       `);
     }
+    if (state.statusFilter !== 'all') {
+      const stLabel = state.statusFilter === 'completed' ? 'Đã hoàn thành (Full END)' : 'Đang cập nhật';
+      pills.push(`
+        <button type="button" class="scope-active-chip" data-clear-scope="status" title="Bấm để bỏ lọc trạng thái">
+          <span>Trạng thái: ${stLabel}</span>
+          <span class="scope-clear-x" aria-hidden="true">×</span>
+        </button>
+      `);
+    }
+    if (state.audienceFilter !== 'all') {
+      const audLabel = state.audienceFilter === 'male' ? 'Nam tần' : 'Nữ tần';
+      pills.push(`
+        <button type="button" class="scope-active-chip" data-clear-scope="audience" title="Bấm để bỏ lọc gu phim">
+          <span>Gu: ${audLabel}</span>
+          <span class="scope-clear-x" aria-hidden="true">×</span>
+        </button>
+      `);
+    }
+    if (state.hideCompleted) {
+      pills.push(`
+        <button type="button" class="scope-active-chip" data-clear-scope="hideWatched" title="Bấm để hiện lại phim đã xem xong">
+          <span>Ẩn phim đã xem xong</span>
+          <span class="scope-clear-x" aria-hidden="true">×</span>
+        </button>
+      `);
+    }
     if (pills.length >= 2) {
       pills.push(`
         <button type="button" class="scope-clear-all-btn" data-clear-all-scopes="1">Xóa tất cả</button>
@@ -1825,30 +1978,47 @@
     el.activeScopeBadges.classList.toggle('hidden', pills.length === 0);
   }
 
+  function updateLibraryTabCounts() {
+    if (el.libCountSaved) el.libCountSaved.textContent = String(state.favorites.size);
+    if (el.libCountWatching) {
+      const watchCount = Object.keys(state.progress).filter(id => state.allFilms.some(f => f.id === id)).length;
+      el.libCountWatching.textContent = String(watchCount);
+    }
+    if (el.libCountCompleted) el.libCountCompleted.textContent = String(state.completedFilms.size);
+  }
+
   function applyFiltersAndRender(targetPage = 1) {
     state.currentPage = targetPage;
     const isLeaderboard = state.activeTab === 'leaderboard';
+    const isLibrary = state.activeTab === 'favorites';
     const activeTimeWindow = isLeaderboard ? state.leaderboardTime : state.timeRange;
 
     if (el.leaderboardPanel) el.leaderboardPanel.classList.toggle('hidden', !isLeaderboard);
     if (el.inlineFilterBar) el.inlineFilterBar.classList.toggle('hidden', isLeaderboard);
+    if (el.librarySubBar) {
+      el.librarySubBar.classList.toggle('hidden', !isLibrary);
+      if (isLibrary) {
+        updateLibraryTabCounts();
+        el.libraryTabsGroup?.querySelectorAll('.lib-tab-pill').forEach(b => {
+          const isAct = b.dataset.libTab === state.libraryTab;
+          b.classList.toggle('active', isAct);
+          b.setAttribute('aria-selected', isAct ? 'true' : 'false');
+        });
+      }
+    }
+
+    const q = state.searchQuery.trim() ? removeVietnameseTones(state.searchQuery.toLowerCase().trim()) : '';
 
     // Annotate period metrics (views & likes within selected day/week/month/year/all window)
     let scored = [];
     for (const film of state.allFilms) {
-      // 1. Search filter
-      if (state.searchQuery.trim()) {
-        const q = removeVietnameseTones(state.searchQuery.toLowerCase().trim());
-        const titleMatch = removeVietnameseTones(film.title.toLowerCase()).includes(q);
-        const genresText = (
-          (Array.isArray(film.genres) ? film.genres.join(' ') : film.genre) +
-          ' ' + (Array.isArray(film.subGenres) ? film.subGenres.join(' ') : '')
-        ).toLowerCase();
-        const genreMatch = removeVietnameseTones(genresText).includes(q);
-        const resolvedGroup = resolveChannelSelectionId(film.channelId);
-        const groupName = resolvedGroup !== film.channelId ? getChannelDisplayName(resolvedGroup) : '';
-        const chMatch = removeVietnameseTones(`${film.channelName} ${groupName}`.toLowerCase()).includes(q);
-        if (!titleMatch && !genreMatch && !chMatch) continue;
+      // 1. Search filter (Title + Genre/Sub-genre + Studio + Synopsis)
+      if (q) {
+        const hit = (film._searchTitle && film._searchTitle.includes(q))
+          || (film._searchGenres && film._searchGenres.includes(q))
+          || (film._searchChannel && film._searchChannel.includes(q))
+          || (film._searchSynopsis && film._searchSynopsis.includes(q));
+        if (!hit) continue;
       }
 
       // 2. Multi-Select Genre, Sub-Genre & Channel/Group filters (shared across normal tabs and Leaderboard)
@@ -1858,19 +2028,24 @@
 
       // 3. Tab filter
       if (state.activeTab === 'recent24h') {
-        const recentIds = new Set(state.recent24hFilms.map(f => f.id));
-        if (!recentIds.has(film.id)) continue;
+        if (!film.isRecent24h) continue;
       } else if (state.activeTab === 'hot' && (film.totalDurationSec || 0) < 21600) {
         continue;
       } else if (state.activeTab === 'multipart' && film.partsCount <= 1) {
         continue;
       } else if (state.activeTab === 'single' && film.partsCount !== 1) {
         continue;
-      } else if (state.activeTab === 'favorites' && !state.favorites.has(film.id)) {
-        continue;
+      } else if (isLibrary) {
+        if (state.libraryTab === 'watching') {
+          if (!state.progress[film.id]) continue;
+        } else if (state.libraryTab === 'completed') {
+          if (!state.completedFilms.has(film.id)) continue;
+        } else {
+          if (!state.favorites.has(film.id)) continue;
+        }
       }
 
-      // 3b. Duration & Format filters
+      // 3b. Duration, Format, Status, Audience & Hide-Watched filters
       if (state.durationFilter !== 'all') {
         const hrs = (film.totalDurationSec || 0) / 3600;
         const bucket = hrs < 1.5 ? 'short' : (hrs < 3 ? 'medium' : (hrs < 6 ? 'long' : 'marathon'));
@@ -1878,6 +2053,10 @@
       }
       if (state.formatFilter === 'multipart' && film.partsCount <= 1) continue;
       if (state.formatFilter === 'single' && film.partsCount !== 1) continue;
+      if (state.statusFilter === 'completed' && !film.isCompleted) continue;
+      if (state.statusFilter === 'ongoing' && film.isCompleted) continue;
+      if (state.audienceFilter !== 'all' && film.audience !== state.audienceFilter) continue;
+      if (state.hideCompleted && !isLibrary && state.completedFilms.has(film.id)) continue;
 
       // 4. Time window filter & period views/likes calculation
       const pm = getFilmPeriodMetrics(film, activeTimeWindow);
@@ -1902,6 +2081,8 @@
       scored.sort((a, b) => (b.periodLikes - a.periodLikes) || (b.periodViews - a.periodViews) || (b.updatedTs - a.updatedTs));
     } else if (effectiveSort === 'duration') {
       scored.sort((a, b) => (b.film.totalDurationSec - a.film.totalDurationSec) || (b.periodViews - a.periodViews));
+    } else if (isLibrary && state.libraryTab === 'watching') {
+      scored.sort((a, b) => (state.progress[b.film.id]?.ts || 0) - (state.progress[a.film.id]?.ts || 0));
     } else if (state.activeTab === 'recent24h') {
       scored.sort((a, b) => (b.film.recentUpdate?.timestamp || 0) - (a.film.recentUpdate?.timestamp || 0));
     } else {
@@ -2049,7 +2230,7 @@
       ? `<span class="card-rank-inline ${rankClass}" aria-label="Hạng ${rank}">#${rank}</span>${dateLabel ? `<span class="card-time-inline">· ${escapeHtml(dateLabel)}</span>` : ''}`
       : hasRecentBadge
         ? `<span class="card-fresh-inline"><span class="card-fresh-dot"></span>MỚI</span><span class="card-time-inline">· ${escapeHtml(film.recentUpdate.timeAgo)}</span>`
-        : `<span class="card-time-inline">${escapeHtml(dateLabel || 'Cập nhật')}</span>`;
+        : `${film.isCompleted ? '<span class="card-completed-inline">FULL END</span>' : ''}<span class="card-time-inline">${film.isCompleted && dateLabel ? '· ' : ''}${escapeHtml(dateLabel || (film.isCompleted ? '' : 'Cập nhật'))}</span>`;
 
     return `
       <article class="film-card ${extraClass} ${rankClass} ${hasProgressClass}" data-film-id="${film.id}" title="${escapeHtml(film.title)}">
@@ -2270,10 +2451,17 @@
 
     const resolvedPos = film.parts.indexOf(currentPart);
     const resolvedPartNum = currentPart.partNumber || (resolvedPos + 1);
+    const isNewFilmSwitch = !state.currentPlayingFilm || state.currentPlayingFilm.id !== film.id;
     state.currentPlayingFilm = film;
     state.currentPlayingPartIndex = resolvedPartNum;
+    state.currentVideoTimeSec = 0;
+    if (isNewFilmSwitch) {
+      state.epFilterQuery = '';
+      if (el.epSearchInput) el.epSearchInput.value = '';
+    }
 
     const videoId = currentPart.videoId || 'p7xLcOrLvbo';
+    markPartWatched(film.id, videoId);
     const cleanTitle = cleanCoreTitleClient(film.title) || film.title;
 
     if (el.modalFilmTitle) {
@@ -2312,13 +2500,22 @@
     if (el.modalEpCounter) el.modalEpCounter.textContent = `${film.partsCount} Tập`;
     if (el.btnPrevEp) el.btnPrevEp.classList.toggle('hidden', film.partsCount <= 1);
     if (el.btnNextEp) el.btnNextEp.classList.toggle('hidden', film.partsCount <= 1);
+    if (el.btnReportFilm) {
+      const issueTitle = encodeURIComponent(`[Báo lỗi] ${cleanTitle} (${film.id})`);
+      const issueBody = encodeURIComponent(
+        `Phim: ${cleanTitle}\nID: ${film.id}\nKênh: ${film.channelName || ''}\nTập đang mở: ${currentPart.label || resolvedPartNum}\nLink YouTube: https://www.youtube.com/watch?v=${videoId}\n\nMô tả lỗi (mất video / lỗi phụ đề / sai tập): `
+      );
+      el.btnReportFilm.href = `https://github.com/hungvdn1314/hom-nay-xem-gi/issues/new?title=${issueTitle}&body=${issueBody}`;
+    }
     syncModalBookmarkBtn(film.id);
+    syncModalCompletedBtn(film.id);
 
     // Check saved timestamp to resume where left off (> 15 seconds)
     let startParam = '';
     const existingProg = state.progress[film.id];
     if (existingProg && existingProg.videoId === videoId && existingProg.timeSec > 15) {
       startParam = `&start=${Math.floor(existingProg.timeSec)}`;
+      state.currentVideoTimeSec = existingProg.timeSec;
     }
 
     // Embed YouTube Player with autoplay, enablejsapi=1, and start timestamp
@@ -2326,32 +2523,10 @@
       el.youtubeIframe.src = `https://www.youtube.com/embed/${videoId}?autoplay=1&rel=0&modestbranding=1&enablejsapi=1${startParam}`;
     }
 
-    // Render Episode Capsules Matrix with exact array position & videoId to avoid partNumber collisions
-    if (el.modalEpMatrix) {
-      const epHtml = film.parts.map((p, idx) => {
-        const epNum = p.partNumber || (idx + 1);
-        const isActive = idx === resolvedPos;
-        const isNewEp = Boolean(
-          film.isRecent24h && film.recentUpdate && (
-            film.recentUpdate.videoId
-              ? p.videoId === film.recentUpdate.videoId
-              : epNum === film.recentUpdate.partIndex
-          )
-        );
-        const epStatsText = (p.views > 0 || p.likes > 0)
-          ? `${formatCompactCountVi(p.views)} xem • ${formatCompactCountVi(p.likes)} thích`
-          : '';
-        return `
-          <button type="button" class="ep-capsule-btn ${isActive ? 'active' : ''} ${isNewEp ? 'is-new' : ''}" data-ep-pos="${idx}" data-video-id="${escapeHtml(p.videoId || '')}" data-ep-index="${epNum}" title="${escapeHtml(p.title || `Tập ${epNum}`)}">
-            <span>${escapeHtml(p.label || `Tập ${epNum}`)}</span>
-            <span class="ep-dur-note">${escapeHtml(p.duration || '')}</span>
-            ${epStatsText ? `<span class="ep-stats-note">${epStatsText}</span>` : ''}
-            ${isNewEp ? '<span class="ep-new-badge">MỚI</span>' : ''}
-          </button>
-        `;
-      }).join('');
-      el.modalEpMatrix.innerHTML = epHtml;
-    }
+    if (el.epSearchInput) el.epSearchInput.classList.toggle('hidden', film.parts.length < 8);
+    if (el.btnToggleEpOrder) el.btnToggleEpOrder.classList.toggle('hidden', film.parts.length < 2);
+    if (el.epOrderLabel) el.epOrderLabel.textContent = state.epSortDesc ? 'Mới nhất trước' : 'Từ Phần 1';
+    renderEpisodeMatrix(film, resolvedPos);
 
     addToHistory(film.id);
     saveProgress(film, currentPart, resolvedPos);
@@ -2391,8 +2566,142 @@
       ts: Date.now()
     };
     const ids = Object.keys(state.progress).sort((a, b) => state.progress[b].ts - state.progress[a].ts);
-    ids.slice(30).forEach(id => delete state.progress[id]);
+    ids.slice(200).forEach(id => delete state.progress[id]);
     try { localStorage.setItem('homnayxemgi_progress', JSON.stringify(state.progress)); } catch (e) {}
+    if (state.activeTab === 'favorites') updateLibraryTabCounts();
+  }
+
+  function markPartWatched(filmId, videoId) {
+    if (!filmId || !videoId) return;
+    const prev = Array.isArray(state.watchedParts[filmId]) ? state.watchedParts[filmId] : [];
+    if (prev.includes(videoId)) return;
+    state.watchedParts[filmId] = [...prev, videoId];
+    const keys = Object.keys(state.watchedParts);
+    if (keys.length > 300) {
+      delete state.watchedParts[keys[0]];
+    }
+    try { localStorage.setItem('homnayxemgi_watched_parts', JSON.stringify(state.watchedParts)); } catch (e) {}
+  }
+
+  function detectMissingEpisodeGaps(parts) {
+    if (!Array.isArray(parts) || parts.length < 3) return [];
+    const parsed = parts.map(p => parsePartInfoClient(p.label) || parsePartInfoClient(p.title)).filter(Boolean);
+    if (parsed.length < 3) return [];
+    const seasons = new Set(parsed.map(x => x.seasonNum || 0));
+    if (seasons.size > 1) return [];
+    const covered = new Set();
+    let minStart = Infinity;
+    let maxEnd = 0;
+    for (const info of parsed) {
+      const s = Math.floor(info.startNum || 0);
+      const e = Math.floor(info.endNum || s);
+      if (s <= 0 || e - s > 40) continue;
+      if (s < minStart) minStart = s;
+      if (e > maxEnd) maxEnd = e;
+      for (let n = s; n <= e; n++) covered.add(n);
+    }
+    if (!Number.isFinite(minStart) || maxEnd - minStart > 120) return [];
+    const missing = [];
+    for (let n = minStart; n <= maxEnd; n++) {
+      if (!covered.has(n)) missing.push(n);
+      if (missing.length >= 6) break;
+    }
+    return missing.length <= 5 ? missing : [];
+  }
+
+  function renderEpisodeMatrix(film, resolvedPos) {
+    if (!el.modalEpMatrix || !film) return;
+    const watchedSet = new Set(Array.isArray(state.watchedParts[film.id]) ? state.watchedParts[film.id] : []);
+
+    if (el.epGapNotice) {
+      const gaps = detectMissingEpisodeGaps(film.parts);
+      if (gaps.length > 0) {
+        el.epGapNotice.textContent = `Lưu ý nguồn YouTube: có thể thiếu Phần ${gaps.join(', ')}`;
+        el.epGapNotice.classList.remove('hidden');
+      } else {
+        el.epGapNotice.classList.add('hidden');
+      }
+    }
+
+    let list = film.parts.map((p, idx) => ({ p, idx }));
+    if (state.epSortDesc) {
+      list = list.slice().reverse();
+    }
+    const q = removeVietnameseTones((state.epFilterQuery || '').trim().toLowerCase());
+    if (q) {
+      list = list.filter(({ p, idx }) => {
+        const hay = removeVietnameseTones(`${p.label || ''} ${p.title || ''} tập ${idx + 1} phần ${idx + 1}`.toLowerCase());
+        return hay.includes(q);
+      });
+    }
+
+    if (list.length === 0) {
+      el.modalEpMatrix.innerHTML = `<div class="ep-filter-empty">Không thấy tập khớp "${escapeHtml(state.epFilterQuery)}"</div>`;
+      return;
+    }
+
+    const epHtml = list.map(({ p, idx }) => {
+      const epNum = p.partNumber || (idx + 1);
+      const isActive = idx === resolvedPos;
+      const isWatched = watchedSet.has(p.videoId);
+      const isMerged = /\d+\s*[-–+~]\s*\d+/.test(p.label || '');
+      const isNewEp = Boolean(
+        film.isRecent24h && film.recentUpdate && (
+          film.recentUpdate.videoId
+            ? p.videoId === film.recentUpdate.videoId
+            : epNum === film.recentUpdate.partIndex
+        )
+      );
+      const epStatsText = (p.views > 0 || p.likes > 0)
+        ? `${formatCompactCountVi(p.views)} xem • ${formatCompactCountVi(p.likes)} thích`
+        : '';
+      return `
+        <button type="button" class="ep-capsule-btn ${isActive ? 'active' : ''} ${isNewEp ? 'is-new' : ''} ${isWatched ? 'is-watched' : ''}" data-ep-pos="${idx}" data-video-id="${escapeHtml(p.videoId || '')}" data-ep-index="${epNum}" title="${escapeHtml(p.title || `Tập ${epNum}`)}">
+          <span class="ep-cap-top">
+            <span class="ep-cap-lbl">${escapeHtml(p.label || `Tập ${epNum}`)}</span>
+            ${isMerged ? '<span class="ep-merged-tag" title="Video gộp nhiều tập">Gộp</span>' : ''}
+            ${isWatched ? '<svg class="icon ep-watched-check" viewBox="0 0 24 24" aria-label="Đã xem"><polyline points="20 6 9 17 4 12"></polyline></svg>' : ''}
+          </span>
+          <span class="ep-dur-note">${escapeHtml(p.duration || '')}</span>
+          ${epStatsText ? `<span class="ep-stats-note">${epStatsText}</span>` : ''}
+          ${isNewEp ? '<span class="ep-new-badge">MỚI</span>' : ''}
+        </button>
+      `;
+    }).join('');
+    el.modalEpMatrix.innerHTML = epHtml;
+  }
+
+  function sendYouTubeCommand(func, args = []) {
+    if (!el.youtubeIframe || !el.youtubeIframe.contentWindow) return;
+    try {
+      el.youtubeIframe.contentWindow.postMessage(JSON.stringify({ event: 'command', func, args }), '*');
+    } catch (e) {}
+  }
+
+  function copyFilmTitle(film) {
+    const clean = (cleanCoreTitleClient(film?.title) || film?.title || '').trim();
+    if (!clean) return;
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(clean).then(() => showToast(`Đã sao chép: ${clean}`)).catch(() => fallbackCopyText(clean));
+    } else {
+      fallbackCopyText(clean);
+    }
+  }
+
+  function fallbackCopyText(text) {
+    try {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand('copy');
+      document.body.removeChild(ta);
+      showToast('Đã sao chép vào bộ nhớ tạm');
+    } catch (e) {
+      showToast('Không thể sao chép tự động');
+    }
   }
 
   function renderContinueShelf() {
@@ -3041,6 +3350,10 @@
       gmode: (state.selectedGenres.size + state.selectedSubGenres.size) >= 2 && state.genreMatchMode === 'and' ? 'and' : null,
       dur: state.durationFilter !== 'all' ? state.durationFilter : null,
       format: state.formatFilter !== 'all' ? state.formatFilter : null,
+      status: state.statusFilter !== 'all' ? state.statusFilter : null,
+      audience: state.audienceFilter !== 'all' ? state.audienceFilter : null,
+      hideWatched: state.hideCompleted ? '1' : null,
+      lib: (state.activeTab === 'favorites' && state.libraryTab !== 'saved') ? state.libraryTab : null,
       metric: state.activeTab === 'leaderboard' ? state.leaderboardMetric : null,
       range: state.activeTab === 'leaderboard' ? state.leaderboardTime : null
     });
@@ -3067,6 +3380,21 @@
     const formatParam = q.get('format');
     if (['multipart', 'single'].includes(formatParam)) {
       state.formatFilter = formatParam;
+    }
+    const statusParam = q.get('status');
+    if (['completed', 'ongoing'].includes(statusParam)) {
+      state.statusFilter = statusParam;
+    }
+    const audParam = q.get('audience');
+    if (['male', 'female'].includes(audParam)) {
+      state.audienceFilter = audParam;
+    }
+    if (q.get('hideWatched') === '1') {
+      state.hideCompleted = true;
+    }
+    const libParam = q.get('lib');
+    if (['saved', 'watching', 'completed'].includes(libParam)) {
+      state.libraryTab = libParam;
     }
 
     const validEntryIds = new Set(state.channelEntries.map(e => e.id));
@@ -3166,27 +3494,6 @@
       localStorage.setItem('homnayxemgi_favs', JSON.stringify(Array.from(state.favorites)));
     } catch (e) {}
     updateBadgeCounts();
-
-    // Update active button on card if visible
-    const favBtns = document.querySelectorAll(`.card-fav-btn[data-fav-id="${filmId}"]`);
-    favBtns.forEach(btn => {
-      const isFav = state.favorites.has(filmId);
-      btn.classList.toggle('active', isFav);
-      btn.title = isFav ? 'Đang theo dõi (Bấm để hủy)' : 'Theo dõi phim này để nhận thông báo tập mới';
-      btn.querySelector('svg').setAttribute('fill', isFav ? 'currentColor' : 'none');
-    });
-
-    // Sync Spotlight favorite button if currently showing this film
-    document.querySelectorAll(`.btn-spotlight-fav[data-spotlight-fav="${filmId}"]`).forEach(btn => {
-      const isFav = state.favorites.has(filmId);
-      btn.classList.toggle('active', isFav);
-      btn.setAttribute('aria-pressed', isFav ? 'true' : 'false');
-      const lbl = btn.querySelector('span');
-      if (lbl) lbl.textContent = isFav ? 'Đã Lưu' : 'Lưu Phim';
-      const svg = btn.querySelector('svg');
-      if (svg) svg.setAttribute('fill', isFav ? 'currentColor' : 'none');
-    });
-
     if (state.activeTab === 'favorites') {
       applyFiltersAndRender(state.currentPage);
     }
@@ -3205,6 +3512,36 @@
     if (labelEl) labelEl.textContent = isFav ? 'Đã lưu' : 'Lưu';
     const svg = el.btnModalBookmark.querySelector('svg');
     if (svg) svg.setAttribute('fill', isFav ? 'currentColor' : 'none');
+  }
+
+  function toggleFilmCompleted(filmId) {
+    if (!filmId) return;
+    const film = state.allFilms.find(f => f.id === filmId);
+    if (state.completedFilms.has(filmId)) {
+      state.completedFilms.delete(filmId);
+      showToast('Đã bỏ đánh dấu xem xong');
+    } else {
+      state.completedFilms.add(filmId);
+      showToast(`Đã đánh dấu xem xong: ${film ? (cleanCoreTitleClient(film.title) || film.title) : 'Phim'}`);
+    }
+    try {
+      localStorage.setItem('homnayxemgi_completed', JSON.stringify(Array.from(state.completedFilms)));
+    } catch (e) {}
+    syncModalCompletedBtn(filmId);
+    if (state.activeTab === 'favorites' || state.hideCompleted) {
+      applyFiltersAndRender(state.currentPage);
+    } else {
+      updateLibraryTabCounts();
+    }
+  }
+
+  function syncModalCompletedBtn(filmId) {
+    if (!el.btnModalCompleted) return;
+    const targetId = filmId || state.currentPlayingFilm?.id;
+    const isDone = targetId ? state.completedFilms.has(targetId) : false;
+    el.btnModalCompleted.classList.toggle('active', isDone);
+    const labelEl = el.btnModalCompleted.querySelector('span');
+    if (labelEl) labelEl.textContent = isDone ? 'Hoàn thành ✓' : 'Đã xem xong';
   }
 
   function syncRandomBookmarkBtn() {
@@ -3381,11 +3718,178 @@
       }
     });
 
-    // Click Outside Notification Popover -> Close
+    // Search Input debounce + Live Suggest Combobox
+    const POPULAR_SEARCH_CHIPS = ['Full bộ', 'Tu tiên', 'Sinh tồn xa lộ', 'Đọc tâm', 'Hào môn', 'Mạt thế'];
+
+    function saveRecentSearch(term) {
+      const clean = (term || '').trim();
+      if (clean.length < 2) return;
+      const norm = clean.toLowerCase();
+      state.recentSearches = [clean, ...state.recentSearches.filter(x => x.toLowerCase() !== norm)].slice(0, 6);
+      try { localStorage.setItem('homnayxemgi_recent_searches', JSON.stringify(state.recentSearches)); } catch (e) {}
+    }
+
+    function hideSearchSuggestions() {
+      if (!el.searchSuggestPanel) return;
+      el.searchSuggestPanel.classList.add('hidden');
+      el.searchInput?.setAttribute('aria-expanded', 'false');
+    }
+
+    function renderSearchSuggestions() {
+      if (!el.searchSuggestPanel) return;
+      const rawQ = (el.searchInput?.value || '').trim();
+      const q = removeVietnameseTones(rawQ.toLowerCase());
+
+      if (!q) {
+        const recentHtml = state.recentSearches.length > 0 ? `
+          <div class="ss-section">
+            <div class="ss-head">
+              <span>TÌM GẦN ĐÂY</span>
+              <button type="button" class="ss-clear-btn" data-ss-clear-recent="1">Xóa</button>
+            </div>
+            <div class="ss-chips-wrap">
+              ${state.recentSearches.map(term => `<button type="button" class="ss-chip" data-ss-term="${escapeHtml(term)}">${escapeHtml(term)}</button>`).join('')}
+            </div>
+          </div>
+        ` : '';
+        const popHtml = `
+          <div class="ss-section">
+            <div class="ss-head"><span>TÌM NHANH PHỔ BIẾN</span></div>
+            <div class="ss-chips-wrap">
+              ${POPULAR_SEARCH_CHIPS.map(term => `<button type="button" class="ss-chip" data-ss-term="${escapeHtml(term)}">${escapeHtml(term)}</button>`).join('')}
+            </div>
+          </div>
+        `;
+        el.searchSuggestPanel.innerHTML = `${recentHtml}${popHtml}`;
+        el.searchSuggestPanel.classList.remove('hidden');
+        el.searchInput?.setAttribute('aria-expanded', 'true');
+        return;
+      }
+
+      if (q.length < 2) {
+        hideSearchSuggestions();
+        return;
+      }
+
+      const matches = [];
+      for (const film of state.allFilms) {
+        let score = 0;
+        let isTitleMatch = false;
+        if (film._searchTitle && film._searchTitle.includes(q)) {
+          score += film._searchTitle.startsWith(q) ? 100 : 60;
+          isTitleMatch = true;
+        }
+        if (film._searchGenres && film._searchGenres.includes(q)) score += 25;
+        if (film._searchChannel && film._searchChannel.includes(q)) score += 20;
+        if (film._searchSynopsis && film._searchSynopsis.includes(q)) score += 15;
+        if (score > 0) matches.push({ film, score, isTitleMatch });
+      }
+      matches.sort((a, b) => (b.score - a.score) || ((b.film.totalViews || 0) - (a.film.totalViews || 0)));
+
+      if (matches.length === 0) {
+        el.searchSuggestPanel.innerHTML = `<div class="ss-empty">Không tìm thấy phim khớp "${escapeHtml(rawQ)}"</div>`;
+        el.searchSuggestPanel.classList.remove('hidden');
+        el.searchInput?.setAttribute('aria-expanded', 'true');
+        return;
+      }
+
+      const topHtml = matches.slice(0, 6).map(({ film, isTitleMatch }) => {
+        const cleanTitle = cleanCoreTitleClient(film.title) || film.title;
+        const vid = (Array.isArray(film.parts) && film.parts[0]?.videoId) || '';
+        const latestPos = Math.max(0, (film.parts?.length || 1) - 1);
+        const latestLabel = film.parts?.[latestPos]?.label || `Phần ${latestPos + 1}`;
+        return `
+          <div class="ss-result-row" data-ss-film="${escapeHtml(film.id)}">
+            <img class="ss-thumb" src="${escapeHtml(film.thumbnailUrl)}" alt="" loading="lazy" data-video-id="${escapeHtml(vid)}" onload="window.__hmxgThumbLoad && window.__hmxgThumbLoad(this)" onerror="window.__hmxgThumbError && window.__hmxgThumbError(this)">
+            <div class="ss-info">
+              <div class="ss-title">${escapeHtml(cleanTitle)}</div>
+              <div class="ss-meta">
+                ${isTitleMatch ? '<span class="ss-exact-badge">Đúng tên phim</span>' : ''}
+                <span>${escapeHtml(film.channelName)}</span>
+                <span>·</span>
+                <span>${film.partsCount > 1 ? `${film.partsCount} phần` : 'Full'}</span>
+                ${film.totalDuration ? `<span>· ${escapeHtml(film.totalDuration)}</span>` : ''}
+              </div>
+            </div>
+            <div class="ss-actions">
+              ${film.partsCount > 1
+                ? `<button type="button" class="ss-act-btn is-primary" data-ss-play="${escapeHtml(film.id)}" data-ss-pos="${latestPos}" title="Mở ${escapeHtml(latestLabel)}">Tập mới</button>
+                   <button type="button" class="ss-act-btn" data-ss-play="${escapeHtml(film.id)}" data-ss-pos="0" title="Xem từ Phần 1">Phần 1</button>`
+                : `<button type="button" class="ss-act-btn is-primary" data-ss-play="${escapeHtml(film.id)}" data-ss-pos="0">Xem ngay</button>`}
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      el.searchSuggestPanel.innerHTML = `
+        ${topHtml}
+        <button type="button" class="ss-footer-btn" data-ss-apply-all="1">Xem tất cả ${matches.length.toLocaleString('en-US')} kết quả cho "${escapeHtml(rawQ)}"</button>
+      `;
+      el.searchSuggestPanel.classList.remove('hidden');
+      el.searchInput?.setAttribute('aria-expanded', 'true');
+    }
+
+    el.searchInput?.addEventListener('focus', () => {
+      renderSearchSuggestions();
+    });
+
+    el.searchSuggestPanel?.addEventListener('click', e => {
+      e.stopPropagation();
+      if (e.target.closest('[data-ss-clear-recent]')) {
+        state.recentSearches = [];
+        try { localStorage.removeItem('homnayxemgi_recent_searches'); } catch (err) {}
+        renderSearchSuggestions();
+        return;
+      }
+      const chip = e.target.closest('[data-ss-term]');
+      if (chip) {
+        const term = chip.dataset.ssTerm || '';
+        if (el.searchInput) el.searchInput.value = term;
+        state.searchQuery = term;
+        el.searchClearBtn?.classList.toggle('visible', !!term);
+        saveRecentSearch(term);
+        applyFiltersAndRender(1);
+        renderSearchSuggestions();
+        return;
+      }
+      const playBtn = e.target.closest('[data-ss-play]');
+      if (playBtn) {
+        const film = state.allFilms.find(f => f.id === playBtn.dataset.ssPlay);
+        const pos = parseInt(playBtn.dataset.ssPos, 10) || 0;
+        saveRecentSearch(el.searchInput?.value);
+        hideSearchSuggestions();
+        if (film) openPlayer(film, { partPos: pos, videoId: film.parts[pos]?.videoId });
+        return;
+      }
+      if (e.target.closest('[data-ss-apply-all]')) {
+        saveRecentSearch(el.searchInput?.value);
+        hideSearchSuggestions();
+        applyFiltersAndRender(1);
+        return;
+      }
+      const row = e.target.closest('[data-ss-film]');
+      if (row) {
+        const film = state.allFilms.find(f => f.id === row.dataset.ssFilm);
+        saveRecentSearch(el.searchInput?.value);
+        hideSearchSuggestions();
+        if (film) {
+          const prog = state.progress[film.id];
+          const resumePos = prog && Number.isInteger(prog.pos) && film.parts[prog.pos] ? prog.pos : 0;
+          openPlayer(film, { partPos: resumePos, videoId: film.parts[resumePos]?.videoId });
+        }
+      }
+    });
+
+    // Click Outside Notification Popover & Search Suggest -> Close
     document.addEventListener('click', e => {
       if (el.notificationPopover?.classList.contains('active')) {
         if (!el.notifWrapper?.contains(e.target)) {
           el.notificationPopover.classList.remove('active');
+        }
+      }
+      if (el.searchSuggestPanel && !el.searchSuggestPanel.classList.contains('hidden')) {
+        if (!el.searchSuggestPanel.contains(e.target) && e.target !== el.searchInput && e.target !== el.searchClearBtn) {
+          hideSearchSuggestions();
         }
       }
     });
@@ -3397,6 +3901,7 @@
       if (el.searchClearBtn) {
         el.searchClearBtn.classList.toggle('visible', !!state.searchQuery);
       }
+      renderSearchSuggestions();
       clearTimeout(searchTimer);
       searchTimer = setTimeout(() => {
         applyFiltersAndRender(1);
@@ -3407,11 +3912,23 @@
       }, 160);
     });
 
+    el.searchInput?.addEventListener('keydown', e => {
+      if (e.key === 'Enter') {
+        saveRecentSearch(el.searchInput.value);
+        hideSearchSuggestions();
+        applyFiltersAndRender(1);
+      } else if (e.key === 'Escape') {
+        hideSearchSuggestions();
+        el.searchInput.blur();
+      }
+    });
+
     el.searchClearBtn?.addEventListener('click', () => {
       if (el.searchInput) el.searchInput.value = '';
       state.searchQuery = '';
       el.searchClearBtn.classList.remove('visible');
       applyFiltersAndRender(1);
+      renderSearchSuggestions();
       el.searchInput?.focus();
     });
 
@@ -3471,6 +3988,9 @@
         state.timeRange = 'all';
         state.durationFilter = 'all';
         state.formatFilter = 'all';
+        state.statusFilter = 'all';
+        state.audienceFilter = 'all';
+        state.hideCompleted = false;
         if (el.timeRangeSelect) el.timeRangeSelect.value = 'all';
         if (el.durationSelect) el.durationSelect.value = 'all';
         renderChannelDrawerList();
@@ -3492,7 +4012,41 @@
       if (scope === 'format') {
         state.formatFilter = 'all';
       }
+      if (scope === 'status') {
+        state.statusFilter = 'all';
+      }
+      if (scope === 'audience') {
+        state.audienceFilter = 'all';
+      }
+      if (scope === 'hideWatched') {
+        state.hideCompleted = false;
+      }
       syncAllScopeControls();
+      applyFiltersAndRender(1);
+    });
+
+    // Mobile 1-Tap Quick Filter Strip
+    el.mobileQuickChips?.addEventListener('click', e => {
+      const btn = e.target.closest('.mq-chip');
+      if (!btn) return;
+      if (btn.dataset.quickStatus) {
+        state.statusFilter = state.statusFilter === btn.dataset.quickStatus ? 'all' : btn.dataset.quickStatus;
+      } else if (btn.dataset.quickAudience) {
+        state.audienceFilter = state.audienceFilter === btn.dataset.quickAudience ? 'all' : btn.dataset.quickAudience;
+      } else if (btn.dataset.quickGenre) {
+        toggleSelectedGenre(btn.dataset.quickGenre);
+      } else if (btn.dataset.quickSubgenre) {
+        toggleSelectedSubGenre(btn.dataset.quickSubgenre);
+      }
+      syncAllScopeControls();
+      applyFiltersAndRender(1);
+    });
+
+    // Tủ Phim Sub-Tabs (Đã lưu · Đang xem · Đã xem xong)
+    el.libraryTabsGroup?.addEventListener('click', e => {
+      const btn = e.target.closest('.lib-tab-pill');
+      if (!btn || !btn.dataset.libTab) return;
+      state.libraryTab = btn.dataset.libTab;
       applyFiltersAndRender(1);
     });
 
@@ -3600,6 +4154,9 @@
       state.selectedChannels.clear();
       state.durationFilter = 'all';
       state.formatFilter = 'all';
+      state.statusFilter = 'all';
+      state.audienceFilter = 'all';
+      state.hideCompleted = false;
       state.timeRange = 'all';
       state.subGenreQuery = '';
       if (el.timeRangeSelect) el.timeRangeSelect.value = 'all';
@@ -3649,6 +4206,28 @@
       applyFiltersAndRender(1);
     });
 
+    el.filterStatusChips?.addEventListener('click', e => {
+      const btn = e.target.closest('[data-status]');
+      if (!btn) return;
+      state.statusFilter = btn.dataset.status || 'all';
+      syncAllScopeControls();
+      applyFiltersAndRender(1);
+    });
+
+    el.filterAudienceChips?.addEventListener('click', e => {
+      const btn = e.target.closest('[data-audience]');
+      if (!btn) return;
+      state.audienceFilter = btn.dataset.audience || 'all';
+      syncAllScopeControls();
+      applyFiltersAndRender(1);
+    });
+
+    el.btnHideCompletedToggle?.addEventListener('click', () => {
+      state.hideCompleted = !state.hideCompleted;
+      syncAllScopeControls();
+      applyFiltersAndRender(1);
+    });
+
     // Brand Home reset
     el.brandHomeBtn?.addEventListener('click', e => {
       e.preventDefault();
@@ -3658,6 +4237,9 @@
       state.selectedChannels.clear();
       state.durationFilter = 'all';
       state.formatFilter = 'all';
+      state.statusFilter = 'all';
+      state.audienceFilter = 'all';
+      state.hideCompleted = false;
       state.timeRange = 'all';
       state.searchQuery = '';
       if (el.searchInput) el.searchInput.value = '';
@@ -3685,6 +4267,9 @@
         state.selectedChannels.clear();
         state.durationFilter = 'all';
         state.formatFilter = 'all';
+        state.statusFilter = 'all';
+        state.audienceFilter = 'all';
+        state.hideCompleted = false;
         state.timeRange = 'all';
         state.searchQuery = '';
         state.subGenreQuery = '';
@@ -3902,6 +4487,7 @@
         if (!data) return;
         if (data.event === 'infoDelivery' && data.info) {
           if (typeof data.info.currentTime === 'number' && data.info.currentTime > 5) {
+            state.currentVideoTimeSec = data.info.currentTime;
             const film = state.currentPlayingFilm;
             if (film && state.progress[film.id]) {
               state.progress[film.id].timeSec = Math.floor(data.info.currentTime);
@@ -3959,10 +4545,57 @@
     el.btnDiceRandom?.addEventListener('click', openRandomizer);
     document.getElementById('dockDiceBtn')?.addEventListener('click', openRandomizer);
 
-    // Modal Bookmark button
+    // Modal Bookmark, Completed, Copy Title, Seek, Speed & Episode Filter/Order
     el.btnModalBookmark?.addEventListener('click', () => {
       if (state.currentPlayingFilm) {
         toggleFavorite(state.currentPlayingFilm.id);
+      }
+    });
+    el.btnModalCompleted?.addEventListener('click', () => {
+      if (state.currentPlayingFilm) {
+        toggleFilmCompleted(state.currentPlayingFilm.id);
+      }
+    });
+    el.btnModalCopyTitle?.addEventListener('click', () => {
+      if (state.currentPlayingFilm) copyFilmTitle(state.currentPlayingFilm);
+    });
+    el.btnSeekBack10?.addEventListener('click', () => {
+      const target = Math.max(0, (state.currentVideoTimeSec || 0) - 10);
+      state.currentVideoTimeSec = target;
+      sendYouTubeCommand('seekTo', [target, true]);
+      showToast('Tua lùi 10 giây');
+    });
+    el.btnSeekFwd10?.addEventListener('click', () => {
+      const target = (state.currentVideoTimeSec || 0) + 10;
+      state.currentVideoTimeSec = target;
+      sendYouTubeCommand('seekTo', [target, true]);
+      showToast('Tua tới 10 giây');
+    });
+    const PLAYBACK_RATES = [1, 1.25, 1.5, 2, 0.75];
+    el.btnPlaybackRate?.addEventListener('click', () => {
+      const idx = PLAYBACK_RATES.indexOf(state.playbackRate);
+      const next = PLAYBACK_RATES[(idx + 1) % PLAYBACK_RATES.length];
+      state.playbackRate = next;
+      const lbl = el.btnPlaybackRate.querySelector('span');
+      if (lbl) lbl.textContent = `${next}×`;
+      el.btnPlaybackRate.classList.toggle('active', next !== 1);
+      sendYouTubeCommand('setPlaybackRate', [next]);
+      showToast(`Tốc độ phát: ${next}×`);
+    });
+    el.epSearchInput?.addEventListener('input', e => {
+      state.epFilterQuery = e.target.value || '';
+      if (state.currentPlayingFilm) {
+        const curPos = Math.max(0, state.currentPlayingFilm.parts.findIndex(p => p.partNumber === state.currentPlayingPartIndex));
+        renderEpisodeMatrix(state.currentPlayingFilm, curPos);
+      }
+    });
+    el.btnToggleEpOrder?.addEventListener('click', () => {
+      state.epSortDesc = !state.epSortDesc;
+      try { localStorage.setItem('homnayxemgi_ep_desc', state.epSortDesc ? '1' : '0'); } catch (err) {}
+      if (el.epOrderLabel) el.epOrderLabel.textContent = state.epSortDesc ? 'Mới nhất trước' : 'Từ Phần 1';
+      if (state.currentPlayingFilm) {
+        const curPos = Math.max(0, state.currentPlayingFilm.parts.findIndex(p => p.partNumber === state.currentPlayingPartIndex));
+        renderEpisodeMatrix(state.currentPlayingFilm, curPos);
       }
     });
 
@@ -3989,6 +4622,9 @@
     el.randomBackdrop?.addEventListener('click', closeRandomizer);
     el.btnCloseRandom?.addEventListener('click', closeRandomizer);
     el.btnRandomRollAgain?.addEventListener('click', () => openRandomizer());
+    el.btnRandomCopyTitle?.addEventListener('click', () => {
+      if (state.randomCandidate) copyFilmTitle(state.randomCandidate);
+    });
     el.btnRandomBookmark?.addEventListener('click', () => {
       if (state.randomCandidate) toggleFavorite(state.randomCandidate.id);
     });
@@ -4018,6 +4654,477 @@
       syncMobileDockActive();
     });
 
+    // Native Dialog Light-Dismiss Fallback (Safari) + returnValue reset
+    [el.backupModal, el.collageModal].forEach(dlg => {
+      if (!dlg) return;
+      dlg.addEventListener('close', () => { dlg.returnValue = ''; });
+      if (!('closedBy' in HTMLDialogElement.prototype)) {
+        const outside = e => {
+          const r = dlg.getBoundingClientRect();
+          return e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom;
+        };
+        let pressedOutside = false;
+        dlg.addEventListener('pointerdown', e => { pressedOutside = outside(e); });
+        dlg.addEventListener('pointerup', e => { if (pressedOutside && outside(e)) dlg.close(); });
+      }
+    });
+
+    // ---- Backup & Restore Modal ----
+    function buildBackupPayload() {
+      return {
+        v: 1,
+        exportedAt: new Date().toISOString(),
+        favorites: Array.from(state.favorites),
+        completed: Array.from(state.completedFilms),
+        progress: state.progress,
+        watchedParts: state.watchedParts,
+        recentSearches: state.recentSearches
+      };
+    }
+
+    function refreshBackupStatsLine() {
+      if (!el.backupStatsLine) return;
+      const watchCnt = Object.keys(state.progress).length;
+      const partCnt = Object.values(state.watchedParts).reduce((s, arr) => s + (Array.isArray(arr) ? arr.length : 0), 0);
+      el.backupStatsLine.textContent = `Hiện có: ${state.favorites.size} phim đã lưu · ${watchCnt} đang xem · ${state.completedFilms.size} đã xem xong · ${partCnt} tập đã xem`;
+    }
+
+    function openBackupModal() {
+      refreshBackupStatsLine();
+      if (el.backupImportInput) el.backupImportInput.value = '';
+      if (el.backupModal && typeof el.backupModal.showModal === 'function') {
+        el.backupModal.showModal();
+      }
+    }
+
+    function applyImportedBackupText(rawText) {
+      const trimmed = (rawText || '').trim();
+      if (!trimmed) {
+        showToast('Vui lòng dán mã đồng bộ hoặc chọn file JSON');
+        return;
+      }
+      let parsed = null;
+      try {
+        if (trimmed.startsWith('{')) {
+          parsed = JSON.parse(trimmed);
+        } else {
+          const bin = atob(trimmed);
+          const bytes = new Uint8Array(bin.length);
+          for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+          parsed = JSON.parse(new TextDecoder().decode(bytes));
+        }
+      } catch (err) {
+        showToast('Mã đồng bộ hoặc file JSON không hợp lệ');
+        return;
+      }
+      if (!parsed || typeof parsed !== 'object') {
+        showToast('Dữ liệu khôi phục không hợp lệ');
+        return;
+      }
+      if (Array.isArray(parsed.favorites)) {
+        parsed.favorites.forEach(id => { if (typeof id === 'string') state.favorites.add(id); });
+        try { localStorage.setItem('homnayxemgi_favs', JSON.stringify(Array.from(state.favorites))); } catch (e) {}
+      }
+      if (Array.isArray(parsed.completed)) {
+        parsed.completed.forEach(id => { if (typeof id === 'string') state.completedFilms.add(id); });
+        try { localStorage.setItem('homnayxemgi_completed', JSON.stringify(Array.from(state.completedFilms))); } catch (e) {}
+      }
+      if (parsed.progress && typeof parsed.progress === 'object') {
+        Object.entries(parsed.progress).forEach(([k, v]) => {
+          if (v && typeof v === 'object') state.progress[k] = v;
+        });
+        try { localStorage.setItem('homnayxemgi_progress', JSON.stringify(state.progress)); } catch (e) {}
+      }
+      if (parsed.watchedParts && typeof parsed.watchedParts === 'object') {
+        Object.entries(parsed.watchedParts).forEach(([k, arr]) => {
+          if (Array.isArray(arr)) {
+            const merged = new Set([...(state.watchedParts[k] || []), ...arr]);
+            state.watchedParts[k] = Array.from(merged);
+          }
+        });
+        try { localStorage.setItem('homnayxemgi_watched_parts', JSON.stringify(state.watchedParts)); } catch (e) {}
+      }
+      if (Array.isArray(parsed.recentSearches)) {
+        state.recentSearches = parsed.recentSearches.filter(x => typeof x === 'string').slice(0, 6);
+        try { localStorage.setItem('homnayxemgi_recent_searches', JSON.stringify(state.recentSearches)); } catch (e) {}
+      }
+      updateBadgeCounts();
+      renderContinueShelf();
+      applyFiltersAndRender(state.currentPage);
+      refreshBackupStatsLine();
+      showToast(`Đã khôi phục: ${state.favorites.size} lưu, ${Object.keys(state.progress).length} đang xem`);
+      el.backupModal?.close('ok');
+    }
+
+    el.btnOpenBackupModal?.addEventListener('click', openBackupModal);
+    el.btnCloseBackupModal?.addEventListener('click', () => el.backupModal?.close('cancel'));
+    el.btnCopyBackupCode?.addEventListener('click', () => {
+      const jsonStr = JSON.stringify(buildBackupPayload());
+      const bytes = new TextEncoder().encode(jsonStr);
+      let bin = '';
+      for (let i = 0; i < bytes.length; i++) bin += String.fromCharCode(bytes[i]);
+      const code = btoa(bin);
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(code).then(() => showToast('Đã sao chép mã đồng bộ')).catch(() => fallbackCopyText(code));
+      } else {
+        fallbackCopyText(code);
+      }
+    });
+    el.btnDownloadBackupJson?.addEventListener('click', () => {
+      const blob = new Blob([JSON.stringify(buildBackupPayload(), null, 2)], { type: 'application/json' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `hom-nay-xem-gi-backup-${new Date().toISOString().slice(0, 10)}.json`;
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+      showToast('Đã tải file sao lưu JSON');
+    });
+    el.backupFileInput?.addEventListener('change', async e => {
+      const file = e.target.files?.[0];
+      if (!file) return;
+      try {
+        const text = await file.text();
+        if (el.backupImportInput) el.backupImportInput.value = text;
+        applyImportedBackupText(text);
+      } catch (err) {
+        showToast('Không đọc được file JSON');
+      }
+    });
+    el.btnApplyBackupImport?.addEventListener('click', () => {
+      applyImportedBackupText(el.backupImportInput?.value || '');
+    });
+
+    // ---- 3x3 Collage Builder Modal ----
+    function fillCollageFromFavorites() {
+      const pool = [];
+      const seen = new Set();
+      [...state.favorites, ...Object.keys(state.progress), ...state.completedFilms].forEach(id => {
+        if (seen.has(id)) return;
+        const f = state.allFilms.find(x => x.id === id);
+        if (f) { seen.add(id); pool.push(f.id); }
+      });
+      if (pool.length < 9) {
+        const top = [...state.allFilms].sort((a, b) => (b.totalViews || 0) - (a.totalViews || 0));
+        for (const f of top) {
+          if (pool.length >= 9) break;
+          if (!seen.has(f.id)) { seen.add(f.id); pool.push(f.id); }
+        }
+      }
+      state.collageSlots = Array.from({ length: 9 }, (_, i) => pool[i] || null);
+      renderCollageSlots();
+    }
+
+    function fillCollageTopTrending() {
+      const top = [...state.allFilms]
+        .sort((a, b) => (b.totalViews || 0) - (a.totalViews || 0))
+        .slice(0, 9)
+        .map(f => f.id);
+      state.collageSlots = Array.from({ length: 9 }, (_, i) => top[i] || null);
+      renderCollageSlots();
+    }
+
+    function renderCollageSlots() {
+      if (!el.collageGridSlots) return;
+      let filled = 0;
+      el.collageGridSlots.innerHTML = state.collageSlots.map((filmId, idx) => {
+        const film = filmId ? state.allFilms.find(f => f.id === filmId) : null;
+        if (film) filled++;
+        const isActive = state.activeCollageSlot === idx;
+        if (!film) {
+          return `
+            <button type="button" class="collage-slot-card is-empty ${isActive ? 'is-selecting' : ''}" data-collage-slot="${idx}">
+              <span class="cs-num">#${idx + 1}</span>
+              <span class="cs-add-lbl">+ Chọn phim</span>
+            </button>
+          `;
+        }
+        const title = cleanCoreTitleClient(film.title) || film.title;
+        return `
+          <div class="collage-slot-card ${isActive ? 'is-selecting' : ''}" data-collage-slot="${idx}">
+            <img src="${escapeHtml(film.thumbnailUrl)}" alt="" loading="lazy">
+            <div class="cs-overlay">
+              <span class="cs-badge">#${idx + 1}</span>
+              <button type="button" class="cs-remove-btn" data-collage-remove="${idx}" aria-label="Xóa ô #${idx + 1}">×</button>
+            </div>
+            <div class="cs-caption">${escapeHtml(title)}</div>
+          </div>
+        `;
+      }).join('');
+      if (el.collageSlotCounter) {
+        el.collageSlotCounter.textContent = `Đã chọn ${filled}/9 phim`;
+      }
+      if (el.btnExportCollagePng) {
+        el.btnExportCollagePng.disabled = filled === 0;
+      }
+    }
+
+    function renderCollagePickerResults() {
+      if (!el.collageSlotResults) return;
+      const rawQ = (el.collageSlotSearch?.value || '').trim();
+      const q = removeVietnameseTones(rawQ.toLowerCase());
+      let list = state.allFilms;
+      if (q) {
+        list = list.filter(f =>
+          (f._searchTitle && f._searchTitle.includes(q)) ||
+          (f._searchGenres && f._searchGenres.includes(q)) ||
+          (f._searchChannel && f._searchChannel.includes(q))
+        );
+      } else {
+        list = [...list].sort((a, b) => (b.totalViews || 0) - (a.totalViews || 0));
+      }
+      el.collageSlotResults.innerHTML = list.slice(0, 18).map(f => {
+        const t = cleanCoreTitleClient(f.title) || f.title;
+        return `
+          <button type="button" class="collage-pick-row" data-collage-pick="${escapeHtml(f.id)}">
+            <img src="${escapeHtml(f.thumbnailUrl)}" alt="" loading="lazy">
+            <span>
+              <strong>${escapeHtml(t)}</strong>
+              <small>${escapeHtml(f.channelName)} · ${f.partsCount > 1 ? `${f.partsCount} phần` : 'Full'}</small>
+            </span>
+          </button>
+        `;
+      }).join('');
+    }
+
+    function openCollageModal() {
+      if (state.collageSlots.every(x => !x)) {
+        fillCollageFromFavorites();
+      } else {
+        renderCollageSlots();
+      }
+      state.activeCollageSlot = null;
+      el.collagePickerBox?.classList.add('hidden');
+      if (el.collageModal && typeof el.collageModal.showModal === 'function') {
+        el.collageModal.showModal();
+      }
+    }
+
+    function loadCorsImage(src) {
+      return new Promise(resolve => {
+        if (!src) { resolve(null); return; }
+        const img = new Image();
+        img.crossOrigin = 'anonymous';
+        const timer = setTimeout(() => resolve(null), 6000);
+        img.onload = () => {
+          clearTimeout(timer);
+          if (img.naturalWidth > 0 && img.naturalWidth <= 120) { resolve(null); return; }
+          resolve(img);
+        };
+        img.onerror = () => { clearTimeout(timer); resolve(null); };
+        img.src = src;
+      });
+    }
+
+    function drawWrappedText(ctx, text, x, y, maxWidth, lineHeight, maxLines) {
+      const words = String(text || '').split(/\s+/);
+      const lines = [];
+      let cur = '';
+      for (const w of words) {
+        const test = cur ? `${cur} ${w}` : w;
+        if (ctx.measureText(test).width > maxWidth && cur) {
+          lines.push(cur);
+          cur = w;
+          if (lines.length === maxLines) break;
+        } else {
+          cur = test;
+        }
+      }
+      if (lines.length < maxLines && cur) lines.push(cur);
+      for (let i = 0; i < lines.length; i++) {
+        let ln = lines[i];
+        if (i === lines.length - 1 && lines.length === maxLines && words.length > 0 && ctx.measureText(ln).width > maxWidth * 0.92) {
+          ln = ln.replace(/\s*\S+$/, '') + '…';
+        }
+        ctx.fillText(ln, x, y + i * lineHeight);
+      }
+    }
+
+    async function exportCollagePng() {
+      const btn = el.btnExportCollagePng;
+      if (!btn) return;
+      const origText = btn.querySelector('span')?.textContent || 'Tải Ảnh 3×3 (PNG)';
+      if (btn.querySelector('span')) btn.querySelector('span').textContent = 'Đang tạo ảnh...';
+      btn.disabled = true;
+
+      try {
+        const W = 1920;
+        const H = 1240;
+        const padX = 54;
+        const headerH = 104;
+        const footerH = 64;
+        const gap = 18;
+        const cellW = Math.floor((W - padX * 2 - gap * 2) / 3);
+        const cellH = Math.floor((H - headerH - footerH - gap * 2) / 3);
+
+        const canvas = document.createElement('canvas');
+        canvas.width = W;
+        canvas.height = H;
+        const ctx = canvas.getContext('2d');
+
+        ctx.fillStyle = '#060608';
+        ctx.fillRect(0, 0, W, H);
+        ctx.fillStyle = '#F43F5E';
+        ctx.fillRect(0, 0, W, 5);
+
+        const customTitle = (el.collageTitleInput?.value || 'Top 9 Phim 3D Tâm Đắc').trim();
+        const showTitles = Boolean(el.collageShowTitles?.checked);
+
+        ctx.fillStyle = '#F8FAFC';
+        ctx.font = '700 38px "Space Grotesk", "Be Vietnam Pro", sans-serif';
+        ctx.fillText(customTitle, padX, 64);
+
+        ctx.fillStyle = '#94A3B8';
+        ctx.font = '500 20px "JetBrains Mono", monospace';
+        ctx.textAlign = 'right';
+        ctx.fillText('HÔM NAY XEM GÌ · KHO PHIM 3D', W - padX, 60);
+        ctx.textAlign = 'left';
+
+        const loadedImgs = await Promise.all(state.collageSlots.map(async filmId => {
+          const film = filmId ? state.allFilms.find(f => f.id === filmId) : null;
+          if (!film) return { film: null, img: null };
+          const vid = film.parts?.[0]?.videoId || '';
+          let img = await loadCorsImage(film.thumbnailUrl);
+          if (!img && vid) img = await loadCorsImage(`https://i.ytimg.com/vi/${vid}/hqdefault.jpg`);
+          if (!img && vid) img = await loadCorsImage(`https://i.ytimg.com/vi/${vid}/mqdefault.jpg`);
+          return { film, img };
+        }));
+
+        for (let i = 0; i < 9; i++) {
+          const col = i % 3;
+          const row = Math.floor(i / 3);
+          const x = padX + col * (cellW + gap);
+          const y = headerH + row * (cellH + gap);
+          const { film, img } = loadedImgs[i];
+
+          ctx.save();
+          ctx.fillStyle = '#111116';
+          ctx.strokeStyle = 'rgba(255, 255, 255, 0.14)';
+          ctx.lineWidth = 2;
+          ctx.beginPath();
+          ctx.roundRect(x, y, cellW, cellH, 12);
+          ctx.clip();
+          ctx.fillRect(x, y, cellW, cellH);
+
+          if (img) {
+            const imgRatio = img.naturalWidth / img.naturalHeight;
+            const cellRatio = cellW / cellH;
+            let dw = cellW, dh = cellH, dx = x, dy = y;
+            if (imgRatio > cellRatio) {
+              dw = cellH * imgRatio;
+              dx = x - (dw - cellW) / 2;
+            } else {
+              dh = cellW / imgRatio;
+              dy = y - (dh - cellH) / 2;
+            }
+            ctx.drawImage(img, dx, dy, dw, dh);
+          }
+
+          if (film && (showTitles || !img)) {
+            const grad = ctx.createLinearGradient(x, y + cellH * 0.42, x, y + cellH);
+            grad.addColorStop(0, 'rgba(6, 6, 8, 0)');
+            grad.addColorStop(1, 'rgba(6, 6, 8, 0.92)');
+            ctx.fillStyle = grad;
+            ctx.fillRect(x, y, cellW, cellH);
+
+            ctx.fillStyle = '#F43F5E';
+            ctx.font = '700 18px "JetBrains Mono", monospace';
+            ctx.fillText(`#${i + 1}`, x + 16, y + 32);
+
+            const titleText = cleanCoreTitleClient(film.title) || film.title;
+            ctx.fillStyle = '#F8FAFC';
+            ctx.font = '600 22px "Be Vietnam Pro", sans-serif';
+            drawWrappedText(ctx, titleText, x + 16, y + cellH - 50, cellW - 32, 26, 2);
+          }
+          ctx.restore();
+
+          ctx.strokeStyle = 'rgba(255, 255, 255, 0.14)';
+          ctx.lineWidth = 1.5;
+          ctx.beginPath();
+          ctx.roundRect(x, y, cellW, cellH, 12);
+          ctx.stroke();
+        }
+
+        ctx.fillStyle = '#848894';
+        ctx.font = '500 18px "Be Vietnam Pro", sans-serif';
+        ctx.fillText('Tạo tại hom-nay-xem-gi.vercel.app · 46 Kênh YouTube Hoạt Hình 3D', padX, H - 22);
+
+        await new Promise((resolve, reject) => {
+          canvas.toBlob(blob => {
+            if (!blob) { reject(new Error('toBlob failed')); return; }
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = 'hom-nay-xem-gi-top9.png';
+            document.body.appendChild(a);
+            a.click();
+            a.remove();
+            setTimeout(() => URL.revokeObjectURL(url), 1000);
+            resolve();
+          }, 'image/png');
+        });
+        showToast('Đã xuất ảnh 3×3 PNG thành công!');
+      } catch (err) {
+        showToast('Không thể xuất ảnh PNG trên trình duyệt này');
+      } finally {
+        if (btn.querySelector('span')) btn.querySelector('span').textContent = origText;
+        btn.disabled = false;
+      }
+    }
+
+    el.btnOpenCollageModal?.addEventListener('click', openCollageModal);
+    el.btnCloseCollageModal?.addEventListener('click', () => el.collageModal?.close('cancel'));
+    el.btnCollageFillFavs?.addEventListener('click', fillCollageFromFavorites);
+    el.btnCollageFillTop?.addEventListener('click', fillCollageTopTrending);
+    el.btnCollageClear?.addEventListener('click', () => {
+      state.collageSlots = Array(9).fill(null);
+      state.activeCollageSlot = null;
+      el.collagePickerBox?.classList.add('hidden');
+      renderCollageSlots();
+    });
+    el.collageGridSlots?.addEventListener('click', e => {
+      const rmBtn = e.target.closest('[data-collage-remove]');
+      if (rmBtn) {
+        e.stopPropagation();
+        const idx = parseInt(rmBtn.dataset.collageRemove, 10);
+        if (!Number.isNaN(idx)) {
+          state.collageSlots[idx] = null;
+          renderCollageSlots();
+        }
+        return;
+      }
+      const slotCard = e.target.closest('[data-collage-slot]');
+      if (!slotCard) return;
+      const idx = parseInt(slotCard.dataset.collageSlot, 10);
+      if (Number.isNaN(idx)) return;
+      state.activeCollageSlot = idx;
+      if (el.collagePickerLabel) el.collagePickerLabel.textContent = `CHỌN PHIM CHO Ô #${idx + 1}`;
+      el.collagePickerBox?.classList.remove('hidden');
+      if (el.collageSlotSearch) {
+        el.collageSlotSearch.value = '';
+        el.collageSlotSearch.focus();
+      }
+      renderCollageSlots();
+      renderCollagePickerResults();
+    });
+    el.btnCloseCollagePicker?.addEventListener('click', () => {
+      state.activeCollageSlot = null;
+      el.collagePickerBox?.classList.add('hidden');
+      renderCollageSlots();
+    });
+    el.collageSlotSearch?.addEventListener('input', renderCollagePickerResults);
+    el.collageSlotResults?.addEventListener('click', e => {
+      const btnPick = e.target.closest('[data-collage-pick]');
+      if (!btnPick || state.activeCollageSlot === null) return;
+      state.collageSlots[state.activeCollageSlot] = btnPick.dataset.collagePick;
+      state.activeCollageSlot = null;
+      el.collagePickerBox?.classList.add('hidden');
+      renderCollageSlots();
+    });
+    el.btnExportCollagePng?.addEventListener('click', exportCollagePng);
+
     // Global Keyboard Shortcuts
     window.addEventListener('keydown', e => {
       const activeTag = document.activeElement?.tagName;
@@ -4042,6 +5149,26 @@
         if (el.theaterModal?.classList.contains('active')) closePlayer();
         if (el.randomModal?.classList.contains('active')) closeRandomizer();
         if (el.notificationPopover?.classList.contains('active')) el.notificationPopover.classList.remove('active');
+      } else if (el.theaterModal?.classList.contains('active') && !isTyping && !el.qrModal?.classList.contains('active')) {
+        if (e.key === 'n' || e.key === 'N') {
+          e.preventDefault();
+          stepEpisode(1);
+        } else if (e.key === 'p' || e.key === 'P') {
+          e.preventDefault();
+          stepEpisode(-1);
+        } else if (e.key === 'd' || e.key === 'D') {
+          e.preventDefault();
+          toggleAmbientDim();
+        } else if (e.key === 'w' || e.key === 'W') {
+          e.preventDefault();
+          toggleTheaterWide();
+        } else if (e.key === 'ArrowLeft') {
+          e.preventDefault();
+          el.btnSeekBack10?.click();
+        } else if (e.key === 'ArrowRight') {
+          e.preventDefault();
+          el.btnSeekFwd10?.click();
+        }
       } else if (!isTyping && !isOverlayOpen()) {
         const boundary = state._cachedHeroHeight || window.innerHeight || 900;
         if ((e.key === 'ArrowDown' || e.key === 'PageDown') && window.scrollY < 16) {
@@ -4088,6 +5215,24 @@
     document.querySelectorAll('[data-time-range]').forEach(b => {
       b.classList.toggle('active', b.dataset.timeRange === state.timeRange);
     });
+    document.querySelectorAll('[data-status]').forEach(b => {
+      b.classList.toggle('active', b.dataset.status === state.statusFilter);
+    });
+    document.querySelectorAll('[data-audience]').forEach(b => {
+      b.classList.toggle('active', b.dataset.audience === state.audienceFilter);
+    });
+    if (el.btnHideCompletedToggle) {
+      el.btnHideCompletedToggle.classList.toggle('active', state.hideCompleted);
+      el.btnHideCompletedToggle.setAttribute('aria-pressed', state.hideCompleted ? 'true' : 'false');
+    }
+    el.mobileQuickChips?.querySelectorAll('.mq-chip').forEach(b => {
+      let active = false;
+      if (b.dataset.quickStatus) active = state.statusFilter === b.dataset.quickStatus;
+      else if (b.dataset.quickAudience) active = state.audienceFilter === b.dataset.quickAudience;
+      else if (b.dataset.quickGenre) active = state.selectedGenres.has(b.dataset.quickGenre);
+      else if (b.dataset.quickSubgenre) active = state.selectedSubGenres.has(b.dataset.quickSubgenre);
+      b.classList.toggle('active', active);
+    });
     if (el.durationSelect) el.durationSelect.value = state.durationFilter;
     if (el.timeRangeSelect) el.timeRangeSelect.value = state.timeRange;
 
@@ -4106,7 +5251,12 @@
     const tabCounts = {
       genres: state.selectedGenres.size,
       subgenres: state.selectedSubGenres.size,
-      format: (state.durationFilter !== 'all' ? 1 : 0) + (state.formatFilter !== 'all' ? 1 : 0) + (state.timeRange !== 'all' ? 1 : 0),
+      format: (state.durationFilter !== 'all' ? 1 : 0)
+        + (state.formatFilter !== 'all' ? 1 : 0)
+        + (state.statusFilter !== 'all' ? 1 : 0)
+        + (state.audienceFilter !== 'all' ? 1 : 0)
+        + (state.hideCompleted ? 1 : 0)
+        + (state.timeRange !== 'all' ? 1 : 0),
       channels: state.selectedChannels.size
     };
     const totalAllFilters = tabCounts.genres + tabCounts.subgenres + tabCounts.format + tabCounts.channels;
